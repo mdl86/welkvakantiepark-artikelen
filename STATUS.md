@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 15 december 2026 (site online, thema en plugin 1.0.0 live).
+Laatst bijgewerkt: 15 december 2026, avond (thema en plugin 1.0.1 live, 181 basisparken op de site).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -9,8 +9,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - Domein welkvakantiepark.nl (geregistreerd 15 december 2026 bij mijn.host), hoofddomein in het Basic-pakket. WordPress 7.2, Nederlands, https via Let's Encrypt.
 - Inloggen: gebruiker `mdl` (de eigenaar). Het beheerdersadres is privé; het thema en de plugin vallen er nooit op terug. Publiek adres: info@welkvakantiepark.nl.
 - Ingesteld: permalinks /%postname%/, tijdzone Amsterdam, reacties uit, zoekmachines ontmoedigd (uitzetten zodra de eerste nagekeken parken staan).
-- Thema: `wordpress/thema/` (Welk vakantiepark 1.0.0, ontwerp versie 2: Young Serif + Figtree, inkt #14232B, meerblauw #0F6E74, koraal #E8664A, zand #F6F3EE). Live sinds 15 december 2026, avond. Bij activeren aangemaakt: 13 regio's, 5 onderwerpen, pagina's Home (voorpagina), Gidsen (berichten), Hoe wij werken, Privacy en cookies, Mijn lijstje; Hallo wereld en voorbeeldpagina naar de prullenbak.
-- Plugin: `wordpress/plugin/welkvakantiepark-ophalen.php` (1.0.0), live sinds 15 december 2026, avond. Privacyscan daarna: geen adressen buiten het eigen domein, /wp-json/wp/v2/users 404, auteurspagina's sturen door naar de homepage.
+- Thema: `wordpress/thema/` (Welk vakantiepark 1.0.1 sinds 15 december 2026 21:20; eerst 1.0.0, ontwerp versie 2: Young Serif + Figtree, inkt #14232B, meerblauw #0F6E74, koraal #E8664A, zand #F6F3EE). Live sinds 15 december 2026, avond. Bij activeren aangemaakt: 13 regio's, 5 onderwerpen, pagina's Home (voorpagina), Gidsen (berichten), Hoe wij werken, Privacy en cookies, Mijn lijstje; Hallo wereld en voorbeeldpagina naar de prullenbak.
+- Plugin: `wordpress/plugin/welkvakantiepark-ophalen.php` (1.0.1 sinds 15 december 2026 21:20: plaats optioneel; eerst 1.0.0), live sinds 15 december 2026, avond. Privacyscan daarna: geen adressen buiten het eigen domein, /wp-json/wp/v2/users 404, auteurspagina's sturen door naar de homepage.
 
 ## Opbouw
 
@@ -26,9 +26,16 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - Zie de STATUS van proudkids: "Afspraak inrichting welkvakantiepark" (alle parken meteen in het bestand, volledige pagina's 10 met de hand en daarna 3 per dag, eerst parken met een Daisycon-partner).
 - Advertenties: hooguit één banner per scherm; nooit boven het antwoord of tussen filters en het eerste park; vaste ruimte zodat niets verspringt; eigen sub-id per plek (homepage-deals, lijst-<regio>, park-zijbalk); alles gemarkeerd als advertentie of partnerlink. Volgorde van aanbieders op prijs, niet op vergoeding.
 
+## Parkenbestand
+
+- 15 december 2026: 181 basisparken, allemaal live (noindex). Bronnen: de parkenlijst van landal.nl/parken (172 parken; roompot.nl toont dezelfde lijst, de ketens horen bij elkaar, daarom keten "Landal en Roompot") en centerparcs.nl/nl-nl/nederland (9 parken). Provincie volgens de kop op landal.nl; bij de Waddeneilanden is het eiland per park op de parkpagina nagekeken (Vitamaris = Schiermonnikoog, Kaap West en West Terschelling = West-Terschelling, Schuttersbos = Midsland, Boomhiemke = Hollum, Vlieduyn = Oost-Vlieland, Sluftervallei = De Cocksdorp, Bosch en Zee en Vogelmient = De Koog). Plaats ontbreekt nog bij de Landal-parken (de lijst noemt die niet); de robot vult hem bij het nakijken.
+- Vijf namen die alleen een plaatsnaam waren, kregen "Park" ervoor zoals in hun adres op landal.nl: Park Gulpen, Park Ameland, Park Zandvoort, Park Callantsoog, Park Bloemendaal aan Zee. Volendam, Kaatsheuvel en West Terschelling staan nog zo; naam nakijken bij het volledig maken.
+- Let op: Landal "Park Zandvoort" (landal.nl/parken/park-zandvoort) en "Center Parcs Park Zandvoort" staan er allebei in; nakijken of het hetzelfde park is.
+- Nog toevoegen: EuroParcs, Dormio, Molecaten, TopParken, Vakantieparken van Roompot-dochters en zelfstandige parken. Toevoegen met `python3 tools/parken_toevoegen.py lijst.json` (overschrijft niets).
+
 ## Nog te doen
 
-1. info@welkvakantiepark.nl aanmaken (eigenaar typt het wachtwoord) of als doorstuuradres.
+1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
 2. Parkenbestand vullen (alle parken als basis) en de eerste 10 volledig nakijken.
 3. Robot: eigen werkwijze voor parkpagina's en artikelen; pas daarna in cron.
 4. Search Console en Bing, daarna Daisycon aanmelden bij ongeveer 15 volledige parken.
