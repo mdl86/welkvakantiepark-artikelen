@@ -2,7 +2,7 @@
 Theme Name: Welk vakantiepark
 Theme URI: https://welkvakantiepark.nl
 Description: Thema van welkvakantiepark.nl: keuzehulp, parkpagina's en artikelen. Eigen lettertypen, geen externe bronnen.
-Version: 1.0.0
+Version: 1.0.1
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: welkvakantiepark
@@ -201,7 +201,13 @@ h3 { font-size: 22px; }
 .wkp-punten { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 10px 0 0; padding: 0; font-size: 14px; color: var(--grijs-2); }
 .wkp-punten .nee { color: #9A5A1C; }
 .wkp-park__prijs { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 16px; }
-.wkp-park__basis { margin-top: 10px; font-size: 14px; color: var(--grijs); }
+.wkp-park__basis { margin-top: 6px; font-size: 14px; color: var(--grijs); }
+.wkp-park--basis { grid-template-columns: 1fr; padding: 14px 0; }
+.wkp-park--basis .wkp-park__beeld--leeg { display: none; }
+.wkp-park--basis h2 { font-size: 20px; }
+.wkp-park--basis .wkp-park__prijs { margin-top: 0; }
+.wkp-park--basis .wkp-park__prijs:empty { display: none; }
+.wkp-park--basis .wkp-hart { width: 38px; height: 38px; }
 .wkp-hart { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--lijn-2); background: #fff; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; color: var(--koraal); }
 .wkp-hart[aria-pressed="true"] svg { fill: var(--koraal); }
 .wkp-gesponsord { margin: 18px 0; padding: 18px; border-radius: 18px; background: var(--zand); }

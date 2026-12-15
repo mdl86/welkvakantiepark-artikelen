@@ -20,7 +20,8 @@ foreach ( $parken as $r ) {
 		}
 	}
 }
-$titel = $regio ? 'Vakantieparken in ' . $naam : 'Alle vakantieparken in Nederland';
+$in    = $regio ? wkp_regio_in( $regio_s ) : '';
+$titel = $regio ? 'Vakantieparken ' . $in : 'Alle vakantieparken in Nederland';
 ?>
 <div class="wkp-wrap">
 	<header class="wkp-lijstkop">
@@ -33,12 +34,12 @@ $titel = $regio ? 'Vakantieparken in ' . $naam : 'Alle vakantieparken in Nederla
 					esc_html( '%1$s %2$s %3$s in ons overzicht. %4$s daarvan hebben we al nagekeken bij het park zelf%5$s.' ),
 					esc_html( (string) $aantal ),
 					esc_html( 1 === $aantal ? 'park' : 'parken' ),
-					esc_html( $regio ? 'in ' . $naam . ( 1 === $aantal ? ' staat' : ' staan' ) : ( 1 === $aantal ? 'staat' : 'staan' ) ),
+					esc_html( $regio ? $in . ( 1 === $aantal ? ' staat' : ' staan' ) : ( 1 === $aantal ? 'staat' : 'staan' ) ),
 					esc_html( (string) $volledig ),
 					esc_html( $volledig ? '; ' . $zwembad . ' ' . ( 1 === $zwembad ? 'heeft' : 'hebben' ) . ' een binnenzwembad' : '' )
 				);
 			} else {
-				echo esc_html( 'Hier komen de parken' . ( $regio ? ' in ' . $naam : '' ) . '. We vullen het overzicht elke dag aan.' );
+				echo esc_html( 'Hier komen de parken' . ( $regio ? ' ' . $in : '' ) . '. We vullen het overzicht elke dag aan.' );
 			}
 			?>
 		</p>

@@ -56,6 +56,11 @@ function wkp_regio_tekst( $slug ) {
 	return isset( $teksten[ $slug ] ) ? $teksten[ $slug ] : '';
 }
 
+// "in Drenthe", maar "op de Waddeneilanden".
+function wkp_regio_in( $slug ) {
+	return 'waddeneilanden' === $slug ? 'op de Waddeneilanden' : 'in ' . wkp_provincie_naam( $slug );
+}
+
 function wkp_regio_link( $slug ) {
 	$link = get_term_link( $slug, 'regio' );
 	return is_wp_error( $link ) ? add_query_arg( 'regio', $slug, get_post_type_archive_link( 'park' ) ) : $link;
@@ -326,13 +331,13 @@ add_filter( 'body_class', function ( $klassen ) {
 // Titel van de regio-pagina in het tabblad.
 add_filter( 'document_title_parts', function ( $delen ) {
 	if ( is_tax( 'regio' ) ) {
-		$delen['title'] = 'Vakantieparken in ' . single_term_title( '', false );
+		$delen['title'] = 'Vakantieparken ' . wkp_regio_in( get_queried_object()->slug );
 	} elseif ( is_post_type_archive( 'park' ) ) {
 		$delen['title'] = 'Alle vakantieparken in Nederland';
 	} elseif ( is_singular( 'park' ) ) {
 		$p = wkp_park( get_queried_object_id() );
 		if ( $p ) {
-			$delen['title'] = $p['naam'] . ' (' . $p['plaats'] . '): feiten, zwembad en kosten';
+			$delen['title'] = $p['naam'] . ( $p['plaats'] ? ' (' . $p['plaats'] . ')' : '' ) . ( 'volledig' === wkp_park_status( $p ) ? ': feiten, zwembad en kosten' : '' );
 		}
 	}
 	return $delen;

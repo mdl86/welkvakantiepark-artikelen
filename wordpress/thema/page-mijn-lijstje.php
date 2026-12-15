@@ -38,7 +38,7 @@ foreach ( $slugs as $s ) {
 				<?php endforeach; ?>
 				</tr></thead>
 				<tbody>
-					<tr><th scope="row">Waar</th><?php foreach ( $rijen as $r ) { echo '<td>' . esc_html( wkp_provincie_naam( $r['p']['provincie'] ) . ', ' . $r['p']['plaats'] ) . '</td>'; } ?></tr>
+					<tr><th scope="row">Waar</th><?php foreach ( $rijen as $r ) { echo '<td>' . esc_html( implode( ', ', array_filter( array( wkp_provincie_naam( $r['p']['provincie'] ), $r['p']['plaats'] ) ) ) ) . '</td>'; } ?></tr>
 					<?php foreach ( wkp_wensen() as $slug => $w ) : ?>
 						<tr><th scope="row"><?php echo esc_html( $w[0] ); ?></th>
 						<?php

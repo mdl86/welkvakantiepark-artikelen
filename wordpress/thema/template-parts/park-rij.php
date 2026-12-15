@@ -9,7 +9,7 @@ $link     = get_permalink( $post_p );
 $kenmerk  = wkp_park_kenmerken( $p );
 $laagste  = function_exists( 'wkp_laagste_prijs' ) ? wkp_laagste_prijs( $p ) : null;
 ?>
-<li class="wkp-park" data-park="<?php echo esc_attr( $p['slug'] ); ?>" data-naam="<?php echo esc_attr( $p['naam'] ); ?>" data-volledig="<?php echo $volledig ? '1' : '0'; ?>" data-kenmerken="<?php echo esc_attr( wp_json_encode( $kenmerk ) ); ?>">
+<li class="wkp-park<?php echo $volledig ? '' : ' wkp-park--basis'; ?>" data-park="<?php echo esc_attr( $p['slug'] ); ?>" data-naam="<?php echo esc_attr( $p['naam'] ); ?>" data-volledig="<?php echo $volledig ? '1' : '0'; ?>" data-kenmerken="<?php echo esc_attr( wp_json_encode( $kenmerk ) ); ?>">
 	<div class="wkp-park__beeld<?php echo has_post_thumbnail( $post_p ) ? '' : ' wkp-park__beeld--leeg'; ?>">
 		<?php
 		if ( has_post_thumbnail( $post_p ) ) {
@@ -47,7 +47,9 @@ $laagste  = function_exists( 'wkp_laagste_prijs' ) ? wkp_laagste_prijs( $p ) : n
 				<span><strong style="font:400 22px var(--serif)">€ <?php echo esc_html( $laagste['prijs'] ); ?></strong> <span class="wkp-klein"><?php echo esc_html( $laagste['wat'] . ' · ' . $laagste['winkel'] . ', ' . wkp_datum( $laagste['datum'] ) ); ?></span></span>
 				<a class="wkp-knop wkp-knop--partner" href="<?php echo esc_url( $laagste['link'] ); ?>" rel="sponsored nofollow noopener" target="_blank">Prijs bij <?php echo esc_html( $laagste['winkel'] ); ?><span class="wkp-tag">partner</span></a>
 			<?php endif; ?>
-			<a class="wkp-knop" href="<?php echo esc_url( $link ); ?>">Bekijk park</a>
+			<?php if ( $volledig || $laagste ) : ?>
+				<a class="wkp-knop" href="<?php echo esc_url( $link ); ?>">Bekijk park</a>
+			<?php endif; ?>
 		</div>
 	</div>
 </li>

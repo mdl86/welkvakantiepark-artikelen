@@ -163,7 +163,7 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 				}
 				?></div>
 				<span class="wkp-tegel__naam"><?php echo esc_html( $p['naam'] ); ?></span>
-				<span class="wkp-tegel__sub"><?php echo esc_html( wkp_provincie_naam( $p['provincie'] ) . ' · ' . $p['plaats'] ); ?></span>
+				<span class="wkp-tegel__sub"><?php echo esc_html( implode( ' · ', array_filter( array( wkp_provincie_naam( $p['provincie'] ), $p['plaats'] ) ) ) ); ?></span>
 			</a>
 		<?php endforeach; ?>
 	</div>

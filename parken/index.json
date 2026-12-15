@@ -1,1 +1,726 @@
-[]
+[
+{
+"slug": "aelderholt",
+"versie": 1
+},
+{
+"slug": "ameland-state",
+"versie": 1
+},
+{
+"slug": "amerongse-berg",
+"versie": 1
+},
+{
+"slug": "appartementencomplex-bosch-en-zee",
+"versie": 1
+},
+{
+"slug": "beach-park-texel",
+"versie": 1
+},
+{
+"slug": "beach-resort-brouwersdam",
+"versie": 1
+},
+{
+"slug": "beach-resort-kamperland",
+"versie": 1
+},
+{
+"slug": "beach-resort-nieuwvliet-bad",
+"versie": 1
+},
+{
+"slug": "beach-resort-ooghduyne",
+"versie": 1
+},
+{
+"slug": "beach-villas-hoek-van-holland",
+"versie": 1
+},
+{
+"slug": "berger-duinen",
+"versie": 1
+},
+{
+"slug": "bos-en-duin",
+"versie": 1
+},
+{
+"slug": "bosheide-domein",
+"versie": 1
+},
+{
+"slug": "bospark-de-schaapskooi",
+"versie": 1
+},
+{
+"slug": "bospark-lunsbergen",
+"versie": 1
+},
+{
+"slug": "bospark-t-wolfsven",
+"versie": 1
+},
+{
+"slug": "brinckerduyn",
+"versie": 1
+},
+{
+"slug": "buitenheem",
+"versie": 1
+},
+{
+"slug": "buitenhof-domburg",
+"versie": 1
+},
+{
+"slug": "buitenplaats-de-marke-van-ruinen",
+"versie": 1
+},
+{
+"slug": "bungalowpark-hoenderloo",
+"versie": 1
+},
+{
+"slug": "bungalowpark-schin-op-geul",
+"versie": 1
+},
+{
+"slug": "buytenplaets-rhenen",
+"versie": 1
+},
+{
+"slug": "camping-de-zandput",
+"versie": 1
+},
+{
+"slug": "camping-dishoek",
+"versie": 1
+},
+{
+"slug": "cape-helius",
+"versie": 1
+},
+{
+"slug": "center-parcs-de-eemhof",
+"versie": 1
+},
+{
+"slug": "center-parcs-de-huttenheugte",
+"versie": 1
+},
+{
+"slug": "center-parcs-de-kempervennen",
+"versie": 1
+},
+{
+"slug": "center-parcs-het-heijderbos",
+"versie": 1
+},
+{
+"slug": "center-parcs-het-meerdal",
+"versie": 1
+},
+{
+"slug": "center-parcs-limburgse-peel",
+"versie": 1
+},
+{
+"slug": "center-parcs-parc-sandur",
+"versie": 1
+},
+{
+"slug": "center-parcs-park-zandvoort",
+"versie": 1
+},
+{
+"slug": "center-parcs-port-zelande",
+"versie": 1
+},
+{
+"slug": "coldenhove",
+"versie": 1
+},
+{
+"slug": "cuber-veluwe",
+"versie": 1
+},
+{
+"slug": "de-bloemert",
+"versie": 1
+},
+{
+"slug": "de-graaf-van-egmont",
+"versie": 1
+},
+{
+"slug": "de-heihorsten",
+"versie": 1
+},
+{
+"slug": "de-katjeskelder",
+"versie": 1
+},
+{
+"slug": "de-lommerbergen",
+"versie": 1
+},
+{
+"slug": "de-reeuwijkse-plassen",
+"versie": 1
+},
+{
+"slug": "de-schouwse-valleien",
+"versie": 1
+},
+{
+"slug": "de-soeten-haert",
+"versie": 1
+},
+{
+"slug": "de-thijmse-berg",
+"versie": 1
+},
+{
+"slug": "de-veluwse-hoevegaerde",
+"versie": 1
+},
+{
+"slug": "de-vers",
+"versie": 1
+},
+{
+"slug": "de-vlegge",
+"versie": 1
+},
+{
+"slug": "de-vlinderhoeve",
+"versie": 1
+},
+{
+"slug": "de-waufsberg",
+"versie": 1
+},
+{
+"slug": "de-wedderplassen",
+"versie": 1
+},
+{
+"slug": "de-weelderik",
+"versie": 1
+},
+{
+"slug": "de-wielsche-dreef",
+"versie": 1
+},
+{
+"slug": "domein-de-schatberg",
+"versie": 1
+},
+{
+"slug": "drentse-lagune",
+"versie": 1
+},
+{
+"slug": "duc-de-brabant",
+"versie": 1
+},
+{
+"slug": "duinpark-t-hof-van-haamstede",
+"versie": 1
+},
+{
+"slug": "duinresort-dunimar",
+"versie": 1
+},
+{
+"slug": "duynparc-de-heeren-van-s-gravensande",
+"versie": 1
+},
+{
+"slug": "duynvallei",
+"versie": 1
+},
+{
+"slug": "eco-grevelingenstrand",
+"versie": 1
+},
+{
+"slug": "elfstedenhart",
+"versie": 1
+},
+{
+"slug": "esonstad",
+"versie": 1
+},
+{
+"slug": "glamping-lauwersmeer",
+"versie": 1
+},
+{
+"slug": "harbour-village",
+"versie": 1
+},
+{
+"slug": "havenresort-terherne",
+"versie": 1
+},
+{
+"slug": "heideheuvel",
+"versie": 1
+},
+{
+"slug": "heihaas",
+"versie": 1
+},
+{
+"slug": "het-land-van-bartje",
+"versie": 1
+},
+{
+"slug": "het-vennenbos",
+"versie": 1
+},
+{
+"slug": "hof-domburg",
+"versie": 1
+},
+{
+"slug": "hof-van-saksen",
+"versie": 1
+},
+{
+"slug": "hoog-vaals",
+"versie": 1
+},
+{
+"slug": "hunerwold-state",
+"versie": 1
+},
+{
+"slug": "hunzepark",
+"versie": 1
+},
+{
+"slug": "kaap-west",
+"versie": 1
+},
+{
+"slug": "kaatsheuvel",
+"versie": 1
+},
+{
+"slug": "kasteeldomein-de-cauberg",
+"versie": 1
+},
+{
+"slug": "klein-oisterwijk",
+"versie": 1
+},
+{
+"slug": "klein-vink",
+"versie": 1
+},
+{
+"slug": "kustpark-egmond-aan-zee",
+"versie": 1
+},
+{
+"slug": "kustpark-texel",
+"versie": 1
+},
+{
+"slug": "lakeside-resort-brielle",
+"versie": 1
+},
+{
+"slug": "landgoed-aerwinkel",
+"versie": 1
+},
+{
+"slug": "landgoed-bourtange",
+"versie": 1
+},
+{
+"slug": "landgoed-de-elsgraven",
+"versie": 1
+},
+{
+"slug": "landgoed-de-hellendoornse-berg",
+"versie": 1
+},
+{
+"slug": "landgoed-het-grote-zand",
+"versie": 1
+},
+{
+"slug": "landgoed-t-loo",
+"versie": 1
+},
+{
+"slug": "marber-veluwe",
+"versie": 1
+},
+{
+"slug": "marina-port-zelande",
+"versie": 1
+},
+{
+"slug": "marina-resort-well",
+"versie": 1
+},
+{
+"slug": "marinapark-volendam",
+"versie": 1
+},
+{
+"slug": "marker-wadden",
+"versie": 1
+},
+{
+"slug": "miggelenberg",
+"versie": 1
+},
+{
+"slug": "natuurdorp-suyderoogh",
+"versie": 1
+},
+{
+"slug": "nautisch-centrum-scheveningen",
+"versie": 1
+},
+{
+"slug": "noordzee-residence-cadzand-bad",
+"versie": 1
+},
+{
+"slug": "noordzee-residence-de-banjaard",
+"versie": 1
+},
+{
+"slug": "noordzee-residence-dishoek",
+"versie": 1
+},
+{
+"slug": "noordzee-resort-vlissingen",
+"versie": 1
+},
+{
+"slug": "olde-kottink",
+"versie": 1
+},
+{
+"slug": "orveltermarke",
+"versie": 1
+},
+{
+"slug": "parc-aquadelta",
+"versie": 1
+},
+{
+"slug": "parc-de-berkenhorst",
+"versie": 1
+},
+{
+"slug": "park-ameland",
+"versie": 1
+},
+{
+"slug": "park-bloemendaal-aan-zee",
+"versie": 1
+},
+{
+"slug": "park-callantsoog",
+"versie": 1
+},
+{
+"slug": "park-de-peel",
+"versie": 1
+},
+{
+"slug": "park-gulpen",
+"versie": 1
+},
+{
+"slug": "park-scorleduyn",
+"versie": 1
+},
+{
+"slug": "park-veerse-kreek",
+"versie": 1
+},
+{
+"slug": "park-wijdenes",
+"versie": 1
+},
+{
+"slug": "park-zandvoort",
+"versie": 1
+},
+{
+"slug": "port-greve",
+"versie": 1
+},
+{
+"slug": "puur-exloo",
+"versie": 1
+},
+{
+"slug": "rabbit-hill",
+"versie": 1
+},
+{
+"slug": "recreatiepark-de-tolplas",
+"versie": 1
+},
+{
+"slug": "reevallis",
+"versie": 1
+},
+{
+"slug": "residence-berger-duinen",
+"versie": 1
+},
+{
+"slug": "residence-klein-vink",
+"versie": 1
+},
+{
+"slug": "residence-ouddorp-duin",
+"versie": 1
+},
+{
+"slug": "residence-t-hof-van-haamstede",
+"versie": 1
+},
+{
+"slug": "residence-wijngaerde",
+"versie": 1
+},
+{
+"slug": "resort-arcen",
+"versie": 1
+},
+{
+"slug": "resort-haamstede",
+"versie": 1
+},
+{
+"slug": "roodewoud",
+"versie": 1
+},
+{
+"slug": "sallandse-heuvelrug",
+"versie": 1
+},
+{
+"slug": "schuttersbos",
+"versie": 1
+},
+{
+"slug": "sluftervallei",
+"versie": 1
+},
+{
+"slug": "soof-aan-de-rijn",
+"versie": 1
+},
+{
+"slug": "soof-heuvelrug",
+"versie": 1
+},
+{
+"slug": "st-pierre",
+"versie": 1
+},
+{
+"slug": "strabrechtse-vennen",
+"versie": 1
+},
+{
+"slug": "strand-resort-nieuwvliet-bad",
+"versie": 1
+},
+{
+"slug": "strand-resort-ouddorp-duin",
+"versie": 1
+},
+{
+"slug": "strandhuisjes-julianadorp",
+"versie": 1
+},
+{
+"slug": "strandhuisjes-wijk-aan-zee",
+"versie": 1
+},
+{
+"slug": "strandpark-duynhille",
+"versie": 1
+},
+{
+"slug": "strandpark-zeeland",
+"versie": 1
+},
+{
+"slug": "stroombroek",
+"versie": 1
+},
+{
+"slug": "twenhaarsveld",
+"versie": 1
+},
+{
+"slug": "vakantiepark-boomhiemke",
+"versie": 1
+},
+{
+"slug": "vakantiepark-callassande",
+"versie": 1
+},
+{
+"slug": "vakantiepark-de-riethorst",
+"versie": 1
+},
+{
+"slug": "vakantiepark-emslandermeer",
+"versie": 1
+},
+{
+"slug": "vakantiepark-giethoorn",
+"versie": 1
+},
+{
+"slug": "vakantiepark-herperduin",
+"versie": 1
+},
+{
+"slug": "vakantiepark-het-drentse-wold",
+"versie": 1
+},
+{
+"slug": "vakantiepark-hunzedal",
+"versie": 1
+},
+{
+"slug": "vakantiepark-it-wiid",
+"versie": 1
+},
+{
+"slug": "vakantiepark-kijkduin",
+"versie": 1
+},
+{
+"slug": "vakantiepark-zeedijk",
+"versie": 1
+},
+{
+"slug": "villaparc-schoonhovenseland",
+"versie": 1
+},
+{
+"slug": "villapark-akenveen",
+"versie": 1
+},
+{
+"slug": "villapark-de-weerribben",
+"versie": 1
+},
+{
+"slug": "villapark-duynzicht",
+"versie": 1
+},
+{
+"slug": "villapark-livingstone",
+"versie": 1
+},
+{
+"slug": "villapark-schildmeer",
+"versie": 1
+},
+{
+"slug": "villapark-vogelmient",
+"versie": 1
+},
+{
+"slug": "vitamaris",
+"versie": 1
+},
+{
+"slug": "vlieduyn",
+"versie": 1
+},
+{
+"slug": "volendam",
+"versie": 1
+},
+{
+"slug": "water-village",
+"versie": 1
+},
+{
+"slug": "waterparc-veluwemeer",
+"versie": 1
+},
+{
+"slug": "waterpark-belterwiede",
+"versie": 1
+},
+{
+"slug": "waterpark-de-alde-feanen",
+"versie": 1
+},
+{
+"slug": "waterpark-langelille",
+"versie": 1
+},
+{
+"slug": "waterpark-oudehaske",
+"versie": 1
+},
+{
+"slug": "waterpark-sneekermeer",
+"versie": 1
+},
+{
+"slug": "waterpark-terherne",
+"versie": 1
+},
+{
+"slug": "waterpark-terkaple",
+"versie": 1
+},
+{
+"slug": "waterpark-zwartkruis",
+"versie": 1
+},
+{
+"slug": "waterresort-blocksyl",
+"versie": 1
+},
+{
+"slug": "waterstaete-ossenzijl",
+"versie": 1
+},
+{
+"slug": "weerterbergen",
+"versie": 1
+},
+{
+"slug": "west-terschelling",
+"versie": 1
+},
+{
+"slug": "zeebad",
+"versie": 1
+},
+{
+"slug": "zeeland-village",
+"versie": 1
+},
+{
+"slug": "zeezigt",
+"versie": 1
+}
+]

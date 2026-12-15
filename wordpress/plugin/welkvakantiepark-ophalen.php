@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Welk vakantiepark – parken en artikelen ophalen
  * Description: Houdt de beheerder buiten beeld (geen auteurspagina, geen gebruikerslijst) en haalt parken en artikelen op uit de GitHub-map mdl86/welkvakantiepark-artikelen. Leest alleen uit die ene map, laat alleen tekst door en controleert elke link.
- * Version: 1.0.0
+ * Version: 1.0.1
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -99,7 +99,7 @@ function wkp_park_schoon( $a, $slug ) {
 	$tekst = function ( $v, $max = 400 ) {
 		return mb_substr( sanitize_text_field( (string) $v ), 0, $max );
 	};
-	if ( empty( $a['naam'] ) || empty( $a['plaats'] ) || empty( $a['provincie'] ) || ( isset( $a['slug'] ) && $a['slug'] !== $slug ) ) {
+	if ( empty( $a['naam'] ) || empty( $a['provincie'] ) || ( isset( $a['slug'] ) && $a['slug'] !== $slug ) ) {
 		return null;
 	}
 	$provincies = function_exists( 'wkp_provincies' ) ? wkp_provincies() : array();
@@ -110,7 +110,7 @@ function wkp_park_schoon( $a, $slug ) {
 	$p = array(
 		'slug'      => $slug,
 		'naam'      => $tekst( $a['naam'], 120 ),
-		'plaats'    => $tekst( $a['plaats'], 80 ),
+		'plaats'    => isset( $a['plaats'] ) ? $tekst( $a['plaats'], 80 ) : '',
 		'provincie' => $prov,
 		'eiland'    => ! empty( $a['eiland'] ),
 		'keten'     => isset( $a['keten'] ) ? $tekst( $a['keten'], 80 ) : '',
