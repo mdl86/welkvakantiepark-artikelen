@@ -1,0 +1,40 @@
+# STATUS welkvakantiepark.nl
+
+Laatst bijgewerkt: 15 december 2026 (site online, thema en plugin 1.0.0 gebouwd).
+
+Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
+
+## Wat er draait
+
+- Domein welkvakantiepark.nl (geregistreerd 15 december 2026 bij mijn.host), hoofddomein in het Basic-pakket. WordPress 7.2, Nederlands, https via Let's Encrypt.
+- Inloggen: gebruiker `mdl` (de eigenaar). Het beheerdersadres is privé; het thema en de plugin vallen er nooit op terug. Publiek adres: info@welkvakantiepark.nl.
+- Ingesteld: permalinks /%postname%/, tijdzone Amsterdam, reacties uit, zoekmachines ontmoedigd (uitzetten zodra de eerste nagekeken parken staan).
+- Thema: `wordpress/thema/` (Welk vakantiepark 1.0.0, ontwerp versie 2: Young Serif + Figtree, inkt #14232B, meerblauw #0F6E74, koraal #E8664A, zand #F6F3EE). Nog niet geüpload.
+- Plugin: `wordpress/plugin/welkvakantiepark-ophalen.php` (1.0.0). Nog niet geüpload.
+
+## Opbouw
+
+- `parken/index.json` + `parken/<slug>.json`: het parkenbestand. Status `basis` (naam, plaats, provincie, keten, website; niet in Google) of `volledig` (feiten nagekeken, met `nagekeken`, `feiten` en `bronnen`; wel in Google). Zonder datum, feiten of bronnen zet de plugin een park terug op `basis`.
+- Velden van een park: slug, naam, plaats, provincie (een van de 12), eiland (true voor de Waddeneilanden), keten, ligging, website, lat, lon, status, nagekeken (JJJJ-MM-DD), samenvatting, voorzieningen (zwembad: subtropisch/binnen/buiten/geen; hond: ja/deels/nee; peuterbad, glijbaan, bos, zee, water, wellness, binnenspeeltuin, restaurant, supermarkt, tieners: true/false), geschikt (voor, oordeel, uitleg, toon goed/matig/nee), feiten ([wat, waarde, "nee"?]), kosten ([wat, bedrag]), kosten_toelichting, secties (titel, anker, tekst in HTML), bronnen (naam, url, bekeken), aanbieders (winkel, prijs, wat, link = Daisycon-link, datum; alleen uit feeds), beeld + beeld_alt + beeld_bron (Pixabay/Pexels voor sfeer; echte parkfoto's alleen van static-dscn.net uit Daisycon-feeds).
+- `index.json` + `artikelen/<slug>.json`: gidsen, zelfde formaat als bij de andere sites. Onderwerpen: zwembad, met-kinderen, met-de-hond, geld-en-boeken, vakanties.
+- De plugin haalt elk uur op (40 parken en 5 artikelen per keer) en na een push via `.github/workflows/site-seintje.yml`. Een park wordt alleen bijgewerkt als `versie` in `parken/index.json` hoger is dan op de site.
+- WordPress: berichttype `park` (adres /park/<slug>/), regio's als taxonomie (/vakantieparken/<provincie>/, plus waddeneilanden), alle parken op /parken/. Filters en sorteren in de browser; "Mijn lijstje" staat alleen in de browser van de bezoeker (localStorage).
+- Google: basisparken noindex en niet in de sitemap; regio-pagina's pas in Google bij minstens 3 nagekeken parken; filteradressen noindex.
+
+## Afspraken
+
+- Zie de STATUS van proudkids: "Afspraak inrichting welkvakantiepark" (alle parken meteen in het bestand, volledige pagina's 10 met de hand en daarna 3 per dag, eerst parken met een Daisycon-partner).
+- Advertenties: hooguit één banner per scherm; nooit boven het antwoord of tussen filters en het eerste park; vaste ruimte zodat niets verspringt; eigen sub-id per plek (homepage-deals, lijst-<regio>, park-zijbalk); alles gemarkeerd als advertentie of partnerlink. Volgorde van aanbieders op prijs, niet op vergoeding.
+
+## Nog te doen
+
+1. Claude-app op GitHub toegang geven tot deze repository (eigenaar, met passkey).
+2. Thema en plugin uploaden en activeren.
+3. info@welkvakantiepark.nl aanmaken (eigenaar typt het wachtwoord) of als doorstuuradres.
+4. Parkenbestand vullen (alle parken als basis) en de eerste 10 volledig nakijken.
+5. Robot: eigen werkwijze voor parkpagina's en artikelen; pas daarna in cron.
+6. Search Console en Bing, daarna Daisycon aanmelden bij ongeveer 15 volledige parken.
+
+## Onbekend
+
+- Hoeveel parken er in totaal komen (schatting enkele honderden).

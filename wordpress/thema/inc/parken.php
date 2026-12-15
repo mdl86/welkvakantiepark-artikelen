@@ -1,0 +1,339 @@
+<?php
+/**
+ * Parken: berichttype, regio's, gegevens en wat Google wel en niet mag zien.
+ *
+ * Elk park is een bericht van het type "park". De gegevens staan als JSON in de meta "_wkp_data"
+ * (geplaatst door de plugin uit parken/<slug>.json in GitHub). Status "basis" = alleen naam, plaats en
+ * website (niet in Google); status "volledig" = feiten nagekeken (wel in Google).
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+/* ---------- Provincies en regio's ---------- */
+
+function wkp_provincies() {
+	// slug => array( naam, kolom, rij ) voor de tegelkaart (5 kolommen, 6 rijen).
+	return array(
+		'waddeneilanden' => array( 'Waddeneilanden', '2 / 4', '1' ),
+		'noord-holland'  => array( 'Noord-Holland', '1', '2 / 4' ),
+		'friesland'      => array( 'Friesland', '2 / 4', '2' ),
+		'groningen'      => array( 'Groningen', '4 / 6', '2' ),
+		'flevoland'      => array( 'Flevoland', '2', '3' ),
+		'drenthe'        => array( 'Drenthe', '3 / 6', '3' ),
+		'utrecht'        => array( 'Utrecht', '2', '4' ),
+		'overijssel'     => array( 'Overijssel', '3 / 6', '4' ),
+		'zuid-holland'   => array( 'Zuid-Holland', '1', '4 / 6' ),
+		'gelderland'     => array( 'Gelderland', '2 / 6', '5' ),
+		'zeeland'        => array( 'Zeeland', '1', '6' ),
+		'noord-brabant'  => array( 'Noord-Brabant', '2 / 5', '6' ),
+		'limburg'        => array( 'Limburg', '5', '6' ),
+	);
+}
+
+function wkp_provincie_naam( $slug ) {
+	$p = wkp_provincies();
+	return isset( $p[ $slug ] ) ? $p[ $slug ][0] : '';
+}
+
+function wkp_regio_tekst( $slug ) {
+	$teksten = array(
+		'drenthe'        => 'Bos, heide en fietsen. Veel parken met een subtropisch zwembad.',
+		'zeeland'        => 'Strand, duinen en water. Veel parken vlak bij zee.',
+		'gelderland'     => 'De Veluwe: bos, heide en wild. Veel rustige parken.',
+		'noord-brabant'  => 'Bossen, vennen en de Efteling in de buurt.',
+		'limburg'        => 'Heuvels, Zuid-Limburgse dorpjes en Valkenburg.',
+		'overijssel'     => 'Sallandse Heuvelrug, Twente en rivieren.',
+		'friesland'      => 'Meren, watersport en de Friese steden.',
+		'groningen'      => 'Rust, ruimte en het Wad dichtbij.',
+		'noord-holland'  => 'Duinen, strand en de Noordzeekust.',
+		'zuid-holland'   => 'Strand, duinen en steden dichtbij.',
+		'utrecht'        => 'De Utrechtse Heuvelrug: bos midden in het land.',
+		'flevoland'      => 'Nieuw land aan het water, ruim en vlak.',
+		'waddeneilanden' => 'Texel, Vlieland, Terschelling, Ameland en Schiermonnikoog.',
+	);
+	return isset( $teksten[ $slug ] ) ? $teksten[ $slug ] : '';
+}
+
+function wkp_regio_link( $slug ) {
+	$link = get_term_link( $slug, 'regio' );
+	return is_wp_error( $link ) ? add_query_arg( 'regio', $slug, get_post_type_archive_link( 'park' ) ) : $link;
+}
+
+/* ---------- Wensen (keuzehulp en filters) ---------- */
+
+function wkp_wensen() {
+	// slug => array( label, icoon, korte tekst als het past, korte tekst als het niet past )
+	return array(
+		'zwembad'  => array( 'Zwembad', 'zwembad', 'Binnenzwembad', 'Geen binnenzwembad' ),
+		'hond'     => array( 'Hond mee', 'hond', 'Hond welkom', 'Geen honden' ),
+		'peuters'  => array( 'Peuters', 'peuters', 'Peuterbad', 'Geen peuterbad' ),
+		'tieners'  => array( 'Tieners', 'tieners', 'Veel voor tieners', 'Weinig voor tieners' ),
+		'bos'      => array( 'In het bos', 'bos', 'In het bos', '' ),
+		'zee'      => array( 'Aan zee', 'zee', 'Bij zee', '' ),
+		'wellness' => array( 'Wellness', 'wellness', 'Wellness of sauna', '' ),
+		'regen'    => array( 'Ook bij regen', 'regen', 'Binnen te doen', '' ),
+	);
+}
+
+/**
+ * Past een park bij een wens? true, false of null (onbekend).
+ */
+function wkp_past( $p, $wens ) {
+	$v = isset( $p['voorzieningen'] ) && is_array( $p['voorzieningen'] ) ? $p['voorzieningen'] : array();
+	$w = function ( $k ) use ( $v ) {
+		return array_key_exists( $k, $v ) ? $v[ $k ] : null;
+	};
+	switch ( $wens ) {
+		case 'zwembad':
+			$z = $w( 'zwembad' );
+			return null === $z || 'onbekend' === $z ? null : in_array( $z, array( 'subtropisch', 'binnen' ), true );
+		case 'hond':
+			$h = $w( 'hond' );
+			return null === $h || 'onbekend' === $h ? null : in_array( $h, array( 'ja', 'deels' ), true );
+		case 'peuters':
+			return $w( 'peuterbad' );
+		case 'tieners':
+			return $w( 'tieners' );
+		case 'regen':
+			$z = $w( 'zwembad' );
+			if ( true === $w( 'binnenspeeltuin' ) || in_array( $z, array( 'subtropisch', 'binnen' ), true ) ) {
+				return true;
+			}
+			return null === $w( 'binnenspeeltuin' ) ? null : false;
+		default:
+			return $w( $wens );
+	}
+}
+
+/* ---------- Berichttype en regio ---------- */
+
+add_action( 'init', function () {
+	register_post_type( 'park', array(
+		'labels'       => array(
+			'name'          => 'Parken',
+			'singular_name' => 'Park',
+			'menu_name'     => 'Parken',
+			'all_items'     => 'Alle parken',
+			'edit_item'     => 'Park bewerken',
+			'search_items'  => 'Parken zoeken',
+		),
+		'public'       => true,
+		'has_archive'  => 'parken',
+		'rewrite'      => array( 'slug' => 'park', 'with_front' => false ),
+		'menu_icon'    => 'dashicons-palmtree',
+		'supports'     => array( 'title', 'thumbnail', 'excerpt' ),
+		'show_in_rest' => false,
+	) );
+	register_taxonomy( 'regio', 'park', array(
+		'labels'            => array( 'name' => 'Regio\'s', 'singular_name' => 'Regio' ),
+		'public'            => true,
+		'hierarchical'      => false,
+		'rewrite'           => array( 'slug' => 'vakantieparken', 'with_front' => false ),
+		'show_admin_column' => true,
+		'show_in_rest'      => false,
+	) );
+} );
+
+/* ---------- Gegevens ---------- */
+
+function wkp_park( $post_id ) {
+	static $cache = array();
+	if ( ! isset( $cache[ $post_id ] ) ) {
+		$json              = get_post_meta( $post_id, '_wkp_data', true );
+		$data              = $json ? json_decode( $json, true ) : null;
+		$cache[ $post_id ] = is_array( $data ) ? $data : null;
+	}
+	return $cache[ $post_id ];
+}
+
+function wkp_park_status( $p ) {
+	return ( is_array( $p ) && isset( $p['status'] ) && 'volledig' === $p['status'] && ! empty( $p['nagekeken'] ) ) ? 'volledig' : 'basis';
+}
+
+function wkp_park_sub( $p ) {
+	$delen = array( wkp_provincie_naam( $p['provincie'] ), $p['plaats'] );
+	if ( ! empty( $p['ligging'] ) ) {
+		$delen[] = $p['ligging'];
+	}
+	return implode( ' · ', array_filter( $delen ) );
+}
+
+/**
+ * Alle parken (eventueel in één regio), met hun gegevens. Volledige parken eerst, dan op naam.
+ */
+function wkp_parken( $regio = '' ) {
+	$args = array(
+		'post_type'      => 'park',
+		'post_status'    => 'publish',
+		'posts_per_page' => -1,
+		'orderby'        => 'title',
+		'order'          => 'ASC',
+		'no_found_rows'  => true,
+	);
+	if ( $regio ) {
+		$args['tax_query'] = array( array( 'taxonomy' => 'regio', 'field' => 'slug', 'terms' => $regio ) );
+	}
+	$uit = array();
+	foreach ( get_posts( $args ) as $post ) {
+		$p = wkp_park( $post->ID );
+		if ( $p ) {
+			$uit[] = array( 'post' => $post, 'p' => $p );
+		}
+	}
+	usort( $uit, function ( $a, $b ) {
+		$sa = 'volledig' === wkp_park_status( $a['p'] ) ? 0 : 1;
+		$sb = 'volledig' === wkp_park_status( $b['p'] ) ? 0 : 1;
+		return $sa === $sb ? strcasecmp( $a['p']['naam'], $b['p']['naam'] ) : $sa - $sb;
+	} );
+	return $uit;
+}
+
+/**
+ * Tellingen per regio, voor de tegelkaart: aantal parken en aantal met binnenzwembad.
+ */
+function wkp_tellingen() {
+	$uit = get_transient( 'wkp_tellingen' );
+	if ( is_array( $uit ) ) {
+		return $uit;
+	}
+	$uit = array();
+	foreach ( array_keys( wkp_provincies() ) as $slug ) {
+		$uit[ $slug ] = array( 'parken' => 0, 'zwembad' => 0, 'volledig' => 0 );
+	}
+	foreach ( wkp_parken() as $rij ) {
+		$p       = $rij['p'];
+		$regio_s = wp_get_post_terms( $rij['post']->ID, 'regio', array( 'fields' => 'slugs' ) );
+		foreach ( $regio_s as $slug ) {
+			if ( ! isset( $uit[ $slug ] ) ) {
+				continue;
+			}
+			$uit[ $slug ]['parken']++;
+			if ( true === wkp_past( $p, 'zwembad' ) ) {
+				$uit[ $slug ]['zwembad']++;
+			}
+			if ( 'volledig' === wkp_park_status( $p ) ) {
+				$uit[ $slug ]['volledig']++;
+			}
+		}
+	}
+	set_transient( 'wkp_tellingen', $uit, HOUR_IN_SECONDS );
+	return $uit;
+}
+
+add_action( 'save_post_park', function () {
+	delete_transient( 'wkp_tellingen' );
+} );
+
+/* ---------- Wat Google ziet ---------- */
+
+// Basisparken (nog niet nagekeken) en regio's met minder dan 3 nagekeken parken: niet in Google.
+add_filter( 'wp_robots', function ( $robots ) {
+	$weg = false;
+	if ( is_singular( 'park' ) && 'volledig' !== wkp_park_status( wkp_park( get_queried_object_id() ) ) ) {
+		$weg = true;
+	} elseif ( is_tax( 'regio' ) ) {
+		$t   = wkp_tellingen();
+		$slug = get_queried_object()->slug;
+		$weg = ! isset( $t[ $slug ] ) || $t[ $slug ]['volledig'] < 3;
+	} elseif ( is_post_type_archive( 'park' ) && ( isset( $_GET['wens'] ) || isset( $_GET['regio'] ) ) ) {
+		$weg = true;
+	} elseif ( is_search() || is_404() || is_page( 'mijn-lijstje' ) ) {
+		$weg = true;
+	}
+	if ( $weg ) {
+		$robots['noindex'] = true;
+		$robots['follow']  = true;
+		unset( $robots['max-image-preview'] );
+	}
+	return $robots;
+} );
+
+// Sitemap: alleen volledige parken, en alleen regio's met minstens 3 daarvan.
+add_filter( 'wp_sitemaps_posts_query_args', function ( $args, $type ) {
+	if ( 'park' === $type ) {
+		$args['meta_query'] = array( array( 'key' => '_wkp_status', 'value' => 'volledig' ) );
+	}
+	return $args;
+}, 10, 2 );
+
+add_filter( 'wp_sitemaps_taxonomies_query_args', function ( $args, $taxonomy ) {
+	if ( 'regio' === $taxonomy ) {
+		$goed = array();
+		foreach ( wkp_tellingen() as $slug => $t ) {
+			if ( $t['volledig'] >= 3 ) {
+				$goed[] = $slug;
+			}
+		}
+		$args['slug'] = $goed ? $goed : array( '-geen-' );
+	}
+	return $args;
+}, 10, 2 );
+
+add_filter( 'wp_sitemaps_taxonomies', function ( $taxonomies ) {
+	unset( $taxonomies['post_tag'], $taxonomies['post_format'] );
+	return $taxonomies;
+} );
+
+// Alle parken per regio op één pagina (de lijst filtert in de browser).
+add_action( 'pre_get_posts', function ( $q ) {
+	if ( ! is_admin() && $q->is_main_query() && ( $q->is_tax( 'regio' ) || $q->is_post_type_archive( 'park' ) ) ) {
+		$q->set( 'posts_per_page', -1 );
+		$q->set( 'no_found_rows', true );
+	}
+} );
+
+/* ---------- Gegevens voor de lijst in de browser ---------- */
+
+/**
+ * Compacte gegevens per park voor filters en sorteren (data-attributen).
+ */
+function wkp_park_kenmerken( $p ) {
+	$uit = array();
+	foreach ( array_keys( wkp_wensen() ) as $wens ) {
+		$past = wkp_past( $p, $wens );
+		$uit[ $wens ] = true === $past ? 1 : ( false === $past ? 0 : -1 );
+	}
+	return $uit;
+}
+
+/* ---------- Kleine regelingen ---------- */
+
+// Zoeken vanaf de homepage met een regio: naar de nette regio-pagina, met de wensen erbij.
+add_action( 'template_redirect', function () {
+	if ( is_post_type_archive( 'park' ) && ! empty( $_GET['regio'] ) ) {
+		$slug = sanitize_title( wp_unslash( $_GET['regio'] ) );
+		if ( isset( wkp_provincies()[ $slug ] ) && term_exists( $slug, 'regio' ) ) {
+			$doel = get_term_link( $slug, 'regio' );
+			$wens = isset( $_GET['wens'] ) ? preg_replace( '/[^a-z,]/', '', strtolower( wp_unslash( $_GET['wens'] ) ) ) : '';
+			wp_safe_redirect( $wens ? add_query_arg( 'wens', $wens, $doel ) : $doel, 302 );
+			exit;
+		}
+	}
+} );
+
+add_filter( 'body_class', function ( $klassen ) {
+	if ( is_singular( 'park' ) ) {
+		$p = wkp_park( get_queried_object_id() );
+		if ( $p && 'volledig' === wkp_park_status( $p ) && ( ! empty( $p['website'] ) || ( function_exists( 'wkp_laagste_prijs' ) && wkp_laagste_prijs( $p ) ) ) ) {
+			$klassen[] = 'wkp-heeft-boekbalk';
+		}
+	}
+	return $klassen;
+} );
+
+// Titel van de regio-pagina in het tabblad.
+add_filter( 'document_title_parts', function ( $delen ) {
+	if ( is_tax( 'regio' ) ) {
+		$delen['title'] = 'Vakantieparken in ' . single_term_title( '', false );
+	} elseif ( is_post_type_archive( 'park' ) ) {
+		$delen['title'] = 'Alle vakantieparken in Nederland';
+	} elseif ( is_singular( 'park' ) ) {
+		$p = wkp_park( get_queried_object_id() );
+		if ( $p ) {
+			$delen['title'] = $p['naam'] . ' (' . $p['plaats'] . '): feiten, zwembad en kosten';
+		}
+	}
+	return $delen;
+} );

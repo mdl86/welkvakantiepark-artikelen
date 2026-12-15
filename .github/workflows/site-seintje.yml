@@ -1,0 +1,13 @@
+name: Site een seintje geven
+on:
+  push:
+    branches: [main]
+    paths: ['index.json', 'artikelen/**', 'parken/**', 'banners.json']
+jobs:
+  seintje:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wachten tot GitHub de nieuwe bestanden uitserveert
+        run: sleep 420
+      - name: Site vragen om nieuwe parken en artikelen op te halen
+        run: curl -fsS -m 120 "https://welkvakantiepark.nl/wp-json/welkvakantiepark/v1/ophalen" || true

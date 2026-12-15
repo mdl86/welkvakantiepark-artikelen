@@ -1,0 +1,1 @@
+<form role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>"><label class="wkp-sr" for="wkp-s">Zoeken</label><input id="wkp-s" type="search" name="s" value="<?php echo esc_attr( get_search_query() ); ?>"><button class="wkp-knop" type="submit">Zoeken</button></form>
