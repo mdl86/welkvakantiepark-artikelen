@@ -33,6 +33,9 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - Let op: Landal "Park Zandvoort" (landal.nl/parken/park-zandvoort) en "Center Parcs Park Zandvoort" staan er allebei in; nakijken of het hetzelfde park is.
 - Nog toevoegen: EuroParcs, Dormio, Molecaten, TopParken, Vakantieparken van Roompot-dochters en zelfstandige parken. Toevoegen met `python3 tools/parken_toevoegen.py lijst.json` (overschrijft niets).
 
+- 15 december 2026, avond: de 9 Center Parcs-parken volledig nagekeken (status volledig) op basis van centerparcs.nl (parkpagina's, de Aqua Mundo-pagina, plattegronden van Aqua Mundo als pdf voor De Eemhof en Het Heijderbos, praktische informatie De Eemhof). Een aparte controleur liep elke bewering na; correcties verwerkt (huisdier: € 7 per dier per nacht zijn zelf de servicekosten; Eemhof ligt naast het bos, niet erin; Meerdal en Huttenheugte: meren in de omgeving, niet zeker op het park; Bargerveen: veenmoerassen). Peuterbad alleen bij De Eemhof en Het Heijderbos (plattegrond); bij de andere is het onbekend. Limburgse Peel: alleen een opgeslagen kopie van 19 oktober 2026 bereikbaar, daarom die datum als 'nagekeken'. Parc Sandur heeft geen Aqua Mundo.
+- Landal "Park Zandvoort" heet volgens landal.nl "Landal Vakantiepark Zandvoort" (Boulevard Barnaart 30, Zandvoort): een ander park dan Center Parcs Park Zandvoort. Naam aangepast naar Vakantiepark Zandvoort.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)

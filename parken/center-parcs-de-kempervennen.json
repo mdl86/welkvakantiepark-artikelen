@@ -3,7 +3,94 @@
  "naam": "Center Parcs De Kempervennen",
  "plaats": "Westerhoven",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Center Parcs",
- "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_KV_vakantiepark-de-kempervennen"
+ "ligging": "bos, twee meren en heide",
+ "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_KV_vakantiepark-de-kempervennen",
+ "status": "volledig",
+ "nagekeken": "2026-12-15",
+ "samenvatting": "Park bij Eindhoven tussen bos, twee meren en het heidegebied De Malpie, met Aqua Mundo (vier glijbanen) en een binnenskibaan met echte sneeuw.",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "glijbaan": true,
+  "hond": "ja",
+  "bos": true,
+  "water": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Max. 2 huisdieren in de meeste cottages, € 7 per dier per nacht",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Aqua Mundo en BALUBA, Action Factory en de skibaan",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Aqua Mundo, subtropisch zwemparadijs"
+  ],
+  [
+   "Glijbanen",
+   "Vier, waaronder de Aqua Loop, Aqua Racer en een wildwaterbaan"
+  ],
+  [
+   "Zwembad in de prijs",
+   "Ja, Aqua Mundo hoort bij elk verblijf"
+  ],
+  [
+   "Honden",
+   "Toegestaan, max. 2 huisdieren in de meeste cottages; er is ook een hondencottage"
+  ],
+  [
+   "Binnen spelen",
+   "Binnenspeelwerelden BALUBA en Action Factory, en een binnenskibaan van 5.500 m² met echte sneeuw"
+  ],
+  [
+   "Eten",
+   "Vijf restaurants en een supermarkt"
+  ]
+ ],
+ "kosten": [
+  [
+   "Toeristenbelasting",
+   "Zit in de getoonde prijs, volgens Center Parcs"
+  ],
+  [
+   "Huisdier",
+   "€ 7 per dier per nacht (servicekosten)"
+  ],
+  [
+   "Zwembad",
+   "Inbegrepen"
+  ]
+ ],
+ "kosten_toelichting": "Opgemaakte bedden, handdoekensets en een schoonmaakkit verschillen per comfortniveau; de parkpagina geeft daar geen bedragen voor. Kijk dit na bij het boeken.",
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt vlak bij Eindhoven, tussen twee meren, bos en het heidegebied De Malpie.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Center Parcs: De Kempervennen",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_KV_vakantiepark-de-kempervennen",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs: Aqua Mundo",
+   "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
+   "bekeken": "2026-12-15"
+  }
+ ]
 }

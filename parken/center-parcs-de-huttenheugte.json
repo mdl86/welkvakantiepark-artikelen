@@ -3,7 +3,97 @@
  "naam": "Center Parcs De Huttenheugte",
  "plaats": "Dalen",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Center Parcs",
- "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_HH_vakantiepark-de-huttenheugte"
+ "ligging": "bos en heide",
+ "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_HH_vakantiepark-de-huttenheugte",
+ "status": "volledig",
+ "nagekeken": "2026-12-15",
+ "samenvatting": "Bospark bij Dalen in Drenthe, tussen heidevelden, met Aqua Mundo (wildwaterbaan en waterspeeltuin) en de binnenspeelwerelden BALUBA en Action Factory.",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "glijbaan": true,
+  "hond": "ja",
+  "bos": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Max. 2 huisdieren in de meeste cottages, € 7 per dier per nacht",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Aqua Mundo en BALUBA en Action Factory",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Aqua Mundo, subtropisch zwemparadijs"
+  ],
+  [
+   "Voor de kleinsten",
+   "Waterspeeltuin"
+  ],
+  [
+   "Glijbanen",
+   "Twee, waaronder een wildwaterbaan"
+  ],
+  [
+   "Zwembad in de prijs",
+   "Ja, Aqua Mundo hoort bij elk verblijf"
+  ],
+  [
+   "Honden",
+   "Toegestaan, max. 2 huisdieren in de meeste cottages; er is ook een hondencottage"
+  ],
+  [
+   "Binnen spelen",
+   "Binnenspeelwerelden BALUBA en Action Factory"
+  ],
+  [
+   "Eten",
+   "Zes restaurants en een supermarkt"
+  ]
+ ],
+ "kosten": [
+  [
+   "Toeristenbelasting",
+   "Zit in de getoonde prijs, volgens Center Parcs"
+  ],
+  [
+   "Huisdier",
+   "€ 7 per dier per nacht (servicekosten)"
+  ],
+  [
+   "Zwembad",
+   "Inbegrepen"
+  ]
+ ],
+ "kosten_toelichting": "Opgemaakte bedden, handdoekensets en een schoonmaakkit verschillen per comfortniveau; de parkpagina geeft daar geen bedragen voor. Kijk dit na bij het boeken.",
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in een bosrijk gebied met heidevelden eromheen. In de omgeving liggen hunebedden en twee meren, waarvan één het grootste van Center Parcs is. Plopsa Indoor Coevorden ligt in de buurt.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Center Parcs: De Huttenheugte",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_HH_vakantiepark-de-huttenheugte",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs: Aqua Mundo",
+   "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
+   "bekeken": "2026-12-15"
+  }
+ ]
 }

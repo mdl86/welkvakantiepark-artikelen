@@ -3,7 +3,89 @@
  "naam": "Center Parcs Parc Sandur",
  "plaats": "Emmen",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Center Parcs",
- "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_SR_vakantiepark-parc-sandur"
+ "ligging": "aan de Grote Rietplas",
+ "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_SR_vakantiepark-parc-sandur",
+ "status": "volledig",
+ "nagekeken": "2026-12-15",
+ "samenvatting": "Rustig park bij Emmen aan de Grote Rietplas, met cottages op eigen schiereilanden. Er is geen Aqua Mundo, wel een zwembad met één glijbaan en een kinderbad.",
+ "voorzieningen": {
+  "glijbaan": true,
+  "hond": "ja",
+  "water": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Rustig",
+   "uitleg": "Aan het water, hunebedden en het Bargerveen in de buurt",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Max. 2 huisdieren in de meeste cottages, € 7 per dier per nacht",
+   "toon": "goed"
+  },
+  {
+   "voor": "Zwembad",
+   "oordeel": "Klein",
+   "uitleg": "Geen Aqua Mundo, wel een glijbaan en kinderbad",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Zwembad met één glijbaan en een kinderbad; geen Aqua Mundo"
+  ],
+  [
+   "Voor de kleinsten",
+   "Kinderbad"
+  ],
+  [
+   "Honden",
+   "Toegestaan, max. 2 huisdieren in de meeste cottages"
+  ],
+  [
+   "Eten",
+   "Vier restaurants (onder meer The Beach House en The Grill Company) en supermarkt Markt van Sandur"
+  ],
+  [
+   "Ligging",
+   "Aan de Grote Rietplas, cottages op eigen schiereilanden"
+  ]
+ ],
+ "kosten": [
+  [
+   "Toeristenbelasting",
+   "Zit in de getoonde prijs, volgens Center Parcs"
+  ],
+  [
+   "Huisdier",
+   "€ 7 per dier per nacht (servicekosten)"
+  ]
+ ],
+ "kosten_toelichting": "Opgemaakte bedden, handdoekensets en een schoonmaakkit verschillen per comfortniveau; de parkpagina geeft daar geen bedragen voor. Kijk dit na bij het boeken.",
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in het rustige Drentse landschap aan de Grote Rietplas, met hunebedden in de buurt. Het natuurgebied Bargerveen, met heide en veenmoerassen, ligt dichtbij. Plopsa Indoor Coevorden ligt buiten het park, in de buurt.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Center Parcs: Parc Sandur",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_SR_vakantiepark-parc-sandur",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs: Aqua Mundo",
+   "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
+   "bekeken": "2026-12-15"
+  }
+ ]
 }

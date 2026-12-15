@@ -3,7 +3,114 @@
  "naam": "Center Parcs Het Heijderbos",
  "plaats": "Heijen",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Center Parcs",
- "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_HB_vakantiepark-het-heijderbos"
+ "ligging": "in een bosrijke vallei",
+ "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_HB_vakantiepark-het-heijderbos",
+ "status": "volledig",
+ "nagekeken": "2026-12-15",
+ "samenvatting": "Bospark in het noorden van Limburg, vlak bij Nijmegen en Nationaal Park De Maasduinen, met Aqua Mundo (onder meer een snorkelbad en de snelste wildwaterbaan van Center Parcs) en de binnenspeelwereld Jungle Dome.",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "peuterbad": true,
+  "glijbaan": true,
+  "hond": "ja",
+  "bos": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Heel geschikt",
+   "uitleg": "Apart peuterbad vanaf 1 jaar en een babybad",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Max. 2 huisdieren in de meeste cottages, € 7 per dier per nacht",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Aqua Mundo en Jungle Dome (2.500 m²)",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Aqua Mundo, subtropisch zwemparadijs met golfslagbad, snorkelbad met vissen en buitenzwembad"
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad (vanaf 1 jaar) en babybad"
+  ],
+  [
+   "Glijbanen",
+   "Duo Racer, familieglijbaan en wildwaterbaan (vanaf 1,10 m)"
+  ],
+  [
+   "Zwembad in de prijs",
+   "Ja, Aqua Mundo hoort bij elk verblijf"
+  ],
+  [
+   "Honden",
+   "Toegestaan, max. 2 huisdieren in de meeste cottages; er is ook een hondencottage"
+  ],
+  [
+   "Binnen spelen",
+   "Jungle Dome, binnenspeelwereld van 2.500 m²"
+  ],
+  [
+   "Eten",
+   "Zes restaurants en een supermarkt"
+  ]
+ ],
+ "kosten": [
+  [
+   "Toeristenbelasting",
+   "Zit in de getoonde prijs, volgens Center Parcs"
+  ],
+  [
+   "Huisdier",
+   "€ 7 per dier per nacht (servicekosten)"
+  ],
+  [
+   "Zwembad",
+   "Inbegrepen"
+  ]
+ ],
+ "kosten_toelichting": "Opgemaakte bedden, handdoekensets en een schoonmaakkit verschillen per comfortniveau; de parkpagina geeft daar geen bedragen voor. Kijk dit na bij het boeken.",
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>In Aqua Mundo zijn een golfslagbad, bubbelbaden, een snorkelbad waar je onder water vissen kunt bekijken en een buitenzwembad (minimale lengte 1,10 m). Voor de kleinsten zijn er een peuterbad vanaf 1 jaar en een babybad. De wildwaterbaan heeft ook een minimale lengte van 1,10 m.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in een bosrijke vallei in het noordelijkste puntje van Limburg, dicht bij Nijmegen en Nationaal Park De Maasduinen. De Mookerplas ligt in de buurt.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Center Parcs: Het Heijderbos",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_HB_vakantiepark-het-heijderbos",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs: Aqua Mundo",
+   "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs: plattegrond Aqua Mundo Het Heijderbos (pdf)",
+   "url": "https://photo.centerparcs.com/0.New-BI-2023/pdf/AMmap/HB_AQM_NL.pdf",
+   "bekeken": "2026-12-15"
+  }
+ ]
 }

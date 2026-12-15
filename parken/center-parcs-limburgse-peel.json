@@ -3,7 +3,92 @@
  "naam": "Center Parcs Limburgse Peel",
  "plaats": "America",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Center Parcs",
- "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_LH_vakantiepark-limburgse-peel"
+ "ligging": "heide en bos in De Heere Peel",
+ "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_LH_vakantiepark-limburgse-peel",
+ "status": "volledig",
+ "nagekeken": "2026-10-19",
+ "samenvatting": "Rustig park in Noord-Limburg tussen heide en bos van De Heere Peel, met Aqua Mundo (interactieve glijbaan en kinderzwembad).",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "glijbaan": true,
+  "hond": "ja",
+  "bos": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Max. 2 huisdieren in de meeste cottages, € 7 per dier per nacht",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Rustig",
+   "uitleg": "Heide en bos in De Heere Peel",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Aqua Mundo, subtropisch zwemparadijs"
+  ],
+  [
+   "Voor de kleinsten",
+   "Kinderzwembad"
+  ],
+  [
+   "Glijbanen",
+   "Een interactieve glijbaan"
+  ],
+  [
+   "Zwembad in de prijs",
+   "Ja, Aqua Mundo hoort bij elk verblijf"
+  ],
+  [
+   "Honden",
+   "Toegestaan, max. 2 huisdieren in de meeste cottages; er is ook een hondencottage"
+  ],
+  [
+   "Eten",
+   "Vijf restaurants en een supermarkt"
+  ]
+ ],
+ "kosten": [
+  [
+   "Toeristenbelasting",
+   "Zit in de getoonde prijs, volgens Center Parcs"
+  ],
+  [
+   "Huisdier",
+   "€ 7 per dier per nacht (servicekosten)"
+  ],
+  [
+   "Zwembad",
+   "Inbegrepen"
+  ]
+ ],
+ "kosten_toelichting": "Opgemaakte bedden, handdoekensets en een schoonmaakkit verschillen per comfortniveau; de parkpagina geeft daar geen bedragen voor. Kijk dit na bij het boeken.",
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in Noord-Limburg, tussen de uitgestrekte heide en rustige bossen van De Heere Peel.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Center Parcs: Limburgse Peel",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_LH_vakantiepark-limburgse-peel",
+   "bekeken": "2026-10-19"
+  },
+  {
+   "naam": "Center Parcs: Aqua Mundo",
+   "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
+   "bekeken": "2026-12-15"
+  }
+ ]
 }

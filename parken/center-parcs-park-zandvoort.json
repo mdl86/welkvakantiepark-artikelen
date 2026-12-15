@@ -3,7 +3,99 @@
  "naam": "Center Parcs Park Zandvoort",
  "plaats": "Zandvoort",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Center Parcs",
- "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_ZV_vakantiepark-park-zandvoort"
+ "ligging": "aan zee, in de duinen",
+ "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_ZV_vakantiepark-park-zandvoort",
+ "status": "volledig",
+ "nagekeken": "2026-12-15",
+ "samenvatting": "Park aan zee in Zandvoort, met de duinen in de achtertuin, een breed zandstrand, Aqua Mundo met wildwaterbaan en de vernieuwde Action Factory.",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "glijbaan": true,
+  "hond": "ja",
+  "zee": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Ligging",
+   "oordeel": "Aan zee",
+   "uitleg": "Duinen in de achtertuin, breed zandstrand",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Max. 2 huisdieren in de meeste cottages, € 7 per dier per nacht",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Aqua Mundo en Action Factory",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Aqua Mundo, subtropisch zwemparadijs"
+  ],
+  [
+   "Glijbanen",
+   "Onder meer een wildwaterbaan"
+  ],
+  [
+   "Zwembad in de prijs",
+   "Ja, Aqua Mundo hoort bij elk verblijf"
+  ],
+  [
+   "Honden",
+   "Toegestaan, max. 2 huisdieren in de meeste cottages"
+  ],
+  [
+   "Binnen spelen",
+   "Action Factory met BALUBA, een klimparadijs en bowling"
+  ],
+  [
+   "Eten",
+   "Vier restaurants en een supermarkt"
+  ]
+ ],
+ "kosten": [
+  [
+   "Toeristenbelasting",
+   "Zit in de getoonde prijs, volgens Center Parcs"
+  ],
+  [
+   "Huisdier",
+   "€ 7 per dier per nacht (servicekosten)"
+  ],
+  [
+   "Zwembad",
+   "Inbegrepen"
+  ]
+ ],
+ "kosten_toelichting": "Opgemaakte bedden, handdoekensets en een schoonmaakkit verschillen per comfortniveau; de parkpagina geeft daar geen bedragen voor. Kijk dit na bij het boeken.",
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan zee, met de duinen in de achtertuin en een breed zandstrand. Haarlem en Amsterdam liggen dichtbij.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Center Parcs: Park Zandvoort",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_ZV_vakantiepark-park-zandvoort",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs: Aqua Mundo",
+   "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
+   "bekeken": "2026-12-15"
+  }
+ ]
 }

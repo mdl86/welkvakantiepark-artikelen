@@ -3,7 +3,131 @@
  "naam": "Center Parcs De Eemhof",
  "plaats": "Zeewolde",
  "provincie": "flevoland",
- "status": "basis",
  "keten": "Center Parcs",
- "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_EH_vakantiepark-de-eemhof"
+ "ligging": "aan het Eemmeer",
+ "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_EH_vakantiepark-de-eemhof",
+ "status": "volledig",
+ "nagekeken": "2026-12-15",
+ "samenvatting": "Groot park aan het Eemmeer in Zeewolde, met het subtropische zwembad Aqua Mundo (vijf glijbanen en een surfsimulator), een binnenspeelhal en een eigen jachthaven.",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "peuterbad": true,
+  "glijbaan": true,
+  "hond": "ja",
+  "water": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Heel geschikt",
+   "uitleg": "Apart peuterbad vanaf 1 jaar en een babybad",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Max. 2 huisdieren in de meeste cottages, € 7 per dier per nacht",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Aqua Mundo en Action Factory (2.200 m²)",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Aqua Mundo, subtropisch zwemparadijs met golfslagbad, lazy river en buitenzwembad"
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad (vanaf 1 jaar), babybad en een kleine glijbaan"
+  ],
+  [
+   "Glijbanen",
+   "Onder meer Turbotwister en FlowRider (vanaf 8 jaar), wildwaterbaan (vanaf 95 cm), Duo Racer en familieglijbaan"
+  ],
+  [
+   "Zwembad in de prijs",
+   "Ja, Aqua Mundo hoort bij elk verblijf"
+  ],
+  [
+   "Honden",
+   "Toegestaan, max. 2 huisdieren in de meeste cottages; er is ook een speciale hondencottage"
+  ],
+  [
+   "Binnen spelen",
+   "Action Factory, binnenspeelhal van 2.200 m²"
+  ],
+  [
+   "Eten",
+   "Onder meer Brasserie Zuiderzoet aan de jachthaven, een buffetrestaurant en een supermarkt"
+  ],
+  [
+   "Aankomst",
+   "Inchecken vanaf 16.00 uur, uitchecken vóór 10.00 uur"
+  ],
+  [
+   "Adres",
+   "Slingerweg 1, Zeewolde"
+  ]
+ ],
+ "kosten": [
+  [
+   "Toeristenbelasting",
+   "Zit in de getoonde prijs, volgens Center Parcs"
+  ],
+  [
+   "Eindschoonmaak",
+   "Inbegrepen"
+  ],
+  [
+   "Parkeren",
+   "Gratis voor gasten, bij de ingang"
+  ],
+  [
+   "Huisdier",
+   "€ 7 per dier per nacht (servicekosten)"
+  ]
+ ],
+ "kosten_toelichting": "Opgemaakte bedden, handdoekensets en een schoonmaakkit verschillen per comfortniveau; de parkpagina geeft daar geen bedragen voor. Kijk dit na bij het boeken.",
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Aqua Mundo is het subtropische zwemparadijs van Center Parcs. In De Eemhof zijn er onder meer een golfslagbad, een lazy river, een buitenzwembad en bubbelbaden. Voor jonge kinderen zijn er een peuterbad (vanaf 1 jaar), een babybad en een kleine glijbaan. De FlowRider en de Turbotwister zijn vanaf 8 jaar; voor de FlowRider moet je reserveren. De wildwaterbaan heeft een minimale lengte van 95 cm.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan het Eemmeer, naast het loofbos Horsterwold. Aan het water kun je onder meer wakeboarden, windsurfen en een boot huren. Walibi Holland ligt in de omgeving.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Center Parcs: De Eemhof",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_EH_vakantiepark-de-eemhof",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs: Aqua Mundo",
+   "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs: plattegrond Aqua Mundo De Eemhof (pdf)",
+   "url": "https://photo.centerparcs.com/0.New-BI-2023/pdf/AMmap/EH_AQM_NL.pdf",
+   "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs De Eemhof: praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_EH_vakantiepark-de-eemhof/route",
+   "bekeken": "2026-12-15"
+  }
+ ]
 }
