@@ -1,3 +1,5 @@
 2026-12-16 12:04 parken: hof-van-saksen nagekeken
 2026-12-16 12:05 parken: het-land-van-bartje nagekeken
 2026-12-16 12:07 parken: de-katjeskelder nagekeken
+16 december 2026 | schoolvakanties-2027 | publish | GOEDGEKEURD_NA_VERBETERING | 7 bronnen | 4 aanroepen, 15777 in (+2777 uit cache), 12214 uit
+  Alle data, schooljaren en regels (vaststaand of advies, medezeggenschapsraad, schoolplan, carnaval regio Zuid, adviesweek mei) kloppen met de Rijksoverheid-pagina's. De weekverdeling in de zomertabel klopt met de data. Ik heb de bewering dat parken afwijkende aankomst- en vertrekdagen hebben geschrapt, want die staat niet in de bronnen. Ook heb ik een taalfout hersteld ("De ministerie" werd "Het ministerie"). Er zijn zes bronnen over, allemaal Rijksoverheid. Het artikel telt ruim boven de 600 woorden.
