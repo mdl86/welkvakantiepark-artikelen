@@ -8,7 +8,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - Domein welkvakantiepark.nl (geregistreerd 15 december 2026 bij mijn.host), hoofddomein in het Basic-pakket. WordPress 7.2, Nederlands, https via Let's Encrypt.
 - Inloggen: gebruiker `mdl` (de eigenaar). Het beheerdersadres is privé; het thema en de plugin vallen er nooit op terug. Publiek adres: info@welkvakantiepark.nl.
-- Ingesteld: permalinks /%postname%/, tijdzone Amsterdam, reacties uit, zoekmachines ontmoedigd (uitzetten zodra de eerste nagekeken parken staan).
+- Ingesteld: permalinks /%postname%/, tijdzone Amsterdam, reacties uit. Zoekmachines toegelaten sinds 16 december 2026, ca. 7:15 (10 nagekeken parken); sitemap /wp-sitemap.xml met pagina's, volledige parken en regio's met minstens 3 volledige parken (nu alleen Limburg). Basisparken blijven noindex.
+- LiteSpeed Cache staat aan (door mijn.host meegeïnstalleerd). Na wijzigingen die niet via een bericht gaan (instellingen, thema): in de adminbalk 'alles legen'.
 - Thema: `wordpress/thema/` (Welk vakantiepark 1.0.1 sinds 15 december 2026 21:20; eerst 1.0.0, ontwerp versie 2: Young Serif + Figtree, inkt #14232B, meerblauw #0F6E74, koraal #E8664A, zand #F6F3EE). Live sinds 15 december 2026, avond. Bij activeren aangemaakt: 13 regio's, 5 onderwerpen, pagina's Home (voorpagina), Gidsen (berichten), Hoe wij werken, Privacy en cookies, Mijn lijstje; Hallo wereld en voorbeeldpagina naar de prullenbak.
 - Plugin: `wordpress/plugin/welkvakantiepark-ophalen.php` (1.0.1 sinds 15 december 2026 21:20: plaats optioneel; eerst 1.0.0), live sinds 15 december 2026, avond. Privacyscan daarna: geen adressen buiten het eigen domein, /wp-json/wp/v2/users 404, auteurspagina's sturen door naar de homepage.
 
