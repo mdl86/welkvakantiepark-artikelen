@@ -14,7 +14,6 @@
   "peuterbad": true,
   "binnenspeeltuin": true,
   "restaurant": true,
-  "tieners": true,
   "water": true
  },
  "geschikt": [
@@ -22,12 +21,6 @@
    "voor": "Peuters",
    "oordeel": "Peuterbad en Newborn boerderij",
    "uitleg": "Er is een muzikaal peuterbad en een Newborn boerderij met onder meer wieg en flessenwarmer.",
-   "toon": "goed"
-  },
-  {
-   "voor": "Tieners",
-   "oordeel": "Eigen host voor tieners",
-   "uitleg": "Er is een 10-er host speciaal voor tieners.",
    "toon": "goed"
   },
   {
@@ -55,12 +48,8 @@
    "Vier restaurants, een afhaalmenu van Snackrestaurant Rapido en privékoks en bezorgers voor in de accommodatie."
   ],
   [
-   "Aantal restaurants",
-   "De pagina over het midweekverblijf noemt vijf restaurants; de resortpagina noemt er vier."
-  ],
-  [
    "Aankomst",
-   "De accommodatie staat vanaf 16.00 uur klaar. De kinderboerderijen en Newborn (4CEN) staan om 15.00 uur klaar."
+   "De accommodatie staat vanaf 16.00 uur klaar. De kinderboerderijen en Newborn staan om 15.00 uur klaar."
   ],
   [
    "Dag van aankomst",
@@ -90,12 +79,12 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het resort heeft een zwemparadijs met onder meer de grootste overdekte bowl waterglijbaan van Nederland, de steilste speedslide van Nederland en de langste trechterglijbaan ter wereld. Er is ook een 107 meter lange wildwaterbaan.</p><p>De kleinsten kunnen terecht in het muzikale peuterbad. Met de digitale sleutel in de app heb je op de dag van aankomst al toegang tot het zwemparadijs.</p>"
+   "tekst": "<p>Volgens Hof van Saksen heeft het resort een zwemparadijs met onder meer de grootste overdekte bowl waterglijbaan van Nederland, de steilste speedslide van Nederland en de langste trechterglijbaan ter wereld. Er is ook een 107 meter lange wildwaterbaan.</p><p>De kleinsten kunnen terecht in het muzikale peuterbad. Met de digitale sleutel in de app heb je op de dag van aankomst al toegang tot het zwemparadijs.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het resort ligt in de Drentse omgeving. Je verblijft in boerderijen. Volgens de bron kun je over het strand langs het meer van het resort wandelen.</p><p>In de boerderijen vind je een Nespresso-apparaat en Auping bedden. Ook staat er een haard en een privé jacuzzi. Over honden en winkels in de buurt zeggen de bronnen niets.</p>"
+   "tekst": "<p>Het resort ligt in de Drentse omgeving. Je verblijft in boerderijen. Volgens Hof van Saksen kun je over het strand langs het meer van het resort wandelen.</p><p>In de boerderijen vind je een Nespresso-apparaat en Auping bedden. Ook staat er een haard en een privé jacuzzi. Over honden en winkels in de buurt zeggen de bronnen niets.</p>"
   }
  ],
  "bronnen": [

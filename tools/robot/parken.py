@@ -271,6 +271,12 @@ Regels:
   (bijvoorbeeld voor een hond per nacht) als de bron die noemt. 'Inbegrepen' alleen als de bron dat zegt.
 - Schrijf in gewoon Nederlands, kort, zonder reclametaal en zonder 'wij zijn er geweest' of 'getest'.
 - Elk feit, elke kostenregel, elk 'geschikt'-kaartje en elke sectie verwijst naar het nummer van de bron.
+- Schrijf nooit 'volgens de bron' of 'de pagina noemt'; schrijf 'volgens <naam van het park of de keten>' als dat nodig is.
+  Superlatieven ('grootste', 'langste') alleen met 'volgens <park>' ervoor.
+- Spreken twee bronnen elkaar tegen, laat het punt dan weg. Geen feiten over de bronnen zelf.
+- Kosten zijn alleen dingen waarvoor je betaalt of die uitdrukkelijk gratis zijn; geen regels of voorwaarden.
+  Zet niets dubbel in feiten en kosten.
+- Geen afkortingen of codes die een lezer niet begrijpt; geen vage kaartjes zonder concreet feit (zoals 'rust en ruimte').
 """
 
 
