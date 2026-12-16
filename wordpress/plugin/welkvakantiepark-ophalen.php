@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Welk vakantiepark – parken en artikelen ophalen
  * Description: Houdt de beheerder buiten beeld (geen auteurspagina, geen gebruikerslijst) en haalt parken en artikelen op uit de GitHub-map mdl86/welkvakantiepark-artikelen. Leest alleen uit die ene map, laat alleen tekst door en controleert elke link.
- * Version: 1.0.1
+ * Version: 1.0.2
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -119,7 +119,8 @@ function wkp_park_schoon( $a, $slug ) {
 		'status'    => ( isset( $a['status'] ) && 'volledig' === $a['status'] ) ? 'volledig' : 'basis',
 		'nagekeken' => ( isset( $a['nagekeken'] ) && preg_match( '/^\d{4}-\d{2}-\d{2}$/', $a['nagekeken'] ) ) ? $a['nagekeken'] : '',
 	);
-	if ( isset( $a['lat'], $a['lon'] ) && is_numeric( $a['lat'] ) && is_numeric( $a['lon'] ) ) {
+	if ( isset( $a['lat'], $a['lon'] ) && is_numeric( $a['lat'] ) && is_numeric( $a['lon'] )
+		&& (float) $a['lat'] > 50.6 && (float) $a['lat'] < 53.7 && (float) $a['lon'] > 3.2 && (float) $a['lon'] < 7.3 ) {
 		$p['lat'] = round( (float) $a['lat'], 5 );
 		$p['lon'] = round( (float) $a['lon'], 5 );
 	}
@@ -147,7 +148,7 @@ function wkp_park_schoon( $a, $slug ) {
 		}
 	}
 	// Lijsten van paren: feiten [wat, waarde, toon?] en kosten [wat, bedrag].
-	foreach ( array( 'feiten' => 30, 'kosten' => 15 ) as $veld => $max ) {
+	foreach ( array( 'feiten' => 30, 'kosten' => 15, 'huisjes' => 6, 'afstanden' => 8 ) as $veld => $max ) {
 		if ( isset( $a[ $veld ] ) && is_array( $a[ $veld ] ) ) {
 			$p[ $veld ] = array();
 			foreach ( array_slice( $a[ $veld ], 0, $max ) as $r ) {

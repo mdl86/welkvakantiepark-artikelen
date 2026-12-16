@@ -2,7 +2,7 @@
 Theme Name: Welk vakantiepark
 Theme URI: https://welkvakantiepark.nl
 Description: Thema van welkvakantiepark.nl: keuzehulp, parkpagina's en artikelen. Eigen lettertypen, geen externe bronnen.
-Version: 1.0.5
+Version: 1.0.6
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: welkvakantiepark
@@ -359,3 +359,11 @@ body.wkp-heeft-boekbalk { padding-bottom: 84px; }
 .wkp-regiobeeld img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .wkp-regiobeeld figcaption { position: absolute; right: 12px; bottom: 10px; background: rgba(20,35,43,.72); color: #fff; font-size: 12px; padding: 3px 9px; border-radius: 99px; }
 @media (max-width: 700px) { .wkp-regiobeeld { aspect-ratio: 16/9; } }
+
+/* Kaart op de parkpagina (1.0.6) */
+.wkp-kaart { margin-top: 18px; border: 1.5px dashed var(--lijn-2); border-radius: 18px; padding: 26px; text-align: center; background: var(--meer-tint); }
+.wkp-kaart p { margin: 10px auto 0; max-width: 460px; font-size: 14px; color: var(--grijs); }
+.wkp-kaart__speld { display: block; color: var(--koraal); margin-bottom: 8px; }
+.wkp-kaart.is-geladen { padding: 0; border: 0; background: none; text-align: left; }
+.wkp-kaart iframe { display: block; width: 100%; height: 340px; border: 0; border-radius: 18px; }
+.wkp-kaart__bron { font-size: 12px !important; margin: 6px 0 0 !important; }

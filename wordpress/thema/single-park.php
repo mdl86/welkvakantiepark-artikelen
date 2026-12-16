@@ -90,6 +90,13 @@ while ( have_posts() ) :
 					}
 				}
 			}
+			$heeft_kaart = isset( $p['lat'], $p['lon'] );
+			if ( ! empty( $p['huisjes'] ) ) {
+				$secties = array_slice( $secties, 0, 1, true ) + array( 'huisjes' => 'Huisjes' ) + array_slice( $secties, 1, null, true );
+			}
+			if ( ! empty( $p['afstanden'] ) || $heeft_kaart ) {
+				$secties['ligging'] = 'Ligging';
+			}
 			if ( empty( $p['kosten'] ) ) {
 				unset( $secties['kosten'] );
 			}
@@ -117,6 +124,20 @@ while ( have_posts() ) :
 							</tbody>
 						</table>
 					</section>
+
+					<?php if ( ! empty( $p['huisjes'] ) ) : ?>
+						<section id="huisjes">
+							<h2>Soorten huisjes</h2>
+							<table class="wkp-tabel">
+								<thead><tr><th scope="col">Soort</th><th scope="col">Wat je krijgt</th></tr></thead>
+								<tbody>
+								<?php foreach ( $p['huisjes'] as $h ) : if ( ! is_array( $h ) || count( $h ) < 2 ) { continue; } ?>
+									<tr><th scope="row"><?php echo esc_html( $h[0] ); ?></th><td><?php echo esc_html( $h[1] ); ?></td></tr>
+								<?php endforeach; ?>
+								</tbody>
+							</table>
+						</section>
+					<?php endif; ?>
 
 					<section id="boeken">
 						<h2>Waar boek je dit park?</h2>
@@ -161,6 +182,29 @@ while ( have_posts() ) :
 							</table>
 							<?php if ( ! empty( $p['kosten_toelichting'] ) ) : ?>
 								<p class="wkp-totaal"><?php echo esc_html( $p['kosten_toelichting'] ); ?></p>
+							<?php endif; ?>
+						</section>
+					<?php endif; ?>
+
+					<?php if ( ! empty( $p['afstanden'] ) || $heeft_kaart ) : ?>
+						<section id="ligging">
+							<h2>Ligging</h2>
+							<?php if ( ! empty( $p['afstanden'] ) ) : ?>
+								<table class="wkp-tabel">
+									<thead><tr><th scope="col">Naar</th><th scope="col">Afstand vanaf het park</th></tr></thead>
+									<tbody>
+									<?php foreach ( $p['afstanden'] as $a ) : if ( ! is_array( $a ) || count( $a ) < 2 ) { continue; } ?>
+										<tr><th scope="row"><?php echo esc_html( $a[0] ); ?></th><td><?php echo esc_html( $a[1] ); ?></td></tr>
+									<?php endforeach; ?>
+									</tbody>
+								</table>
+							<?php endif; ?>
+							<?php if ( $heeft_kaart ) : ?>
+								<div class="wkp-kaart" data-lat="<?php echo esc_attr( $p['lat'] ); ?>" data-lon="<?php echo esc_attr( $p['lon'] ); ?>" data-naam="<?php echo esc_attr( $p['naam'] ); ?>">
+									<span class="wkp-kaart__speld" aria-hidden="true"><?php echo wkp_icoon( 'pin', 28 ); ?></span>
+									<button class="wkp-knop wkp-knop--rand" type="button" data-kaart-laden>Toon op de kaart</button>
+									<p>De kaart komt van OpenStreetMap en laadt pas als je klikt. De speld staat op het midden van de postcode van het park.</p>
+								</div>
 							<?php endif; ?>
 						</section>
 					<?php endif; ?>

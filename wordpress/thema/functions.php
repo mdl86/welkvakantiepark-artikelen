@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WKP_VERSIE', '1.0.5' );
+define( 'WKP_VERSIE', '1.0.6' );
 
 require get_template_directory() . '/inc/parken.php';
 require get_template_directory() . '/inc/inhoud.php';
@@ -124,6 +124,7 @@ function wkp_icoon( $naam, $maat = 24 ) {
 		'zoek'      => '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
 		'hart'      => '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
 		'pijl'      => '<path d="M5 12h14M13 6l6 6-6 6"/>',
+		'pin'       => '<path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
 		'vink'      => '<path d="M5 12l5 5 9-10"/>',
 		'kruis'     => '<path d="M6 6l12 12M18 6L6 18"/>',
 	);

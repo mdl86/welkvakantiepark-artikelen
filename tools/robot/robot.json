@@ -4,7 +4,7 @@
   "model_controle": "claude-sonnet-5-5",
   "model_klein": "claude-haiku-5-5",
   "parken_per_run": 6,
-  "max_paginas": 6,
+  "max_paginas": 8,
   "woorden_per_bron": 2500,
   "herzien_na_dagen": 90,
   "opnieuw_na_mislukken_dagen": 14,
@@ -44,5 +44,6 @@
     "met-de-hond": "dog walking forest",
     "geld-en-boeken": "holiday cottage forest",
     "vakanties": "family holiday cottage"
-  }
+  },
+  "herzien_per_run": 3
 }

@@ -41,6 +41,8 @@ function wkp_start_privacy() {
 		. '<p>Meten we hoeveel bezoekers de site heeft, dan vragen we daar eerst toestemming voor. Zonder toestemming plaatsen we geen meet- of advertentiecookies.</p>'
 		. '<h2>Partnerlinks</h2>'
 		. '<p>Klik je op een partnerlink, dan ga je naar de site van een aanbieder. Die kan, via het affiliatenetwerk, een cookie plaatsen om te zien dat je via ons kwam. Daarvoor gelden de privacyregels van die aanbieder.</p>'
+		. '<h2>Kaarten</h2>'
+		. '<p>Op een parkpagina kun je een kaart openen. Die kaart komt van OpenStreetMap en wordt pas geladen als je op "Toon op de kaart" klikt. Daarbij ziet OpenStreetMap je IP-adres; daarvoor gelden de privacyregels van OpenStreetMap.</p>'
 		. '<h2>Contact</h2>'
 		. '<p>Vragen over je gegevens? Mail [wkp_email].</p>';
 }

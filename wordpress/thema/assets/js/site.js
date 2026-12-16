@@ -183,4 +183,25 @@
 		}, { rootMargin: '-20% 0px -70% 0px' });
 		links.forEach(function (a) { var s = document.getElementById(a.getAttribute('href').slice(1)); if (s) { obs.observe(s); } });
 	}
+
+	// Kaart pas laden na een klik (geen verzoek naar OpenStreetMap zonder toestemming).
+	document.querySelectorAll('[data-kaart-laden]').forEach(function (knop) {
+		knop.addEventListener('click', function () {
+			var vak = knop.closest('.wkp-kaart');
+			var lat = parseFloat(vak.dataset.lat), lon = parseFloat(vak.dataset.lon);
+			if (!isFinite(lat) || !isFinite(lon)) { return; }
+			var d = 0.035;
+			var src = 'https://www.openstreetmap.org/export/embed.html?bbox=' + (lon - d) + '%2C' + (lat - d / 2) + '%2C' + (lon + d) + '%2C' + (lat + d / 2) + '&layer=mapnik&marker=' + lat + '%2C' + lon;
+			var groot = 'https://www.openstreetmap.org/?mlat=' + lat + '&mlon=' + lon + '#map=14/' + lat + '/' + lon;
+			vak.innerHTML = '';
+			var f = document.createElement('iframe');
+			f.src = src; f.title = 'Kaart: ' + (vak.dataset.naam || 'ligging van het park'); f.loading = 'lazy';
+			f.referrerPolicy = 'no-referrer';
+			var p = document.createElement('p');
+			p.className = 'wkp-kaart__bron';
+			p.innerHTML = 'Kaart © <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a> · <a href="' + groot + '" rel="noopener" target="_blank">grotere kaart</a>';
+			vak.classList.add('is-geladen');
+			vak.appendChild(f); vak.appendChild(p);
+		});
+	});
 }());

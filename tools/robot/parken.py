@@ -40,7 +40,8 @@ PROVINCIES = {"drenthe", "flevoland", "friesland", "gelderland", "groningen", "l
               "noord-holland", "overijssel", "utrecht", "zeeland", "zuid-holland"}
 LINKWOORDEN = ("zwembad", "faciliteit", "voorziening", "op-en-rond", "praktisch", "praktische", "info", "hond",
                "huisdier", "aqua", "route", "activiteit", "restaurant", "eten", "faq", "veelgestelde", "kosten",
-               "inbegrepen", "omgeving", "park-info", "parkinfo", "wellness")
+               "inbegrepen", "omgeving", "park-info", "parkinfo", "wellness", "accommodatie", "huisje", "bungalow",
+               "verblijf", "aankomst", "vertrek", "bereikbaar", "contact", "ligging")
 
 client = anthropic.Anthropic()
 verbruik = []
@@ -107,7 +108,11 @@ def kandidaten(slug=None):
     herzien_grens = (datetime.date.today() - datetime.timedelta(days=int(CFG.get("herzien_na_dagen", 90)))).isoformat()
     oud = sorted([p for p in alle.values() if p.get("status") == "volledig" and p.get("nagekeken", "") < herzien_grens
                   and p.get("website")], key=lambda p: p.get("nagekeken", ""))
-    return oud[:1] + basis
+    # Parken uit een ouder schema (zonder huisjes, afstanden, kaart) krijgen voorrang bij het opnieuw nakijken.
+    verouderd = [p for p in alle.values() if p.get("status") == "volledig" and int(p.get("schema", 1)) < SCHEMA
+                 and p.get("website") and mislukt.get(p["slug"], "") < grens and p not in oud]
+    verouderd.sort(key=lambda p: (p.get("nagekeken", ""), sleutel(p)))
+    return (oud[:1] + verouderd)[: int(CFG.get("herzien_per_run", 3))] + basis
 
 
 # ---------------------------------------------------------------- bronnen
@@ -235,6 +240,17 @@ PARK_TOOL = {"name": "park", "description": "De nagekeken feiten van één vakan
         "feiten": PAAR,
         "kosten": PAAR,
         "kosten_toelichting": {"type": "string", "description": "Hooguit 2 korte zinnen (max. 250 tekens)"},
+        "huisjes": {"type": "array", "maxItems": 5, "description": "Soorten verblijf die het park zelf noemt",
+                    "items": {"type": "object", "properties": {
+                        "wat": {"type": "string", "description": "Soort, bv. 'Vrijstaande bungalow' (hooguit 5 woorden)"},
+                        "waarde": {"type": "string", "description": "Voor hoeveel personen en wat bijzonder is; hooguit 160 tekens"},
+                        "bron": {"type": "integer"}}, "required": ["wat", "waarde", "bron"]}},
+        "afstanden": {"type": "array", "maxItems": 6, "description": "Afstanden die de bron noemt, vanaf het park",
+                      "items": {"type": "object", "properties": {
+                          "wat": {"type": "string", "description": "Waarheen, bv. 'Strand' of 'Efteling'"},
+                          "waarde": {"type": "string", "description": "Afstand precies zoals de bron, bv. '2 km'"},
+                          "bron": {"type": "integer"}}, "required": ["wat", "waarde", "bron"]}},
+        "postcode": {"type": "string", "description": "Postcode van het park als de bron die noemt (1234 AB), anders leeg"},
         "secties": {"type": "array", "maxItems": 3, "items": {"type": "object", "properties": {
             "titel": {"type": "string"}, "anker": {"type": "string"},
             "tekst": {"type": "string", "description": "Een of twee alinea's in <p>-tags, alleen feiten uit de bronnen"},
@@ -250,9 +266,10 @@ CONTROLE_TOOL = {"name": "controle", "description": "Uitkomst van de feitencontr
         "problemen": {"type": "array", "items": {"type": "object", "properties": {
             "veld": {"type": "string"}, "bewering": {"type": "string"},
             "onderdeel": {"type": "string", "enum": ["plaats", "ligging", "samenvatting", "voorzieningen", "geschikt",
-                                                     "feiten", "kosten", "kosten_toelichting", "secties", "anders"],
+                                                     "feiten", "kosten", "kosten_toelichting", "secties", "huisjes",
+                                                     "afstanden", "postcode", "anders"],
                           "description": "Waar de bewering staat"},
-            "nummer": {"type": "integer", "description": "Bij geschikt, feiten, kosten of secties: positie in die lijst, tellend vanaf 0"},
+            "nummer": {"type": "integer", "description": "Bij geschikt, feiten, kosten, secties, huisjes of afstanden: positie in die lijst, tellend vanaf 0"},
             "sleutel": {"type": "string", "description": "Bij voorzieningen: de sleutel, bv. 'peuterbad'"},
             "oordeel": {"type": "string", "enum": ["onjuist", "niet gesteund", "half gesteund"]},
             "bron_zegt": {"type": "string"}, "voorstel": {"type": "string"}},
@@ -285,7 +302,9 @@ def schrijven(park, bronnen, problemen=None):
          f"Website: {park['website']}\n\n"
          "Maak de parkpagina: plaats, ligging, samenvatting, voorzieningen, 2 tot 4 'geschikt'-kaartjes (bijvoorbeeld "
          "Peuters, Hond, Bij regen, Rust, Ligging; alleen waar de bronnen iets over zeggen), 5 tot 10 feiten "
-         "(zwembad, voor de kleinsten, honden, binnen spelen, eten, aankomst, adres als genoemd), kosten "
+         "(zwembad, voor de kleinsten, honden, binnen spelen, eten, adres als genoemd; en als de bron tijden noemt een feit "
+         "'Aankomst' en een feit 'Vertrek' met de tijden), de soorten huisjes (huisjes), afstanden naar strand, dorp, "
+         "stad en uitjes (afstanden), de postcode, kosten "
          "(alleen wat de bronnen noemen; anders leeg) met een korte toelichting over wat niet op de pagina staat, en 1 "
          "tot 3 secties (Zwembad, Omgeving).\n\n" + bronnenblok(bronnen))
     if problemen:
@@ -298,7 +317,7 @@ def schrappen(uit, problemen):
     """Haalt betwiste onderdelen weg. Geeft (nieuwe pagina, problemen die niet weg te halen zijn)."""
     import copy
     uit = copy.deepcopy(uit)
-    weg = {"geschikt": set(), "feiten": set(), "kosten": set(), "secties": set()}
+    weg = {"geschikt": set(), "feiten": set(), "kosten": set(), "secties": set(), "huisjes": set(), "afstanden": set()}
     rest = []
     for p in problemen:
         o = p.get("onderdeel")
@@ -309,7 +328,7 @@ def schrappen(uit, problemen):
             uit["voorzieningen"].pop(p["sleutel"], None)
         elif o == "kosten_toelichting":
             uit["kosten_toelichting"] = ""
-        elif o in ("plaats", "ligging"):
+        elif o in ("plaats", "ligging", "postcode"):
             uit[o] = ""
         else:
             rest.append(p)  # samenvatting of onbekende plek: niet veilig weg te halen
@@ -331,6 +350,23 @@ def controleren(park, uit, bronnen):
 
 
 # ---------------------------------------------------------------- opslaan
+
+SCHEMA = 2  # Parken met een lager schema worden opnieuw nagekeken (zie kandidaten).
+
+
+def geocode(postcode):
+    """Middelpunt van een postcode via de PDOK Locatieserver (Kadaster, open data). Geeft (lat, lon) of None."""
+    try:
+        r = requests.get("https://api.pdok.nl/bzk/locatieserver/search/v3_1/free", timeout=20,
+                         params={"q": postcode, "fq": "type:postcode", "rows": 1})
+        doc = (r.json().get("response", {}).get("docs") or [None])[0]
+        m = re.match(r"POINT\(([0-9.]+) ([0-9.]+)\)", (doc or {}).get("centroide_ll", ""))
+        if m:
+            return round(float(m.group(2)), 5), round(float(m.group(1)), 5)
+    except Exception as e:
+        log(f"  postcode niet gevonden ({e.__class__.__name__})")
+    return None
+
 
 def tekst_schoon(s, n):
     """Spaties opschonen en inkorten tot n tekens, maar nooit midden in een woord: eerst op de laatste zin
@@ -363,10 +399,21 @@ def samenvoegen(park, uit, bronnen):
     if uit.get("kosten_toelichting"):
         nieuw["kosten_toelichting"] = tekst_schoon(uit["kosten_toelichting"], 300)
     # Wat geen kosten zijn (wifi gratis, handdoeken liggen klaar) hoort bij de feiten, niet dubbel.
+    nieuw["huisjes"] = [[tekst_schoon(f["wat"], 60), tekst_schoon(f["waarde"], 180)] for f in uit.get("huisjes", [])][:5]
+    nieuw["afstanden"] = [[tekst_schoon(f["wat"], 60), tekst_schoon(f["waarde"], 40)] for f in uit.get("afstanden", [])][:6]
+    for k in ("huisjes", "afstanden"):
+        if not nieuw[k]:
+            del nieuw[k]
+    pc = re.sub(r"\s+", "", str(uit.get("postcode") or "")).upper()
+    if re.fullmatch(r"[1-9][0-9]{3}[A-Z]{2}", pc):
+        plek = geocode(pc)
+        if plek:
+            nieuw["lat"], nieuw["lon"] = plek
+    nieuw["schema"] = SCHEMA
     nieuw["secties"] = [{"titel": tekst_schoon(s["titel"], 80), "anker": re.sub(r"[^a-z0-9-]", "", s["anker"].lower())[:40] or "info",
                          "tekst": s["tekst"]} for s in uit.get("secties", [])][:3]
     gebruikt = set()
-    for lijst in ("feiten", "kosten", "geschikt"):
+    for lijst in ("feiten", "kosten", "geschikt", "huisjes", "afstanden"):
         for f in uit.get(lijst, []):
             gebruikt.add(int(f.get("bron", 0)))
     for s in uit.get("secties", []):
