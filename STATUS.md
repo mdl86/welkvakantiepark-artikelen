@@ -51,6 +51,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - Sfeerbeelden (16 december 2026): 14 foto's van Pexels in de mediabibliotheek met slug `wkp-sfeer-<provincie>` en `wkp-sfeer-zwembad` (Pexels-licentie, foto-id in de beschrijving). Het thema toont ze op de homepage (kaartjes, provinciekeuze), op tegels van nagekeken parken zonder eigen foto (met label 'Sfeerbeeld <provincie>') en bovenaan provinciepagina's ('Sfeerbeeld van de streek, geen foto van een park'). Nooit als foto van een park. Vervangen: nieuwe afbeelding uploaden met dezelfde slug.
 
+- 16 december 2026: eerste echte parkenrun (10:41 UTC) keurde alle 3 parken af op 1 of 2 restpunten na de herstelronde. Aangepast: na de tweede controle worden betwiste onderdelen geschrapt (functie `schrappen`, controleur geeft onderdeel + nummer); de robot legt het logboek nu ook vast als niets lukt; schrijfregels aangescherpt (geen 'volgens de bron', geen tegenstrijdige of dubbele punten, kosten alleen echte kosten). Handmatig opnieuw gedraaid: 6 parken nagekeken (Hof van Saksen, Het Land van Bartje, De Katjeskelder, Het Grote Zand, Miggelenberg, De Lommerbergen), drie daarvan daarna met de hand opgeschoond. Nu 16 volledige parken. `parken_per_run` naar 6. Eerste artikel live: schoolvakanties-2027 (zonder foto; robot vond geen geschikte).
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
