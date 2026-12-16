@@ -119,10 +119,20 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 		</div>
 		<div class="wkp-keuze" data-keuze>
 			<?php
-			$sfeer       = wkp_sfeerfoto( 'drenthe', 'medium_large' );
-			$sfeer_alt   = wkp_sfeer_alt();
+			// In de provinciekeuze een andere foto dan op de kaartjes bovenaan: liefst de tweede van de provincie.
+			$keuze_sleutel = function ( $prov ) {
+				return wkp_sfeerfoto( $prov . '-2' ) ? $prov . '-2' : $prov;
+			};
+			$sfeer_ids   = wkp_sfeer_ids();
+			$keuze_alt   = function ( $k ) use ( $sfeer_ids ) {
+				$a = isset( $sfeer_ids[ $k ] ) ? (string) get_post_meta( $sfeer_ids[ $k ], '_wp_attachment_image_alt', true ) : '';
+				return $a;
+			};
+			$k0          = $keuze_sleutel( 'drenthe' );
+			$sfeer       = wkp_sfeerfoto( $k0, 'medium_large' );
+			$sfeer_alt   = array( 'drenthe' => $keuze_alt( $k0 ) );
 			$gebruikt    = &wkp_sfeer_gebruikt();
-			$gebruikt['drenthe'] = isset( $gebruikt['drenthe'] ) ? $gebruikt['drenthe'] + 1 : 1;
+			$gebruikt[ $k0 ] = isset( $gebruikt[ $k0 ] ) ? $gebruikt[ $k0 ] + 1 : 1;
 			?>
 			<figure class="wkp-keuze__beeld"<?php echo $sfeer ? '' : ' hidden'; ?>><img data-keuze-beeld src="<?php echo esc_url( $sfeer ); ?>" alt="<?php echo esc_attr( $sfeer_alt['drenthe'] ); ?>" loading="lazy" decoding="async"></figure>
 			<span class="wkp-label" style="color:var(--grijs)">Jouw keuze</span>
@@ -145,8 +155,8 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 			'parken'  => (int) $tellingen[ $slug ]['parken'],
 			'zwembad' => (int) $tellingen[ $slug ]['zwembad'],
 			'link'    => wkp_regio_link( $slug ),
-			'beeld'   => wkp_sfeerfoto( $slug, 'medium_large' ),
-			'alt'     => isset( $sfeer_alt[ $slug ] ) ? $sfeer_alt[ $slug ] : '',
+			'beeld'   => wkp_sfeerfoto( $keuze_sleutel( $slug ), 'medium_large' ),
+			'alt'     => $keuze_alt( $keuze_sleutel( $slug ) ),
 		);
 	}
 	echo wp_json_encode( $regios, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG );
