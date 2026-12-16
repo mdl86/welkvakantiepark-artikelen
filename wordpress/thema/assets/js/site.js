@@ -95,6 +95,9 @@
 				$('[data-keuze-tekst]').textContent = r.tekst;
 				$('[data-keuze-parken]').textContent = r.parken;
 				$('[data-keuze-zwembad]').textContent = r.zwembad;
+				var beeld = $('[data-keuze-beeld]');
+				if (beeld && r.beeld) { beeld.src = r.beeld; beeld.alt = r.alt || ''; beeld.parentNode.hidden = false; }
+				else if (beeld) { beeld.parentNode.hidden = true; }
 				var k = $('[data-keuze-knop]');
 				k.href = r.link;
 				k.textContent = 'Bekijk parken in ' + r.naam;

@@ -66,9 +66,9 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 	<div class="wkp-kaartjes" aria-hidden="true">
 		<?php
 		$kaartjes = array(
-			array( 'Drenthe', wkp_regio_link( 'drenthe' ) ),
-			array( 'Subtropisch zwemmen', add_query_arg( 'wens', 'zwembad', $archief ) ),
-			array( 'Zeeland', wkp_regio_link( 'zeeland' ) ),
+			array( 'Drenthe', wkp_regio_link( 'drenthe' ), 'drenthe' ),
+			array( 'Subtropisch zwemmen', add_query_arg( 'wens', 'zwembad', $archief ), 'zwembad' ),
+			array( 'Zeeland', wkp_regio_link( 'zeeland' ), 'zeeland' ),
 		);
 		$met_foto = array_values( array_filter( $volledig, function ( $r ) {
 			return has_post_thumbnail( $r['post'] );
@@ -80,6 +80,8 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 				<div class="wkp-kaartje__beeld"><?php
 				if ( isset( $met_foto[ $i ] ) ) {
 					echo get_the_post_thumbnail( $met_foto[ $i ]['post'], 'wkp-tegel', array( 'alt' => '', 'loading' => 'eager' ) );
+				} else {
+					echo wkp_sfeer_img( $k[2], 'medium_large', 'eager' ); // Al ontsnapt.
 				}
 				?></div>
 				<a class="wkp-kaartje__naam" href="<?php echo esc_url( $link ); ?>" tabindex="-1"><?php echo esc_html( $k[0] ); ?></a>
@@ -116,6 +118,8 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 			<?php endforeach; ?>
 		</div>
 		<div class="wkp-keuze" data-keuze>
+			<?php $sfeer = wkp_sfeerfoto( 'drenthe', 'medium_large' ); $sfeer_alt = wkp_sfeer_alt(); ?>
+			<figure class="wkp-keuze__beeld"<?php echo $sfeer ? '' : ' hidden'; ?>><img data-keuze-beeld src="<?php echo esc_url( $sfeer ); ?>" alt="<?php echo esc_attr( $sfeer_alt['drenthe'] ); ?>" loading="lazy" decoding="async"></figure>
 			<span class="wkp-label" style="color:var(--grijs)">Jouw keuze</span>
 			<h3 data-keuze-naam>Drenthe</h3>
 			<p data-keuze-tekst><?php echo esc_html( wkp_regio_tekst( 'drenthe' ) ); ?></p>
@@ -136,6 +140,8 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 			'parken'  => (int) $tellingen[ $slug ]['parken'],
 			'zwembad' => (int) $tellingen[ $slug ]['zwembad'],
 			'link'    => wkp_regio_link( $slug ),
+			'beeld'   => wkp_sfeerfoto( $slug, 'medium_large' ),
+			'alt'     => isset( $sfeer_alt[ $slug ] ) ? $sfeer_alt[ $slug ] : '',
 		);
 	}
 	echo wp_json_encode( $regios, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG );
@@ -160,6 +166,8 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 				<div class="wkp-tegel__beeld"><?php
 				if ( has_post_thumbnail( $r['post'] ) ) {
 					echo get_the_post_thumbnail( $r['post'], 'wkp-tegel', array( 'alt' => '', 'loading' => 'lazy' ) );
+				} elseif ( wkp_sfeerfoto( $p['provincie'] ) ) {
+					echo wkp_sfeer_img( $p['provincie'], 'medium_large' ) . '<span class="wkp-sfeerlabel">Sfeerbeeld ' . esc_html( wkp_provincie_naam( $p['provincie'] ) ) . '</span>'; // Al ontsnapt.
 				}
 				?></div>
 				<span class="wkp-tegel__naam"><?php echo esc_html( $p['naam'] ); ?></span>

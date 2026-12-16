@@ -2,7 +2,7 @@
 Theme Name: Welk vakantiepark
 Theme URI: https://welkvakantiepark.nl
 Description: Thema van welkvakantiepark.nl: keuzehulp, parkpagina's en artikelen. Eigen lettertypen, geen externe bronnen.
-Version: 1.0.2
+Version: 1.0.3
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: welkvakantiepark
@@ -349,3 +349,13 @@ body.wkp-heeft-boekbalk { padding-bottom: 84px; }
 .wkp-tekst .ev-bronnen__titel { font-weight: 700; color: var(--inkt); margin: 0 0 6px; }
 .wkp-tekst .ev-bronnen ol { padding-left: 20px; }
 .wkp-tekst .ev-kort ul { margin: 8px 0 0; padding-left: 20px; }
+
+/* Sfeerbeelden (1.0.3) */
+.wkp-keuze__beeld { margin: -26px -26px 18px; border-radius: 22px 22px 0 0; overflow: hidden; aspect-ratio: 16/9; background: var(--meer-tint); }
+.wkp-keuze__beeld img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.wkp-tegel__beeld { position: relative; }
+.wkp-sfeerlabel { position: absolute; left: 10px; bottom: 10px; background: rgba(20,35,43,.72); color: #fff; font-size: 12px; padding: 3px 8px; border-radius: 99px; }
+.wkp-regiobeeld { margin: 8px 0 22px; border-radius: 22px; overflow: hidden; position: relative; aspect-ratio: 21/7; background: var(--meer-tint); }
+.wkp-regiobeeld img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.wkp-regiobeeld figcaption { position: absolute; right: 12px; bottom: 10px; background: rgba(20,35,43,.72); color: #fff; font-size: 12px; padding: 3px 9px; border-radius: 99px; }
+@media (max-width: 700px) { .wkp-regiobeeld { aspect-ratio: 16/9; } }

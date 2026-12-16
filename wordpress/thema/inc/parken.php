@@ -345,3 +345,61 @@ add_filter( 'document_title_parts', function ( $delen ) {
 	}
 	return $delen;
 } );
+
+/* ---------- Sfeerbeelden (Pexels, in de mediabibliotheek als wkp-sfeer-<slug>) ---------- */
+
+function wkp_sfeer_alt() {
+	return array(
+		'drenthe'        => 'Sfeerbeeld Drenthe: heide en dennenbos',
+		'gelderland'     => 'Sfeerbeeld Gelderland: edelherten in het bos',
+		'waddeneilanden' => 'Sfeerbeeld Waddeneilanden: rode vuurtoren in de duinen van Texel',
+		'noord-holland'  => 'Sfeerbeeld Noord-Holland: groene molen aan het water',
+		'friesland'      => 'Sfeerbeeld Friesland: boten aan het water',
+		'groningen'      => 'Sfeerbeeld Groningen: oude molen',
+		'flevoland'      => 'Sfeerbeeld Flevoland: dijk, weiland en water',
+		'utrecht'        => 'Sfeerbeeld Utrecht: bospad in de herfst',
+		'overijssel'     => 'Sfeerbeeld Overijssel: rietgedekte huizen aan het water in Giethoorn',
+		'zuid-holland'   => 'Sfeerbeeld Zuid-Holland: molens van Kinderdijk',
+		'noord-brabant'  => 'Sfeerbeeld Noord-Brabant: heide en bos',
+		'limburg'        => 'Sfeerbeeld Limburg: heuvels met een dorp in de verte',
+		'zeeland'        => 'Sfeerbeeld Zeeland: strandhuisjes in de duinen',
+		'zwembad'        => 'Sfeerbeeld: glijbanen in een zwemparadijs',
+	);
+}
+
+/** Adres van een sfeerbeeld, of '' als het er (nog) niet is. */
+function wkp_sfeerfoto( $slug, $maat = 'large' ) {
+	static $ids = null;
+	if ( null === $ids ) {
+		$ids = get_transient( 'wkp_sfeer' );
+		if ( ! is_array( $ids ) ) {
+			$ids   = array();
+			$namen = array();
+			foreach ( array_keys( wkp_sfeer_alt() ) as $s ) {
+				$namen[] = 'wkp-sfeer-' . $s;
+			}
+			foreach ( get_posts( array( 'post_type' => 'attachment', 'post_status' => 'inherit', 'post_name__in' => $namen, 'numberposts' => 50, 'fields' => 'ids' ) ) as $id ) {
+				$ids[ substr( get_post_field( 'post_name', $id ), 10 ) ] = (int) $id;
+			}
+			set_transient( 'wkp_sfeer', $ids, 6 * HOUR_IN_SECONDS );
+		}
+	}
+	if ( empty( $ids[ $slug ] ) ) {
+		return '';
+	}
+	$url = wp_get_attachment_image_url( $ids[ $slug ], $maat );
+	return $url ? $url : '';
+}
+
+function wkp_sfeer_img( $slug, $maat = 'large', $laden = 'lazy' ) {
+	$url = wkp_sfeerfoto( $slug, $maat );
+	if ( ! $url ) {
+		return '';
+	}
+	$alt = wkp_sfeer_alt();
+	return '<img src="' . esc_url( $url ) . '" alt="' . esc_attr( isset( $alt[ $slug ] ) ? $alt[ $slug ] : '' ) . '" loading="' . esc_attr( $laden ) . '" decoding="async">';
+}
+
+add_action( 'add_attachment', function () {
+	delete_transient( 'wkp_sfeer' );
+} );
