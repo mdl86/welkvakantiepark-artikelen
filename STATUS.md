@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 16 december 2026 (thema 1.0.5 en plugin 1.0.1 live, 248 parken in het bestand).
+Laatst bijgewerkt: 16 december 2026 (thema 1.0.6 en plugin 1.0.2 live, 266 parken in het bestand; 248 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -52,6 +52,14 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - Sfeerbeelden (16 december 2026): 14 foto's van Pexels in de mediabibliotheek met slug `wkp-sfeer-<provincie>` en `wkp-sfeer-zwembad` (Pexels-licentie, foto-id in de beschrijving). Het thema toont ze op de homepage (kaartjes, provinciekeuze), op tegels van nagekeken parken zonder eigen foto (met label 'Sfeerbeeld <provincie>') en bovenaan provinciepagina's ('Sfeerbeeld van de streek, geen foto van een park'). Nooit als foto van een park. Vervangen: nieuwe afbeelding uploaden met dezelfde slug. Sinds 1.0.5 krijgt een artikel zonder eigen foto bovenaan een sfeerbeeld op categorie (zwembad→zwembad, vakanties→zeeland, met-kinderen→gelderland, met-de-hond→utrecht, geld-en-boeken→overijssel).
 
 - 16 december 2026: eerste echte parkenrun (10:41 UTC) keurde alle 3 parken af op 1 of 2 restpunten na de herstelronde. Aangepast: na de tweede controle worden betwiste onderdelen geschrapt (functie `schrappen`, controleur geeft onderdeel + nummer); de robot legt het logboek nu ook vast als niets lukt; schrijfregels aangescherpt (geen 'volgens de bron', geen tegenstrijdige of dubbele punten, kosten alleen echte kosten). Handmatig opnieuw gedraaid: 6 parken nagekeken (Hof van Saksen, Het Land van Bartje, De Katjeskelder, Het Grote Zand, Miggelenberg, De Lommerbergen), drie daarvan daarna met de hand opgeschoond. Nu 16 volledige parken. `parken_per_run` naar 6. Eerste artikel live: schoolvakanties-2027 (zonder foto; robot vond geen geschikte).
+
+- 16 december 2026, middag:
+  - Search Console: indexering aangevraagd voor artikel schoolvakanties-2027, Hof van Saksen, Limburg, Land van Bartje, Katjeskelder, Grote Zand, Miggelenberg, Lommerbergen, CP Het Meerdal, CP De Kempervennen, CP Parc Sandur (dagquotum ca. 10). Sitemap gelezen, 16 pagina's ontdekt. Coldenhove nog aanvragen.
+  - Robot schema 2: haalt ook soorten huisjes (`huisjes`), afstanden (`afstanden`) en postcode op; postcode wordt via PDOK Locatieserver omgezet naar `lat`/`lon`. Volledige parken met schema < 2 worden opnieuw nagekeken, oudste eerst, `herzien_per_run` 3 (binnen `parken_per_run` 6). `max_paginas` 8; meer linkwoorden (accommodatie, aankomst, contact, ligging).
+  - Plugin 1.0.2: neemt `huisjes` en `afstanden` over; lat/lon alleen binnen Nederland. Thema 1.0.6: secties Soorten huisjes en Ligging met een OpenStreetMap-kaart die pas na een klik laadt; privacypagina aangevuld (Kaarten).
+  - Coördinaten met de hand gezet voor de 6 Landal/Libema-parken van vandaag (PDOK, op postcode).
+  - Erbij als basispark: 13 TopParken (zonder Resort Veldhoven, in ontwikkeling), Efteling Bosrijk en Loonsche Land, Safari Resort en Lake Resort Beekse Bergen, Vakantiepark Dierenbos.
+- Affiliate-netwerken (16 december 2026): Landal/Roompot en EuroParcs via TradeTracker (aangemeld); Center Parcs NL via TradeDoubler (ook Roompot, EuroParcs, Sunparks daar); TopParken via Awin (8-10%); Beekse Bergen (Lake/Safari Resort) en Bungalows.nl via Daisycon.
 
 ## Nog te doen
 
