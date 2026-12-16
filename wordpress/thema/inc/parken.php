@@ -403,3 +403,16 @@ function wkp_sfeer_img( $slug, $maat = 'large', $laden = 'lazy' ) {
 add_action( 'add_attachment', function () {
 	delete_transient( 'wkp_sfeer' );
 } );
+
+/** Sfeerbeeld voor een artikel zonder eigen foto, gekozen op de categorie. */
+function wkp_artikel_sfeer( $cat ) {
+	$bij = array(
+		'zwembad'        => 'zwembad',
+		'vakanties'      => 'zeeland',
+		'met-kinderen'   => 'gelderland',
+		'met-de-hond'    => 'utrecht',
+		'geld-en-boeken' => 'overijssel',
+	);
+	$slug = ( $cat && isset( $bij[ $cat->slug ] ) ) ? $bij[ $cat->slug ] : 'drenthe';
+	return wkp_sfeerfoto( $slug ) ? $slug : '';
+}

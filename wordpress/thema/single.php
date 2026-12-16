@@ -15,6 +15,8 @@ while ( have_posts() ) :
 			<?php endif; ?>
 			<?php if ( has_post_thumbnail() ) : ?>
 				<figure class="wkp-artikel__beeld"><?php the_post_thumbnail( 'wkp-breed', array( 'loading' => 'eager' ) ); ?></figure>
+			<?php elseif ( wkp_artikel_sfeer( $cat ) ) : ?>
+				<figure class="wkp-artikel__beeld"><?php echo wkp_sfeer_img( wkp_artikel_sfeer( $cat ), 'large', 'eager' ); // Al ontsnapt. ?></figure>
 			<?php endif; ?>
 			<?php echo $toc; // Al ontsnapt. ?>
 			<div class="wkp-tekst"><?php echo $inhoud; // Gefilterd door the_content. ?></div>
