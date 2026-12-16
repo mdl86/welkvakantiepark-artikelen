@@ -331,7 +331,10 @@ add_filter( 'body_class', function ( $klassen ) {
 // Titel van de regio-pagina in het tabblad.
 add_filter( 'document_title_parts', function ( $delen ) {
 	if ( is_tax( 'regio' ) ) {
-		$delen['title'] = 'Vakantieparken ' . wkp_regio_in( get_queried_object()->slug );
+		$slug           = get_queried_object()->slug;
+		$t              = wkp_tellingen();
+		$n              = isset( $t[ $slug ] ) ? (int) $t[ $slug ]['parken'] : 0;
+		$delen['title'] = 'Vakantieparken ' . wkp_regio_in( $slug ) . ( $n > 1 ? ': ' . $n . ' parken vergeleken' : '' );
 	} elseif ( is_post_type_archive( 'park' ) ) {
 		$delen['title'] = 'Alle vakantieparken in Nederland';
 	} elseif ( is_singular( 'park' ) ) {

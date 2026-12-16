@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WKP_VERSIE', '1.0.1' );
+define( 'WKP_VERSIE', '1.0.2' );
 
 require get_template_directory() . '/inc/parken.php';
 require get_template_directory() . '/inc/inhoud.php';
@@ -257,6 +257,43 @@ function wkp_heeft_betaalde_links( $inhoud ) {
 
 /* ---------- SEO-basis (alleen zonder SEO-plugin) ---------- */
 
+// Korte, telbare omschrijving voor een provinciepagina in Google.
+function wkp_regio_omschrijving( $slug ) {
+	$t     = wkp_tellingen();
+	$n     = isset( $t[ $slug ] ) ? (int) $t[ $slug ]['parken'] : 0;
+	$tekst = wp_strip_all_tags( (string) term_description( get_term_by( 'slug', $slug, 'regio' ) ) );
+	$kop   = $n > 1 ? $n . ' vakantieparken ' . wkp_regio_in( $slug ) . ' naast elkaar: zwembad, hond, kinderen en wat er bij de prijs komt.' : 'Vakantieparken ' . wkp_regio_in( $slug ) . ' naast elkaar: zwembad, hond, kinderen en wat er bij de prijs komt.';
+	return trim( $kop . ' ' . $tekst );
+}
+
+// Voorvertoning bij delen (WhatsApp, Facebook, LinkedIn).
+function wkp_deel_tags( $omschrijving ) {
+	$beeld = get_template_directory_uri() . '/assets/img/delen.png';
+	if ( is_singular() && has_post_thumbnail() ) {
+		$beeld = get_the_post_thumbnail_url( null, 'large' );
+	}
+	$titel = wp_get_document_title();
+	$url   = is_singular() ? get_permalink() : ( is_tax() ? get_term_link( get_queried_object() ) : home_url( add_query_arg( array() ) ) );
+	if ( is_front_page() ) {
+		$url = home_url( '/' );
+	}
+	$tags = array(
+		'og:locale'      => 'nl_NL',
+		'og:site_name'   => get_bloginfo( 'name' ),
+		'og:type'        => is_singular( 'post' ) ? 'article' : 'website',
+		'og:title'       => $titel,
+		'og:description' => $omschrijving,
+		'og:url'         => is_wp_error( $url ) ? '' : $url,
+		'og:image'       => $beeld,
+	);
+	foreach ( $tags as $k => $v ) {
+		if ( $v ) {
+			echo '<meta property="' . esc_attr( $k ) . '" content="' . esc_attr( $v ) . '">' . "\n";
+		}
+	}
+	echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
+}
+
 function wkp_seo_plugin_actief() {
 	return defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'SEOPRESS_VERSION' ) || defined( 'AIOSEO_VERSION' );
 }
@@ -274,10 +311,22 @@ add_action( 'wp_head', function () {
 	} elseif ( is_singular() ) {
 		$omschrijving = get_the_excerpt();
 	} elseif ( is_tax( 'regio' ) ) {
-		$omschrijving = wp_strip_all_tags( term_description() );
+		$omschrijving = wkp_regio_omschrijving( get_queried_object()->slug );
 	}
+	$omschrijving = trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( (string) $omschrijving ) ) );
 	if ( $omschrijving ) {
-		echo '<meta name="description" content="' . esc_attr( wp_strip_all_tags( $omschrijving ) ) . '">' . "\n";
+		echo '<meta name="description" content="' . esc_attr( $omschrijving ) . '">' . "\n";
+	}
+	wkp_deel_tags( $omschrijving );
+	if ( is_front_page() ) {
+		$gegevens = array(
+			'@context' => 'https://schema.org',
+			'@graph'   => array(
+				array( '@type' => 'WebSite', '@id' => home_url( '/#site' ), 'name' => get_bloginfo( 'name' ), 'url' => home_url( '/' ), 'inLanguage' => 'nl-NL', 'publisher' => array( '@id' => home_url( '/#redactie' ) ) ),
+				array( '@type' => 'Organization', '@id' => home_url( '/#redactie' ), 'name' => get_bloginfo( 'name' ), 'url' => home_url( '/' ), 'logo' => get_template_directory_uri() . '/assets/img/delen.png' ),
+			),
+		);
+		echo '<script type="application/ld+json">' . wp_json_encode( $gegevens, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . '</script>' . "\n";
 	}
 	if ( is_singular( 'post' ) ) {
 		$gegevens = array(
