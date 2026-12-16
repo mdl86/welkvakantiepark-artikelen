@@ -5,7 +5,7 @@ Werkwijze per park:
   1. pagina's van de eigen site van het park ophalen (alleen dat domein);
   2. een schrijver haalt er de feiten uit (alleen wat er echt staat, met bron per feit);
   3. een aparte controleur, die het schrijven niet zag, loopt elke bewering na tegen dezelfde pagina's;
-  4. fouten: één herstelronde en opnieuw controleren; blijft er iets fout, dan blijft het park 'basis';
+  4. fouten: één herstelronde en opnieuw controleren; wat dan nog betwist is wordt geschrapt (lukt dat niet, bv. bij de samenvatting, dan blijft het park 'basis');
   5. goed: parken/<slug>.json bijwerken, versie in parken/index.json ophogen, pushen.
 
 Gebruik (vanuit de map van de repository):
@@ -249,9 +249,14 @@ CONTROLE_TOOL = {"name": "controle", "description": "Uitkomst van de feitencontr
     "type": "object", "properties": {
         "problemen": {"type": "array", "items": {"type": "object", "properties": {
             "veld": {"type": "string"}, "bewering": {"type": "string"},
+            "onderdeel": {"type": "string", "enum": ["plaats", "ligging", "samenvatting", "voorzieningen", "geschikt",
+                                                     "feiten", "kosten", "kosten_toelichting", "secties", "anders"],
+                          "description": "Waar de bewering staat"},
+            "nummer": {"type": "integer", "description": "Bij geschikt, feiten, kosten of secties: positie in die lijst, tellend vanaf 0"},
+            "sleutel": {"type": "string", "description": "Bij voorzieningen: de sleutel, bv. 'peuterbad'"},
             "oordeel": {"type": "string", "enum": ["onjuist", "niet gesteund", "half gesteund"]},
             "bron_zegt": {"type": "string"}, "voorstel": {"type": "string"}},
-            "required": ["veld", "bewering", "oordeel", "voorstel"]}},
+            "required": ["veld", "bewering", "oordeel", "voorstel", "onderdeel"]}},
         "oordeel": {"type": "string", "enum": ["in orde", "fouten"]}},
     "required": ["problemen", "oordeel"]}}
 
@@ -283,12 +288,38 @@ def schrijven(park, bronnen, problemen=None):
     return vraag(CFG["model_schrijven"], REGELS, t, PARK_TOOL, "schrijven")
 
 
+def schrappen(uit, problemen):
+    """Haalt betwiste onderdelen weg. Geeft (nieuwe pagina, problemen die niet weg te halen zijn)."""
+    import copy
+    uit = copy.deepcopy(uit)
+    weg = {"geschikt": set(), "feiten": set(), "kosten": set(), "secties": set()}
+    rest = []
+    for p in problemen:
+        o = p.get("onderdeel")
+        n = p.get("nummer")
+        if o in weg and isinstance(n, int) and 0 <= n < len(uit.get(o) or []):
+            weg[o].add(n)
+        elif o == "voorzieningen" and p.get("sleutel") in (uit.get("voorzieningen") or {}):
+            uit["voorzieningen"].pop(p["sleutel"], None)
+        elif o == "kosten_toelichting":
+            uit["kosten_toelichting"] = ""
+        elif o in ("plaats", "ligging"):
+            uit[o] = ""
+        else:
+            rest.append(p)  # samenvatting of onbekende plek: niet veilig weg te halen
+    for o, nummers in weg.items():
+        if nummers:
+            uit[o] = [x for i, x in enumerate(uit.get(o) or []) if i not in nummers]
+    return uit, rest
+
+
 def controleren(park, uit, bronnen):
     t = ("Je bent een strenge feitencontroleur en hebt het schrijven niet gezien. Controleer ELKE bewering in deze "
          "parkpagina tegen de bronnen: plaats, ligging, samenvatting, elke voorziening, elk kaartje, elk feit, elke "
          "kostenregel en elke zin in de secties. Een voorziening die ontbreekt is geen fout. Meld alleen echte "
          "problemen: onjuist, niet gesteund of half gesteund. Wees precies bij getallen, bedragen, 'inbegrepen', "
-         "peuterbad, subtropisch, hondenregels en ligging.\n\n"
+         "peuterbad, subtropisch, hondenregels en ligging. Geef bij elk probleem het onderdeel en, bij een lijst, het "
+         "nummer (vanaf 0) of bij voorzieningen de sleutel.\n\n"
          f"Park: {park['naam']}\n\nPARKPAGINA:\n{json.dumps(uit, ensure_ascii=False, indent=1)}\n\n" + bronnenblok(bronnen))
     return vraag(CFG["model_controle"], REGELS, t, CONTROLE_TOOL, "controle")
 
@@ -385,7 +416,15 @@ def een_park(park, proef):
             break
         log(f"  controle ronde {ronde + 1}: {len(problemen)} problemen")
         if ronde == 1:
-            return f"na herstel nog {len(problemen)} problemen, bv. {problemen[0]['bewering'][:80]}"
+            # Wat na herstel nog betwist is, gaat eruit (weghalen is altijd veilig). Lukt dat niet, dan blijft het park basis.
+            uit, rest = schrappen(uit, problemen)
+            if rest:
+                return f"na herstel nog {len(rest)} problemen, bv. {rest[0]['bewering'][:80]}"
+            log(f"  {len(problemen)} betwiste onderdelen geschrapt")
+            reden = bruikbaar(uit)
+            if reden:
+                return reden
+            break
         uit = schrijven(park, bronnen, problemen)
         reden = bruikbaar(uit)
         if reden:
