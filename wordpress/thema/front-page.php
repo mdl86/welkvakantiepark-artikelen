@@ -56,7 +56,7 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 	</form>
 
 	<div class="wkp-chips">
-		<a class="wkp-chip wkp-chip--koraal" href="<?php echo esc_url( add_query_arg( 'wens', 'zwembad,peuters', $archief ) ); ?>">Subtropisch zwembad + peuterbad</a>
+		<a class="wkp-chip" href="<?php echo esc_url( add_query_arg( 'wens', 'zwembad,peuters', $archief ) ); ?>">Subtropisch zwembad + peuterbad</a>
 		<a class="wkp-chip" href="<?php echo esc_url( add_query_arg( 'wens', 'hond,zee', $archief ) ); ?>">Met hond, aan zee</a>
 		<a class="wkp-chip" href="<?php echo esc_url( add_query_arg( 'wens', 'bos,wellness', $archief ) ); ?>">Bos en wellness</a>
 		<a class="wkp-chip" href="<?php echo esc_url( add_query_arg( 'wens', 'regen', $archief ) ); ?>">Ook leuk bij regen</a>
