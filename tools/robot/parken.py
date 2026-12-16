@@ -209,7 +209,7 @@ def vraag(model, system, tekst, tool, naam, max_tokens=12000):
 
 
 PAAR = {"type": "array", "items": {"type": "object", "properties": {
-    "wat": {"type": "string"}, "waarde": {"type": "string"}, "bron": {"type": "integer"},
+    "wat": {"type": "string", "description": "1 tot 3 woorden"}, "waarde": {"type": "string", "description": "Hooguit 200 tekens"}, "bron": {"type": "integer"},
     "nee": {"type": "boolean", "description": "true als dit een minpunt is (bv. geen honden)"}},
     "required": ["wat", "waarde", "bron"]}}
 
@@ -228,12 +228,13 @@ PARK_TOOL = {"name": "park", "description": "De nagekeken feiten van één vakan
                               "restaurant": {"type": "boolean"}, "supermarkt": {"type": "boolean"},
                               "tieners": {"type": "boolean"}}},
         "geschikt": {"type": "array", "maxItems": 4, "items": {"type": "object", "properties": {
-            "voor": {"type": "string"}, "oordeel": {"type": "string"}, "uitleg": {"type": "string"},
+            "voor": {"type": "string", "description": "1 of 2 woorden"}, "oordeel": {"type": "string", "description": "Hooguit 4 woorden"},
+            "uitleg": {"type": "string", "description": "Hooguit 90 tekens, één korte zin"},
             "toon": {"type": "string", "enum": ["goed", "matig", "nee"]}, "bron": {"type": "integer"}},
             "required": ["voor", "oordeel", "uitleg", "toon", "bron"]}},
         "feiten": PAAR,
         "kosten": PAAR,
-        "kosten_toelichting": {"type": "string"},
+        "kosten_toelichting": {"type": "string", "description": "Hooguit 2 korte zinnen (max. 250 tekens)"},
         "secties": {"type": "array", "maxItems": 3, "items": {"type": "object", "properties": {
             "titel": {"type": "string"}, "anker": {"type": "string"},
             "tekst": {"type": "string", "description": "Een of twee alinea's in <p>-tags, alleen feiten uit de bronnen"},
@@ -295,7 +296,16 @@ def controleren(park, uit, bronnen):
 # ---------------------------------------------------------------- opslaan
 
 def tekst_schoon(s, n):
-    return re.sub(r"\s+", " ", str(s or "")).strip()[:n]
+    """Spaties opschonen en inkorten tot n tekens, maar nooit midden in een woord: eerst op de laatste zin
+    proberen, anders op het laatste hele woord."""
+    t = re.sub(r"\s+", " ", str(s or "")).strip()
+    if len(t) <= n:
+        return t
+    stuk = t[:n]
+    zin = max(stuk.rfind(". "), stuk.rfind("! "), stuk.rfind("? "))
+    if zin >= n // 2:
+        return stuk[:zin + 1]
+    return stuk[:stuk.rfind(" ")].rstrip(",;:") + "…"
 
 
 def samenvoegen(park, uit, bronnen):
@@ -308,13 +318,14 @@ def samenvoegen(park, uit, bronnen):
     nieuw["nagekeken"] = VANDAAG
     nieuw["samenvatting"] = tekst_schoon(uit.get("samenvatting"), 400)
     nieuw["voorzieningen"] = {k: v for k, v in (uit.get("voorzieningen") or {}).items() if v is not None}
-    nieuw["geschikt"] = [{k: tekst_schoon(g.get(k), 120) for k in ("voor", "oordeel", "uitleg", "toon")}
+    nieuw["geschikt"] = [{k: tekst_schoon(g.get(k), 160) for k in ("voor", "oordeel", "uitleg", "toon")}
                          for g in uit.get("geschikt", [])][:4]
     nieuw["feiten"] = [[tekst_schoon(f["wat"], 80), tekst_schoon(f["waarde"], 240)] + (["nee"] if f.get("nee") else [])
                        for f in uit.get("feiten", [])][:12]
     nieuw["kosten"] = [[tekst_schoon(f["wat"], 80), tekst_schoon(f["waarde"], 240)] for f in uit.get("kosten", [])][:10]
     if uit.get("kosten_toelichting"):
         nieuw["kosten_toelichting"] = tekst_schoon(uit["kosten_toelichting"], 300)
+    # Wat geen kosten zijn (wifi gratis, handdoeken liggen klaar) hoort bij de feiten, niet dubbel.
     nieuw["secties"] = [{"titel": tekst_schoon(s["titel"], 80), "anker": re.sub(r"[^a-z0-9-]", "", s["anker"].lower())[:40] or "info",
                          "tekst": s["tekst"]} for s in uit.get("secties", [])][:3]
     gebruikt = set()
