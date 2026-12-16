@@ -416,3 +416,31 @@ function wkp_artikel_sfeer( $cat ) {
 	$slug = ( $cat && isset( $bij[ $cat->slug ] ) ) ? $bij[ $cat->slug ] : 'drenthe';
 	return wkp_sfeerfoto( $slug ) ? $slug : '';
 }
+
+/** Gidsen die bij een park passen: eerst op wat het park heeft (hond, zwembad, kinderen), daarna geld en vakanties. */
+function wkp_gidsen_bij_park( $p, $max = 3 ) {
+	$v     = isset( $p['voorzieningen'] ) && is_array( $p['voorzieningen'] ) ? $p['voorzieningen'] : array();
+	$volg  = array();
+	if ( isset( $v['hond'] ) && in_array( $v['hond'], array( 'ja', 'deels' ), true ) ) {
+		$volg[] = 'met-de-hond';
+	}
+	if ( ! empty( $v['zwembad'] ) && 'geen' !== $v['zwembad'] ) {
+		$volg[] = 'zwembad';
+	}
+	if ( ! empty( $v['peuterbad'] ) || ! empty( $v['binnenspeeltuin'] ) ) {
+		$volg[] = 'met-kinderen';
+	}
+	$volg = array_merge( $volg, array( 'geld-en-boeken', 'vakanties' ) );
+	$uit  = array();
+	foreach ( $volg as $cat ) {
+		foreach ( get_posts( array( 'category_name' => $cat, 'numberposts' => 2, 'post_status' => 'publish', 'fields' => 'ids', 'orderby' => 'date', 'order' => 'DESC' ) ) as $id ) {
+			if ( ! in_array( $id, $uit, true ) ) {
+				$uit[] = $id;
+			}
+			if ( count( $uit ) >= $max ) {
+				return $uit;
+			}
+		}
+	}
+	return $uit;
+}

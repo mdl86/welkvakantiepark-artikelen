@@ -265,6 +265,19 @@ while ( have_posts() ) :
 							</ul>
 						</div>
 					<?php endif; ?>
+					<?php
+					$gidsen = wkp_gidsen_bij_park( $p );
+					if ( $gidsen ) :
+						?>
+						<div class="wkp-zijblok">
+							<h2>Goed om te weten</h2>
+							<ul>
+								<?php foreach ( $gidsen as $g ) : ?>
+									<li><a href="<?php echo esc_url( get_permalink( $g ) ); ?>"><?php echo esc_html( get_the_title( $g ) ); ?></a></li>
+								<?php endforeach; ?>
+							</ul>
+						</div>
+					<?php endif; ?>
 				</aside>
 			</div>
 

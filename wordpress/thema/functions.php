@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WKP_VERSIE', '1.0.6' );
+define( 'WKP_VERSIE', '1.0.7' );
 
 require get_template_directory() . '/inc/parken.php';
 require get_template_directory() . '/inc/inhoud.php';
@@ -268,6 +268,13 @@ function wkp_regio_omschrijving( $slug ) {
 }
 
 // Voorvertoning bij delen (WhatsApp, Facebook, LinkedIn).
+// Eigendomscontrole van Daisycon (alleen op de homepage; geen geheim).
+add_action( 'wp_head', function () {
+	if ( is_front_page() ) {
+		echo '<meta name="144afb677d34584" content="76d51084aa4c9c94bd384eeb9d0d7c17" />' . "\n";
+	}
+}, 1 );
+
 function wkp_deel_tags( $omschrijving ) {
 	$beeld = get_template_directory_uri() . '/assets/img/delen.png';
 	if ( is_singular() && has_post_thumbnail() ) {
