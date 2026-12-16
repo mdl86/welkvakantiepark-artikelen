@@ -26,7 +26,7 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - Search Console onder het eigen Google-account info@welkvakantiepark.nl (aangemaakt door de eigenaar op 16 december 2026; los van de andere sites). Domein-property `sc-domain:welkvakantiepark.nl`, geverifieerd met een TXT-record bij mijn.host (naast het SPF-record; moet blijven staan). Sitemap `https://welkvakantiepark.nl/wp-sitemap.xml` ingediend op 16 december 2026 (eerste status 'Kan niet ophalen', gebruikelijk bij een nieuwe property; robots.txt en sitemap geven 200). In Chrome is dit account nu het standaardaccount voor Search Console; let daarop bij de andere sites (authuser).
 - Bing Webmaster Tools: klaar (16 december 2026), onder het account info@welkvakantiepark.nl (Google-login), los van het IQ-account (marc@iq.nl) dat in Chrome ook bij Bing ingelogd is. Site geïmporteerd uit Search Console (alleen leesrecht), sitemap ingediend (status Processing).
-- Nog niet gedaan: robotgebruiker van het weekoverzicht (`artikelrobot-rapport@primeval-camera-517013-k3.iam.gserviceaccount.com`) als 'Beperkt' toevoegen.
+- Robotgebruiker van het weekoverzicht (`artikelrobot-rapport@primeval-camera-517013-k3.iam.gserviceaccount.com`) staat er als 'Beperkt' (16 december 2026). daisycon.py heeft welkvakantiepark in SITES: weekoverzicht vanaf 21 december, Daisycon pas na aanmelding.
 
 ## Afspraken
 
