@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 16 december 2026 (thema 1.0.2 en plugin 1.0.1 live, 248 parken in het bestand).
+Laatst bijgewerkt: 16 december 2026 (thema 1.0.3 en plugin 1.0.1 live, 248 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -48,6 +48,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - 16 december 2026, ochtend: Landal Coldenhove (Eerbeek) volledig nagekeken op basis van drie pagina's van landal.nl, gecontroleerd door een aparte controleur (parkshop niet als supermarkt geteld; spraypark los van het overdekte zwembad). Daarmee 10 volledige parken.
 
 - TradeTracker: publisher-account aangemaakt door de eigenaar op 16 december 2026 (alleen welkvakantiepark.nl), wacht op goedkeuring. Daar zitten Landal (ook Roompot), EuroParcs en Roompot; Center Parcs NL nog nakijken (BE op TradeTracker, andere landen op Awin). Campagnes aanvragen rond vrijdag 18 december (ca. 25 nagekeken parken). Koppeling met de robot (zoals daisycon.py) nog bouwen; daarna mogelijk parkfoto's uit hun materiaal. Daisycon heeft geen Landal, Roompot of EuroParcs.
+
+- Sfeerbeelden (16 december 2026): 14 foto's van Pexels in de mediabibliotheek met slug `wkp-sfeer-<provincie>` en `wkp-sfeer-zwembad` (Pexels-licentie, foto-id in de beschrijving). Het thema toont ze op de homepage (kaartjes, provinciekeuze), op tegels van nagekeken parken zonder eigen foto (met label 'Sfeerbeeld <provincie>') en bovenaan provinciepagina's ('Sfeerbeeld van de streek, geen foto van een park'). Nooit als foto van een park. Vervangen: nieuwe afbeelding uploaden met dezelfde slug.
 
 ## Nog te doen
 
