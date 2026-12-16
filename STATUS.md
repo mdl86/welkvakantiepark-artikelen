@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 16 december 2026 (thema 1.1.1 en plugin 1.0.2 live, 266 parken in het bestand; 248 parken in het bestand).
+Laatst bijgewerkt: 16 december 2026 (thema 1.1.2 en plugin 1.0.2 live, 266 parken in het bestand; 248 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -67,6 +67,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
   - Thema 1.0.7: zijblok 'Goed om te weten' op parkpagina's (gidsen op hond/zwembad/kinderen, dan geld en vakanties). Thema 1.0.8: onder elke gids tot 4 passende nagekeken parken.
   - Thema 1.0.9: nagekeken parken in de parkenlijst tonen het sfeerbeeld van hun provincie (met label).
   - Thema 1.1.0/1.1.1 (avond 16 december): 31 extra sfeerbeelden van Pexels (slug `wkp-sfeer-<provincie>-2..4` en `wkp-sfeer-algemeen-1..2`, alt-tekst in de mediabibliotheek, foto-id in de beschrijving; alleen foto's waarvan de Pexels-omschrijving een plek in Nederland noemt of die algemeen zijn). Het thema kiest per pagina steeds een nog niet getoonde foto (eerst de provincie, dan algemeen); provinciekeuze op de homepage gebruikt `-2`. Gecontroleerd: geen dubbele foto's op home, Drenthe, Limburg, zwembadlijst en een gids.
+  - Kenmerken van de 16 volledige parken nagelopen tegen de feiten: Hof van Saksen kreeg zwembad 'binnen' (bron: 'indoor design zwembad') en wellness; Parc Sandur en Limburgse Peel peuterbad (kinderbad). Sandur: of het zwembad overdekt is staat niet op de bron, dus onbekend gelaten. Robotregel toegevoegd: voorzieningen invullen die bij de feiten horen.
+  - Thema 1.1.2: korte inleiding per provincie (functie `wkp_regio_intro`, algemene ligging en natuur, geen cijfers) met link naar Schoolvakanties 2027.
   - Twee extra gidsen handmatig gestart door de eigenaar: voorjaarsvakantie-vakantiepark en bijkomende-kosten-vakantiepark (beide gepubliceerd, controle in orde). Drenthe heeft nu 3+ volledige parken en staat open voor Google.
 
 - TradeDoubler (16 december 2026): account aangemaakt door de eigenaar, site WelkVakantiepark.nl (3515222) wacht op validatie door Network Quality; DAC7-gegevens nog invullen voor uitbetaling. Daar: Center Parcs NL, Roompot, EuroParcs. Awin (16 december 2026): account Welkvakantiepark.nl (3190639) aangemaakt; promotietype Editorial content + Vergelijker. Daar: TopParken. Campagnes aanvragen na goedkeuring, rond vrijdag 18 december. Later eventueel energieverstand en proudkids als extra site toevoegen.
