@@ -50,6 +50,9 @@ $titel = $regio ? 'Vakantieparken ' . $in : 'Alle vakantieparken in Nederland';
 	<?php if ( $regio && wkp_sfeerfoto( $regio_s ) ) : ?>
 		<figure class="wkp-regiobeeld"><?php echo wkp_sfeer_img( $regio_s, 'large', 'eager' ); // Al ontsnapt. ?><figcaption>Sfeerbeeld van de streek, geen foto van een park</figcaption></figure>
 	<?php endif; ?>
+	<?php if ( $regio && wkp_regio_intro( $regio_s ) ) : ?>
+		<div class="wkp-regiotekst"><?php echo wp_kses_post( wkp_regio_intro( $regio_s ) ); ?></div>
+	<?php endif; ?>
 
 	<div class="wkp-filters" role="group" aria-label="Filters" data-filters>
 		<?php foreach ( wkp_wensen() as $slug => $w ) : ?>

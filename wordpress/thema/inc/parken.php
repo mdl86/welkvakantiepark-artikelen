@@ -527,3 +527,28 @@ function wkp_parken_bij_gids( $cat, $max = 4 ) {
 	} );
 	return array_slice( $uit, 0, $max );
 }
+
+/** Korte inleiding per provincie (algemene ligging en natuur; geen prijzen of cijfers). */
+function wkp_regio_intro( $slug ) {
+	$t = array(
+		'drenthe'        => 'Drenthe is de provincie van bos, heide en hunebedden. Veel parken liggen in of vlak bij het bos, bijvoorbeeld op de Hondsrug (een UNESCO Geopark) of rond Nationaal Park Dwingelderveld. Je fietst en wandelt hier vanaf je huisje, en voor regenachtige dagen hebben verschillende grote parken een overdekt zwembad.',
+		'gelderland'     => 'In Gelderland ligt de Veluwe, een van de grootste natuurgebieden van Nederland, met bos, heide en zandverstuivingen. De meeste parken liggen daar, maar ook in de Achterhoek en langs de grote rivieren vind je parken. Fijn voor wie wil wandelen, fietsen of wild wil zien.',
+		'waddeneilanden' => 'Op de Waddeneilanden (Texel, Vlieland, Terschelling, Ameland en Schiermonnikoog) heb je strand, duinen en de Waddenzee. Je gaat er met de boot heen; Vlieland en Schiermonnikoog zijn grotendeels autovrij voor bezoekers. Reken bij je planning dus ook de overtocht mee.',
+		'noord-holland'  => 'Noord-Holland heeft een lange Noordzeekust met brede stranden en duinen, van Zandvoort tot Callantsoog en verder naar het noorden. Daarnaast liggen er parken aan het IJsselmeer en Markermeer. Handig als je strand wilt combineren met een dagje Amsterdam.',
+		'friesland'      => 'Friesland is waterland: meren, kanalen en de Elfsteden. Veel parken liggen aan of vlak bij het water, ideaal voor zeilen, suppen en varen. In het oosten vind je ook bos en heide, en in het noorden de Waddenkust.',
+		'groningen'      => 'Groningen staat voor rust en ruimte, met wierdedorpen, weidse polders en de Waddenkust. Rond het Lauwersmeer (een nationaal park op de grens met Friesland) liggen parken in een waterrijke natuur. De stad Groningen is vanuit de meeste parken goed te bereiken.',
+		'flevoland'      => 'Flevoland is de jongste provincie van Nederland, gewonnen op het water. Parken liggen vaak aan het Veluwemeer, Gooimeer of IJsselmeer, met strandjes en watersport. Walibi Holland bij Biddinghuizen is een bekend uitje in de buurt.',
+		'utrecht'        => 'In de provincie Utrecht liggen de meeste parken op de Utrechtse Heuvelrug, een nationaal park met bos, heide en landgoederen. Je wandelt en fietst er langs kastelen en buitenplaatsen. De stad Utrecht en Amersfoort liggen dichtbij.',
+		'overijssel'     => 'Overijssel heeft veel gezichten: het Vechtdal, de Sallandse Heuvelrug (een nationaal park), Twente en het waterdorp Giethoorn. Parken liggen hier vaak in een groene, glooiende omgeving met fietsroutes en riviertjes.',
+		'zuid-holland'   => 'Zuid-Holland combineert duinen en strand aan de Noordzee met de bollenstreek en grote steden. Parken liggen onder meer bij Noordwijk en Katwijk en op de Zuid-Hollandse eilanden, zoals Voorne. In het voorjaar kleuren de bollenvelden het landschap.',
+		'noord-brabant'  => 'Noord-Brabant heeft veel bos en heide, zoals in de Kempen en bij de Loonse en Drunense Duinen (een nationaal park). Hier liggen ook populaire uitjes als de Efteling en Safaripark Beekse Bergen, met eigen vakantieparken. Een provincie voor gezinnen.',
+		'limburg'        => 'Limburg heeft twee kanten: het heuvelland van Zuid-Limburg met Valkenburg en kleine dorpjes, en in het noorden de Maas met Nationaal Park De Maasduinen. Parken liggen vaak in het bos of tussen de heuvels. Maastricht en de grens met België en Duitsland zijn dichtbij.',
+		'zeeland'        => 'Zeeland is de provincie van zee, strand en dijken. Parken liggen aan de Noordzeekust, aan het Veerse Meer of de Grevelingen, of bij de Oosterschelde, een nationaal park. Veel parken liggen op loop- of fietsafstand van het strand.',
+	);
+	if ( ! isset( $t[ $slug ] ) ) {
+		return '';
+	}
+	$gids = get_page_by_path( 'schoolvakanties-2027', OBJECT, 'post' );
+	$link = $gids && 'publish' === $gids->post_status ? ' Wanneer jouw regio vakantie heeft, staat in <a href="' . esc_url( get_permalink( $gids ) ) . '">Schoolvakanties 2027</a>.' : '';
+	return '<p>' . esc_html( $t[ $slug ] ) . $link . '</p>';
+}
