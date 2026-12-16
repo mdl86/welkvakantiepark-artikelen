@@ -69,6 +69,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
   - Thema 1.1.0/1.1.1 (avond 16 december): 31 extra sfeerbeelden van Pexels (slug `wkp-sfeer-<provincie>-2..4` en `wkp-sfeer-algemeen-1..2`, alt-tekst in de mediabibliotheek, foto-id in de beschrijving; alleen foto's waarvan de Pexels-omschrijving een plek in Nederland noemt of die algemeen zijn). Het thema kiest per pagina steeds een nog niet getoonde foto (eerst de provincie, dan algemeen); provinciekeuze op de homepage gebruikt `-2`. Gecontroleerd: geen dubbele foto's op home, Drenthe, Limburg, zwembadlijst en een gids.
   - Twee extra gidsen handmatig gestart door de eigenaar: voorjaarsvakantie-vakantiepark en bijkomende-kosten-vakantiepark (beide gepubliceerd, controle in orde). Drenthe heeft nu 3+ volledige parken en staat open voor Google.
 
+- TradeDoubler (16 december 2026): account aangemaakt door de eigenaar, site WelkVakantiepark.nl (3515222) wacht op validatie door Network Quality; DAC7-gegevens nog invullen voor uitbetaling. Daar: Center Parcs NL, Roompot, EuroParcs. Awin (16 december 2026): account Welkvakantiepark.nl (3190639) aangemaakt; promotietype Editorial content + Vergelijker. Daar: TopParken. Campagnes aanvragen na goedkeuring, rond vrijdag 18 december. Later eventueel energieverstand en proudkids als extra site toevoegen.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
