@@ -6,3 +6,5 @@
 2026-12-16 12:57 parken: landgoed-het-grote-zand nagekeken
 2026-12-16 12:58 parken: miggelenberg nagekeken
 2026-12-16 13:00 parken: de-lommerbergen nagekeken
+16 december 2026 | voorjaarsvakantie-vakantiepark | publish | GOEDGEKEURD_NA_VERBETERING | 7 bronnen | 8 aanroepen, 25965 in (+4733 uit cache), 12603 uit
+  Alle data, regels en bedragen kloppen met de bronnen (Rijksoverheid.nl, ANWB, Consumentenbond). Eén punt geschrapt: het vijfde boektip (voorwaarden lezen en ConsuWijzer) stond onder "tips van de Consumentenbond", maar staat niet in die bron en ConsuWijzer is geen opgehaalde bron. De zes bronnen in de lijst zijn allemaal opgehaald, waarvan twee van Rijksoverheid.nl. Het artikel telt nog ruim boven de 600 woorden.
