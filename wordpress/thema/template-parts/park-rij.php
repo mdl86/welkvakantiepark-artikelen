@@ -10,10 +10,13 @@ $kenmerk  = wkp_park_kenmerken( $p );
 $laagste  = function_exists( 'wkp_laagste_prijs' ) ? wkp_laagste_prijs( $p ) : null;
 ?>
 <li class="wkp-park<?php echo $volledig ? '' : ' wkp-park--basis'; ?>" data-park="<?php echo esc_attr( $p['slug'] ); ?>" data-naam="<?php echo esc_attr( $p['naam'] ); ?>" data-volledig="<?php echo $volledig ? '1' : '0'; ?>" data-kenmerken="<?php echo esc_attr( wp_json_encode( $kenmerk ) ); ?>">
-	<div class="wkp-park__beeld<?php echo has_post_thumbnail( $post_p ) ? '' : ' wkp-park__beeld--leeg'; ?>">
+	<?php $sfeer = ( ! has_post_thumbnail( $post_p ) && $volledig && wkp_sfeerfoto( $p['provincie'] ) ); ?>
+	<div class="wkp-park__beeld<?php echo ( has_post_thumbnail( $post_p ) || $sfeer ) ? '' : ' wkp-park__beeld--leeg'; ?>">
 		<?php
 		if ( has_post_thumbnail( $post_p ) ) {
 			echo get_the_post_thumbnail( $post_p, 'wkp-tegel', array( 'alt' => '', 'loading' => 'lazy' ) );
+		} elseif ( $sfeer ) {
+			echo wkp_sfeer_img( $p['provincie'], 'medium_large' ) . '<span class="wkp-sfeerlabel">Sfeerbeeld ' . esc_html( wkp_provincie_naam( $p['provincie'] ) ) . '</span>'; // Al ontsnapt.
 		}
 		?>
 		<span class="wkp-park__nr" data-nr aria-hidden="true"></span>

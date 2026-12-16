@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WKP_VERSIE', '1.0.8' );
+define( 'WKP_VERSIE', '1.0.9' );
 
 require get_template_directory() . '/inc/parken.php';
 require get_template_directory() . '/inc/inhoud.php';
