@@ -1,9 +1,115 @@
 {
  "slug": "de-katjeskelder",
  "naam": "De Katjeskelder",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-katjeskelder"
+ "website": "https://www.landal.nl/parken/de-katjeskelder",
+ "plaats": "Oosterhout",
+ "ligging": "in het bos, bij de Vrachelse Heide",
+ "status": "volledig",
+ "nagekeken": "2026-12-16",
+ "samenvatting": "Vakantiepark De Katjeskelder in Oosterhout heeft vrijstaande bungalows midden in het bos. Er is een overdekt zwembad met 20 meter lange glijbaan, een buitenbad, een restaurant, een supermarkt en een Kids Club.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "bos": true,
+  "glijbaan": true,
+  "peuterbad": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "hond": "ja"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad in beide baden",
+   "uitleg": "Overdekt bad én buitenbad hebben een peuterbad; binnen met glijbaan.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Huisdieren welkom",
+   "uitleg": "Hond aan de lijn, tenzij anders aangegeven.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Bos en heide direct vanaf park",
+   "uitleg": "Wandelen naar de Vrachelse Heide; Efteling op 15 km.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Binnenzwembad",
+   "Overdekt zwembad met glijbaan van 20 meter en stroomversnelling; omheinde ligweide eromheen."
+  ],
+  [
+   "Buitenbad",
+   "Geopend tijdens weekenden en vakantieperiodes."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad met glijbaan in het overdekte zwembad en een peuterbadje bij het buitenbad."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Hond aangelijnd houden, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Restaurant met binnen- en buitenterras, snackbar (bestellen via orderkiosk, betalen alleen met pinpas of mobiel) en supermarkt met slijterij."
+  ],
+  [
+   "Aankomst",
+   "Direct doorrijden naar de accommodatie; openen met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Adres",
+   "4904 SG Oosterhout"
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Niet-gasten zwembad",
+   "Vooraf bellen met de receptie: 0162 453 539."
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie dineren kinderen tot en met 10 jaar gratis op het park; zie de actievoorwaarden op de Landal-pagina."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van bungalows, kosten voor een hond en eventuele extra kosten (bijvoorbeeld eindschoonmaak, fietshuur, bowlen) staan niet op de pagina. Eindschoonmaak kun je wel bijboeken, maar de bron noemt geen bedrag.",
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>De Vrachelse Heide (149 ha, vooral naaldbos met resten heide en stuifzand) ligt op 2 km en is te voet vanaf het park te bereiken. Breda ligt op 8 km, de Efteling op 15 km en Nationaal Park Loonse en Drunense Duinen op 21 km.</p><p>Dichtbij zijn ook Pannekoeckershuys (2 km), Brouwerij Bourgogne Kruis (2 km) en kinderboerderij MEK (4 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark De Katjeskelder",
+   "url": "https://www.landal.nl/parken/de-katjeskelder",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Katjeskelder",
+   "url": "https://www.landal.nl/parken/de-katjeskelder/omgeving",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "De Katjeskelder adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-katjeskelder/praktische-info",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Faciliteiten op De Katjeskelder",
+   "url": "https://www.landal.nl/parken/de-katjeskelder/op-en-rond-het-park",
+   "bekeken": "2026-12-16"
+  }
+ ]
 }

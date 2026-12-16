@@ -1,9 +1,118 @@
 {
  "slug": "hof-van-saksen",
  "naam": "Hof van Saksen",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.hofvansaksen.nl/resort"
+ "website": "https://www.hofvansaksen.nl/resort",
+ "plaats": "Nooitgedacht",
+ "ligging": "in de Drentse omgeving",
+ "status": "volledig",
+ "nagekeken": "2026-12-16",
+ "samenvatting": "Vakantieresort in de Drentse omgeving waar je in boerderijen verblijft. Er is een zwemparadijs met glijbanen, een muzikaal peuterbad en het indoorspeelparadijs Harrewar.",
+ "voorzieningen": {
+  "glijbaan": true,
+  "peuterbad": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "tieners": true,
+  "water": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en Newborn boerderij",
+   "uitleg": "Er is een muzikaal peuterbad en een Newborn boerderij met onder meer wieg en flessenwarmer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Tieners",
+   "oordeel": "Eigen host voor tieners",
+   "uitleg": "Er is een 10-er host speciaal voor tieners.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel om binnen te doen",
+   "uitleg": "Er is indoorspeelparadijs Harrewar en een zwemparadijs met overdekte glijbanen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Zwemparadijs met onder meer een speedslide, trechterglijbaan, bandenglijbanen en een 107 meter lange wildwaterbaan."
+  ],
+  [
+   "Voor de kleinsten",
+   "Muzikaal peuterbad met trommels en een piano; daarnaast een Newborn boerderij en oppasservice Ot & Sien."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelparadijs Harrewar en de Bounz® Arena om te springen en te stuiteren."
+  ],
+  [
+   "Eten",
+   "Vier restaurants, een afhaalmenu van Snackrestaurant Rapido en privékoks en bezorgers voor in de accommodatie."
+  ],
+  [
+   "Aantal restaurants",
+   "De pagina over het midweekverblijf noemt vijf restaurants; de resortpagina noemt er vier."
+  ],
+  [
+   "Aankomst",
+   "De accommodatie staat vanaf 16.00 uur klaar. De kinderboerderijen en Newborn (4CEN) staan om 15.00 uur klaar."
+  ],
+  [
+   "Dag van aankomst",
+   "Met de digitale sleutel in de app heb je op de dag van aankomst al toegang tot het zwemparadijs."
+  ],
+  [
+   "Dagbezoek",
+   "Je kunt ook alleen een dag komen zwemmen en glijden in het zwemparadijs."
+  ],
+  [
+   "Adres",
+   "Borgerderstraat 12, 9449 PA Nooitgedacht"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties en hoofdgebouwen."
+  ],
+  [
+   "Handdoeken",
+   "Twee handdoeken per persoon liggen klaar in de accommodatie. Extra handdoeken bestel je via 'extra's' in je account; een bedrag noemt de bron niet."
+  ]
+ ],
+ "kosten_toelichting": "De prijzenpagina noemt in de bron geen bedragen. Ook de kosten voor dagbezoek, extra handdoeken en eventuele huisdieren staan niet op de pagina's.",
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het resort heeft een zwemparadijs met onder meer de grootste overdekte bowl waterglijbaan van Nederland, de steilste speedslide van Nederland en de langste trechterglijbaan ter wereld. Er is ook een 107 meter lange wildwaterbaan.</p><p>De kleinsten kunnen terecht in het muzikale peuterbad. Met de digitale sleutel in de app heb je op de dag van aankomst al toegang tot het zwemparadijs.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het resort ligt in de Drentse omgeving. Je verblijft in boerderijen. Volgens de bron kun je over het strand langs het meer van het resort wandelen.</p><p>In de boerderijen vind je een Nespresso-apparaat en Auping bedden. Ook staat er een haard en een privé jacuzzi. Over honden en winkels in de buurt zeggen de bronnen niets.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Hof van Saksen | Buitengewoon genieten in de prachtige Drentse omgeving",
+   "url": "https://www.hofvansaksen.nl/resort",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Contact & vragen | Hof van Saksen",
+   "url": "https://www.hofvansaksen.nl/resort/contact-en-vragen",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Midweekverblijf op Hof van Saksen",
+   "url": "https://www.hofvansaksen.nl/resort/aanbiedingen/midweekverblijf",
+   "bekeken": "2026-12-16"
+  }
+ ]
 }

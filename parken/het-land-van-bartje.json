@@ -1,9 +1,140 @@
 {
  "slug": "het-land-van-bartje",
  "naam": "Het Land van Bartje",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/het-land-van-bartje"
+ "website": "https://www.landal.nl/parken/het-land-van-bartje",
+ "plaats": "Ees",
+ "ligging": "in de bossen van De Hondsrug",
+ "status": "volledig",
+ "nagekeken": "2026-12-16",
+ "samenvatting": "Landal Het Land van Bartje ligt in de Drentse bossen bij Ees en heeft een ponyranch, een overdekt zwembad met glijbaan en peuterbad, een spraypark en drie restaurants. Het park is vooral gericht op gezinnen met kinderen.",
+ "voorzieningen": {
+  "bos": true,
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Alleen in sommige huisjes",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg om binnen te doen",
+   "uitleg": "Overdekt zwembad, indoorspeelplaats met zandbak en een Atelier.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Midden in bos en heide",
+   "uitleg": "Wandel- en fietsroutes door de Drentse bossen beginnen vanaf het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met glijbaan en kinderglijbaan. Bij mooi weer wordt het een openluchtbad. Ook is er een spraypark."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad en het 'Mini-erf van Bartje' met paard om op te hobbelen, zand en een hooiberg om vanaf te glijden."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelplaats met zandbak in restaurant Bartje's Boerderij."
+  ],
+  [
+   "Ook binnen",
+   "Atelier en binnenzandbak staan in de lijst met faciliteiten. Ook de airtrampoline staat op de lijst voor kinderen."
+  ],
+  [
+   "Eten en drinken",
+   "3 restaurants: 'Het land van Bartje', 'Paviljoen De Swieber' en 'Bartje's Boerderij'. Verder een snackbar en de Parkshop; boodschappen kunnen ook worden bezorgd."
+  ],
+  [
+   "Ponyranch",
+   "Pony's aaien en verzorgen, ponyrijles en een ritje maken."
+  ],
+  [
+   "Aankomst",
+   "Je kunt meteen doorrijden naar je accommodatie en opent die met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Adres",
+   "9536 PG Ees. Navigatie: Oosterweg, Ees."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten": [
+  [
+   "Ontbijtarrangement",
+   "Bezorgkosten €3,00, afhalen gratis."
+  ],
+  [
+   "Gourmetarrangement",
+   "Bezorgkosten €3,00, afhalen gratis."
+  ],
+  [
+   "Golfmaterialen",
+   "Bij Country Golf Ees, direct naast het park, kun je gratis gebruikmaken van golfmaterialen."
+  ],
+  [
+   "Golfvaardigheidsbewijs",
+   "Op de golfbaan van Countrygolf Ees is een golfvaardigheidsbewijs niet verplicht."
+  ],
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "De pagina's noemen geen prijzen voor ponyrijles, fietsverhuur of activiteiten. Er staat ook geen toeslag voor een hond en geen prijs voor parkeren of laadstations.",
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een overdekt zwembad met glijbaan, kinderglijbaan en peuterbad. Bij mooi weer verandert het in een openluchtbad. Het overdekte buitenzwembad is gerenoveerd: het grote bad is opgefrist en er zijn extra kleedhokjes geplaatst.</p><p>Er is ook een spraypark met stromend water, fonteintjes en waterstroompjes.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in de bossen van natuurgebied De Hondsrug. Vanaf het park kun je wandelen en fietsen door de Drentse bossen en heidevelden. Het Hunebedcentrum in Borger ligt 4 km van het park en Attractiepark Drouwenerzand 7 km.</p><p>Het Boomkroonpad en Klimpark Outdoor Grolloo liggen allebei 12 km van het park. Country Golf Ees ligt 1,5 km van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Het Land van Bartje in Ees",
+   "url": "https://www.landal.nl/parken/het-land-van-bartje",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Ontdek de omgeving van Het Land van Bartje",
+   "url": "https://www.landal.nl/parken/het-land-van-bartje/omgeving",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Het Land van Bartje adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/het-land-van-bartje/praktische-info",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Het Land van Bartje",
+   "url": "https://www.landal.nl/parken/het-land-van-bartje/op-en-rond-het-park",
+   "bekeken": "2026-12-16"
+  }
+ ]
 }
