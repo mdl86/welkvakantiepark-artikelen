@@ -36,7 +36,7 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 ## Parkenbestand
 
 - 15 december 2026: 181 basisparken, allemaal live (noindex). Bronnen: de parkenlijst van landal.nl/parken (172 parken; roompot.nl toont dezelfde lijst, de ketens horen bij elkaar, daarom keten "Landal en Roompot") en centerparcs.nl/nl-nl/nederland (9 parken). Provincie volgens de kop op landal.nl; bij de Waddeneilanden is het eiland per park op de parkpagina nagekeken (Vitamaris = Schiermonnikoog, Kaap West en West Terschelling = West-Terschelling, Schuttersbos = Midsland, Boomhiemke = Hollum, Vlieduyn = Oost-Vlieland, Sluftervallei = De Cocksdorp, Bosch en Zee en Vogelmient = De Koog). Plaats ontbreekt nog bij de Landal-parken (de lijst noemt die niet); de robot vult hem bij het nakijken.
-- Vijf namen die alleen een plaatsnaam waren, kregen "Park" ervoor zoals in hun adres op landal.nl: Park Gulpen, Park Ameland, Park Zandvoort, Park Callantsoog, Park Bloemendaal aan Zee. Volendam, Kaatsheuvel en West Terschelling staan nog zo; naam nakijken bij het volledig maken.
+- Vijf namen die alleen een plaatsnaam waren, kregen "Park" ervoor zoals in hun adres op landal.nl: Park Gulpen, Park Ameland, Park Zandvoort, Park Callantsoog, Park Bloemendaal aan Zee. Op 16 december 2026 hernoemd volgens landal.nl: Vakantievilla's Kaatsheuvel, Waterpark Volendam, Strandappartementen West Terschelling.
 - Let op: Landal "Park Zandvoort" (landal.nl/parken/park-zandvoort) en "Center Parcs Park Zandvoort" staan er allebei in; nakijken of het hetzelfde park is.
 - Nog toevoegen: EuroParcs, Dormio, Molecaten, TopParken, Vakantieparken van Roompot-dochters en zelfstandige parken. Toevoegen met `python3 tools/parken_toevoegen.py lijst.json` (overschrijft niets).
 
