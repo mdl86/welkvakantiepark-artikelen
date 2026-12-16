@@ -353,10 +353,11 @@ def git(*args):
 
 
 def opslaan_en_pushen(namen, proef):
-    if proef or not namen:
+    if proef:
         return True
     git("add", "parken", "tools/robot/logboek.txt")
-    if git("commit", "-m", "Parken nagekeken: " + ", ".join(namen)).returncode:
+    bericht = "Parken nagekeken: " + ", ".join(namen) if namen else "Parkenrobot: geen park gelukt (zie logboek)"
+    if git("commit", "-m", bericht).returncode:
         return True
     for _ in range(3):
         git("pull", "--rebase", "-q", "origin", "main")
