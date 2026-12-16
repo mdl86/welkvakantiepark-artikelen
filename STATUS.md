@@ -49,7 +49,7 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
 2. Parkenbestand vullen (alle parken als basis) en de eerste 10 volledig nakijken.
-3. Robot: eigen werkwijze voor parkpagina's en artikelen; pas daarna in cron.
+3. Robot: `tools/robot/parken.py` (16 december 2026) kijkt per run 3 basisparken na (eerst `parken/volgorde.txt`, dan op keten en naam; daarna elk volledig park na 90 dagen opnieuw). Werkwijze: pagina's van de eigen site van het park (alleen dat domein, hooguit 6), schrijver (Sonnet) met bron per feit, aparte controleur, één herstelronde; blijft er een fout, dan blijft het park basis en komt het 14 dagen niet terug. Logboek: `tools/robot/logboek.txt`. Installatie via `installeer.sh` in mdl86/proudkids-artikelen (vraagt de sleutel ANTHROPIC_API_KEY_WELKVAKANTIEPARK, maakt deploy key `deploykey-welkvakantiepark`, cron dagelijks 10:41 UTC `draai.sh welkvakantiepark parken`). Nog niet op de server gezet; eerst een proefrun met `--proef`. Artikelen ('Goed om te weten') volgen later met robot.py.
 4. Daisycon aanmelden bij ongeveer 15 volledige parken.
 
 ## Onbekend

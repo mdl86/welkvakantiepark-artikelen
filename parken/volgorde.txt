@@ -1,0 +1,12 @@
+# Parken die de robot als eerste nakijkt (één slug per regel). Daarna: op keten en naam.
+# Eerst parken die via een Daisycon-partner te boeken zijn (zodra bekend), dan de meest gezochte.
+hof-van-saksen
+het-land-van-bartje
+de-katjeskelder
+landgoed-het-grote-zand
+miggelenberg
+de-lommerbergen
+port-greve
+beach-resort-kamperland
+noordzee-resort-vlissingen
+waterpark-sneekermeer
