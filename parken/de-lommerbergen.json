@@ -1,9 +1,146 @@
 {
  "slug": "de-lommerbergen",
  "naam": "De Lommerbergen",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-lommerbergen"
+ "website": "https://www.landal.nl/parken/de-lommerbergen",
+ "plaats": "Reuver",
+ "ligging": "in het bos bij de Maas",
+ "status": "volledig",
+ "nagekeken": "2026-12-16",
+ "samenvatting": "Landal De Lommerbergen ligt midden in het bos, vlak bij de Maas. Het park heeft een subtropisch zwemparadijs, een indoorspeelparadijs, restaurants en een wellnessruimte. Het is een autovrij park in heuvelachtig terrein.",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "bos": true,
+  "glijbaan": true,
+  "peuterbad": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "wellness": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Eigen bad voor de kleinsten",
+   "uitleg": "Peuterbad en Kinderdoebad met zandbak, plus het Kids Junglebad met waterval.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; hond aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel om binnen te doen",
+   "uitleg": "Subtropisch zwemparadijs en indoorspeelparadijs met vier area's.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wandelaars",
+   "oordeel": "Heuvelachtig, met trappen",
+   "uitleg": "Veel parkpaden worden onderbroken door trappen en steilere stukken.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Subtropisch zwemparadijs met golfslagbad, glijbanen (o.a. Hurri Cone en Duo-Racer), bubbelbaden en een Sprudelbad dat van binnen naar buiten loopt."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, Kinderdoebad met zandbak en het Kids Junglebad met waterval, loopbrug en speeltoestellen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelparadijs met vier area's, glijbaan, touwladders, spider tower en een speciale peuter-area."
+  ],
+  [
+   "Gamecity",
+   "Spelletjes zoals air-hockey en een race-simulator."
+  ],
+  [
+   "Eten",
+   "Family Self Service restaurant (lunch), Steaks & Burgers (diner), Snackbar, Beach Snack en ParkShop."
+  ],
+  [
+   "Aankomst",
+   "Je kunt direct doorrijden naar je accommodatie en opent die met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Autovrij",
+   "Auto alleen bij aankomst en vertrek toegestaan om bagage te laden; daarna parkeren op de centrale parkeerplaats of in de parkeergarage (indien aanwezig).",
+   "nee"
+  ],
+  [
+   "Adres",
+   "5953 TT Reuver"
+  ],
+  [
+   "Recreatiestrand",
+   "Zwemmen is er niet toegestaan.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie dineren kinderen tot en met 10 jaar gratis op dit park (zie de actievoorwaarden)."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Fietsen",
+   "Je kunt op het park een fiets huren; de prijs wordt niet genoemd."
+  ]
+ ],
+ "kosten_toelichting": "De bronnen noemen geen prijzen voor accommodaties, fietshuur, wellnessbehandelingen of een hond. Kijk daarvoor op de website van het park.",
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het zwemparadijs is subtropisch en heeft een golfslagbad, bubbelbaden, een zwemmersbar en drie glijbanen: de 56 meter lange Hurri Cone, de Duo-Racer en de Tube-glijbaan. In het verwarmde Sprudelbad zwem je van binnen naar buiten.</p><p>Voor de kleinsten zijn er een Peuterbad, een Kinderdoebad met zandbak en het Kids Junglebad met waterval, loopbrug, glijbaan en speeltoestellen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in het noorden van Limburg. Dichtbij zijn Kasteel De Keverberg (3 km) en BillyBird Park Drakenrijk (3 km). Verder weg liggen onder meer het Wereldpaviljoen Steyl (9 km), Designer Outlet Roermond (14 km), Speeltuin Klein Zwitserland (18 km), Klimpark Fun Forest Venlo (18 km), Venlo (21 km) en attractiepark Toverland (36 km).</p><p>Je kunt in de omgeving wandelen en mountainbiken of een boottocht over de Maas maken.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark De Lommerbergen in Reuver",
+   "url": "https://www.landal.nl/parken/de-lommerbergen",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Lommerbergen",
+   "url": "https://www.landal.nl/parken/de-lommerbergen/omgeving",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "De Lommerbergen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-lommerbergen/praktische-info",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Kids bij De Lommerbergen",
+   "url": "https://www.landal.nl/parken/de-lommerbergen/op-en-rond-het-park/kids",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Zwemmen bij De Lommerbergen",
+   "url": "https://www.landal.nl/parken/de-lommerbergen/op-en-rond-het-park/zwemmen",
+   "bekeken": "2026-12-16"
+  }
+ ]
 }

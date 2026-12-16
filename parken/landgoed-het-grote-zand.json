@@ -1,9 +1,133 @@
 {
  "slug": "landgoed-het-grote-zand",
- "naam": "Het Grote Zand",
- "plaats": "",
+ "naam": "Landgoed Het Grote Zand",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/landgoed-het-grote-zand"
+ "website": "https://www.landal.nl/parken/landgoed-het-grote-zand",
+ "plaats": "Hooghalen",
+ "ligging": "in Boswachterij Hooghalen, Drenthe",
+ "status": "volledig",
+ "nagekeken": "2026-12-16",
+ "samenvatting": "Landgoed Het Grote Zand ligt in de Boswachterij Hooghalen in Drenthe. Het park heeft een verwarmd binnenzwembad met peuterbad, wellnessfaciliteiten, een restaurant en een Jungle Bos voor kinderen.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "wellness": true,
+  "restaurant": true,
+  "bos": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Apart peuterbad",
+   "uitleg": "Naast het verwarmde binnenzwembad is een apart peuterbad voor de allerkleinsten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Verwarmd binnenzwembad",
+   "uitleg": "Binnenzwembad; daarnaast wellness met sauna, stoombad en relaxruimte.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Rustig in de natuur",
+   "uitleg": "Park ligt verscholen in bossen, heidevelden en zandverstuivingen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Verwarmd binnenzwembad (overdekt) om baantjes te trekken en te spelen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart peuterbad om te spelen en te spetteren."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Wellness",
+   "Sauna, Turks stoombad, voetenbad, dompelbad, solarium en een relaxruimte."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant Het Grote Zand (met terras), bruin café, snackbar en een minimarkt voor broodjes en boodschappen."
+  ],
+  [
+   "Kinderen",
+   "Jungle Bos met kabelbaan, speeltuinen en airtrampoline. In de Nederlandse schoolvakanties is er een animatieteam."
+  ],
+  [
+   "Aankomst",
+   "Meld je bij aankomst bij de receptie voor de sleutel. Kom je buiten de openingstijden? Neem dan vooraf contact op."
+  ],
+  [
+   "Fietsen",
+   "Fietsverhuur op het park: stadsfietsen, elektrische fietsen, kinderfietsen en e-choppers."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Adres",
+   "9414 AG Hooghalen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wellness",
+   "Sauna, Turks stoombad en voetenbad tegen een kleine vergoeding (bedrag niet genoemd)."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen en e-choppers huur je op het park (prijs niet genoemd)."
+  ]
+ ],
+ "kosten_toelichting": "De bronnen noemen geen bedragen. Er staat niet of voor een hond extra wordt betaald, wat wellness en fietsverhuur kosten of of het zwembad is inbegrepen.",
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een verwarmd binnenzwembad. Je kunt er baantjes trekken of met de kinderen spelen. Voor de allerkleinsten is er een apart peuterbad.</p><p>Daarnaast zijn er wellnessfaciliteiten: sauna, Turks stoombad, voetenbad, dompelbad, solarium en een relaxruimte. Voor sauna, stoombad en voetenbad betaal je een kleine vergoeding.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in de Boswachterij Hooghalen, een natuurgebied met bossen, heidevelden en zandverstuivingen. In de nabije omgeving liggen vier natuurgebieden, met wandel- en fietspaden.</p><p>Herinneringscentrum Kamp Westerbork ligt 1 km van het park en het Boomkroonpad 13 km. Ook de hunebedden, Assen en WILDLANDS Adventure Zoo Emmen worden als uitstapjes genoemd.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Landgoed Het Grote Zand | Landal",
+   "url": "https://www.landal.nl/parken/landgoed-het-grote-zand",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Omgeving | Landgoed Het Grote Zand | Landal",
+   "url": "https://www.landal.nl/parken/landgoed-het-grote-zand/omgeving",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Praktische informatie | Landgoed Het Grote Zand | Landal",
+   "url": "https://www.landal.nl/parken/landgoed-het-grote-zand/praktische-info",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Faciliteiten | Landgoed Het Grote Zand | Landal",
+   "url": "https://www.landal.nl/parken/landgoed-het-grote-zand/op-en-rond-het-park",
+   "bekeken": "2026-12-16"
+  }
+ ]
 }
