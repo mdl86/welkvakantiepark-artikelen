@@ -22,6 +22,11 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - WordPress: berichttype `park` (adres /park/<slug>/), regio's als taxonomie (/vakantieparken/<provincie>/, plus waddeneilanden), alle parken op /parken/. Filters en sorteren in de browser; "Mijn lijstje" staat alleen in de browser van de bezoeker (localStorage).
 - Google: basisparken noindex en niet in de sitemap; regio-pagina's pas in Google bij minstens 3 nagekeken parken; filteradressen noindex.
 
+## Google
+
+- Search Console onder het eigen Google-account info@welkvakantiepark.nl (aangemaakt door de eigenaar op 16 december 2026; los van de andere sites). Domein-property `sc-domain:welkvakantiepark.nl`, geverifieerd met een TXT-record bij mijn.host (naast het SPF-record; moet blijven staan). Sitemap `https://welkvakantiepark.nl/wp-sitemap.xml` ingediend op 16 december 2026 (eerste status 'Kan niet ophalen', gebruikelijk bij een nieuwe property; robots.txt en sitemap geven 200). In Chrome is dit account nu het standaardaccount voor Search Console; let daarop bij de andere sites (authuser).
+- Nog niet gedaan: robotgebruiker van het weekoverzicht (`artikelrobot-rapport@primeval-camera-517013-k3.iam.gserviceaccount.com`) als 'Beperkt' toevoegen.
+
 ## Afspraken
 
 - Zie de STATUS van proudkids: "Afspraak inrichting welkvakantiepark" (alle parken meteen in het bestand, volledige pagina's 10 met de hand en daarna 3 per dag, eerst parken met een Daisycon-partner).
@@ -44,7 +49,7 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
 2. Parkenbestand vullen (alle parken als basis) en de eerste 10 volledig nakijken.
 3. Robot: eigen werkwijze voor parkpagina's en artikelen; pas daarna in cron.
-4. Search Console en Bing, daarna Daisycon aanmelden bij ongeveer 15 volledige parken.
+4. Bing Webmaster Tools (importeren uit Search Console), daarna Daisycon aanmelden bij ongeveer 15 volledige parken.
 
 ## Onbekend
 
