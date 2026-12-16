@@ -47,6 +47,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - 16 december 2026, ochtend: Landal Coldenhove (Eerbeek) volledig nagekeken op basis van drie pagina's van landal.nl, gecontroleerd door een aparte controleur (parkshop niet als supermarkt geteld; spraypark los van het overdekte zwembad). Daarmee 10 volledige parken.
 
+- TradeTracker: publisher-account aangemaakt door de eigenaar op 16 december 2026 (alleen welkvakantiepark.nl), wacht op goedkeuring. Daar zitten Landal (ook Roompot), EuroParcs en Roompot; Center Parcs NL nog nakijken (BE op TradeTracker, andere landen op Awin). Campagnes aanvragen rond vrijdag 18 december (ca. 25 nagekeken parken). Koppeling met de robot (zoals daisycon.py) nog bouwen; daarna mogelijk parkfoto's uit hun materiaal. Daisycon heeft geen Landal, Roompot of EuroParcs.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
