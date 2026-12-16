@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 16 december 2026 (thema 1.0.6 en plugin 1.0.2 live, 266 parken in het bestand; 248 parken in het bestand).
+Laatst bijgewerkt: 16 december 2026 (thema 1.0.8 en plugin 1.0.2 live, 266 parken in het bestand; 248 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -60,6 +60,12 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
   - Coördinaten met de hand gezet voor de 6 Landal/Libema-parken van vandaag (PDOK, op postcode).
   - Erbij als basispark: 13 TopParken (zonder Resort Veldhoven, in ontwikkeling), Efteling Bosrijk en Loonsche Land, Safari Resort en Lake Resort Beekse Bergen, Vakantiepark Dierenbos.
 - Affiliate-netwerken (16 december 2026): Landal/Roompot en EuroParcs via TradeTracker (aangemeld); Center Parcs NL via TradeDoubler (ook Roompot, EuroParcs, Sunparks daar); TopParken via Awin (8-10%); Beekse Bergen (Lake/Safari Resort) en Bungalows.nl via Daisycon.
+
+- 16 december 2026, eind middag:
+  - Daisycon: media 'Welkvakantiepark' (461869, Contentsite, categorie Vakantie, Reizen & Uitgaan) aangemaakt in het bestaande account en geverifieerd met een metatag op de homepage (thema 1.0.7; tag mag niet weg). Wacht op keuring door Daisycon (paar dagen). Daarna aanvragen: Lake Resort & Safari Resort Beekse Bergen en Bungalows.nl.
+  - Bing: 23 URL's ingediend via URL Submission (account info@welkvakantiepark.nl gecontroleerd).
+  - Thema 1.0.7: zijblok 'Goed om te weten' op parkpagina's (gidsen op hond/zwembad/kinderen, dan geld en vakanties). Thema 1.0.8: onder elke gids tot 4 passende nagekeken parken.
+  - Twee extra gidsen handmatig gestart door de eigenaar: voorjaarsvakantie-vakantiepark en bijkomende-kosten-vakantiepark (beide gepubliceerd, controle in orde). Drenthe heeft nu 3+ volledige parken en staat open voor Google.
 
 ## Nog te doen
 
