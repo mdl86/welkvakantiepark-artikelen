@@ -1,9 +1,119 @@
 {
  "slug": "coldenhove",
- "naam": "Coldenhove",
- "plaats": "",
+ "naam": "Landal Coldenhove",
+ "plaats": "Eerbeek",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/coldenhove"
+ "ligging": "in het bos op de Veluwe",
+ "website": "https://www.landal.nl/parken/coldenhove",
+ "status": "volledig",
+ "nagekeken": "2026-12-16",
+ "samenvatting": "Bospark midden op de Veluwe bij Eerbeek, met een overdekt zwembad met peuterbad en kinderglijbaan, een spraypark, een groot indoorspeelparadijs en honden welkom op het park.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "hond": "deels",
+  "bos": true,
+  "binnenspeeltuin": true,
+  "restaurant": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Heel geschikt",
+   "uitleg": "Peuterbad en kinderglijbaan, plus een spraypark",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Op het park en in een deel van de huisjes; aan de lijn",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Overdekt zwembad en indoorspeelparadijs",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt binnenzwembad met waterattracties, bubbelbad en stroomversnelling"
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad en kinderglijbaan in het zwembad; daarnaast een spraypark (sinds juni)"
+  ],
+  [
+   "Zwembad in de prijs",
+   "Ja, onbeperkt zwemmen tijdens je verblijf"
+  ],
+  [
+   "Honden",
+   "Welkom op het park en in een deel van de accommodaties, aan de lijn; er zijn hondenbungalows en een hondendouche"
+  ],
+  [
+   "Binnen spelen",
+   "Groot indoorspeelparadijs met ballenbak, gamehal en bioscoop; klimwand en boogschieten vanaf 8 jaar"
+  ],
+  [
+   "Eten",
+   "Brasserie, Pizza Limone, snackbar en een parkshop"
+  ],
+  [
+   "Aankomst",
+   "Inchecken vanaf 16.00 uur, uitchecken tot 10.30 uur"
+  ],
+  [
+   "Adres",
+   "Boshoffweg 6, Eerbeek"
+  ]
+ ],
+ "kosten": [
+  [
+   "Eindschoonmaak",
+   "Doet het park; je laat het huisje bezemschoon achter"
+  ],
+  [
+   "Zwembad",
+   "Inbegrepen"
+  ],
+  [
+   "Wifi",
+   "Gratis op het hele park"
+  ]
+ ],
+ "kosten_toelichting": "Beddengoed, handdoeken, toeristenbelasting, reserveringskosten en kosten voor de hond staan niet op de parkpagina's. Kijk dit na bij het boeken.",
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het zwembad is overdekt en warm. Er zijn een peuterbad, een kinderglijbaan, een waterglijbaan, een stroomversnelling en een bubbelbad. Als gast van het park zwem je onbeperkt. Sinds juni is er ook een spraypark; de parkpagina zegt niet of dat binnen of buiten ligt.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in het bos, midden op de Veluwe bij Eerbeek. In de buurt liggen heidevelden en het natuurgebied de Loenermark. Voor honden is er een losloopgebied in het Webersbos, op ongeveer 4,5 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Landal Coldenhove",
+   "url": "https://www.landal.nl/parken/coldenhove",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Landal Coldenhove: op en rond het park",
+   "url": "https://www.landal.nl/parken/coldenhove/op-en-rond-het-park",
+   "bekeken": "2026-12-16"
+  },
+  {
+   "naam": "Landal Coldenhove: praktische info",
+   "url": "https://www.landal.nl/parken/coldenhove/praktische-info",
+   "bekeken": "2026-12-16"
+  }
+ ]
 }

@@ -36,6 +36,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - 15 december 2026, avond: de 9 Center Parcs-parken volledig nagekeken (status volledig) op basis van centerparcs.nl (parkpagina's, de Aqua Mundo-pagina, plattegronden van Aqua Mundo als pdf voor De Eemhof en Het Heijderbos, praktische informatie De Eemhof). Een aparte controleur liep elke bewering na; correcties verwerkt (huisdier: € 7 per dier per nacht zijn zelf de servicekosten; Eemhof ligt naast het bos, niet erin; Meerdal en Huttenheugte: meren in de omgeving, niet zeker op het park; Bargerveen: veenmoerassen). Peuterbad alleen bij De Eemhof en Het Heijderbos (plattegrond); bij de andere is het onbekend. Limburgse Peel: alleen een opgeslagen kopie van 19 oktober 2026 bereikbaar, daarom die datum als 'nagekeken'. Parc Sandur heeft geen Aqua Mundo.
 - Landal "Park Zandvoort" heet volgens landal.nl "Landal Vakantiepark Zandvoort" (Boulevard Barnaart 30, Zandvoort): een ander park dan Center Parcs Park Zandvoort. Naam aangepast naar Vakantiepark Zandvoort.
 
+- 16 december 2026, ochtend: Landal Coldenhove (Eerbeek) volledig nagekeken op basis van drie pagina's van landal.nl, gecontroleerd door een aparte controleur (parkshop niet als supermarkt geteld; spraypark los van het overdekte zwembad). Daarmee 10 volledige parken.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
