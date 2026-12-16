@@ -367,23 +367,27 @@ function wkp_sfeer_alt() {
 	);
 }
 
-/** Adres van een sfeerbeeld, of '' als het er (nog) niet is. */
-function wkp_sfeerfoto( $slug, $maat = 'large' ) {
+/** Alle sfeerbeelden in de mediabibliotheek: sleutel (deel na 'wkp-sfeer-') => bijlage-ID. */
+function wkp_sfeer_ids() {
 	static $ids = null;
 	if ( null === $ids ) {
-		$ids = get_transient( 'wkp_sfeer' );
+		$ids = get_transient( 'wkp_sfeer2' );
 		if ( ! is_array( $ids ) ) {
-			$ids   = array();
-			$namen = array();
-			foreach ( array_keys( wkp_sfeer_alt() ) as $s ) {
-				$namen[] = 'wkp-sfeer-' . $s;
+			global $wpdb;
+			$ids  = array();
+			$rijen = $wpdb->get_results( $wpdb->prepare( "SELECT ID, post_name FROM {$wpdb->posts} WHERE post_type = 'attachment' AND post_name LIKE %s ORDER BY post_name", $wpdb->esc_like( 'wkp-sfeer-' ) . '%' ) );
+			foreach ( $rijen as $r ) {
+				$ids[ substr( $r->post_name, 10 ) ] = (int) $r->ID;
 			}
-			foreach ( get_posts( array( 'post_type' => 'attachment', 'post_status' => 'inherit', 'post_name__in' => $namen, 'numberposts' => 50, 'fields' => 'ids' ) ) as $id ) {
-				$ids[ substr( get_post_field( 'post_name', $id ), 10 ) ] = (int) $id;
-			}
-			set_transient( 'wkp_sfeer', $ids, 6 * HOUR_IN_SECONDS );
+			set_transient( 'wkp_sfeer2', $ids, 6 * HOUR_IN_SECONDS );
 		}
 	}
+	return $ids;
+}
+
+/** Adres van een sfeerbeeld, of '' als het er (nog) niet is. */
+function wkp_sfeerfoto( $slug, $maat = 'large' ) {
+	$ids = wkp_sfeer_ids();
 	if ( empty( $ids[ $slug ] ) ) {
 		return '';
 	}
@@ -391,17 +395,68 @@ function wkp_sfeerfoto( $slug, $maat = 'large' ) {
 	return $url ? $url : '';
 }
 
+/** Houdt per pagina bij welke sfeerbeelden al getoond zijn. */
+function &wkp_sfeer_gebruikt() {
+	static $g = array();
+	return $g;
+}
+
 function wkp_sfeer_img( $slug, $maat = 'large', $laden = 'lazy' ) {
 	$url = wkp_sfeerfoto( $slug, $maat );
 	if ( ! $url ) {
 		return '';
 	}
-	$alt = wkp_sfeer_alt();
-	return '<img src="' . esc_url( $url ) . '" alt="' . esc_attr( isset( $alt[ $slug ] ) ? $alt[ $slug ] : '' ) . '" loading="' . esc_attr( $laden ) . '" decoding="async">';
+	$g          = &wkp_sfeer_gebruikt();
+	$g[ $slug ] = isset( $g[ $slug ] ) ? $g[ $slug ] + 1 : 1;
+	$ids        = wkp_sfeer_ids();
+	$alt        = (string) get_post_meta( $ids[ $slug ], '_wp_attachment_image_alt', true );
+	if ( '' === $alt ) {
+		$vast = wkp_sfeer_alt();
+		$alt  = isset( $vast[ $slug ] ) ? $vast[ $slug ] : '';
+	}
+	return '<img src="' . esc_url( $url ) . '" alt="' . esc_attr( $alt ) . '" loading="' . esc_attr( $laden ) . '" decoding="async">';
+}
+
+/** Kiest voor een provincie een sfeerbeeld dat op deze pagina nog niet staat; daarna algemene beelden. */
+function wkp_sfeer_wissel( $prov ) {
+	$ids  = array_keys( wkp_sfeer_ids() );
+	$eigen = array_values( array_filter( $ids, function ( $k ) use ( $prov ) {
+		return (bool) preg_match( '/^' . preg_quote( $prov, '/' ) . '(-[0-9]+)?$/', $k );
+	} ) );
+	$alg  = array_values( array_filter( $ids, function ( $k ) {
+		return 0 === strpos( $k, 'algemeen-' );
+	} ) );
+	$g    = &wkp_sfeer_gebruikt();
+	foreach ( array_merge( $eigen, $alg ) as $k ) {
+		if ( empty( $g[ $k ] ) ) {
+			return $k;
+		}
+	}
+	$alle = array_merge( $eigen, $alg );
+	if ( ! $alle ) {
+		return '';
+	}
+	usort( $alle, function ( $a, $b ) use ( $g ) {
+		return ( isset( $g[ $a ] ) ? $g[ $a ] : 0 ) - ( isset( $g[ $b ] ) ? $g[ $b ] : 0 );
+	} );
+	return $alle[0];
+}
+
+/** Sfeerbeeld plus label voor een park in een lijst of tegel. */
+function wkp_sfeer_park_html( $prov, $maat = 'medium_large' ) {
+	$k = wkp_sfeer_wissel( $prov );
+	if ( ! $k ) {
+		return '';
+	}
+	$label = 0 === strpos( $k, 'algemeen-' ) ? 'Sfeerbeeld' : 'Sfeerbeeld ' . wkp_provincie_naam( $prov );
+	return wkp_sfeer_img( $k, $maat ) . '<span class="wkp-sfeerlabel">' . esc_html( $label ) . '</span>';
 }
 
 add_action( 'add_attachment', function () {
-	delete_transient( 'wkp_sfeer' );
+	delete_transient( 'wkp_sfeer2' );
+} );
+add_action( 'attachment_updated', function () {
+	delete_transient( 'wkp_sfeer2' );
 } );
 
 /** Sfeerbeeld voor een artikel zonder eigen foto, gekozen op de categorie. */

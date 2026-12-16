@@ -16,7 +16,7 @@ $laagste  = function_exists( 'wkp_laagste_prijs' ) ? wkp_laagste_prijs( $p ) : n
 		if ( has_post_thumbnail( $post_p ) ) {
 			echo get_the_post_thumbnail( $post_p, 'wkp-tegel', array( 'alt' => '', 'loading' => 'lazy' ) );
 		} elseif ( $sfeer ) {
-			echo wkp_sfeer_img( $p['provincie'], 'medium_large' ) . '<span class="wkp-sfeerlabel">Sfeerbeeld ' . esc_html( wkp_provincie_naam( $p['provincie'] ) ) . '</span>'; // Al ontsnapt.
+			echo wkp_sfeer_park_html( $p['provincie'] ); // Al ontsnapt.
 		}
 		?>
 		<span class="wkp-park__nr" data-nr aria-hidden="true"></span>

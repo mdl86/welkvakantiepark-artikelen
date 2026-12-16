@@ -118,7 +118,12 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 			<?php endforeach; ?>
 		</div>
 		<div class="wkp-keuze" data-keuze>
-			<?php $sfeer = wkp_sfeerfoto( 'drenthe', 'medium_large' ); $sfeer_alt = wkp_sfeer_alt(); ?>
+			<?php
+			$sfeer       = wkp_sfeerfoto( 'drenthe', 'medium_large' );
+			$sfeer_alt   = wkp_sfeer_alt();
+			$gebruikt    = &wkp_sfeer_gebruikt();
+			$gebruikt['drenthe'] = isset( $gebruikt['drenthe'] ) ? $gebruikt['drenthe'] + 1 : 1;
+			?>
 			<figure class="wkp-keuze__beeld"<?php echo $sfeer ? '' : ' hidden'; ?>><img data-keuze-beeld src="<?php echo esc_url( $sfeer ); ?>" alt="<?php echo esc_attr( $sfeer_alt['drenthe'] ); ?>" loading="lazy" decoding="async"></figure>
 			<span class="wkp-label" style="color:var(--grijs)">Jouw keuze</span>
 			<h3 data-keuze-naam>Drenthe</h3>
@@ -167,7 +172,7 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 				if ( has_post_thumbnail( $r['post'] ) ) {
 					echo get_the_post_thumbnail( $r['post'], 'wkp-tegel', array( 'alt' => '', 'loading' => 'lazy' ) );
 				} elseif ( wkp_sfeerfoto( $p['provincie'] ) ) {
-					echo wkp_sfeer_img( $p['provincie'], 'medium_large' ) . '<span class="wkp-sfeerlabel">Sfeerbeeld ' . esc_html( wkp_provincie_naam( $p['provincie'] ) ) . '</span>'; // Al ontsnapt.
+					echo wkp_sfeer_park_html( $p['provincie'] ); // Al ontsnapt.
 				}
 				?></div>
 				<span class="wkp-tegel__naam"><?php echo esc_html( $p['naam'] ); ?></span>

@@ -44,7 +44,7 @@ while ( have_posts() ) :
 					if ( has_post_thumbnail( $r['post'] ) ) {
 						echo get_the_post_thumbnail( $r['post'], 'wkp-tegel', array( 'alt' => '', 'loading' => 'lazy' ) );
 					} elseif ( wkp_sfeerfoto( $p['provincie'] ) ) {
-						echo wkp_sfeer_img( $p['provincie'], 'medium_large' ) . '<span class="wkp-sfeerlabel">Sfeerbeeld ' . esc_html( wkp_provincie_naam( $p['provincie'] ) ) . '</span>'; // Al ontsnapt.
+						echo wkp_sfeer_park_html( $p['provincie'] ); // Al ontsnapt.
 					}
 					?></div>
 					<span class="wkp-tegel__naam"><?php echo esc_html( $p['naam'] ); ?></span>
