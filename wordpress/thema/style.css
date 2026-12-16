@@ -343,3 +343,9 @@ body.wkp-heeft-boekbalk { padding-bottom: 84px; }
 	.wkp-artikel h1 { font-size: 36px; }
 	.wkp-voet__merk { font-size: 38px; }
 }
+
+/* Bronnen en vragen in artikelen (blokopmaak uit SJABLONEN.md) */
+.wkp-tekst .ev-bronnen { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--lijn); font-size: 14px; color: var(--grijs); }
+.wkp-tekst .ev-bronnen__titel { font-weight: 700; color: var(--inkt); margin: 0 0 6px; }
+.wkp-tekst .ev-bronnen ol { padding-left: 20px; }
+.wkp-tekst .ev-kort ul { margin: 8px 0 0; padding-left: 20px; }

@@ -8,5 +8,41 @@
   "woorden_per_bron": 2500,
   "herzien_na_dagen": 90,
   "opnieuw_na_mislukken_dagen": 14,
-  "keten_voorrang": ["Center Parcs", "Landal en Roompot"]
+  "keten_voorrang": [
+    "Center Parcs",
+    "Landal en Roompot"
+  ],
+  "zoektool": "web_search_20250305",
+  "max_zoekacties": 5,
+  "max_bronnen": 7,
+  "bron_domeinen": [
+    "rijksoverheid.nl",
+    "overheid.nl",
+    "acm.nl",
+    "consuwijzer.nl",
+    "consumentenbond.nl",
+    "anwb.nl",
+    "rivm.nl",
+    "thuisarts.nl",
+    "veiligheid.nl",
+    "cbs.nl",
+    "knmi.nl",
+    "nbtc.nl",
+    "recron.nl",
+    "centerparcs.nl",
+    "landal.nl",
+    "roompot.nl",
+    "europarcs.nl",
+    "texel.net",
+    "ameland.nl",
+    "terschelling.nl"
+  ],
+  "foto_zoeken": true,
+  "foto_reservetermen": {
+    "zwembad": "indoor swimming pool children",
+    "met-kinderen": "family holiday cottage forest",
+    "met-de-hond": "dog walking forest",
+    "geld-en-boeken": "holiday cottage forest",
+    "vakanties": "family holiday cottage"
+  }
 }
