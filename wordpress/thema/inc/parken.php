@@ -444,3 +444,31 @@ function wkp_gidsen_bij_park( $p, $max = 3 ) {
 	}
 	return $uit;
 }
+
+/** Nagekeken parken die passen bij het onderwerp van een gids (voor onderaan een artikel). */
+function wkp_parken_bij_gids( $cat, $max = 4 ) {
+	$slug = $cat ? $cat->slug : '';
+	$uit  = array();
+	foreach ( wkp_parken() as $r ) {
+		$p = $r['p'];
+		if ( 'volledig' !== wkp_park_status( $p ) ) {
+			continue;
+		}
+		$v  = isset( $p['voorzieningen'] ) && is_array( $p['voorzieningen'] ) ? $p['voorzieningen'] : array();
+		$ok = true;
+		if ( 'zwembad' === $slug ) {
+			$ok = ! empty( $v['zwembad'] ) && in_array( $v['zwembad'], array( 'subtropisch', 'binnen' ), true ) && ! empty( $v['peuterbad'] );
+		} elseif ( 'met-de-hond' === $slug ) {
+			$ok = isset( $v['hond'] ) && in_array( $v['hond'], array( 'ja', 'deels' ), true );
+		} elseif ( 'met-kinderen' === $slug ) {
+			$ok = ! empty( $v['peuterbad'] ) || ! empty( $v['binnenspeeltuin'] );
+		}
+		if ( $ok ) {
+			$uit[] = $r;
+		}
+	}
+	usort( $uit, function ( $a, $b ) {
+		return strcmp( (string) $b['p']['nagekeken'], (string) $a['p']['nagekeken'] );
+	} );
+	return array_slice( $uit, 0, $max );
+}

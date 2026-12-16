@@ -23,5 +23,37 @@ while ( have_posts() ) :
 		</div>
 	</article>
 	<?php
+	$passend = wkp_parken_bij_gids( $cat );
+	if ( $passend ) :
+		$koppen = array(
+			'zwembad'      => 'Nagekeken parken met binnenzwembad en peuterbad',
+			'met-de-hond'  => 'Nagekeken parken waar de hond mee mag',
+			'met-kinderen' => 'Nagekeken parken voor kleine kinderen',
+		);
+		$kop = ( $cat && isset( $koppen[ $cat->slug ] ) ) ? $koppen[ $cat->slug ] : 'Nieuw nagekeken parken';
+		?>
+	<section class="wkp-blok wkp-wrap" aria-labelledby="passend">
+		<div class="wkp-blok__kop">
+			<h2 id="passend"><?php echo esc_html( $kop ); ?></h2>
+			<a href="<?php echo esc_url( get_post_type_archive_link( 'park' ) ); ?>">Alle parken</a>
+		</div>
+		<div class="wkp-rij">
+			<?php foreach ( $passend as $r ) : $p = $r['p']; ?>
+				<a class="wkp-tegel" href="<?php echo esc_url( get_permalink( $r['post'] ) ); ?>">
+					<div class="wkp-tegel__beeld"><?php
+					if ( has_post_thumbnail( $r['post'] ) ) {
+						echo get_the_post_thumbnail( $r['post'], 'wkp-tegel', array( 'alt' => '', 'loading' => 'lazy' ) );
+					} elseif ( wkp_sfeerfoto( $p['provincie'] ) ) {
+						echo wkp_sfeer_img( $p['provincie'], 'medium_large' ) . '<span class="wkp-sfeerlabel">Sfeerbeeld ' . esc_html( wkp_provincie_naam( $p['provincie'] ) ) . '</span>'; // Al ontsnapt.
+					}
+					?></div>
+					<span class="wkp-tegel__naam"><?php echo esc_html( $p['naam'] ); ?></span>
+					<span class="wkp-tegel__sub"><?php echo esc_html( implode( ' · ', array_filter( array( wkp_provincie_naam( $p['provincie'] ), $p['plaats'] ) ) ) ); ?></span>
+				</a>
+			<?php endforeach; ?>
+		</div>
+	</section>
+	<?php endif; ?>
+	<?php
 endwhile;
 get_footer();
