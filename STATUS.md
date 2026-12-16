@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 15 december 2026, avond (thema en plugin 1.0.1 live, 181 basisparken op de site).
+Laatst bijgewerkt: 16 december 2026 (thema en plugin 1.0.1 live, 222 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -38,7 +38,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - 15 december 2026: 181 basisparken, allemaal live (noindex). Bronnen: de parkenlijst van landal.nl/parken (172 parken; roompot.nl toont dezelfde lijst, de ketens horen bij elkaar, daarom keten "Landal en Roompot") en centerparcs.nl/nl-nl/nederland (9 parken). Provincie volgens de kop op landal.nl; bij de Waddeneilanden is het eiland per park op de parkpagina nagekeken (Vitamaris = Schiermonnikoog, Kaap West en West Terschelling = West-Terschelling, Schuttersbos = Midsland, Boomhiemke = Hollum, Vlieduyn = Oost-Vlieland, Sluftervallei = De Cocksdorp, Bosch en Zee en Vogelmient = De Koog). Plaats ontbreekt nog bij de Landal-parken (de lijst noemt die niet); de robot vult hem bij het nakijken.
 - Vijf namen die alleen een plaatsnaam waren, kregen "Park" ervoor zoals in hun adres op landal.nl: Park Gulpen, Park Ameland, Park Zandvoort, Park Callantsoog, Park Bloemendaal aan Zee. Op 16 december 2026 hernoemd volgens landal.nl: Vakantievilla's Kaatsheuvel, Waterpark Volendam, Strandappartementen West Terschelling.
 - Let op: Landal "Park Zandvoort" (landal.nl/parken/park-zandvoort) en "Center Parcs Park Zandvoort" staan er allebei in; nakijken of het hetzelfde park is.
-- Nog toevoegen: EuroParcs, Dormio, Molecaten, TopParken, Vakantieparken van Roompot-dochters en zelfstandige parken. Toevoegen met `python3 tools/parken_toevoegen.py lijst.json` (overschrijft niets).
+- 16 december 2026: 41 EuroParcs-parken in Nederland erbij als basispark (lijst van europarcs.com/map, provincie volgens die kaart; slug europarcs-<naam>, website europarcs.com). molecaten.nl en europarcs.nl weigeren het ophalen via de cloud; bij Molecaten eerst kijken of de server ze wel kan lezen.
+- Nog toevoegen: Dormio, Molecaten, TopParken, Vakantieparken van Roompot-dochters en zelfstandige parken. Toevoegen met `python3 tools/parken_toevoegen.py lijst.json` (overschrijft niets).
 
 - 15 december 2026, avond: de 9 Center Parcs-parken volledig nagekeken (status volledig) op basis van centerparcs.nl (parkpagina's, de Aqua Mundo-pagina, plattegronden van Aqua Mundo als pdf voor De Eemhof en Het Heijderbos, praktische informatie De Eemhof). Een aparte controleur liep elke bewering na; correcties verwerkt (huisdier: € 7 per dier per nacht zijn zelf de servicekosten; Eemhof ligt naast het bos, niet erin; Meerdal en Huttenheugte: meren in de omgeving, niet zeker op het park; Bargerveen: veenmoerassen). Peuterbad alleen bij De Eemhof en Het Heijderbos (plattegrond); bij de andere is het onbekend. Limburgse Peel: alleen een opgeslagen kopie van 19 oktober 2026 bereikbaar, daarom die datum als 'nagekeken'. Parc Sandur heeft geen Aqua Mundo.
 - Landal "Park Zandvoort" heet volgens landal.nl "Landal Vakantiepark Zandvoort" (Boulevard Barnaart 30, Zandvoort): een ander park dan Center Parcs Park Zandvoort. Naam aangepast naar Vakantiepark Zandvoort.
