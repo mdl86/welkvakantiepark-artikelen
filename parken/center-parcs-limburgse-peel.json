@@ -15,7 +15,8 @@
   "hond": "ja",
   "bos": true,
   "restaurant": true,
-  "supermarkt": true
+  "supermarkt": true,
+  "peuterbad": true
  },
  "geschikt": [
   {

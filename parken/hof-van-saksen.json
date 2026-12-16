@@ -14,7 +14,9 @@
   "peuterbad": true,
   "binnenspeeltuin": true,
   "restaurant": true,
-  "water": true
+  "water": true,
+  "zwembad": "binnen",
+  "wellness": true
  },
  "geschikt": [
   {
@@ -33,7 +35,7 @@
  "feiten": [
   [
    "Zwembad",
-   "Zwemparadijs met onder meer een speedslide, trechterglijbaan, bandenglijbanen en een 107 meter lange wildwaterbaan."
+   "Overdekt zwemparadijs met onder meer een speedslide, trechterglijbaan, bandenglijbanen en een 107 meter lange wildwaterbaan."
   ],
   [
    "Voor de kleinsten",
@@ -62,6 +64,10 @@
   [
    "Adres",
    "Borgerderstraat 12, 9449 PA Nooitgedacht"
+  ],
+  [
+   "Wellness",
+   "Spa & Wellness met verschillende sauna's en baden"
   ]
  ],
  "kosten": [

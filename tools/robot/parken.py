@@ -293,6 +293,9 @@ Regels:
 - Spreken twee bronnen elkaar tegen, laat het punt dan weg. Geen feiten over de bronnen zelf.
 - Kosten zijn alleen dingen waarvoor je betaalt of die uitdrukkelijk gratis zijn; geen regels of voorwaarden.
   Zet niets dubbel in feiten en kosten.
+- Vul de voorzieningen in die bij je feiten horen: noemt een bron een overdekt of indoor zwembad, zet dan zwembad
+  op 'binnen' (of 'subtropisch' als de bron dat zegt); een kinderbad of peuterbad geeft peuterbad: true; sauna of
+  wellness op het park geeft wellness: true; honden welkom geeft hond 'ja' of 'deels'. De filters op de site werken hierop.
 - Geen afkortingen of codes die een lezer niet begrijpt; geen vage kaartjes zonder concreet feit (zoals 'rust en ruimte').
 """
 
