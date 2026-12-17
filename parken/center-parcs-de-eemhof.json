@@ -7,7 +7,7 @@
  "ligging": "aan het Eemmeer",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_EH_vakantiepark-de-eemhof",
  "status": "volledig",
- "nagekeken": "2026-12-15",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Groot park aan het Eemmeer in Zeewolde, met het subtropische zwembad Aqua Mundo (vijf glijbanen en een surfsimulator), een binnenspeelhal en een eigen jachthaven.",
  "voorzieningen": {
   "zwembad": "subtropisch",
@@ -70,7 +70,11 @@
   ],
   [
    "Aankomst",
-   "Inchecken vanaf 16.00 uur, uitchecken vóór 10.00 uur"
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ],
   [
    "Adres",
@@ -127,9 +131,51 @@
   {
    "naam": "Center Parcs De Eemhof: praktische informatie",
    "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_EH_vakantiepark-de-eemhof/route",
-   "bekeken": "2026-12-15"
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs De Eemhof: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_EH_vakantiepark-de-eemhof/cottages",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 52.26162,
- "lon": 5.40212
+ "lon": 5.40212,
+ "huisjes": [
+  [
+   "Comfort, Premium en VIP cottages",
+   "Drie comfortniveaus, voor 2 tot 8 personen"
+  ],
+  [
+   "Waterfront Suites",
+   "VIP-appartementen aan het water, voor 4 tot 12 personen"
+  ],
+  [
+   "Woonboot",
+   "Voor 6 personen"
+  ],
+  [
+   "Bijzondere cottages",
+   "Wellness cottage, Kindercottage, Avontuur cottage en een cottage voor honden"
+  ],
+  [
+   "Hotelkamer",
+   "Voor 2 personen"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Station Almere Centraal",
+   "20 km"
+  ],
+  [
+   "Amsterdam Schiphol",
+   "55 km"
+  ],
+  [
+   "Eindhoven Airport",
+   "140 km"
+  ]
+ ],
+ "schema": 2
 }

@@ -7,7 +7,7 @@
  "ligging": "aan de Grote Rietplas",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_SR_vakantiepark-parc-sandur",
  "status": "volledig",
- "nagekeken": "2026-12-15",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Rustig park bij Emmen aan de Grote Rietplas, met cottages op eigen schiereilanden. Er is geen Aqua Mundo, wel een zwembad met één glijbaan en een kinderbad.",
  "voorzieningen": {
   "glijbaan": true,
@@ -57,6 +57,14 @@
   [
    "Ligging",
    "Aan de Grote Rietplas, cottages op eigen schiereilanden"
+  ],
+  [
+   "Aankomst",
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ]
  ],
  "kosten": [
@@ -87,8 +95,43 @@
    "naam": "Center Parcs: Aqua Mundo",
    "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
    "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs Parc Sandur: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_SR_vakantiepark-parc-sandur/cottages",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs Parc Sandur: route en praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_SR_vakantiepark-parc-sandur/route",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 52.73452,
- "lon": 6.90972
+ "lon": 6.90972,
+ "huisjes": [
+  [
+   "Comfort, Premium en VIP cottages",
+   "Drie comfortniveaus, voor 2 tot 12 personen"
+  ],
+  [
+   "Cottages in nieuw design",
+   "Een deel van de cottages is vernieuwd, voor 2 tot 8 personen"
+  ],
+  [
+   "Kindercottage",
+   "Comfort cottage voor 6 of 8 personen, ingericht op kinderen"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Amsterdam Schiphol",
+   "129 km"
+  ],
+  [
+   "Bremen Airport",
+   "207 km"
+  ]
+ ],
+ "schema": 2
 }

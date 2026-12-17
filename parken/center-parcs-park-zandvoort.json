@@ -7,7 +7,7 @@
  "ligging": "aan zee, in de duinen",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_ZV_vakantiepark-park-zandvoort",
  "status": "volledig",
- "nagekeken": "2026-12-15",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Park aan zee in Zandvoort, met de duinen in de achtertuin, een breed zandstrand, Aqua Mundo met wildwaterbaan en de vernieuwde Action Factory.",
  "voorzieningen": {
   "zwembad": "subtropisch",
@@ -62,6 +62,14 @@
   [
    "Eten",
    "Vier restaurants en een supermarkt"
+  ],
+  [
+   "Aankomst",
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ]
  ],
  "kosten": [
@@ -96,8 +104,55 @@
    "naam": "Center Parcs: Aqua Mundo",
    "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
    "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs Park Zandvoort: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_ZV_vakantiepark-park-zandvoort/cottages",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs Park Zandvoort: route en praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_ZV_vakantiepark-park-zandvoort/route",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 52.37964,
- "lon": 4.53759
+ "lon": 4.53759,
+ "huisjes": [
+  [
+   "Comfort, Premium en VIP cottages",
+   "Drie comfortniveaus, voor 2 tot 18 personen"
+  ],
+  [
+   "Beach Chilla",
+   "Voor 4 tot 6 personen"
+  ],
+  [
+   "Hotelkamer en hotelsuite",
+   "Hotelkamer en Wellness Exclusive Hotelsuite, voor 2 personen"
+  ],
+  [
+   "Rolstoelvriendelijk",
+   "Premium cottage voor 6 personen"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Station Zandvoort",
+   "1 km"
+  ],
+  [
+   "Station Haarlem",
+   "8 km"
+  ],
+  [
+   "Amsterdam Schiphol",
+   "24 km"
+  ],
+  [
+   "Rotterdam The Hague Airport",
+   "71 km"
+  ]
+ ],
+ "schema": 2
 }

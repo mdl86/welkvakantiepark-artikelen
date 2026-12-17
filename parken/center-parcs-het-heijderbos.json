@@ -7,7 +7,7 @@
  "ligging": "in een bosrijke vallei",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_HB_vakantiepark-het-heijderbos",
  "status": "volledig",
- "nagekeken": "2026-12-15",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Bospark in het noorden van Limburg, vlak bij Nijmegen en Nationaal Park De Maasduinen, met Aqua Mundo (onder meer een snorkelbad en de snelste wildwaterbaan van Center Parcs) en de binnenspeelwereld Jungle Dome.",
  "voorzieningen": {
   "zwembad": "subtropisch",
@@ -67,6 +67,14 @@
   [
    "Eten",
    "Zes restaurants en een supermarkt"
+  ],
+  [
+   "Aankomst",
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ]
  ],
  "kosten": [
@@ -111,8 +119,55 @@
    "naam": "Center Parcs: plattegrond Aqua Mundo Het Heijderbos (pdf)",
    "url": "https://photo.centerparcs.com/0.New-BI-2023/pdf/AMmap/HB_AQM_NL.pdf",
    "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs Het Heijderbos: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_HB_vakantiepark-het-heijderbos/cottages",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs Het Heijderbos: route en praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_HB_vakantiepark-het-heijderbos/route",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 51.67356,
- "lon": 6.00455
+ "lon": 6.00455,
+ "huisjes": [
+  [
+   "Comfort, Premium en VIP cottages",
+   "Drie comfortniveaus, voor 2 tot 10 personen"
+  ],
+  [
+   "VIP Eden cottage",
+   "Voor 4 tot 6 personen"
+  ],
+  [
+   "Bijzondere cottages",
+   "Avontuur cottage en een cottage voor honden"
+  ],
+  [
+   "Hotelkamer",
+   "Voor 2 personen"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Station Boxmeer",
+   "10 km"
+  ],
+  [
+   "Station Nijmegen",
+   "24 km"
+  ],
+  [
+   "Luchthaven Weeze (Duitsland)",
+   "30 km"
+  ],
+  [
+   "Eindhoven Airport",
+   "65 km"
+  ]
+ ],
+ "schema": 2
 }

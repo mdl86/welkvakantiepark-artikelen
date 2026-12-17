@@ -7,7 +7,7 @@
  "ligging": "heide en bos in De Heere Peel",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_LH_vakantiepark-limburgse-peel",
  "status": "volledig",
- "nagekeken": "2026-10-19",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Rustig park in Noord-Limburg tussen heide en bos van De Heere Peel, met Aqua Mundo (interactieve glijbaan en kinderzwembad).",
  "voorzieningen": {
   "zwembad": "subtropisch",
@@ -56,6 +56,14 @@
   [
    "Eten",
    "Vijf restaurants en een supermarkt"
+  ],
+  [
+   "Aankomst",
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ]
  ],
  "kosten": [
@@ -90,8 +98,47 @@
    "naam": "Center Parcs: Aqua Mundo",
    "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
    "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs Limburgse Peel: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_LH_vakantiepark-limburgse-peel/cottages",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs Limburgse Peel: route en praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_LH_vakantiepark-limburgse-peel/route",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 51.44732,
- "lon": 5.96255
+ "lon": 5.96255,
+ "huisjes": [
+  [
+   "Comfort en VIP cottages",
+   "Voor 2 tot 8 personen"
+  ],
+  [
+   "Honden cottage",
+   "Comfort cottage voor 5 personen, ingericht op honden"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Station Horst-Sevenum",
+   "7 km"
+  ],
+  [
+   "Station Venlo",
+   "25 km"
+  ],
+  [
+   "Luchthaven Weeze (Duitsland)",
+   "34 km"
+  ],
+  [
+   "Eindhoven Airport",
+   "58 km"
+  ]
+ ],
+ "schema": 2
 }

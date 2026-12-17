@@ -7,7 +7,7 @@
  "ligging": "bos en heide",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_HH_vakantiepark-de-huttenheugte",
  "status": "volledig",
- "nagekeken": "2026-12-15",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Bospark bij Dalen in Drenthe, tussen heidevelden, met Aqua Mundo (wildwaterbaan en waterspeeltuin) en de binnenspeelwerelden BALUBA en Action Factory.",
  "voorzieningen": {
   "zwembad": "subtropisch",
@@ -60,6 +60,14 @@
   [
    "Eten",
    "Zes restaurants en een supermarkt"
+  ],
+  [
+   "Aankomst",
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ]
  ],
  "kosten": [
@@ -94,8 +102,51 @@
    "naam": "Center Parcs: Aqua Mundo",
    "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
    "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs De Huttenheugte: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_HH_vakantiepark-de-huttenheugte/cottages",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs De Huttenheugte: route en praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_HH_vakantiepark-de-huttenheugte/route",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 52.67719,
- "lon": 6.77584
+ "lon": 6.77584,
+ "huisjes": [
+  [
+   "Comfort, Premium en VIP cottages",
+   "Drie comfortniveaus, voor 2 tot 12 personen"
+  ],
+  [
+   "Wonders of Nature cottage",
+   "Voor 4 of 5 personen"
+  ],
+  [
+   "Honden cottage",
+   "Premium cottage voor 4 personen, ingericht op honden"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Station Dalen",
+   "3 km"
+  ],
+  [
+   "Station Coevorden",
+   "4 km"
+  ],
+  [
+   "Amsterdam Schiphol",
+   "129 km"
+  ],
+  [
+   "Bremen Airport",
+   "207 km"
+  ]
+ ],
+ "schema": 2
 }

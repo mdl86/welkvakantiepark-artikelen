@@ -7,7 +7,7 @@
  "ligging": "bos, twee meren en heide",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_KV_vakantiepark-de-kempervennen",
  "status": "volledig",
- "nagekeken": "2026-12-15",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Park bij Eindhoven tussen bos, twee meren en het heidegebied De Malpie, met Aqua Mundo (vier glijbanen) en een binnenskibaan met echte sneeuw.",
  "voorzieningen": {
   "zwembad": "subtropisch",
@@ -57,6 +57,14 @@
   [
    "Eten",
    "Vijf restaurants en een supermarkt"
+  ],
+  [
+   "Aankomst",
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ]
  ],
  "kosten": [
@@ -91,8 +99,51 @@
    "naam": "Center Parcs: Aqua Mundo",
    "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
    "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs De Kempervennen: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_KV_vakantiepark-de-kempervennen/cottages",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs De Kempervennen: route en praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_KV_vakantiepark-de-kempervennen/route",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 51.32687,
- "lon": 5.42083
+ "lon": 5.42083,
+ "huisjes": [
+  [
+   "Comfort, Premium en VIP cottages",
+   "Drie comfortniveaus, voor 2 tot 10 personen"
+  ],
+  [
+   "Eden cottages",
+   "Premium en VIP, voor 4 tot 12 personen"
+  ],
+  [
+   "Woonboot",
+   "Voor 4 personen"
+  ],
+  [
+   "Bijzondere cottages",
+   "Wellness cottage, Avontuur cottage en een cottage voor honden"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Station Eindhoven",
+   "15 km"
+  ],
+  [
+   "Eindhoven Airport",
+   "16 km"
+  ],
+  [
+   "Luchthaven Weeze (Duitsland)",
+   "85 km"
+  ]
+ ],
+ "schema": 2
 }

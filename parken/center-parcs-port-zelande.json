@@ -7,7 +7,7 @@
  "ligging": "tussen Grevelingenmeer en Noordzeestrand",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_PZ_vakantiepark-port-zelande",
  "status": "volledig",
- "nagekeken": "2026-12-15",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Park tussen het Grevelingenmeer en het Noordzeestrand bij Ouddorp, met Aqua Mundo (onder meer een wildwaterbaan en waterspeeltuin) en de binnenspeelwerelden Action Factory en BALUBA.",
  "voorzieningen": {
   "zwembad": "subtropisch",
@@ -67,6 +67,14 @@
   [
    "Eten",
    "Onder meer Grand Café, Nonna's en The Grill, en een supermarkt"
+  ],
+  [
+   "Aankomst",
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ]
  ],
  "kosten": [
@@ -101,8 +109,59 @@
    "naam": "Center Parcs: Aqua Mundo",
    "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
    "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs Port Zélande: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_PZ_vakantiepark-port-zelande/cottages",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs Port Zélande: route en praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_PZ_vakantiepark-port-zelande/route",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 51.75863,
- "lon": 3.86498
+ "lon": 3.86498,
+ "huisjes": [
+  [
+   "Comfort, Premium en VIP cottages",
+   "Drie comfortniveaus, voor 2 tot 12 personen"
+  ],
+  [
+   "Premium appartement",
+   "Voor 2 tot 4 personen"
+  ],
+  [
+   "Lodgetent",
+   "Voor 6 personen"
+  ],
+  [
+   "Kindercottage",
+   "Premium cottage voor 4 personen, ingericht op kinderen"
+  ],
+  [
+   "Rolstoelvriendelijk",
+   "Premium cottage voor 6 personen"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Station Goes",
+   "40 km"
+  ],
+  [
+   "Station Rotterdam Centraal",
+   "57 km"
+  ],
+  [
+   "Rotterdam The Hague Airport",
+   "66 km"
+  ],
+  [
+   "Amsterdam Schiphol",
+   "112 km"
+  ]
+ ],
+ "schema": 2
 }

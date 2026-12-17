@@ -7,7 +7,7 @@
  "ligging": "bosrijk, naast De Heere Peel",
  "website": "https://www.centerparcs.nl/nl-nl/nederland/fp_MD_vakantiepark-het-meerdal",
  "status": "volledig",
- "nagekeken": "2026-12-15",
+ "nagekeken": "2026-12-17",
  "samenvatting": "Bosrijk park in America (Limburg), naast De Heere Peel, met Aqua Mundo met wildwaterbaan en waterspeeltuin en twee binnenspeelwerelden. Honden mogen zwemmen in het meer.",
  "voorzieningen": {
   "zwembad": "subtropisch",
@@ -61,6 +61,14 @@
   [
    "Eten",
    "Zes restaurants en een supermarkt"
+  ],
+  [
+   "Aankomst",
+   "Op het park vanaf 10.00 uur, in je cottage vanaf 16.00 uur"
+  ],
+  [
+   "Vertrek",
+   "Cottage verlaten vóór 10.00 uur; daarna mag je nog op het park blijven"
   ]
  ],
  "kosten": [
@@ -95,8 +103,55 @@
    "naam": "Center Parcs: Aqua Mundo",
    "url": "https://www.centerparcs.nl/nl-nl/aqua-mundo_sck",
    "bekeken": "2026-12-15"
+  },
+  {
+   "naam": "Center Parcs Het Meerdal: cottages",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_MD_vakantiepark-het-meerdal/cottages",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Center Parcs Het Meerdal: route en praktische informatie",
+   "url": "https://www.centerparcs.nl/nl-nl/nederland/fp_MD_vakantiepark-het-meerdal/route",
+   "bekeken": "2026-12-17"
   }
  ],
  "lat": 51.45564,
- "lon": 5.95213
+ "lon": 5.95213,
+ "huisjes": [
+  [
+   "Comfort, Premium en VIP cottages",
+   "Drie comfortniveaus, voor 2 tot 8 personen"
+  ],
+  [
+   "Pony cottage",
+   "Voor 4 of 5 personen"
+  ],
+  [
+   "Baby- en Kindercottage",
+   "Premium cottages voor 4 personen, ingericht op jonge kinderen"
+  ],
+  [
+   "Honden cottage",
+   "Premium cottage voor 4 personen, ingericht op honden"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Station Horst-Sevenum",
+   "8 km"
+  ],
+  [
+   "Station Venlo",
+   "27 km"
+  ],
+  [
+   "Luchthaven Weeze (Duitsland)",
+   "35 km"
+  ],
+  [
+   "Eindhoven Airport",
+   "60 km"
+  ]
+ ],
+ "schema": 2
 }
