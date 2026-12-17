@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WKP_VERSIE', '1.1.2' );
+define( 'WKP_VERSIE', '1.1.3' );
 
 require get_template_directory() . '/inc/parken.php';
 require get_template_directory() . '/inc/inhoud.php';
@@ -42,6 +42,7 @@ add_action( 'wp_head', function () {
 add_action( 'wp_head', function () {
 	if ( ! has_site_icon() ) {
 		echo '<link rel="icon" href="' . esc_url( get_template_directory_uri() . '/assets/img/favicon.svg' ) . '" type="image/svg+xml">' . "\n";
+		echo '<link rel="apple-touch-icon" href="' . esc_url( get_template_directory_uri() . '/assets/img/apple-touch-icon.png' ) . '">' . "\n";
 	}
 }, 2 );
 
@@ -331,7 +332,7 @@ add_action( 'wp_head', function () {
 			'@context' => 'https://schema.org',
 			'@graph'   => array(
 				array( '@type' => 'WebSite', '@id' => home_url( '/#site' ), 'name' => get_bloginfo( 'name' ), 'url' => home_url( '/' ), 'inLanguage' => 'nl-NL', 'publisher' => array( '@id' => home_url( '/#redactie' ) ) ),
-				array( '@type' => 'Organization', '@id' => home_url( '/#redactie' ), 'name' => get_bloginfo( 'name' ), 'url' => home_url( '/' ), 'logo' => get_template_directory_uri() . '/assets/img/delen.png' ),
+				array( '@type' => 'Organization', '@id' => home_url( '/#redactie' ), 'name' => get_bloginfo( 'name' ), 'url' => home_url( '/' ), 'logo' => get_template_directory_uri() . '/assets/img/logo.png' ),
 			),
 		);
 		echo '<script type="application/ld+json">' . wp_json_encode( $gegevens, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . '</script>' . "\n";
