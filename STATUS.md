@@ -73,6 +73,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - TradeDoubler (16 december 2026): account aangemaakt door de eigenaar, site WelkVakantiepark.nl (3515222) wacht op validatie door Network Quality; DAC7-gegevens nog invullen voor uitbetaling. Daar: Center Parcs NL, Roompot, EuroParcs. Awin (16 december 2026): account Welkvakantiepark.nl (3190639) aangemaakt; promotietype Editorial content + Vergelijker. Daar: TopParken. Campagnes aanvragen na goedkeuring, rond vrijdag 18 december. Later eventueel energieverstand en proudkids als extra site toevoegen.
 
+- 17 december 2026: PageSpeed (mobiel) gemeten via pagespeed.web.dev: homepage 100/100/100/100 (LCP 0,9 s), Drenthe 99/100/100/100 (LCP 2,0 s door de grote foto), parkpagina De Lommerbergen 100 overal (LCP 0,9 s), gids bijkomende kosten 100 overal (LCP 1,9 s). CLS overal 0. Geen actie nodig. Search Console: het quotum loopt 24 uur; in Chrome altijd met `authuser=info%40welkvakantiepark.nl` openen, omdat daar ook een ander Google-account standaard is.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
