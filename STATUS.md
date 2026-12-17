@@ -75,6 +75,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - 17 december 2026: PageSpeed (mobiel) gemeten via pagespeed.web.dev: homepage 100/100/100/100 (LCP 0,9 s), Drenthe 99/100/100/100 (LCP 2,0 s door de grote foto), parkpagina De Lommerbergen 100 overal (LCP 0,9 s), gids bijkomende kosten 100 overal (LCP 1,9 s). CLS overal 0. Geen actie nodig. Search Console: het quotum loopt 24 uur; in Chrome altijd met `authuser=info%40welkvakantiepark.nl` openen, omdat daar ook een ander Google-account standaard is.
 
+- 17 december 2026, parkenrun 10:41 UTC: Port Greve, Beach Resort Kamperland en Noordzee Resort Vlissingen opnieuw nagekeken (schema 2: huisjes, afstanden, kaart). Drie kleine correcties met de hand. De drie Center Parcs-parken (Limburgse Peel, De Eemhof, De Huttenheugte) gaven 'site van het park niet bereikbaar': centerparcs.nl laat de robot op de server niet binnen. Ze worden 14 dagen overgeslagen. Nog zonder kaart: alle negen Center Parcs-parken en Coldenhove.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
