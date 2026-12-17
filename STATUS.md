@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 16 december 2026 (thema 1.1.2 en plugin 1.0.2 live, 266 parken in het bestand; 248 parken in het bestand).
+Laatst bijgewerkt: 16 december 2026 (thema 1.1.3 en plugin 1.0.2 live, 266 parken in het bestand; 248 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -68,7 +68,7 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
   - Thema 1.0.9: nagekeken parken in de parkenlijst tonen het sfeerbeeld van hun provincie (met label).
   - Thema 1.1.0/1.1.1 (avond 16 december): 31 extra sfeerbeelden van Pexels (slug `wkp-sfeer-<provincie>-2..4` en `wkp-sfeer-algemeen-1..2`, alt-tekst in de mediabibliotheek, foto-id in de beschrijving; alleen foto's waarvan de Pexels-omschrijving een plek in Nederland noemt of die algemeen zijn). Het thema kiest per pagina steeds een nog niet getoonde foto (eerst de provincie, dan algemeen); provinciekeuze op de homepage gebruikt `-2`. Gecontroleerd: geen dubbele foto's op home, Drenthe, Limburg, zwembadlijst en een gids.
   - Kenmerken van de 16 volledige parken nagelopen tegen de feiten: Hof van Saksen kreeg zwembad 'binnen' (bron: 'indoor design zwembad') en wellness; Parc Sandur en Limburgse Peel peuterbad (kinderbad). Sandur: of het zwembad overdekt is staat niet op de bron, dus onbekend gelaten. Robotregel toegevoegd: voorzieningen invullen die bij de feiten horen.
-  - Thema 1.1.2: korte inleiding per provincie (functie `wkp_regio_intro`, algemene ligging en natuur, geen cijfers) met link naar Schoolvakanties 2027.
+  - Thema 1.1.3: korte inleiding per provincie (functie `wkp_regio_intro`, algemene ligging en natuur, geen cijfers) met link naar Schoolvakanties 2027.
   - Twee extra gidsen handmatig gestart door de eigenaar: voorjaarsvakantie-vakantiepark en bijkomende-kosten-vakantiepark (beide gepubliceerd, controle in orde). Drenthe heeft nu 3+ volledige parken en staat open voor Google.
 
 - TradeDoubler (16 december 2026): account aangemaakt door de eigenaar, site WelkVakantiepark.nl (3515222) wacht op validatie door Network Quality; DAC7-gegevens nog invullen voor uitbetaling. Daar: Center Parcs NL, Roompot, EuroParcs. Awin (16 december 2026): account Welkvakantiepark.nl (3190639) aangemaakt; promotietype Editorial content + Vergelijker. Daar: TopParken. Campagnes aanvragen na goedkeuring, rond vrijdag 18 december. Later eventueel energieverstand en proudkids als extra site toevoegen.
@@ -76,6 +76,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - 17 december 2026: PageSpeed (mobiel) gemeten via pagespeed.web.dev: homepage 100/100/100/100 (LCP 0,9 s), Drenthe 99/100/100/100 (LCP 2,0 s door de grote foto), parkpagina De Lommerbergen 100 overal (LCP 0,9 s), gids bijkomende kosten 100 overal (LCP 1,9 s). CLS overal 0. Geen actie nodig. Search Console: het quotum loopt 24 uur; in Chrome altijd met `authuser=info%40welkvakantiepark.nl` openen, omdat daar ook een ander Google-account standaard is.
 
 - 17 december 2026, parkenrun 10:41 UTC: Port Greve, Beach Resort Kamperland en Noordzee Resort Vlissingen opnieuw nagekeken (schema 2: huisjes, afstanden, kaart). Drie kleine correcties met de hand. De drie Center Parcs-parken (Limburgse Peel, De Eemhof, De Huttenheugte) gaven 'site van het park niet bereikbaar': centerparcs.nl laat de robot op de server niet binnen. Ze worden 14 dagen overgeslagen. De negen Center Parcs-parken en Coldenhove kregen dezelfde dag met de hand een kaartlocatie (OpenStreetMap/Nominatim). Port Greve, Kamperland en Vlissingen staan live met huisjes, ligging en een werkende kaart; privacyscan 35 pagina's schoon. Netwerken 17 dec 12:15: Daisycon en TradeTracker nog in beoordeling; Awin-account werkt, maar Awin meldt 'profiel onvolledig' en toont nog maar 23 adverteerders (TopParken niet te vinden): profiel afmaken.
+
+- 17 december 2026: thema 1.1.3 live. Nieuw logo: oranje kaartspeld met huisje (in de kop naast 'welk vakantiepark?', als tabblad-icoon, apple-touch-icon, in delen.png en als Organization-logo `assets/img/logo.png`). Op schermen ≤340 px valt het speldje weg. Inloggen in wp-admin zonder wachtwoord kan via mijn.host > Hosting > Apps > Geïnstalleerde apps > ⋮ > Inloggen (Marc logt zelf in bij mijn.host). Privacyscan na de update: 35 pagina's schoon.
 
 ## Nog te doen
 
