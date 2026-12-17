@@ -16,9 +16,9 @@
  "geschikt": [
   {
    "voor": "Hond",
-   "oordeel": "Welkom, aan de lijn",
-   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
-   "toon": "goed"
+   "oordeel": "In sommige huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties; op het park aan de lijn.",
+   "toon": "matig"
   },
   {
    "voor": "Strand",
@@ -72,10 +72,6 @@
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Audiotour MuZEEum",
-   "Gratis audiotour in het Zeeuws Maritiem MuZEEum."
   ]
  ],
  "kosten_toelichting": "Kijk voor prijzen en actuele informatie bij Landal.",
