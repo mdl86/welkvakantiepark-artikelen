@@ -79,6 +79,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - 17 december 2026: thema 1.1.3 live. Nieuw logo: oranje kaartspeld met huisje (in de kop naast 'welk vakantiepark?', als tabblad-icoon, apple-touch-icon, in delen.png en als Organization-logo `assets/img/logo.png`). Op schermen ≤340 px valt het speldje weg. Inloggen in wp-admin zonder wachtwoord kan via mijn.host > Hosting > Apps > Geïnstalleerde apps > ⋮ > Inloggen (Marc logt zelf in bij mijn.host). Privacyscan na de update: 35 pagina's schoon.
 
+- 17 december 2026, middag: de negen Center Parcs-parken met de hand naar schema 2 gebracht via Chrome (de robot wordt door centerparcs.nl geweigerd). Bron: de eigen pagina's `/cottages` (soorten cottages en personen) en `/route` (afstanden naar station en luchthaven, aankomst vanaf 10 uur, cottage vanaf 16 uur, vertrek vóór 10 uur). Live gecontroleerd: alle negen tonen Huisjes, Ligging en kaart; privacyscan 35 pagina's schoon. Let op: als de robot deze parken later opnieuw nakijkt, mislukt dat waarschijnlijk weer; dan opnieuw via Chrome.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
