@@ -81,6 +81,9 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - 17 december 2026, middag: de negen Center Parcs-parken met de hand naar schema 2 gebracht via Chrome (de robot wordt door centerparcs.nl geweigerd). Bron: de eigen pagina's `/cottages` (soorten cottages en personen) en `/route` (afstanden naar station en luchthaven, aankomst vanaf 10 uur, cottage vanaf 16 uur, vertrek vóór 10 uur). Live gecontroleerd: alle negen tonen Huisjes, Ligging en kaart; privacyscan 35 pagina's schoon. Let op: als de robot deze parken later opnieuw nakijkt, mislukt dat waarschijnlijk weer; dan opnieuw via Chrome.
 
+- 17 december 2026, 16:50: Search Console (account info@, /u/1/) indexering aangevraagd voor bijkomende-kosten-vakantiepark, voorjaarsvakantie-vakantiepark, port-greve, beach-resort-kamperland, noordzee-resort-vlissingen, center-parcs-de-eemhof, center-parcs-port-zelande, center-parcs-park-zandvoort. Drenthe stond al in Google. Coldenhove: verzoek afgewezen, de live test van Google zag nog 'noindex' (oude toestand van toen het park 'basis' was); de publieke pagina heeft nu geen noindex en een juiste canonical. Morgen opnieuw aanvragen; als het weer mislukt, de live test bekijken (mogelijk een oude mobiele cache). Werkwijze: URL in de inspectiebalk, 'Indexering aanvragen', wachten op de melding. Nog aan te vragen: overige Center Parcs-parken (huttenheugte, kempervennen, heijderbos, meerdal, limburgse-peel, parc-sandur).
+- Dagelijkse controle: geplande taak 'Dagelijkse controle welkvakantiepark' elke ochtend 8:52 (Amsterdam), alleen melding in de app.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
