@@ -1,9 +1,155 @@
 {
  "slug": "noordzee-resort-vlissingen",
  "naam": "Noordzee Resort Vlissingen",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/noordzee-resort-vlissingen"
+ "website": "https://www.landal.nl/parken/noordzee-resort-vlissingen",
+ "plaats": "Vlissingen",
+ "ligging": "aan het strand van Vlissingen",
+ "status": "volledig",
+ "nagekeken": "2026-12-17",
+ "samenvatting": "Autovrij park met beachhouses, duinlodges en urban villa's, direct aan het strand van Vlissingen. Volgens Landal wandel je via de boulevard zo naar het centrum.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Strand",
+   "oordeel": "Zee voor de deur",
+   "uitleg": "Vanuit de beachhouses is het strand je voortuin, met uitzicht op zee.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Mindervaliden",
+   "oordeel": "Auto niet op het park",
+   "uitleg": "Ook voor mindervalide gasten is het niet mogelijk om met de auto het park op te rijden.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "Burgemeester van Woelderenlaan 1, 4382 CL Vlissingen"
+  ],
+  [
+   "Aankomst",
+   "Tussen 15.00 en 16.30 uur"
+  ],
+  [
+   "Honden",
+   "Welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Autovrij park",
+   "Auto's zijn niet toegestaan op het park. Bolderkarren zijn beschikbaar voor je spullen. Alleen bij de urban villa's kun je bij aankomst kort voor de accommodatie uitladen."
+  ],
+  [
+   "Bagage",
+   "Bij aankomst wordt je bagage in ontvangst genomen en met een jeep naar je strandhuisje gebracht."
+  ],
+  [
+   "Elektrische auto",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ],
+  [
+   "Strand",
+   "Vanuit het park sta je zo op het strand. De stranden van Vlissingen hebben de Blauwe Vlag."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurants en terrassen langs de boulevard van Vlissingen en in het centrum van de stad."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Audiotour MuZEEum",
+   "Gratis audiotour in het Zeeuws Maritiem MuZEEum."
+  ]
+ ],
+ "kosten_toelichting": "Kijk voor prijzen en actuele informatie bij Landal.",
+ "huisjes": [
+  [
+   "Beachhouse",
+   "Het strand is je voortuin, met uitzicht op zee en het geluid van de golven."
+  ],
+  [
+   "Urban villa",
+   "Zonnige tuin op het zuiden en een sedumdak."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Vlissingen",
+   "1 km"
+  ],
+  [
+   "Zeeuws Maritiem MuZEEum",
+   "2 km"
+  ],
+  [
+   "Strand van Dishoek",
+   "3 km"
+  ],
+  [
+   "Vuurtorens van Kaapduinen",
+   "4 km"
+  ],
+  [
+   "Middelburg",
+   "6 km"
+  ],
+  [
+   "Veere",
+   "13 km"
+  ]
+ ],
+ "lat": 51.45129,
+ "lon": 3.55813,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwemmen in zee",
+   "anker": "zwemmen",
+   "tekst": "<p>Vanuit het park sta je volgens Landal zo op het strand en kun je in de zee zwemmen. De stranden van Vlissingen hebben de internationale Blauwe Vlag, die staat voor schoon zwemwater en goed onderhouden stranden.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vlissingen ligt 1 km van het park. Je wandelt over de boulevard, gaat naar CineCity of bezoekt het Zeeuws Maritiem MuZEEum (2 km). Het Strand van Dishoek ligt 3 km van het park en de vuurtorens van Kaapduinen 4 km.</p><p>Verder weg liggen Middelburg (6 km) met het Zeeuws Museum (7 km), Veere (13 km) en Domburg (13 km). Het Veerse Meer ligt 21 km van het park en Nationaal Park Oosterschelde 23 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Noordzee Resort Vlissingen in Vlissingen",
+   "url": "https://www.landal.nl/parken/noordzee-resort-vlissingen",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Ontdek de omgeving van Noordzee Resort Vlissingen",
+   "url": "https://www.landal.nl/parken/noordzee-resort-vlissingen/omgeving",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Noordzee Resort Vlissingen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/noordzee-resort-vlissingen/praktische-info",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Noordzee Resort Vlissingen",
+   "url": "https://www.landal.nl/parken/noordzee-resort-vlissingen/op-en-rond-het-park",
+   "bekeken": "2026-12-17"
+  }
+ ]
 }

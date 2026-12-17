@@ -1,9 +1,174 @@
 {
  "slug": "beach-resort-kamperland",
  "naam": "Beach Resort Kamperland",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/beach-resort-kamperland"
+ "website": "https://www.landal.nl/parken/beach-resort-kamperland",
+ "plaats": "Kamperland",
+ "ligging": "aan de Oosterschelde op Noord-Beveland",
+ "status": "volledig",
+ "nagekeken": "2026-12-17",
+ "samenvatting": "Beach Resort Kamperland ligt direct aan de Oosterschelde, met het strand voor de deur. Het park heeft een overdekt zwembad met golfslagbad, glijbaan en peuterbad, een Kids Club, twee restaurants en een sauna.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "wellness": true,
+  "restaurant": true,
+  "zee": true,
+  "water": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en Kids Club",
+   "uitleg": "Het overdekte zwembad heeft een peuterbad; er is ook een speeltuin en een Kids Club.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Alleen in sommige huisjes",
+   "uitleg": "Huisdieren zijn welkom in een aantal accommodaties; op het park aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Overdekt zwembad met golfslagbad en glijbaan, en een sauna op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand voor de deur",
+   "uitleg": "Het park ligt direct aan de Oosterschelde, met het strand voor de deur.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met golfslagbad en glijbaan. Daarnaast een buitenzwembad met ligweide voor zonnige dagen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad in het overdekte zwembad. Ook baby- en peuterzwemmen bij Zwemschool Kamperland."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd zijn."
+  ],
+  [
+   "Kids Club",
+   "Het hele jaar activiteiten zoals kunstwerken maken, boogschieten en dansen. Ook is er een speeltuin."
+  ],
+  [
+   "Eten en drinken",
+   "Terrascafé (driegangendiner of pizza), Beach Club aan het strand, snackbar en parkshop met Starbucks-koffiecorner."
+  ],
+  [
+   "Sport en spel",
+   "Minigolf, sportveld, beachvolleybal en tafeltennis. Fietsverhuur op het park, ook een funbike voor vier personen."
+  ],
+  [
+   "Sauna",
+   "Er is een sauna op het park."
+  ],
+  [
+   "Adres",
+   "4493 PH Kamperland"
+  ],
+  [
+   "Laadstation",
+   "Centraal laadstation voor elektrische auto's op het park; een oplaadpas is nodig."
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "In de zomervakantie eten kinderen tot en met 10 jaar gratis."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van verblijven, eindschoonmaak, fietsverhuur, huisdieren en dagtickets voor het zwembad zijn niet bekend.",
+ "huisjes": [
+  [
+   "Beach house",
+   "Slapen vlak bij zee."
+  ],
+  [
+   "Bungalow",
+   "Comfortabele bungalow op het park."
+  ],
+  [
+   "Glampingaccommodatie",
+   "Voor wie net even anders wil overnachten."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Banjaardstrand",
+   "4 km"
+  ],
+  [
+   "Veere",
+   "6 km"
+  ],
+  [
+   "Middelburg",
+   "13 km"
+  ],
+  [
+   "Beach Escape (strandspel)",
+   "288m"
+  ],
+  [
+   "Watersportcentrum Schotsman",
+   "5 km"
+  ],
+  [
+   "Mini Mundi",
+   "14 km"
+  ]
+ ],
+ "lat": 51.58766,
+ "lon": 3.72089,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een overdekt zwembad met golfslagbad, glijbaan en peuterbad. Op zonnige dagen is er ook een buitenzwembad met ligweide.</p><p>Daggasten zijn welkom in het zwembad. Bij Zwemschool Kamperland kun je zwemlessen volgen voor het A-, B- en C-diploma, en er is aquafitness.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Beach Resort Kamperland ligt in het noorden van Noord-Beveland, direct aan de Oosterschelde. Het Banjaardstrand ligt 4 km van het park, Veere 6 km en Middelburg 13 km.</p><p>Vlak bij het park kun je (kite)surfen. Movement Sports, voor kitesurf- en windsurflessen, ligt 285m van het park. Verder zijn er onder meer Watersportcentrum Schotsman (5 km) en Mini Mundi (14 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Beach Resort Kamperland",
+   "url": "https://www.landal.nl/parken/beach-resort-kamperland",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Ontdek de omgeving van Beach Resort Kamperland",
+   "url": "https://www.landal.nl/parken/beach-resort-kamperland/omgeving",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Beach Resort Kamperland adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/beach-resort-kamperland/praktische-info",
+   "bekeken": "2026-12-17"
+  },
+  {
+   "naam": "Faciliteiten op Beach Resort Kamperland",
+   "url": "https://www.landal.nl/parken/beach-resort-kamperland/op-en-rond-het-park",
+   "bekeken": "2026-12-17"
+  }
+ ]
 }
