@@ -14,7 +14,8 @@ Zoek en lees minstens vier bronnen, waarvan minstens twee van dit soort: Rijksov
 
 Harde regels:
 
-- Geen cijfer, bedrag, percentage, datum of regel zonder bron die je in deze run zelf hebt opgehaald. Niets uit je geheugen. Schoolvakanties alleen van rijksoverheid.nl, met het schooljaar erbij.
+- Geen cijfer, bedrag, percentage, datum of regel zonder bron die je voor dit artikel zelf hebt opgehaald. Niets uit je geheugen. Schoolvakanties alleen van rijksoverheid.nl, met het schooljaar erbij.
+- Schrijf nooit over hoe het artikel is gemaakt. Dus niet over 'deze run', 'opgehaalde bronnen', 'de bronnen voor dit artikel', wat je 'niet hebt kunnen vaststellen' of welke bronnen ontbraken. De lezer wil antwoorden, geen werkverslag. Kun je een vraag niet met bronnen beantwoorden, laat die vraag dan weg.
 - Prijzen altijd met "gecheckt op" en de datum van vandaag, plus de naam van het park of de aanbieder. Prijzen van huisjes wisselen per week: noem ze alleen als voorbeeld met datum, nooit als vaste prijs.
 - Zeg nooit dat de redactie ergens is geweest of iets heeft getest. Wij zijn niet in elk park geweest en testen niets.
 - Geen persoonlijk financieel of juridisch advies (bijvoorbeeld over annuleren of verzekeren): leg uit hoe het zit en verwijs naar de voorwaarden van de aanbieder of naar ConsuWijzer.
