@@ -1,10 +1,159 @@
 {
  "slug": "ameland-state",
  "naam": "Ameland State",
- "plaats": "",
  "provincie": "friesland",
- "status": "basis",
  "eiland": true,
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/ameland-state"
+ "website": "https://www.landal.nl/parken/ameland-state",
+ "plaats": "Nes",
+ "ligging": "op Ameland, 100 meter van strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-18",
+ "samenvatting": "Appartementencomplex met 85 appartementen op Ameland, in de buurt van het dorp Nes. Het strand ligt op 100 meter lopen. Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+ "voorzieningen": {
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Peuters",
+   "oordeel": "Speelhoek en speeltuin",
+   "uitleg": "Speelhoek voor de allerkleinsten op het park, speeltuin naast het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op 100 meter",
+   "uitleg": "Het strand en de zee liggen op 100 meter afstand van het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Strand",
+   "Het strand is 100 meter lopen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Speelhoek voor de allerkleinsten op het park en een speeltuin naast het park."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Restaurants en terrassen in het dorp Nes."
+  ],
+  [
+   "Adres",
+   "9163 GL Nes"
+  ],
+  [
+   "Appartementen",
+   "Appartementencomplex met 85 riante appartementen."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen huren kan op het park, ook elektrische fietsen."
+  ],
+  [
+   "Parkeren vasteland",
+   "Parkeren op het vasteland kan tegen betaling op het parkeerterrein."
+  ]
+ ],
+ "kosten_toelichting": "Wat een verblijf kost en wat een hond extra kost, is niet bekend. Ook de prijs van de wasserette en de fietsverhuur is niet bekend.",
+ "huisjes": [
+  [
+   "Appartement",
+   "Appartementencomplex met 85 riante appartementen; het strand is 100 meter lopen."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "100 meter"
+  ],
+  [
+   "Natuurcentrum Ameland",
+   "1 km"
+  ],
+  [
+   "Korenmolen De Phenix",
+   "2 km"
+  ],
+  [
+   "Museum Swartwoude",
+   "4 km"
+  ],
+  [
+   "Amelander Bierbrouwerij",
+   "6 km"
+  ],
+  [
+   "Vuurtoren Bornrif",
+   "11 km"
+  ]
+ ],
+ "lat": 53.45538,
+ "lon": 5.7762,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand is 100 meter lopen. Volgens Landal liggen op Ameland bos, duinen, strand en kwelders. In de natuurgebieden Het Oerd en De Ballumerduinen zie je zeldzame bloemen, planten, vogels en wild.</p><p>Uitjes in de buurt zijn het Natuurcentrum Ameland (1 km), Museum Swartwoude (4 km) en de Rondvaart Robbentochten over de Waddenzee (4 km). Een tocht duurt circa twee uur.</p>"
+  },
+  {
+   "titel": "Spelen en binnen",
+   "anker": "spelen",
+   "tekst": "<p>Op het park is een speelhoek voor de allerkleinsten, en naast het park ligt een speeltuin. Er zijn een speel- en leeshoek en een tafeltennistafel binnen. Op het park kun je een fiets huren.</p><p>Restaurants en terrassen vind je in het dorp Nes.</p>"
+  },
+  {
+   "titel": "Bereikbaarheid",
+   "anker": "bereikbaarheid",
+   "tekst": "<p>Je komt op Ameland met de veerdienst vanaf Holwert. De oversteek duurt ongeveer 50 minuten. Wie de auto meeneemt, moet tijdig een plek reserveren.</p><p>Met de bus kom je bij halte Strand Nes, op één minuut loopafstand van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Strandappartementen Ameland State in Nes",
+   "url": "https://www.landal.nl/parken/ameland-state",
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Ontdek de omgeving van Ameland State",
+   "url": "https://www.landal.nl/parken/ameland-state/omgeving",
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Ameland State adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/ameland-state/praktische-info",
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Ameland State",
+   "url": "https://www.landal.nl/parken/ameland-state/op-en-rond-het-park",
+   "bekeken": "2026-12-18"
+  }
+ ]
 }

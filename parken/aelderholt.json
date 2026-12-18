@@ -1,9 +1,172 @@
 {
  "slug": "aelderholt",
  "naam": "Aelderholt",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/aelderholt"
+ "website": "https://www.landal.nl/parken/aelderholt",
+ "plaats": "Aalden",
+ "ligging": "midden in de natuur, Drenthe",
+ "status": "volledig",
+ "nagekeken": "2026-12-18",
+ "samenvatting": "Landal Aelderholt in Aalden heeft een overdekt zwembad met een glijbaan van 60 meter, een peuterbad en een indoorspeelparadijs. Honden zijn welkom, onder meer in speciale hondenbungalows met omheinde tuin.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "wellness": true,
+  "water": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Speciaal peuterbad voor de allerkleinsten en kinderentertainment met Bollo.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Honden welkom",
+   "uitleg": "Hondenbungalow met omheinde tuin en een hondendouche op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Overdekt zwembad en indoorspeelparadijs op het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een glijbaan van 60 meter en een bubbelbad. Bij mooi weer is er een buitenzwembad in Zweeloo, ongeveer 10 min fietsen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Speciaal peuterbad voor de allerkleinsten."
+  ],
+  [
+   "Honden",
+   "Hondenbungalow met omheinde tuin, hondenmand, hondenafvalzakjes en voeder- en drinkbak. Op het park is een hondendouche."
+  ],
+  [
+   "Hondenvoorzieningen",
+   "Speciale hondenwandelroutes en een hondentoilet op het park."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelparadijs om te klimmen en te klauteren, en een atelier om te knutselen met gerecycled materiaal."
+  ],
+  [
+   "Kinderentertainment",
+   "Kinderentertainment met Bollo en een Fun- & Entertainmentteam."
+  ],
+  [
+   "Eten en drinken",
+   "Brasserie met terras met uitzicht op het water, een Snackbar en de Parkshop voor boodschappen."
+  ],
+  [
+   "Sport en spel",
+   "Squash, tennis, basketbal, beachvolleybal, airhockey, bowlen en Adventure Golf. Ook is er speciaal viswater op het park."
+  ],
+  [
+   "SkyFlyer",
+   "Achtbaan en tokkelbaan in één, met snelheden tot 40 km/u over een parcours van 120 meter."
+  ],
+  [
+   "Adres",
+   "7854 TZ Aalden"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis op dit park."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers zijn er tegen betaling."
+  ],
+  [
+   "Korting golf",
+   "20% korting op de standaardtarieven bij het Landal golfarrangement, bij starten tussen 09:00 en 13:00 uur van maart tot oktober. Daarna betaal je het reguliere tarief."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes en eventuele toeslagen, bijvoorbeeld voor een hond, staan niet op de pagina's die we gebruikt hebben. Kijk daarvoor bij het boeken.",
+ "huisjes": [
+  [
+   "Hondenbungalow",
+   "Speciale bungalow voor gasten met hond, met omheinde tuin, hondenmand, afvalzakjes en een voeder- en drinkbak."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Museumdorp Orvelte",
+   "8 km"
+  ],
+  [
+   "WILDLANDS Adventure Zoo",
+   "15 km"
+  ],
+  [
+   "Emmen",
+   "17 km"
+  ],
+  [
+   "Plopsa Indoor Coevorden",
+   "18 km"
+  ],
+  [
+   "Hunebedcentrum Borger",
+   "30 km"
+  ],
+  [
+   "Buitenzwembad Zweeloo",
+   "ongeveer 10 min fietsen"
+  ]
+ ],
+ "lat": 52.7975,
+ "lon": 6.70604,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Landal Aelderholt heeft een overdekt zwembad met een glijbaan die volgens het park 60 meter lang is. Je kunt er baantjes trekken of ontspannen in het bubbelbad. Voor de allerkleinsten is er een speciaal peuterbad.</p><p>Bij mooi weer kun je zwemmen in het buitenzwembad in Zweeloo, ongeveer 10 min fietsen van het park.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Je kunt wandelen of fietsen door de Drentse bossen en over de heide. Op het park zijn gewone en elektrische fietsen te huur. Direct naast het park ligt Drentse golfclub 'De Gelpenberg'.</p><p>Uitjes in de buurt: Museumdorp Orvelte en Zoo Bizar (8 km), WILDLANDS Adventure Zoo (15 km), Emmen (17 km), Plopsa Indoor Coevorden (18 km) en Herinneringscentrum Kamp Westerbork (23 km). Hunebedcentrum Borger ligt op 30 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Aelderholt in Aalden",
+   "url": "https://www.landal.nl/parken/aelderholt",
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Ontdek de omgeving van Aelderholt",
+   "url": "https://www.landal.nl/parken/aelderholt/omgeving",
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Aelderholt adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/aelderholt/praktische-info",
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Aelderholt",
+   "url": "https://www.landal.nl/parken/aelderholt/op-en-rond-het-park",
+   "bekeken": "2026-12-18"
+  }
+ ]
 }

@@ -4,112 +4,152 @@
  "provincie": "drenthe",
  "keten": "Landal en Roompot",
  "website": "https://www.hofvansaksen.nl/resort",
+ "lat": 52.97451,
+ "lon": 6.66729,
  "plaats": "Nooitgedacht",
  "ligging": "in de Drentse omgeving",
  "status": "volledig",
- "nagekeken": "2026-12-16",
- "samenvatting": "Vakantieresort in de Drentse omgeving waar je in boerderijen verblijft. Er is een zwemparadijs met glijbanen, een muzikaal peuterbad en het indoorspeelparadijs Harrewar.",
+ "nagekeken": "2026-12-18",
+ "samenvatting": "Hof van Saksen is een resort in Drenthe met luxe Saksische boerderijen en bungalows. Er zijn een zwemparadijs met glijbanen, een peuterbad en een indoorspeelparadijs.",
  "voorzieningen": {
+  "zwembad": "binnen",
   "glijbaan": true,
   "peuterbad": true,
   "binnenspeeltuin": true,
   "restaurant": true,
-  "water": true,
-  "zwembad": "binnen",
+  "tieners": true,
   "wellness": true
  },
  "geschikt": [
   {
    "voor": "Peuters",
-   "oordeel": "Peuterbad en Newborn boerderij",
-   "uitleg": "Er is een muzikaal peuterbad en een Newborn boerderij met onder meer wieg en flessenwarmer.",
+   "oordeel": "Peuterbad en newborn-boerderij",
+   "uitleg": "Muzikaal peuterbad en een Newborn boerderij met wieg en flessenwarmer.",
    "toon": "goed"
   },
   {
    "voor": "Bij regen",
-   "oordeel": "Veel om binnen te doen",
-   "uitleg": "Er is indoorspeelparadijs Harrewar en een zwemparadijs met overdekte glijbanen.",
+   "oordeel": "Indoorspeelparadijs",
+   "uitleg": "Indoorspeelparadijs Harrewar met klimrekken, glijbanen en ballenbak.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Tieners",
+   "oordeel": "Eigen host voor tieners",
+   "uitleg": "Er is een 10-er host speciaal voor tieners.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ontspanning",
+   "oordeel": "Massage en sauna",
+   "uitleg": "Op het resort kun je kiezen voor massage, gezichtsbehandeling of saunabezoek.",
    "toon": "goed"
   }
  ],
  "feiten": [
   [
    "Zwembad",
-   "Overdekt zwemparadijs met onder meer een speedslide, trechterglijbaan, bandenglijbanen en een 107 meter lange wildwaterbaan."
+   "Zwemparadijs met glijbanen, waaronder een overdekte bowl waterglijbaan en een wildwaterbaan van 107 meter."
   ],
   [
    "Voor de kleinsten",
-   "Muzikaal peuterbad met trommels en een piano; daarnaast een Newborn boerderij en oppasservice Ot & Sien."
+   "Muzikaal peuterbad, waar je ook op trommels en een piano kunt spelen."
   ],
   [
    "Binnen spelen",
-   "Indoorspeelparadijs Harrewar en de Bounz® Arena om te springen en te stuiteren."
+   "Indoorspeelparadijs Harrewar met klimrekken, glijbanen en een ballenbak, en de Bounz® Arena."
   ],
   [
    "Eten",
-   "Vier restaurants, een afhaalmenu van Snackrestaurant Rapido en privékoks en bezorgers voor in de accommodatie."
+   "Meerdere restaurants op het resort en een afhaalmenu van Snackrestaurant Rapido. Privékoks en bezorgers komen ook naar je accommodatie."
   ],
   [
-   "Aankomst",
-   "De accommodatie staat vanaf 16.00 uur klaar. De kinderboerderijen en Newborn staan om 15.00 uur klaar."
+   "Kinderactiviteiten",
+   "Kinder Academies, zoals de Knutsel, Techniek en Mode Academie."
   ],
   [
-   "Dag van aankomst",
-   "Met de digitale sleutel in de app heb je op de dag van aankomst al toegang tot het zwemparadijs."
+   "Oppas",
+   "Oppasservice Ot & Sien: een gediplomeerde oppas komt naar je eigen boerderij."
   ],
   [
    "Dagbezoek",
-   "Je kunt ook alleen een dag komen zwemmen en glijden in het zwemparadijs."
+   "Je kunt ook alleen een dagje komen zwemmen en van de glijbanen gaan."
   ],
   [
    "Adres",
    "Borgerderstraat 12, 9449 PA Nooitgedacht"
   ],
   [
-   "Wellness",
-   "Spa & Wellness met verschillende sauna's en baden"
+   "Aankomst",
+   "Je accommodatie staat vanaf 16.00 uur klaar. De kinderboerderijen en de Newborn boerderij staan om 15.00 uur klaar."
+  ],
+  [
+   "Handdoeken",
+   "Er liggen 2 handdoeken per persoon klaar in de accommodatie."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis wifi in alle accommodaties en hoofdgebouwen."
-  ],
-  [
-   "Handdoeken",
-   "Twee handdoeken per persoon liggen klaar in de accommodatie. Extra handdoeken bestel je via 'extra's' in je account; een bedrag noemt de bron niet."
   ]
  ],
- "kosten_toelichting": "De prijzenpagina noemt in de bron geen bedragen. Ook de kosten voor dagbezoek, extra handdoeken en eventuele huisdieren staan niet op de pagina's.",
+ "huisjes": [
+  [
+   "Luxe Saksische boerderij",
+   "Iedere luxe boerderij heeft een Nespresso-apparaat en Auping bedden."
+  ],
+  [
+   "Comfortabele bungalow",
+   "Alle accommodaties hebben Auping bedden."
+  ],
+  [
+   "Boerderij met extra's",
+   "Er zijn accommodaties met een sauna, een luxe bubbelbad of speciaal voor kinderen."
+  ],
+  [
+   "Newborn boerderij",
+   "Voor gezinnen met jonge kinderen: wieg, tummytub, flessenwarmer en videobabyfoon. De grotere broer of zus slaapt in een bedstee."
+  ]
+ ],
+ "schema": 2,
  "secties": [
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Volgens Hof van Saksen heeft het resort een zwemparadijs met onder meer de grootste overdekte bowl waterglijbaan van Nederland, de steilste speedslide van Nederland en de langste trechterglijbaan ter wereld. Er is ook een 107 meter lange wildwaterbaan.</p><p>De kleinsten kunnen terecht in het muzikale peuterbad. Met de digitale sleutel in de app heb je op de dag van aankomst al toegang tot het zwemparadijs.</p>"
+   "tekst": "<p>Volgens Hof van Saksen heeft het resort de grootste overdekte bowl waterglijbaan van Nederland, de steilste speedslide van Nederland, de langste trechterglijbaan ter wereld, de grootste indoor-bandenglijbaan ter wereld en de hoogste bandenglijbaan van de Benelux. Ook is er een wildwaterbaan van 107 meter.</p><p>De kleinsten kunnen terecht in het muzikale peuterbad. Op de dag van aankomst heb je met de digitale sleutel in de app al toegang tot het zwemparadijs.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het resort ligt in de Drentse omgeving. Je verblijft in boerderijen. Volgens Hof van Saksen kun je over het strand langs het meer van het resort wandelen.</p><p>In de boerderijen vind je een Nespresso-apparaat en Auping bedden. Ook staat er een haard en een privé jacuzzi. Over honden en winkels in de buurt zeggen de bronnen niets.</p>"
+   "tekst": "<p>Het resort ligt in de Drentse omgeving. Volgens Hof van Saksen bieden fraaie boerderijen er onderdak. Je kunt wandelen over het strand langs het meer van het resort.</p><p>In de app van het resort staan de hoogtepunten van de omgeving.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Hof van Saksen | Buitengewoon genieten in de prachtige Drentse omgeving",
    "url": "https://www.hofvansaksen.nl/resort",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Hof van Saksen | Comfort en luxe Saksische boerderijen",
+   "url": "https://www.hofvansaksen.nl/resort/accommodaties",
+   "bekeken": "2026-12-18"
   },
   {
    "naam": "Contact & vragen | Hof van Saksen",
    "url": "https://www.hofvansaksen.nl/resort/contact-en-vragen",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Last minutes op Hof van Saksen",
+   "url": "https://www.hofvansaksen.nl/resort/aanbiedingen/last-minutes",
+   "bekeken": "2026-12-18"
   },
   {
    "naam": "Midweekverblijf op Hof van Saksen",
    "url": "https://www.hofvansaksen.nl/resort/aanbiedingen/midweekverblijf",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-18"
   }
- ],
- "lat": 52.97451,
- "lon": 6.66729
+ ]
 }

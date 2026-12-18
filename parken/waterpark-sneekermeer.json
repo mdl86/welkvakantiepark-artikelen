@@ -1,9 +1,139 @@
 {
  "slug": "waterpark-sneekermeer",
  "naam": "Waterpark Sneekermeer",
- "plaats": "",
  "provincie": "friesland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/waterpark-sneekermeer"
+ "website": "https://www.landal.nl/parken/waterpark-sneekermeer",
+ "plaats": "Terherne",
+ "ligging": "direct aan het water, Sneekermeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-18",
+ "samenvatting": "Landal Waterpark Sneekermeer ligt in Terherne direct aan het water. Elke accommodatie heeft een eigen aanlegsteiger, van waaruit je het Sneekermeer op vaart.",
+ "voorzieningen": {
+  "water": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Watersport",
+   "oordeel": "Goed",
+   "uitleg": "Elke accommodatie heeft een eigen aanlegsteiger; een boot huur je in de buurt.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin ernaast",
+   "uitleg": "De speeltuin ligt op de naastgelegen camping, niet op het park zelf.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "8493 LX Terherne"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Aanlegsteiger",
+   "Elke accommodatie heeft een eigen aanlegsteiger."
+  ],
+  [
+   "Bootverhuur",
+   "Bootverhuur en een trailerhelling. Een boot huur je ook in de buurt van het park."
+  ],
+  [
+   "Speeltuin",
+   "Speeltuin(en) op de naastgelegen camping."
+  ],
+  [
+   "Recreatiestrand",
+   "Het park heeft een recreatiestrand aan het water."
+  ],
+  [
+   "Eten en drinken",
+   "Gourmetarrangement. Restaurants vind je in de omgeving van het park."
+  ],
+  [
+   "Receptie",
+   "Bij aankomst meld je je bij de receptie, waar je de sleutel van je accommodatie krijgt."
+  ],
+  [
+   "Elektrisch laden",
+   "Geen centrale laadstations op het park; een aantal accommodaties heeft een eigen laadstation.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers zijn er tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Wat een huisje kost, staat niet bij dit park. Ook een bedrag voor een hond of voor het huren van een boot is niet bekend.",
+ "afstanden": [
+  [
+   "Kameleondorp Terherne",
+   "1 km"
+  ],
+  [
+   "Museum Joure",
+   "11 km"
+  ],
+  [
+   "Sauna De Woudfennen",
+   "13 km"
+  ],
+  [
+   "Swimfun",
+   "14 km"
+  ],
+  [
+   "Sneek",
+   "21 km"
+  ],
+  [
+   "Leeuwarden",
+   "25 km"
+  ]
+ ],
+ "lat": 53.03863,
+ "lon": 5.76955,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Kameleondorp Terherne ligt op 1 km van het park. Sneek (21 km) heeft een historisch centrum en een waterskibaan, Leeuwarden (25 km) heeft onder meer het Fries Museum.</p><p>Voor een dagje uit met kinderen zijn er Museum Joure (11 km) en Swimfun (14 km), een subtropisch zwembad. Sauna De Woudfennen met negen verschillende sauna's ligt op 13 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek de omgeving van Waterpark Sneekermeer",
+   "url": "https://www.landal.nl/parken/waterpark-sneekermeer/omgeving",
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Waterpark Sneekermeer adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/waterpark-sneekermeer/praktische-info",
+   "bekeken": "2026-12-18"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Waterpark Sneekermeer",
+   "url": "https://www.landal.nl/parken/waterpark-sneekermeer/op-en-rond-het-park",
+   "bekeken": "2026-12-18"
+  }
+ ]
 }

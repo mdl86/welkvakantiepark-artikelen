@@ -4,48 +4,56 @@
  "provincie": "noord-brabant",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/de-katjeskelder",
+ "lat": 51.63088,
+ "lon": 4.83035,
  "plaats": "Oosterhout",
- "ligging": "in het bos, bij de Vrachelse Heide",
+ "ligging": "in het bos bij Oosterhout",
  "status": "volledig",
- "nagekeken": "2026-12-16",
- "samenvatting": "Vakantiepark De Katjeskelder in Oosterhout heeft vrijstaande bungalows midden in het bos. Er is een overdekt zwembad met 20 meter lange glijbaan, een buitenbad, een restaurant, een supermarkt en een Kids Club.",
+ "nagekeken": "2026-12-18",
+ "samenvatting": "Vakantiepark in Oosterhout met vrijstaande bungalows midden in het bos, een overdekt zwembad met glijbaan van 20 meter en een buitenbad. De Efteling ligt op 15 km.",
  "voorzieningen": {
   "zwembad": "binnen",
-  "bos": true,
-  "glijbaan": true,
   "peuterbad": true,
+  "glijbaan": true,
+  "bos": true,
   "restaurant": true,
   "supermarkt": true,
-  "hond": "ja"
+  "hond": "deels"
  },
  "geschikt": [
   {
    "voor": "Peuters",
-   "oordeel": "Peuterbad in beide baden",
-   "uitleg": "Overdekt bad én buitenbad hebben een peuterbad; binnen met glijbaan.",
+   "oordeel": "Peuterbad met glijbaan",
+   "uitleg": "Peuterbad met glijbaan binnen en een peuterbadje bij het buitenbad.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Overdekt zwembad met glijbaan van 20 meter en stroomversnelling.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Kids Club en Koos",
+   "uitleg": "Activiteitenprogramma met mascotte Koos, Kids Club en lasergame-zone.",
    "toon": "goed"
   },
   {
    "voor": "Hond",
-   "oordeel": "Huisdieren welkom",
-   "uitleg": "Hond aan de lijn, tenzij anders aangegeven.",
-   "toon": "goed"
-  },
-  {
-   "voor": "Ligging",
-   "oordeel": "Bos en heide direct vanaf park",
-   "uitleg": "Wandelen naar de Vrachelse Heide; Efteling op 15 km.",
-   "toon": "goed"
+   "oordeel": "Alleen in sommige huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
   }
  ],
  "feiten": [
   [
-   "Binnenzwembad",
-   "Overdekt zwembad met glijbaan van 20 meter en stroomversnelling; omheinde ligweide eromheen."
+   "Zwembad",
+   "Overdekt zwembad met glijbaan van 20 meter en stroomversnelling; volgens Landal het hele jaar door de trekpleister van het park."
   ],
   [
    "Buitenbad",
-   "Geopend tijdens weekenden en vakantieperiodes."
+   "Geopend tijdens weekenden en vakantieperiodes. De openingstijden staan in de Landal-app."
   ],
   [
    "Voor de kleinsten",
@@ -53,65 +61,109 @@
   ],
   [
    "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Hond aangelijnd houden, tenzij anders aangegeven."
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
   ],
   [
-   "Eten",
-   "Restaurant met binnen- en buitenterras, snackbar (bestellen via orderkiosk, betalen alleen met pinpas of mobiel) en supermarkt met slijterij."
+   "Eten en drinken",
+   "Restaurant met overdekt terras en buitenterras, snackbar en supermarkt met slijterij. Een gourmet- of BBQ-pakket bestel je vooraf."
   ],
   [
-   "Aankomst",
-   "Direct doorrijden naar de accommodatie; openen met de digitale sleutel in de Landal-app."
+   "Kids Club",
+   "Het hele jaar door een activiteitenprogramma met mascotte Koos, met onder meer kinderkunst en een heksenspeurtocht door het bos."
   ],
   [
    "Adres",
    "4904 SG Oosterhout"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis op dit park (zie de actievoorwaarden van Landal)."
   ],
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
   ],
   [
-   "Niet-gasten zwembad",
-   "Vooraf bellen met de receptie: 0162 453 539."
-  ]
- ],
- "kosten": [
+   "Fietsverhuur",
+   "Je kunt op het park een fiets huren; de prijs wordt niet genoemd."
+  ],
   [
-   "Kids eten gratis",
-   "Tijdens de zomervakantie dineren kinderen tot en met 10 jaar gratis op het park; zie de actievoorwaarden op de Landal-pagina."
+   "Eindschoonmaak",
+   "Je kunt zelf schoonmaken of een eindschoonmaak bijboeken; de prijs wordt niet genoemd."
   ]
  ],
- "kosten_toelichting": "Prijzen van bungalows, kosten voor een hond en eventuele extra kosten (bijvoorbeeld eindschoonmaak, fietshuur, bowlen) staan niet op de pagina. Eindschoonmaak kun je wel bijboeken, maar de bron noemt geen bedrag.",
+ "kosten_toelichting": "Prijzen van de huisjes, de fietsverhuur, de eindschoonmaak en de eetpakketten staan niet op de pagina. Kosten voor een hond worden niet genoemd.",
+ "huisjes": [
+  [
+   "Vrijstaande bungalows",
+   "Liggen midden in het bos; er zijn bungalows voor maximaal 22 personen."
+  ],
+  [
+   "Campingplekken",
+   "Op het park zijn ook campingplekken; die boek je via www.landalcamping.nl."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Breda",
+   "8 km"
+  ],
+  [
+   "Efteling",
+   "15 km"
+  ],
+  [
+   "Natuurgebied De Vrachelse Heide",
+   "2 km"
+  ],
+  [
+   "Pannekoeckershuys",
+   "2 km"
+  ],
+  [
+   "Nationaal Park Loonse en Drunense Duinen",
+   "21 km"
+  ],
+  [
+   "Safaripark Beekse Bergen",
+   "23 km"
+  ]
+ ],
+ "schema": 2,
  "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad heeft een glijbaan van 20 meter lang, een stroomversnelling en een peuterbad met glijbaan. Volgens Landal is dit zwembad het hele jaar door de trekpleister van het park. De openingstijden staan in de Landal-app.</p><p>Het buitenbad is geopend tijdens weekenden en vakantieperiodes. Ook daar is een peuterbadje. Rondom het zwembad ligt een omheinde ligweide. Wie niet op het park verblijft, belt vooraf de receptie (0162 453 539).</p>"
+  },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>De Vrachelse Heide (149 ha, vooral naaldbos met resten heide en stuifzand) ligt op 2 km en is te voet vanaf het park te bereiken. Breda ligt op 8 km, de Efteling op 15 km en Nationaal Park Loonse en Drunense Duinen op 21 km.</p><p>Dichtbij zijn ook Pannekoeckershuys (2 km), Brouwerij Bourgogne Kruis (2 km) en kinderboerderij MEK (4 km).</p>"
+   "tekst": "<p>Je loopt vanaf het park de Vrachelse Heide op, een natuurgebied van 149 ha met vooral naaldbos en resten van heide en stuifzand. Het ligt volgens Landal op 2 km van het park. Breda ligt op 8 km en de Efteling op 15 km.</p><p>Verder weg liggen het Nationaal Park Loonse en Drunense Duinen (21 km) en Safaripark Beekse Bergen (23 km). Dichtbij zijn onder meer het Pannekoeckershuys en Brouwerij Bourgogne Kruis (beide 2 km) en Kinderboerderij MEK (4 km).</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek en boek Vakantiepark De Katjeskelder",
    "url": "https://www.landal.nl/parken/de-katjeskelder",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-18"
   },
   {
    "naam": "Ontdek de omgeving van De Katjeskelder",
    "url": "https://www.landal.nl/parken/de-katjeskelder/omgeving",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-18"
   },
   {
    "naam": "De Katjeskelder adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/de-katjeskelder/praktische-info",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-18"
   },
   {
    "naam": "Faciliteiten op De Katjeskelder",
    "url": "https://www.landal.nl/parken/de-katjeskelder/op-en-rond-het-park",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-18"
   }
- ],
- "lat": 51.63088,
- "lon": 4.83035
+ ]
 }

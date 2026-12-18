@@ -1,11 +1,11 @@
 [
 {
 "slug": "aelderholt",
-"versie": 1
+"versie": 2
 },
 {
 "slug": "ameland-state",
-"versie": 1
+"versie": 2
 },
 {
 "slug": "amerongse-berg",
@@ -161,7 +161,7 @@
 },
 {
 "slug": "de-katjeskelder",
-"versie": 3
+"versie": 4
 },
 {
 "slug": "de-lommerbergen",
@@ -489,7 +489,7 @@
 },
 {
 "slug": "het-land-van-bartje",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "het-vennenbos",
@@ -501,7 +501,7 @@
 },
 {
 "slug": "hof-van-saksen",
-"versie": 5
+"versie": 6
 },
 {
 "slug": "hoog-vaals",
@@ -1021,7 +1021,7 @@
 },
 {
 "slug": "waterpark-sneekermeer",
-"versie": 1
+"versie": 2
 },
 {
 "slug": "waterpark-terherne",
