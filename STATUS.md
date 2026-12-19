@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 16 december 2026 (thema 1.1.3 en plugin 1.0.2 live, 266 parken in het bestand; 248 parken in het bestand).
+Laatst bijgewerkt: 19 december 2026 (thema 1.1.3 en plugin 1.0.2 live, 266 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -82,6 +82,7 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - 17 december 2026, middag: de negen Center Parcs-parken met de hand naar schema 2 gebracht via Chrome (de robot wordt door centerparcs.nl geweigerd). Bron: de eigen pagina's `/cottages` (soorten cottages en personen) en `/route` (afstanden naar station en luchthaven, aankomst vanaf 10 uur, cottage vanaf 16 uur, vertrek vóór 10 uur). Live gecontroleerd: alle negen tonen Huisjes, Ligging en kaart; privacyscan 35 pagina's schoon. Let op: als de robot deze parken later opnieuw nakijkt, mislukt dat waarschijnlijk weer; dan opnieuw via Chrome.
 
 - 17 december 2026, 16:50: Search Console (account info@, /u/1/) indexering aangevraagd voor bijkomende-kosten-vakantiepark, voorjaarsvakantie-vakantiepark, port-greve, beach-resort-kamperland, noordzee-resort-vlissingen, center-parcs-de-eemhof, center-parcs-port-zelande, center-parcs-park-zandvoort. Drenthe stond al in Google. Coldenhove: verzoek afgewezen, de live test van Google zag nog 'noindex' (oude toestand van toen het park 'basis' was); de publieke pagina heeft nu geen noindex en een juiste canonical. Morgen opnieuw aanvragen; als het weer mislukt, de live test bekijken (mogelijk een oude mobiele cache). Werkwijze: URL in de inspectiebalk, 'Indexering aanvragen', wachten op de melding. Nog aan te vragen: overige Center Parcs-parken (huttenheugte, kempervennen, heijderbos, meerdal, limburgse-peel, parc-sandur).
+- 18 december 2026, parkenrun 10:41 UTC: Hof van Saksen, Het Land van Bartje, De Katjeskelder, Waterpark Sneekermeer, Aelderholt en Ameland State nagekeken (laatste drie nieuw volledig). Gids 12:22 UTC: toeristenbelasting-vakantiepark (in orde). Ochtendcontrole 19 december: 'volgens Landal' en dergelijke weggehaald, dubbele/vage kostenregels bij Katjeskelder en Ameland State weg, Ameland State zee aan, Aelderholt geen wellness (alleen bubbelbad). Chrome was die ochtend niet bereikbaar: niet live nagekeken, geen privacyscan, geen indexering (nog aanvragen: Coldenhove, overige Center Parcs, Sneekermeer, Aelderholt, Ameland State, toeristenbelasting-vakantiepark), netwerken niet nagekeken.
 - Dagelijkse controle: geplande taak 'Dagelijkse controle welkvakantiepark' elke ochtend 8:52 (Amsterdam), alleen melding in de app.
 
 ## Nog te doen
