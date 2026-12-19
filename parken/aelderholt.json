@@ -15,7 +15,6 @@
   "glijbaan": true,
   "binnenspeeltuin": true,
   "restaurant": true,
-  "wellness": true,
   "water": true,
   "hond": "deels"
  },
@@ -99,7 +98,7 @@
    "20% korting op de standaardtarieven bij het Landal golfarrangement, bij starten tussen 09:00 en 13:00 uur van maart tot oktober. Daarna betaal je het reguliere tarief."
   ]
  ],
- "kosten_toelichting": "Prijzen van de huisjes en eventuele toeslagen, bijvoorbeeld voor een hond, staan niet op de pagina's die we gebruikt hebben. Kijk daarvoor bij het boeken.",
+ "kosten_toelichting": "Prijzen van de huisjes en eventuele toeslagen, bijvoorbeeld voor een hond, staan niet op de site van het park. Kijk daarvoor bij het boeken.",
  "huisjes": [
   [
    "Hondenbungalow",
@@ -139,7 +138,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Landal Aelderholt heeft een overdekt zwembad met een glijbaan die volgens het park 60 meter lang is. Je kunt er baantjes trekken of ontspannen in het bubbelbad. Voor de allerkleinsten is er een speciaal peuterbad.</p><p>Bij mooi weer kun je zwemmen in het buitenzwembad in Zweeloo, ongeveer 10 min fietsen van het park.</p>"
+   "tekst": "<p>Landal Aelderholt heeft een overdekt zwembad met een glijbaan van 60 meter. Je kunt er baantjes trekken of ontspannen in het bubbelbad. Voor de allerkleinsten is er een speciaal peuterbad.</p><p>Bij mooi weer kun je zwemmen in het buitenzwembad in Zweeloo, ongeveer 10 min fietsen van het park.</p>"
   },
   {
    "titel": "Omgeving",

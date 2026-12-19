@@ -49,7 +49,7 @@
  "feiten": [
   [
    "Zwembad",
-   "Overdekt zwembad met glijbaan van 20 meter en stroomversnelling; volgens Landal het hele jaar door de trekpleister van het park."
+   "Overdekt zwembad met glijbaan van 20 meter en stroomversnelling."
   ],
   [
    "Buitenbad",
@@ -84,14 +84,6 @@
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Fietsverhuur",
-   "Je kunt op het park een fiets huren; de prijs wordt niet genoemd."
-  ],
-  [
-   "Eindschoonmaak",
-   "Je kunt zelf schoonmaken of een eindschoonmaak bijboeken; de prijs wordt niet genoemd."
   ]
  ],
  "kosten_toelichting": "Prijzen van de huisjes, de fietsverhuur, de eindschoonmaak en de eetpakketten staan niet op de pagina. Kosten voor een hond worden niet genoemd.",
@@ -136,12 +128,12 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het overdekte zwembad heeft een glijbaan van 20 meter lang, een stroomversnelling en een peuterbad met glijbaan. Volgens Landal is dit zwembad het hele jaar door de trekpleister van het park. De openingstijden staan in de Landal-app.</p><p>Het buitenbad is geopend tijdens weekenden en vakantieperiodes. Ook daar is een peuterbadje. Rondom het zwembad ligt een omheinde ligweide. Wie niet op het park verblijft, belt vooraf de receptie (0162 453 539).</p>"
+   "tekst": "<p>Het overdekte zwembad heeft een glijbaan van 20 meter lang, een stroomversnelling en een peuterbad met glijbaan. De openingstijden staan in de Landal-app.</p><p>Het buitenbad is geopend tijdens weekenden en vakantieperiodes. Ook daar is een peuterbadje. Rondom het zwembad ligt een omheinde ligweide. Wie niet op het park verblijft, belt vooraf de receptie (0162 453 539).</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Je loopt vanaf het park de Vrachelse Heide op, een natuurgebied van 149 ha met vooral naaldbos en resten van heide en stuifzand. Het ligt volgens Landal op 2 km van het park. Breda ligt op 8 km en de Efteling op 15 km.</p><p>Verder weg liggen het Nationaal Park Loonse en Drunense Duinen (21 km) en Safaripark Beekse Bergen (23 km). Dichtbij zijn onder meer het Pannekoeckershuys en Brouwerij Bourgogne Kruis (beide 2 km) en Kinderboerderij MEK (4 km).</p>"
+   "tekst": "<p>Je loopt vanaf het park de Vrachelse Heide op, een natuurgebied van 149 ha met vooral naaldbos en resten van heide en stuifzand. Het ligt op 2 km van het park. Breda ligt op 8 km en de Efteling op 15 km.</p><p>Verder weg liggen het Nationaal Park Loonse en Drunense Duinen (21 km) en Safaripark Beekse Bergen (23 km). Dichtbij zijn onder meer het Pannekoeckershuys en Brouwerij Bourgogne Kruis (beide 2 km) en Kinderboerderij MEK (4 km).</p>"
   }
  ],
  "bronnen": [

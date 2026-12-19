@@ -11,7 +11,8 @@
  "nagekeken": "2026-12-18",
  "samenvatting": "Appartementencomplex met 85 appartementen op Ameland, in de buurt van het dorp Nes. Het strand ligt op 100 meter lopen. Huisdieren zijn welkom op het park en in een aantal accommodaties.",
  "voorzieningen": {
-  "hond": "deels"
+  "hond": "deels",
+  "zee": true
  },
  "geschikt": [
   {
@@ -69,19 +70,11 @@
    "Gratis wifi in alle accommodaties."
   ],
   [
-   "Wasserette",
-   "Wasmachines en drogers op het park, tegen betaling."
-  ],
-  [
-   "Fietsverhuur",
-   "Fietsen huren kan op het park, ook elektrische fietsen."
-  ],
-  [
    "Parkeren vasteland",
    "Parkeren op het vasteland kan tegen betaling op het parkeerterrein."
   ]
  ],
- "kosten_toelichting": "Wat een verblijf kost en wat een hond extra kost, is niet bekend. Ook de prijs van de wasserette en de fietsverhuur is niet bekend.",
+ "kosten_toelichting": "Wat een verblijf kost en wat een hond extra kost, is niet bekend. Fietsen huren (ook elektrisch) en de wasserette kunnen op het park, tegen betaling.",
  "huisjes": [
   [
    "Appartement",
@@ -121,7 +114,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het strand is 100 meter lopen. Volgens Landal liggen op Ameland bos, duinen, strand en kwelders. In de natuurgebieden Het Oerd en De Ballumerduinen zie je zeldzame bloemen, planten, vogels en wild.</p><p>Uitjes in de buurt zijn het Natuurcentrum Ameland (1 km), Museum Swartwoude (4 km) en de Rondvaart Robbentochten over de Waddenzee (4 km). Een tocht duurt circa twee uur.</p>"
+   "tekst": "<p>Het strand is 100 meter lopen. Op Ameland liggen bos, duinen, strand en kwelders. In de natuurgebieden Het Oerd en De Ballumerduinen zie je zeldzame bloemen, planten, vogels en wild.</p><p>Uitjes in de buurt zijn het Natuurcentrum Ameland (1 km), Museum Swartwoude (4 km) en de Rondvaart Robbentochten over de Waddenzee (4 km). Een tocht duurt circa twee uur.</p>"
   },
   {
    "titel": "Spelen en binnen",
