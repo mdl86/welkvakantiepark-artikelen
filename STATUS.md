@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 19 december 2026 (thema 1.2.0 en plugin 1.0.2 live, 266 parken in het bestand).
+Laatst bijgewerkt: 19 december 2026 (thema 1.2.1 en plugin 1.0.2 live, 266 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 

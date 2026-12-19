@@ -53,6 +53,22 @@ function wkp_vergelijk_paren() {
 	);
 }
 
+/**
+ * Wat heb je eraan? Eén zin per wens, voor het korte antwoord bovenaan een lijst.
+ */
+function wkp_lijst_voordeel( $wens ) {
+	$z = array(
+		'zwembad'  => 'Daar kun je ook bij slecht weer zwemmen.',
+		'hond'     => 'Let bij het boeken op het huisje: vaak mag de hond alleen in een deel van de huisjes mee.',
+		'peuters'  => 'Fijn met kleine kinderen: een ondiep bad waar ze veilig kunnen spetteren.',
+		'bos'      => 'Je loopt of fietst zo vanaf je huisje het bos in.',
+		'zee'      => 'Het strand ligt dichtbij.',
+		'wellness' => 'Zo kun je een paar uur ontspannen zonder het park af te gaan.',
+		'regen'    => 'Met een overdekt zwembad of een binnenspeeltuin is er ook bij regen genoeg te doen.',
+	);
+	return isset( $z[ $wens ] ) ? $z[ $wens ] : '';
+}
+
 const WKP_LIJST_MIN     = 3; // Zo veel nagekeken parken moet een landelijke lijst hebben voordat Google hem ziet.
 const WKP_LIJST_MIN_PROV = 4; // En een lijst voor één provincie.
 const WKP_VERGELIJK_MIN = 5; // Zo veel nagekeken parken per keten voor een vergelijking.
@@ -167,7 +183,8 @@ function wkp_keten_samenvatting( $sleutel ) {
 	$parken = wkp_keten_parken( $sleutel );
 	$n      = count( $parken );
 	$s      = array( 'n' => $n, 'totaal' => count( wkp_keten_parken( $sleutel, false ) ), 'prov' => array(), 'wens' => array(), 'hondkosten' => array(), 'aankomst' => array() );
-	$s['bekend'] = array();
+	$s['bekend']     = array();
+	$s['hond_deels'] = 0;
 	foreach ( array( 'zwembad', 'hond', 'peuters', 'wellness', 'bos', 'zee' ) as $w ) {
 		$s['wens'][ $w ]   = 0;
 		$s['bekend'][ $w ] = 0;
@@ -176,6 +193,9 @@ function wkp_keten_samenvatting( $sleutel ) {
 		$p = $r['p'];
 		if ( ! empty( $p['provincie'] ) ) {
 			$s['prov'][ $p['provincie'] ] = true;
+		}
+		if ( isset( $p['voorzieningen']['hond'] ) && 'deels' === $p['voorzieningen']['hond'] ) {
+			$s['hond_deels']++;
 		}
 		foreach ( array_keys( $s['wens'] ) as $w ) {
 			$past = wkp_past( $p, $w );
@@ -239,7 +259,7 @@ function wkp_route() {
 		if ( isset( $defs[ $suf ] ) && ( '' === $prov || isset( wkp_provincies()[ $prov ] ) ) ) {
 			$d      = $defs[ $suf ];
 			$aantal = wkp_lijst_aantal( $suf, $prov );
-			$titel  = $prov ? 'Vakantieparken ' . $d[2] . ' ' . wkp_regio_in( $prov ) : $d[1];
+			$titel  = $prov ? 'Vakantieparken ' . wkp_regio_in( $prov ) . ' ' . $d[2] : $d[1];
 			$route  = array(
 				'soort'        => 'lijst',
 				'suf'          => $suf,

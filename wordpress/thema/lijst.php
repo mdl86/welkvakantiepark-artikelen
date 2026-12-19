@@ -19,18 +19,11 @@ get_header();
 		<h1><?php echo esc_html( $r['titel'] ); ?></h1>
 		<p class="wkp-kort"><mark>Kort antwoord</mark>
 			<?php
+			$waar = $prov ? ' ' . wkp_regio_in( $prov ) : '';
 			if ( $aantal ) {
-				echo esc_html(
-					sprintf(
-						'%1$s %2$s %3$s%4$s. Alle gegevens komen van de eigen site van het park; bij elk park zie je wanneer we het hebben nagekeken.',
-						$aantal,
-						1 === $aantal ? 'nagekeken park' : 'nagekeken parken',
-						$d[2],
-						$prov ? ' ' . wkp_regio_in( $prov ) : ' in ons overzicht'
-					)
-				);
+				echo esc_html( sprintf( '%1$s %2$s%3$s %4$s. %5$s Per park zie je meteen wat er wel en niet is, en wat er bij de prijs komt.', $aantal, 1 === $aantal ? 'vakantiepark' : 'vakantieparken', $waar, $d[2], wkp_lijst_voordeel( $r['wens'] ) ) );
 			} else {
-				echo esc_html( 'We hebben nog geen park ' . $d[2] . ( $prov ? ' ' . wkp_regio_in( $prov ) : '' ) . ' nagekeken. We kijken elke dag nieuwe parken na, dus deze lijst groeit.' );
+				echo esc_html( 'We hebben nog geen vakantiepark ' . $d[2] . $waar . ' nagekeken. Deze lijst groeit elke dag; kijk intussen in het volledige overzicht.' );
 			}
 			?>
 		</p>
@@ -39,11 +32,6 @@ get_header();
 	<?php if ( $prov && wkp_sfeerfoto( $prov ) ) : ?>
 		<figure class="wkp-regiobeeld"><?php echo wkp_sfeer_img( $prov, 'large', 'eager' ); // Al ontsnapt. ?><figcaption>Sfeerbeeld van de streek, geen foto van een park</figcaption></figure>
 	<?php endif; ?>
-
-	<div class="wkp-regiotekst">
-		<p><?php echo esc_html( $d[3] ); ?></p>
-		<p>Op deze lijst staan alleen parken die we zelf hebben nagekeken. Parken die we nog niet hebben nagekeken, vind je in <a href="<?php echo esc_url( $prov ? add_query_arg( 'wens', $r['wens'], wkp_regio_link( $prov ) ) : add_query_arg( 'wens', $r['wens'], get_post_type_archive_link( 'park' ) ) ); ?>">het volledige overzicht</a>. Stand van <?php echo esc_html( $nu ); ?>.</p>
-	</div>
 
 	<?php if ( $parken ) : ?>
 		<ol class="wkp-parken">
@@ -54,6 +42,11 @@ get_header();
 			?>
 		</ol>
 	<?php endif; ?>
+
+	<section class="wkp-regiotekst">
+		<h2 style="font-size:22px">Hoe komt deze lijst tot stand?</h2>
+		<p class="wkp-klein"><?php echo esc_html( $d[3] ); ?> We zetten alleen parken op de lijst die we zelf hebben nagekeken; de rest vind je in <a href="<?php echo esc_url( $prov ? add_query_arg( 'wens', $r['wens'], wkp_regio_link( $prov ) ) : add_query_arg( 'wens', $r['wens'], get_post_type_archive_link( 'park' ) ) ); ?>">het volledige overzicht</a>. Stand van <?php echo esc_html( $nu ); ?>.</p>
+	</section>
 
 	<?php
 	// Dezelfde lijst in andere provincies, en andere lijsten in deze provincie.
