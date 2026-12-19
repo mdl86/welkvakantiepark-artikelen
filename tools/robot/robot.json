@@ -3,7 +3,7 @@
   "model_schrijven": "claude-sonnet-5-5",
   "model_controle": "claude-sonnet-5-5",
   "model_klein": "claude-haiku-5-5",
-  "parken_per_run": 6,
+  "parken_per_run": 10,
   "max_paginas": 8,
   "woorden_per_bron": 2500,
   "herzien_na_dagen": 90,
