@@ -1,10 +1,157 @@
 {
  "slug": "appartementencomplex-bosch-en-zee",
  "naam": "Appartementencomplex Bosch en Zee",
- "plaats": "De Koog",
  "provincie": "noord-holland",
- "status": "basis",
  "eiland": true,
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/appartementencomplex-bosch-en-zee"
+ "website": "https://www.landal.nl/parken/appartementencomplex-bosch-en-zee",
+ "plaats": "De Koog",
+ "ligging": "op Texel, bij De Koog",
+ "status": "volledig",
+ "nagekeken": "2026-12-19",
+ "samenvatting": "Kleinschalig appartementencomplex in De Koog op Texel, op 10 minuten lopen van het dorpscentrum. Op het park is een buitenzwembad (mei tot september) en gasten zwemmen gratis in zwemparadijs Calluna.",
+ "voorzieningen": {
+  "zwembad": "buiten",
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aangelijnd",
+   "uitleg": "Huisdieren mogen op het park en in een aantal appartementen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kleintjes",
+   "oordeel": "Speeltuin op het park",
+   "uitleg": "Schommels, klimrek en piratenschip voor de kleinste bezoekers.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Dorp op loopafstand",
+   "uitleg": "Het centrum van De Koog ligt op 10 minuten lopen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Knus, kleinschalig park",
+   "uitleg": "Volgens Landal kom je er volledig tot rust.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Buitenzwembad",
+   "Op het park, geopend van mei tot september."
+  ],
+  [
+   "Zwemparadijs Calluna",
+   "Familiebad met onder andere een glijbaan en een golfslagbad, op loopafstand van het park."
+  ],
+  [
+   "Speeltuin",
+   "Voor de kleinste bezoekers, met schommels, klimrek en piratenschip."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal appartementen. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Broodjesservice",
+   "Op het park kun je gebruikmaken van de broodjesservice voor verse broodjes 's ochtends."
+  ],
+  [
+   "Restaurants",
+   "In het centrum van De Koog zijn volgens Landal veel restaurants en terrassen."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park huur je gewone fietsen, elektrische fietsen, mountainbikes en een bolderwagen."
+  ],
+  [
+   "Adres",
+   "1796 CD De Koog (Texel)"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Zwemparadijs Calluna",
+   "Gasten hebben gratis toegang."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de appartementen, de fietsverhuur en de broodjesservice zijn niet bekend, en ook niet wat een huisdier kost.",
+ "huisjes": [
+  [
+   "Appartement",
+   "Een aantal appartementen is geschikt voor huisdieren. Parkeren kan bij of in de buurt van de accommodatie, afhankelijk van het type."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "Binnen een kwartier fietsen"
+  ],
+  [
+   "Dorpscentrum De Koog",
+   "10 minuten lopen"
+  ],
+  [
+   "Nationaal Park De Duinen van Texel",
+   "2 km"
+  ],
+  [
+   "Ecomare",
+   "2 km"
+  ],
+  [
+   "Karting Texel",
+   "4 km"
+  ],
+  [
+   "Vuurtoren Texel",
+   "11 km"
+  ]
+ ],
+ "lat": 53.09377,
+ "lon": 4.76984,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park ligt een buitenzwembad, dat van mei tot september geopend is. Overdekt zwemmen in de buurt is volgens Landal ook mogelijk.</p><p>Gasten hebben gratis toegang tot zwemparadijs Calluna op Kustpark Texel. Dat is een familiebad met onder andere een glijbaan en een golfslagbad, op loopafstand van het park.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt op 10 minuten lopen van het centrum van De Koog, met winkels, terrassen en restaurants. Het strand is volgens Landal binnen een kwartier te bereiken met de fiets.</p><p>Op 2 km liggen Nationaal Park De Duinen van Texel en natuurmuseum Ecomare. Verder zijn er Karting Texel (4 km), de Texelse bierbrouwerij (7 km) en de vuurtoren van Texel (11 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Appartementencomplex Bosch en Zee in De Koog",
+   "url": "https://www.landal.nl/parken/appartementencomplex-bosch-en-zee",
+   "bekeken": "2026-12-19"
+  },
+  {
+   "naam": "Ontdek de omgeving van Appartementencomplex Bosch en Zee",
+   "url": "https://www.landal.nl/parken/appartementencomplex-bosch-en-zee/omgeving",
+   "bekeken": "2026-12-19"
+  },
+  {
+   "naam": "Appartementencomplex Bosch en Zee adres, route & plattegrond",
+   "url": "https://www.landal.nl/parken/appartementencomplex-bosch-en-zee/praktische-info",
+   "bekeken": "2026-12-19"
+  },
+  {
+   "naam": "Appartementencomplex Bosch en Zee",
+   "url": "https://www.landal.nl/parken/appartementencomplex-bosch-en-zee/op-en-rond-het-park",
+   "bekeken": "2026-12-19"
+  }
+ ]
 }

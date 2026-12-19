@@ -4,123 +4,171 @@
  "provincie": "gelderland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/miggelenberg",
+ "lat": 52.13052,
+ "lon": 5.89764,
  "plaats": "Hoenderloo",
  "ligging": "in de bossen van de Veluwe",
  "status": "volledig",
- "nagekeken": "2026-12-16",
- "samenvatting": "Landal Miggelenberg ligt midden in de bossen van de Veluwe, bij Hoenderloo. Het park heeft een overdekt zwembad met peuterbad, het Avonturenhof met waterspeelplaats en hondenbungalows.",
+ "nagekeken": "2026-12-19",
+ "samenvatting": "Landal Miggelenberg ligt midden in de bossen van de Veluwe bij Hoenderloo. Het park heeft een overdekt zwembad met peuterbad, het Avonturenhof voor kinderen, vrijstaande bungalows en hondenbungalows.",
  "voorzieningen": {
   "zwembad": "binnen",
   "peuterbad": true,
   "glijbaan": true,
-  "bos": true,
   "restaurant": true,
-  "wellness": true,
-  "hond": "deels"
+  "bos": true,
+  "hond": "deels",
+  "wellness": true
  },
  "geschikt": [
   {
    "voor": "Peuters",
    "oordeel": "Peuterbad aanwezig",
-   "uitleg": "De allerkleinsten spetteren in het peuterbad van het overdekte zwembad.",
+   "uitleg": "Er is een peuterbad voor de allerkleinsten in het overdekte zwembad.",
    "toon": "goed"
   },
   {
    "voor": "Hond",
-   "oordeel": "Hondenbungalows beschikbaar",
+   "oordeel": "Hondenbungalows",
    "uitleg": "Hondenbungalow met bench, mand en omheining; ook een hondendouche op het park.",
    "toon": "goed"
   },
   {
    "voor": "Bij regen",
    "oordeel": "Overdekt zwembad",
-   "uitleg": "Bij minder mooi weer kun je zwemmen met stroomversnelling en glijbaan.",
+   "uitleg": "Het overdekte zwembad heeft een glijbaan en een stroomversnelling.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Midden in het bos",
+   "uitleg": "Vrijstaande bungalows in de bossen; Nationaal Park De Hoge Veluwe ligt op 3 km.",
    "toon": "goed"
   }
  ],
  "feiten": [
   [
    "Zwembad",
-   "Overdekt zwembad met stroomversnelling, kinderglijbaan, whirlpool, bruisbank en waterattracties."
+   "Overdekt zwembad met stroomversnelling, kinderglijbaan, whirlpool en bruisbank."
   ],
   [
    "Voor de kleinsten",
-   "Peuterbad, waterspeelplaats, zandbak en kinderspeelhoek. De Bollo Club heeft een programma voor de allerkleinsten (met begeleiding)."
+   "Peuterbad voor de allerkleinsten."
   ],
   [
-   "Huisdieren",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven."
+   "Honden",
+   "Hondenbungalow met bench, mand en omheining. Er is een hondendouche en honden zijn welkom in de Brasserie."
   ],
   [
-   "Hondenbungalow",
-   "Speciale hondenbungalow met bench, mand en omheining. De hond is welkom in de Brasserie."
+   "Kinderen",
+   "Avonturenhof met torens en glijbanen, waterspeelplaats, airtrampoline en Bollo Club."
   ],
   [
-   "Eten en drinken",
-   "Brasserie (ook Kas Brasserie), Snackbar, Parkshop en terras."
+   "Eten",
+   "Brasserie met terras, Snackbar en Parkshop."
   ],
   [
-   "Snackbar",
-   "Versbereide pizza, frietjes en ijs."
+   "Sport en spel",
+   "Jeu de boules, bowlen, boogschieten, zipline, airhockey, minigolf en poolbiljart."
   ],
   [
-   "Aankomst",
-   "Je rijdt bij aankomst meteen door naar je accommodatie en opent die met de digitale sleutel in de Landal-app."
+   "Beautysalon",
+   "Massage, gezichtsbehandeling en voetenbad op woensdag, donderdag en zaterdag."
+  ],
+  [
+   "Terrein",
+   "Heuvelachtig landschap; veel parkpaden hebben trappen of steilere stukken.",
+   "nee"
   ],
   [
    "Adres",
    "7351 BP Hoenderloo"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis op het park."
   ],
   [
    "Wifi",
    "Gratis wifi op het hele park."
   ],
   [
-   "Heuvelachtig park",
-   "Het park ligt in een heuvelachtig landschap; veel parkpaden hebben trappen of steilere stukken.",
-   "nee"
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
   ]
  ],
- "kosten": [
+ "kosten_toelichting": "Prijzen van de huisjes en van fietsverhuur staan niet op de pagina. Ook staat er niet wat een hond kost of of zwembadtoegang is inbegrepen.",
+ "huisjes": [
   [
-   "Kids eten gratis",
-   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het park."
+   "Vrijstaande bungalow",
+   "Staat tussen de bomen in het bos van de Veluwe."
   ],
   [
-   "Wasserette",
-   "Wasmachines en drogers zijn er tegen betaling."
+   "Hondenbungalow",
+   "Met bench, mand en omheining voor de hond."
   ]
  ],
- "kosten_toelichting": "Prijzen van verblijf, toeslag voor een hond, fietshuur, activiteiten en beautybehandelingen staan niet op de pagina's. Of zwembadtoegang is inbegrepen, noemen de bronnen voor dit park niet.",
+ "afstanden": [
+  [
+   "Hoenderloo (dorp)",
+   "3 km"
+  ],
+  [
+   "Nationaal Park De Hoge Veluwe",
+   "3 km"
+  ],
+  [
+   "Apenheul",
+   "13 km"
+  ],
+  [
+   "Burgers' Zoo",
+   "17 km"
+  ],
+  [
+   "Julianatoren",
+   "17 km"
+  ],
+  [
+   "Deventer",
+   "34 km"
+  ]
+ ],
+ "schema": 2,
  "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad heeft een stroomversnelling en een glijbaan voor de kinderen. De allerkleinsten spetteren in het peuterbad. Ook is er een whirlpool en een bruisbank.</p><p>Er is ook een waterspeelplaats.</p>"
+  },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Nationaal Park De Hoge Veluwe en het dorp Hoenderloo liggen elk 3 km van het park. In Nationaal Park De Hoge Veluwe kun je fietsen of wandelen en het Kröller-Müller Museum bezoeken.</p><p>Verder liggen Apenheul en Klimbos Veluwe op 13 km, Burgers' Zoo en de Julianatoren op 17 km en het Nederlands Openluchtmuseum op 18 km.</p>"
+   "tekst": "<p>Het park ligt midden in de bossen van de Veluwe. Het dorp Hoenderloo en Nationaal Park De Hoge Veluwe liggen elk op 3 km. In het nationale park kun je wandelen of fietsen en is het Kröller-Müller Museum.</p><p>Voor een dagje uit zijn er Apenheul (13 km), Burgers' Zoo (17 km) en de Julianatoren (17 km). Bij het park kun je een fiets huren.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek Vakantiepark Miggelenberg in Hoenderloo",
    "url": "https://www.landal.nl/parken/miggelenberg",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-19"
   },
   {
    "naam": "Ontdek de omgeving van Miggelenberg",
    "url": "https://www.landal.nl/parken/miggelenberg/omgeving",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-19"
   },
   {
    "naam": "Miggelenberg adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/miggelenberg/praktische-info",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-19"
   },
   {
    "naam": "Ontdek de faciliteiten op Miggelenberg",
    "url": "https://www.landal.nl/parken/miggelenberg/op-en-rond-het-park",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-19"
   }
- ],
- "lat": 52.13052,
- "lon": 5.89764
+ ]
 }

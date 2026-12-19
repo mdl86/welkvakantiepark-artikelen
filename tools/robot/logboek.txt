@@ -24,3 +24,9 @@
 2026-12-18 10:50 parken: ameland-state nagekeken
 18 december 2026 | toeristenbelasting-vakantiepark | publish | GOEDGEKEURD_NA_VERBETERING | 7 bronnen | 7 aanroepen, 39873 in (+52421 uit cache), 13436 uit
   Bijna alles klopt met de bronnen: tarieven, leeftijdsgrenzen, data, het rekenvoorbeeld (28 × € 2,80 = € 78,40; 28 × € 3,40 = € 95,20) en de uitleg over doorberekenen en nachtregister. Twee kleine verbeteringen. De bewering dat veel gemeenten hun verordening op lokaleregelgeving.overheid.nl publiceren staat niet in de bronnen. Alleen die van Valkenburg aan de Geul staat daar, en dat staat er nu. De zin dat de belasting altijd per overnachting wordt berekend is aangepast. Rijksoverheid noemt ook een vast bedrag per verblijf of een percentage, dus het geldt nu alleen voor de twee voorbeelden. Er blijven vijf bronnen over, waarvan drie officiële: Rijksoverheid, Ondernemersplein en Lokale wet- en regelgeving. Het artikel is nog ruim boven de 600 woorden.
+2026-12-19 10:42 parken: landgoed-het-grote-zand nagekeken
+2026-12-19 10:44 parken: miggelenberg nagekeken
+2026-12-19 10:46 parken: de-lommerbergen nagekeken
+2026-12-19 10:47 parken: amerongse-berg nagekeken
+2026-12-19 10:49 parken: appartementencomplex-bosch-en-zee nagekeken
+2026-12-19 10:50 parken: beach-park-texel nagekeken

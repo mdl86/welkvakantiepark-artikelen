@@ -1,10 +1,168 @@
 {
  "slug": "beach-park-texel",
  "naam": "Beach Park Texel",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "eiland": true,
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/beach-park-texel"
+ "website": "https://www.landal.nl/parken/beach-park-texel",
+ "plaats": "De Koog",
+ "ligging": "in De Koog op Texel",
+ "status": "volledig",
+ "nagekeken": "2026-12-19",
+ "samenvatting": "Beach Park Texel ligt in De Koog op Texel, 15 minuten lopen van het strand. Op het park zijn een airtrampoline, een speelboot, speeltuinen en een visvijver; huisdieren zijn welkom.",
+ "voorzieningen": {
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speelplekken op het park",
+   "uitleg": "Airtrampoline, speelboot en speeltuinen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Huisdieren welkom",
+   "uitleg": "Welkom op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand te voet",
+   "uitleg": "Het strand ligt 15 minuten lopen van het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wandelen",
+   "oordeel": "Duinen bij de villa",
+   "uitleg": "Vanuit de villa wandel en fiets je zo de duinen in.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "1796 BS De Koog"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Voor kinderen",
+   "Airtrampoline, speelboot en speeltuinen."
+  ],
+  [
+   "Broodjesservice",
+   "Elke ochtend verse warme broodjes aan de deur van de vakantievilla. Er is ook een boodschappenservice."
+  ],
+  [
+   "Eten in De Koog",
+   "Badplaats De Koog heeft restaurants met onder meer Italiaans, pannenkoeken en verse vis."
+  ],
+  [
+   "Dorpsstraat",
+   "Vanuit de villa wandel je zo de Dorpsstraat in, met cafés en restaurants."
+  ],
+  [
+   "Vissen",
+   "Vissteiger en visvijver op het park."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsverhuur voor de hele familie; een fiets reserveer je via de Landal-app."
+  ],
+  [
+   "Digitale sleutel",
+   "Je opent je accommodatie met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Parkeren op Texel",
+   "Zonder Texels e-vignet betaal je in betaalde parkeergebieden op Texel € 5,00 per uur via de parkeerautomaat."
+  ]
+ ],
+ "kosten_toelichting": "Voor de tarieven van de veerboot van TESO naar Texel verwijst Landal naar de website.",
+ "huisjes": [
+  [
+   "Villa",
+   "Vanuit de villa wandel en fiets je zo de duinen in."
+  ],
+  [
+   "Bungalow",
+   "Vanuit de bungalow loop je Nationaal Park Duinen in."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "15 minuten lopen"
+  ],
+  [
+   "Ecomare",
+   "3 km"
+  ],
+  [
+   "Den Burg",
+   "8 km"
+  ],
+  [
+   "Natuurgebied De Slufter",
+   "9 km"
+  ],
+  [
+   "Museum Kaap Skil",
+   "12 km"
+  ],
+  [
+   "Zeehondentocht",
+   "16 km"
+  ]
+ ],
+ "lat": 53.09914,
+ "lon": 4.76756,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand ligt 15 minuten lopen van het park. Vanuit de villa wandel en fiets je zo de duinen in; je kunt ook de gemarkeerde routes van Texel volgen.</p><p>Ecomare, een natuurmuseum met zeehondenopvang, ligt 3 km van het park. Den Burg ligt 8 km weg en heeft op maandagochtend een weekmarkt. Natuurgebied De Slufter ligt op 9 km en Museum Kaap Skil op 12 km.</p>"
+  },
+  {
+   "titel": "Eten en drinken",
+   "anker": "eten-en-drinken",
+   "tekst": "<p>Vanuit de villa wandel je zo de Dorpsstraat in, met cafés en restaurants. Badplaats De Koog heeft terrassen en restaurants met onder meer Italiaans, pannenkoeken en verse vis.</p><p>Op het park is een broodjesservice die elke ochtend verse warme broodjes aan de deur brengt. Er is ook een boodschappenservice.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Beach Park Texel in De Koog",
+   "url": "https://www.landal.nl/parken/beach-park-texel",
+   "bekeken": "2026-12-19"
+  },
+  {
+   "naam": "Ontdek de omgeving van Beach Park Texel",
+   "url": "https://www.landal.nl/parken/beach-park-texel/omgeving",
+   "bekeken": "2026-12-19"
+  },
+  {
+   "naam": "Beach Park Texel adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/beach-park-texel/praktische-info",
+   "bekeken": "2026-12-19"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Beach Park Texel",
+   "url": "https://www.landal.nl/parken/beach-park-texel/op-en-rond-het-park",
+   "bekeken": "2026-12-19"
+  }
+ ]
 }

@@ -4,11 +4,13 @@
  "provincie": "drenthe",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/landgoed-het-grote-zand",
+ "lat": 52.92374,
+ "lon": 6.55109,
  "plaats": "Hooghalen",
  "ligging": "in Boswachterij Hooghalen, Drenthe",
  "status": "volledig",
- "nagekeken": "2026-12-16",
- "samenvatting": "Landgoed Het Grote Zand ligt in de Boswachterij Hooghalen in Drenthe. Het park heeft een verwarmd binnenzwembad met peuterbad, wellnessfaciliteiten, een restaurant en een Jungle Bos voor kinderen.",
+ "nagekeken": "2026-12-19",
+ "samenvatting": "Landgoed Het Grote Zand ligt in de bosrijke omgeving van Boswachterij Hooghalen in Drenthe. Het park heeft een verwarmd binnenzwembad met peuterbad, wellnessfaciliteiten, een restaurant en een Jungle Bos voor kinderen.",
  "voorzieningen": {
   "zwembad": "binnen",
   "peuterbad": true,
@@ -21,64 +23,60 @@
   {
    "voor": "Peuters",
    "oordeel": "Apart peuterbad",
-   "uitleg": "Naast het verwarmde binnenzwembad is een apart peuterbad voor de allerkleinsten.",
+   "uitleg": "De allerkleinsten kunnen spetteren in het aparte peuterbad.",
    "toon": "goed"
   },
   {
    "voor": "Hond",
    "oordeel": "Welkom, niet overal",
-   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; hond aan de lijn.",
    "toon": "matig"
   },
   {
    "voor": "Bij regen",
-   "oordeel": "Verwarmd binnenzwembad",
-   "uitleg": "Binnenzwembad; daarnaast wellness met sauna, stoombad en relaxruimte.",
+   "oordeel": "Binnenzwembad en wellness",
+   "uitleg": "Verwarmd binnenzwembad, sauna en Turks stoombad op het park.",
    "toon": "goed"
   },
   {
    "voor": "Rust",
-   "oordeel": "Rustig in de natuur",
-   "uitleg": "Park ligt verscholen in bossen, heidevelden en zandverstuivingen.",
+   "oordeel": "Natuur rondom",
+   "uitleg": "Park ligt in Boswachterij Hooghalen met bossen, heide en zandverstuivingen.",
    "toon": "goed"
   }
  ],
  "feiten": [
   [
    "Zwembad",
-   "Verwarmd binnenzwembad (overdekt) om baantjes te trekken en te spelen."
+   "Verwarmd binnenzwembad om baantjes te trekken of met kinderen te spelen."
   ],
   [
-   "Voor de kleinsten",
-   "Apart peuterbad om te spelen en te spetteren."
+   "Peuterbad",
+   "Apart peuterbad voor de allerkleinsten."
   ],
   [
    "Honden",
    "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
   ],
   [
-   "Wellness",
-   "Sauna, Turks stoombad, voetenbad, dompelbad, solarium en een relaxruimte."
+   "Eten en drinken",
+   "Restaurant Het Grote Zand met terras, bruin café met bar, snackbar en een minimarkt voor broodjes en boodschappen."
   ],
   [
-   "Eten en drinken",
-   "Restaurant Het Grote Zand (met terras), bruin café, snackbar en een minimarkt voor broodjes en boodschappen."
+   "Wellness",
+   "Sauna, Turks stoombad, voetenbad, dompelbad, solarium en een relaxruimte."
   ],
   [
    "Kinderen",
    "Jungle Bos met kabelbaan, speeltuinen en airtrampoline. In de Nederlandse schoolvakanties is er een animatieteam."
   ],
   [
-   "Aankomst",
-   "Meld je bij aankomst bij de receptie voor de sleutel. Kom je buiten de openingstijden? Neem dan vooraf contact op."
+   "Fietsverhuur",
+   "Op het park huur je stadsfietsen, elektrische fietsen, kinderfietsen en e-choppers."
   ],
   [
-   "Fietsen",
-   "Fietsverhuur op het park: stadsfietsen, elektrische fietsen, kinderfietsen en e-choppers."
-  ],
-  [
-   "Wifi",
-   "Gratis wifi op het hele park."
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
   ],
   [
    "Adres",
@@ -88,48 +86,62 @@
  "kosten": [
   [
    "Wellness",
-   "Sauna, Turks stoombad en voetenbad tegen een kleine vergoeding (bedrag niet genoemd)."
+   "Sauna, Turks stoombad en voetenbad zijn tegen een kleine vergoeding."
   ],
   [
-   "Fietsverhuur",
-   "Fietsen en e-choppers huur je op het park (prijs niet genoemd)."
+   "Wifi",
+   "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "De bronnen noemen geen bedragen. Er staat niet of voor een hond extra wordt betaald, wat wellness en fietsverhuur kosten of of het zwembad is inbegrepen.",
- "secties": [
-  {
-   "titel": "Zwembad",
-   "anker": "zwembad",
-   "tekst": "<p>Het park heeft een verwarmd binnenzwembad. Je kunt er baantjes trekken of met de kinderen spelen. Voor de allerkleinsten is er een apart peuterbad.</p><p>Daarnaast zijn er wellnessfaciliteiten: sauna, Turks stoombad, voetenbad, dompelbad, solarium en een relaxruimte. Voor sauna, stoombad en voetenbad betaal je een kleine vergoeding.</p>"
-  },
-  {
-   "titel": "Omgeving",
-   "anker": "omgeving",
-   "tekst": "<p>Het park ligt in de Boswachterij Hooghalen, een natuurgebied met bossen, heidevelden en zandverstuivingen. In de nabije omgeving liggen vier natuurgebieden, met wandel- en fietspaden.</p><p>Herinneringscentrum Kamp Westerbork ligt 1 km van het park en het Boomkroonpad 13 km. Ook de hunebedden, Assen en WILDLANDS Adventure Zoo Emmen worden als uitstapjes genoemd.</p>"
-  }
+ "kosten_toelichting": "Bedragen voor huisjes, wellness, fietsverhuur en huisdieren staan niet op de pagina. Ook staat er niet of het zwembad gratis is.",
+ "afstanden": [
+  [
+   "Herinneringscentrum Kamp Westerbork",
+   "1 km"
+  ],
+  [
+   "Boomkroonpad",
+   "13 km"
+  ],
+  [
+   "Kabouterland",
+   "22 km"
+  ],
+  [
+   "Attractiepark Sprookjeshof",
+   "22 km"
+  ],
+  [
+   "Attractiepark Slagharen",
+   "33 km"
+  ],
+  [
+   "IJsstadion Thialf",
+   "41 km"
+  ]
  ],
+ "schema": 2,
+ "secties": [],
  "bronnen": [
   {
    "naam": "Landgoed Het Grote Zand | Landal",
    "url": "https://www.landal.nl/parken/landgoed-het-grote-zand",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-19"
   },
   {
    "naam": "Omgeving | Landgoed Het Grote Zand | Landal",
    "url": "https://www.landal.nl/parken/landgoed-het-grote-zand/omgeving",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-19"
   },
   {
    "naam": "Praktische informatie | Landgoed Het Grote Zand | Landal",
    "url": "https://www.landal.nl/parken/landgoed-het-grote-zand/praktische-info",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-19"
   },
   {
    "naam": "Faciliteiten | Landgoed Het Grote Zand | Landal",
    "url": "https://www.landal.nl/parken/landgoed-het-grote-zand/op-en-rond-het-park",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-19"
   }
- ],
- "lat": 52.92374,
- "lon": 6.55109
+ ]
 }
