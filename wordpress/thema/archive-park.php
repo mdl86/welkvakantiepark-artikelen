@@ -76,6 +76,17 @@ $titel = $regio ? 'Vakantieparken ' . $in : 'Alle vakantieparken in Nederland';
 	</ol>
 	<p class="wkp-leeg" data-leeg hidden>Geen nagekeken parken die aan al je wensen voldoen. Haal een wens weg, of kijk bij de parken die we nog niet hebben nagekeken.</p>
 
+	<?php $prov_lijsten = ( $regio && function_exists( 'wkp_lijst_links' ) ) ? wkp_lijst_links( $regio_s ) : array(); ?>
+	<?php if ( $prov_lijsten ) : ?>
+		<nav class="wkp-faq" aria-label="Lijsten <?php echo esc_attr( $in ); ?>">
+			<h2 style="font-size:24px">Nagekeken parken <?php echo esc_html( $in ); ?>, per wens</h2>
+			<p class="wkp-chips" style="justify-content:flex-start">
+				<?php foreach ( $prov_lijsten as $url => $label ) : ?>
+					<a class="wkp-chip" href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $label ); ?></a>
+				<?php endforeach; ?>
+			</p>
+		</nav>
+	<?php endif; ?>
 	<?php if ( $regio ) : ?>
 		<nav class="wkp-faq" aria-label="Andere regio's">
 			<h2 style="font-size:24px">Andere regio's</h2>

@@ -1,0 +1,16 @@
+{
+ "_uitleg": "Per website van een park: bij welk affiliatenetwerk het hoort. 'sjabloon' blijft leeg tot het netwerk ons heeft goedgekeurd voor de campagne; daarna de deeplink van het netwerk met {url} op de plek van het parkadres (moet met https:// beginnen). Zodra er een sjabloon staat, wordt de knop 'Naar de site van het park' een partnerlink, met label en rel=sponsored. De site leest dit bestand elke 6 uur.",
+ "sites": {
+  "centerparcs.nl": {"netwerk": "TradeDoubler", "campagne": "Center Parcs NL", "sjabloon": ""},
+  "landal.nl": {"netwerk": "TradeTracker", "campagne": "Landal GreenParks", "sjabloon": ""},
+  "roompot.nl": {"netwerk": "TradeTracker", "campagne": "Roompot", "sjabloon": ""},
+  "europarcs.com": {"netwerk": "TradeTracker", "campagne": "EuroParcs", "sjabloon": ""},
+  "topparken.nl": {"netwerk": "Awin", "campagne": "TopParken", "sjabloon": ""},
+  "beeksebergen.nl": {"netwerk": "Daisycon", "campagne": "Beekse Bergen (Safari Resort en Lake Resort)", "sjabloon": ""},
+  "molecaten.nl": {"netwerk": "", "campagne": "nog uitzoeken", "sjabloon": ""},
+  "dormio.nl": {"netwerk": "", "campagne": "nog uitzoeken", "sjabloon": ""},
+  "efteling.com": {"netwerk": "", "campagne": "nog uitzoeken", "sjabloon": ""},
+  "hofvansaksen.nl": {"netwerk": "", "campagne": "nog uitzoeken", "sjabloon": ""},
+  "dierenbos.nl": {"netwerk": "", "campagne": "nog uitzoeken", "sjabloon": ""}
+ }
+}

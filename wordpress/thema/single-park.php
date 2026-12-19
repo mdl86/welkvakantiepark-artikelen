@@ -61,7 +61,7 @@ while ( have_posts() ) :
 				<p style="margin:0"><strong>Dit park hebben we nog niet nagekeken.</strong> We weten nu alleen waar het ligt<?php echo ! empty( $p['keten'] ) ? esc_html( ' en dat het bij ' . $p['keten'] . ' hoort' ) : ''; ?>. Zodra we de feiten bij het park zelf hebben gecontroleerd, staan ze hier, met datum.</p>
 				<p style="margin:12px 0 0">
 					<?php if ( ! empty( $p['website'] ) ) : ?>
-						<a class="wkp-knop wkp-knop--rand" href="<?php echo esc_url( $p['website'] ); ?>" rel="noopener" target="_blank">Naar de site van het park</a>
+						<?php echo wkp_park_knop( $p ); // Al ontsnapt. ?>
 					<?php endif; ?>
 					<a class="wkp-knop" href="<?php echo esc_url( $regio_l ); ?>">Nagekeken parken in <?php echo esc_html( $prov ); ?></a>
 				</p>
@@ -163,7 +163,10 @@ while ( have_posts() ) :
 						<?php else : ?>
 							<p>We hebben nog geen prijzen van boekingssites voor dit park. Je kunt beschikbaarheid en prijs zien op de site van het park zelf.</p>
 							<?php if ( ! empty( $p['website'] ) ) : ?>
-								<p><a class="wkp-knop wkp-knop--rand" href="<?php echo esc_url( $p['website'] ); ?>" rel="noopener" target="_blank">Naar de site van het park</a></p>
+								<p><?php echo wkp_park_knop( $p ); // Al ontsnapt. ?></p>
+								<?php $pl = wkp_park_link( $p ); if ( $pl && $pl['partner'] ) : ?>
+									<p class="wkp-klein">Dit is een partnerlink: boek je via deze link, dan krijgen wij een kleine vergoeding van de aanbieder. Jouw prijs blijft gelijk en het verandert niets aan wat we over het park schrijven.</p>
+								<?php endif; ?>
 							<?php endif; ?>
 						<?php endif; ?>
 					</section>
@@ -290,7 +293,7 @@ while ( have_posts() ) :
 							<a class="wkp-knop wkp-knop--koraal" href="<?php echo esc_url( $laagste['link'] ); ?>" rel="sponsored nofollow noopener" target="_blank">Bekijk beschikbaarheid</a>
 						<?php else : ?>
 							<p><strong style="font-size:19px"><?php echo esc_html( $p['naam'] ); ?></strong> · prijzen en beschikbaarheid op de site van het park</p>
-							<a class="wkp-knop wkp-knop--koraal" href="<?php echo esc_url( $p['website'] ); ?>" rel="noopener" target="_blank">Naar de site van het park</a>
+							<?php echo wkp_park_knop( $p, 'wkp-knop wkp-knop--koraal' ); // Al ontsnapt. ?>
 						<?php endif; ?>
 					</div>
 				</div>

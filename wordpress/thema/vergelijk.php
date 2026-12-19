@@ -1,0 +1,126 @@
+<?php
+/**
+ * Twee ketens naast elkaar, uit de parken die we hebben nagekeken.
+ */
+
+$r    = wkp_route();
+$defs = wkp_keten_defs();
+$na   = $defs[ $r['a'] ][0];
+$nb   = $defs[ $r['b'] ][0];
+$sa   = wkp_keten_samenvatting( $r['a'] );
+$sb   = wkp_keten_samenvatting( $r['b'] );
+$nu   = wp_date( 'j F Y' );
+
+// "x van de n", en erbij hoe vaak het park er niets over zegt (dat tellen we niet als nee).
+$deel = function ( $s, $w ) {
+	if ( ! $s['n'] ) {
+		return '–';
+	}
+	$onbekend = $s['n'] - $s['bekend'][ $w ];
+	return $s['wens'][ $w ] . ' van de ' . $s['n'] . ( $onbekend > 0 ? ' (bij ' . $onbekend . ' niet vermeld)' : '' );
+};
+$rijen = array(
+	'Parken in ons overzicht'          => array( (string) $sa['totaal'], (string) $sb['totaal'] ),
+	'Daarvan nagekeken'                => array( (string) $sa['n'], (string) $sb['n'] ),
+	'Subtropisch of overdekt zwembad'  => array( $deel( $sa, 'zwembad' ), $deel( $sb, 'zwembad' ) ),
+	'Hond welkom (alle of sommige huisjes)' => array( $deel( $sa, 'hond' ), $deel( $sb, 'hond' ) ),
+	'Peuterbad'                        => array( $deel( $sa, 'peuters' ), $deel( $sb, 'peuters' ) ),
+	'Wellness of sauna op het park'    => array( $deel( $sa, 'wellness' ), $deel( $sb, 'wellness' ) ),
+	'In het bos'                       => array( $deel( $sa, 'bos' ), $deel( $sb, 'bos' ) ),
+	'Aan zee'                          => array( $deel( $sa, 'zee' ), $deel( $sb, 'zee' ) ),
+	'Provincies (nagekeken parken)'    => array( implode( ', ', $sa['prov'] ), implode( ', ', $sb['prov'] ) ),
+);
+
+$zin = function ( $naam, $s ) {
+	if ( ! $s['n'] ) {
+		return 'Van ' . $naam . ' hebben we nog geen park nagekeken.';
+	}
+	return sprintf( 'Van de %1$d nagekeken %2$s-parken hebben er %3$d een subtropisch of overdekt zwembad en mag je hond mee in %4$d.', $s['n'], $naam, $s['wens']['zwembad'], $s['wens']['hond'] );
+};
+
+get_header();
+?>
+<div class="wkp-wrap">
+	<header class="wkp-lijstkop">
+		<p class="wkp-klein"><a href="<?php echo esc_url( get_post_type_archive_link( 'park' ) ); ?>">Alle vakantieparken</a> ›</p>
+		<h1><?php echo esc_html( $r['titel'] ); ?></h1>
+		<p class="wkp-kort"><mark>Kort antwoord</mark>
+			<?php echo esc_html( $zin( $na, $sa ) . ' ' . $zin( $nb, $sb ) . ' Elk park is anders, dus kijk vooral naar het park zelf.' ); ?>
+		</p>
+	</header>
+
+	<div class="wkp-regiotekst">
+		<p>Hieronder staan <?php echo esc_html( $na ); ?> en <?php echo esc_html( $nb ); ?> naast elkaar. De cijfers tellen alleen de parken die we zelf hebben nagekeken op de site van het park; bij elk park staat wanneer en welke bronnen. Parken die we nog niet hebben nagekeken tellen niet mee. Stand van <?php echo esc_html( $nu ); ?>.</p>
+	</div>
+
+	<section>
+		<h2>De verschillen op een rij</h2>
+		<table class="wkp-tabel">
+			<thead><tr><th scope="col"></th><th scope="col"><?php echo esc_html( $na ); ?></th><th scope="col"><?php echo esc_html( $nb ); ?></th></tr></thead>
+			<tbody>
+			<?php foreach ( $rijen as $label => $w ) : ?>
+				<tr><th scope="row"><?php echo esc_html( $label ); ?></th><td><?php echo esc_html( $w[0] ); ?></td><td><?php echo esc_html( $w[1] ); ?></td></tr>
+			<?php endforeach; ?>
+			</tbody>
+		</table>
+	</section>
+
+	<?php
+	$extra = array();
+	foreach ( array( array( $na, $sa ), array( $nb, $sb ) ) as $paar ) {
+		foreach ( $paar[1]['aankomst'] as $wat => $park ) {
+			$extra[] = array( $paar[0], 'Aankomst', $wat, $park );
+		}
+		foreach ( $paar[1]['hondkosten'] as $wat => $park ) {
+			$extra[] = array( $paar[0], 'Hond', $wat, $park );
+		}
+	}
+	if ( $extra ) :
+		?>
+		<section>
+			<h2>Aankomst en kosten voor de hond</h2>
+			<p>Voorbeelden van wat de parken zelf opgeven. Het kan per park verschillen.</p>
+			<table class="wkp-tabel">
+				<thead><tr><th scope="col">Keten</th><th scope="col">Wat</th><th scope="col">Volgens het park</th><th scope="col">Park</th></tr></thead>
+				<tbody>
+				<?php foreach ( $extra as $e ) : ?>
+					<tr><td><?php echo esc_html( $e[0] ); ?></td><td><?php echo esc_html( $e[1] ); ?></td><td><?php echo esc_html( $e[2] ); ?></td><td><?php echo esc_html( $e[3] ); ?></td></tr>
+				<?php endforeach; ?>
+				</tbody>
+			</table>
+		</section>
+	<?php endif; ?>
+
+	<?php foreach ( array( $r['a'] => $na, $r['b'] => $nb ) as $sleutel => $naam ) : ?>
+		<?php $parken = wkp_keten_parken( $sleutel ); ?>
+		<?php if ( $parken ) : ?>
+			<section>
+				<h2>Nagekeken parken van <?php echo esc_html( $naam ); ?></h2>
+				<ol class="wkp-parken">
+					<?php
+					foreach ( $parken as $rij ) {
+						get_template_part( 'template-parts/park-rij', null, $rij );
+					}
+					?>
+				</ol>
+			</section>
+		<?php endif; ?>
+	<?php endforeach; ?>
+
+	<?php
+	$andere = wkp_vergelijk_links();
+	unset( $andere[ $r['url'] ] );
+	if ( $andere ) :
+		?>
+		<nav class="wkp-faq" aria-label="Andere vergelijkingen">
+			<h2 style="font-size:24px">Andere vergelijkingen</h2>
+			<p class="wkp-chips" style="justify-content:flex-start">
+				<?php foreach ( $andere as $url => $label ) : ?>
+					<a class="wkp-chip" href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $label ); ?></a>
+				<?php endforeach; ?>
+			</p>
+		</nav>
+	<?php endif; ?>
+</div>
+<?php
+get_footer();

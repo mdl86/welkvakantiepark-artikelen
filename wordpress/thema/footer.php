@@ -14,6 +14,18 @@
 				?>
 			</nav>
 		</div>
+		<?php
+		$lijsten = function_exists( 'wkp_lijst_links' ) ? wkp_lijst_links() + wkp_vergelijk_links() : array();
+		if ( $lijsten ) :
+			?>
+			<nav class="wkp-voet__lijsten" aria-label="Lijsten en vergelijkingen">
+				<ul>
+					<?php foreach ( $lijsten as $url => $label ) : ?>
+						<li><a href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $label ); ?></a></li>
+					<?php endforeach; ?>
+				</ul>
+			</nav>
+		<?php endif; ?>
 		<p class="wkp-klein" style="margin-top:28px">© <?php echo esc_html( wp_date( 'Y' ) ); ?> welkvakantiepark.nl · Kaartgegevens deels van © OpenStreetMap-bijdragers</p>
 	</div>
 </footer>

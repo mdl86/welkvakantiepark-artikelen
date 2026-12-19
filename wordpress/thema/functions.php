@@ -7,10 +7,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WKP_VERSIE', '1.1.3' );
+define( 'WKP_VERSIE', '1.2.0' );
 
 require get_template_directory() . '/inc/parken.php';
 require get_template_directory() . '/inc/inhoud.php';
+require get_template_directory() . '/inc/lijsten.php';
+require get_template_directory() . '/inc/partners.php';
 
 /* ---------- Basis ---------- */
 
@@ -321,6 +323,9 @@ add_action( 'wp_head', function () {
 		$omschrijving = get_the_excerpt();
 	} elseif ( is_tax( 'regio' ) ) {
 		$omschrijving = wkp_regio_omschrijving( get_queried_object()->slug );
+	}
+	if ( function_exists( 'wkp_route' ) && wkp_route() ) {
+		$omschrijving = wkp_route()['omschrijving'];
 	}
 	$omschrijving = trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( (string) $omschrijving ) ) );
 	if ( $omschrijving ) {
