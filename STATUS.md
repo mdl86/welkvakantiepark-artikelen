@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 20 december 2026 (ochtendcontrole; thema 1.2.3 en plugin 1.0.2 live, 266 parken in het bestand).
+Laatst bijgewerkt: 20 december 2026 (ochtendcontrole; thema 1.2.4 en plugin 1.0.2 live, 266 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -93,6 +93,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - 20 december 2026, avond: gaten in de voorzieningen. 23 nagekeken parken aangevuld waar het zeker is (zee=nee in provincies zonder kust, zee/bos uit de eigen liggingstekst, 4 kustparken met de hand nagekeken). Parkenrobot: REGELS vragen nu om zwembad, hond, peuterbad, bos, zee en wellness altijd in te vullen (ook nee); zee=False automatisch in binnenlandse provincies; nieuw veld 'aangevuld'. Parken zonder 'aangevuld' waar nog minstens 2 van die zes ontbreken, worden opnieuw nagekeken (3 per run, nu 16 parken); centerparcs.nl wordt daarbij overgeslagen (robot.json niet_opnieuw_domeinen).
 
 - 20 december 2026, 20:30: thema 1.2.3, opruimronde. Sfeerbeeld past nu bij het park: wkp_sfeer_park_html krijgt het park mee; park aan zee krijgt eerst een kustfoto, park in het bos een bosfoto (op basis van de alt-tekst van de foto), parken met 'eiland' krijgen beelden van de Waddeneilanden. Homepage: lijsten als compacte tegels met icoon ('Of kies meteen een lijst'), niet meer dubbel in de voettekst; provinciekaart vult het vak.
+
+- 20 december 2026, 20:40: thema 1.2.4. Homepage ingekort op verzoek: blok 'Stap 1: Wat moet er zeker zijn?' is weg (zoekbalk en lijsttegels doen hetzelfde). Volgorde nu: zoekbalk met foto's, Nieuw nagekeken, Kies een lijst, Per provincie (was Stap 2), gidsen. Lijsttegels op telefoon in twee kolommen.
 
 ## Nog te doen
 

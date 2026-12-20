@@ -90,25 +90,72 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 	</div>
 </section>
 
-<section class="wkp-blok wkp-wrap" aria-labelledby="stap1">
+<?php if ( $volledig ) : ?>
+<section class="wkp-blok wkp-wrap" aria-labelledby="bekeken">
 	<div class="wkp-blok__kop">
-		<div><span class="wkp-label">Stap 1</span><h2 id="stap1">Wat moet er zeker zijn?</h2></div>
-		<p>Kies er zoveel als je wilt.</p>
+		<h2 id="bekeken">Nieuw nagekeken</h2>
+		<a href="<?php echo esc_url( $archief ); ?>">Alle parken</a>
 	</div>
-	<div class="wkp-wensen" data-wensen>
-		<?php foreach ( wkp_wensen() as $slug => $w ) : ?>
-			<button class="wkp-wens" type="button" aria-pressed="false" data-wens="<?php echo esc_attr( $slug ); ?>"><?php echo wkp_icoon( $w[1], 28 ); ?><span><?php echo esc_html( $w[0] ); ?></span></button>
+	<div class="wkp-rij">
+		<?php
+		usort( $volledig, function ( $a, $b ) {
+			return strcmp( (string) $b['p']['nagekeken'], (string) $a['p']['nagekeken'] );
+		} );
+		foreach ( array_slice( $volledig, 0, 8 ) as $r ) :
+			$p = $r['p'];
+			?>
+			<a class="wkp-tegel" href="<?php echo esc_url( get_permalink( $r['post'] ) ); ?>">
+				<div class="wkp-tegel__beeld"><?php
+				if ( has_post_thumbnail( $r['post'] ) ) {
+					echo get_the_post_thumbnail( $r['post'], 'wkp-tegel', array( 'alt' => '', 'loading' => 'lazy' ) );
+				} elseif ( wkp_sfeerfoto( $p['provincie'] ) ) {
+					echo wkp_sfeer_park_html( $p ); // Al ontsnapt.
+				}
+				?></div>
+				<span class="wkp-tegel__naam"><?php echo esc_html( $p['naam'] ); ?></span>
+				<span class="wkp-tegel__sub"><?php echo esc_html( implode( ' · ', array_filter( array( wkp_provincie_naam( $p['provincie'] ), $p['plaats'] ) ) ) ); ?></span>
+			</a>
 		<?php endforeach; ?>
 	</div>
-	<div class="wkp-wensen__actie">
-		<a class="wkp-knop" href="<?php echo esc_url( $archief ); ?>" data-wensen-knop data-basis="<?php echo esc_url( $archief ); ?>">Toon alle parken</a>
-		<p>Je ziet eerst parken die aan alles voldoen.</p>
+</section>
+<?php endif; ?>
+
+<?php
+// Kant-en-klare lijsten en vergelijkingen, alleen als ze genoeg nagekeken parken hebben.
+$kaarten = array();
+if ( function_exists( 'wkp_lijst_defs' ) ) {
+	$wensen = wkp_wensen();
+	foreach ( wkp_lijst_defs() as $suf => $d ) {
+		$n = wkp_lijst_aantal( $suf );
+		if ( $n >= wkp_lijst_min() ) {
+			$kaarten[] = array( wkp_lijst_url( $suf ), isset( $wensen[ $d[0] ] ) ? $wensen[ $d[0] ][1] : 'pin', ucfirst( trim( str_replace( 'Vakantieparken', '', $d[1] ) ) ), $n . ' parken' );
+		}
+	}
+	foreach ( wkp_vergelijk_paren() as $paar ) {
+		if ( wkp_vergelijk_klaar( $paar[0], $paar[1] ) ) {
+			$kd        = wkp_keten_defs();
+			$kaarten[] = array( wkp_vergelijk_url( $paar[0], $paar[1] ), 'zoek', $kd[ $paar[0] ][0] . ' of ' . $kd[ $paar[1] ][0] . '?', 'De verschillen op een rij' );
+		}
+	}
+}
+if ( $kaarten ) :
+	?>
+<section class="wkp-blok wkp-wrap" aria-labelledby="lijsten">
+	<div class="wkp-blok__kop"><h2 id="lijsten">Kies een lijst</h2><p>Alleen parken die we hebben nagekeken.</p></div>
+	<div class="wkp-snel">
+		<?php foreach ( array_slice( $kaarten, 0, 8 ) as $k ) : ?>
+			<a href="<?php echo esc_url( $k[0] ); ?>">
+				<?php echo wkp_icoon( $k[1], 26 ); // Al ontsnapt. ?>
+				<span><strong><?php echo esc_html( $k[2] ); ?></strong><small><?php echo esc_html( $k[3] ); ?></small></span>
+			</a>
+		<?php endforeach; ?>
 	</div>
 </section>
+<?php endif; ?>
 
-<section class="wkp-blok wkp-wrap" aria-labelledby="stap2">
+<section class="wkp-blok wkp-wrap" aria-labelledby="provincies">
 	<div class="wkp-blok__kop">
-		<div><span class="wkp-label">Stap 2</span><h2 id="stap2">Waar in Nederland?</h2></div>
+		<h2 id="provincies">Per provincie</h2>
 		<p>Klik een provincie op de kaart.</p>
 	</div>
 	<div class="wkp-stap2">
@@ -162,69 +209,6 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 	echo wp_json_encode( $regios, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG );
 	?></script>
 </section>
-
-<?php if ( $volledig ) : ?>
-<section class="wkp-blok wkp-wrap" aria-labelledby="bekeken">
-	<div class="wkp-blok__kop">
-		<h2 id="bekeken">Nieuw nagekeken</h2>
-		<a href="<?php echo esc_url( $archief ); ?>">Alle parken</a>
-	</div>
-	<div class="wkp-rij">
-		<?php
-		usort( $volledig, function ( $a, $b ) {
-			return strcmp( (string) $b['p']['nagekeken'], (string) $a['p']['nagekeken'] );
-		} );
-		foreach ( array_slice( $volledig, 0, 8 ) as $r ) :
-			$p = $r['p'];
-			?>
-			<a class="wkp-tegel" href="<?php echo esc_url( get_permalink( $r['post'] ) ); ?>">
-				<div class="wkp-tegel__beeld"><?php
-				if ( has_post_thumbnail( $r['post'] ) ) {
-					echo get_the_post_thumbnail( $r['post'], 'wkp-tegel', array( 'alt' => '', 'loading' => 'lazy' ) );
-				} elseif ( wkp_sfeerfoto( $p['provincie'] ) ) {
-					echo wkp_sfeer_park_html( $p ); // Al ontsnapt.
-				}
-				?></div>
-				<span class="wkp-tegel__naam"><?php echo esc_html( $p['naam'] ); ?></span>
-				<span class="wkp-tegel__sub"><?php echo esc_html( implode( ' · ', array_filter( array( wkp_provincie_naam( $p['provincie'] ), $p['plaats'] ) ) ) ); ?></span>
-			</a>
-		<?php endforeach; ?>
-	</div>
-</section>
-<?php endif; ?>
-
-<?php
-// Kant-en-klare lijsten en vergelijkingen, alleen als ze genoeg nagekeken parken hebben.
-$kaarten = array();
-if ( function_exists( 'wkp_lijst_defs' ) ) {
-	$wensen = wkp_wensen();
-	foreach ( wkp_lijst_defs() as $suf => $d ) {
-		$n = wkp_lijst_aantal( $suf );
-		if ( $n >= wkp_lijst_min() ) {
-			$kaarten[] = array( wkp_lijst_url( $suf ), isset( $wensen[ $d[0] ] ) ? $wensen[ $d[0] ][1] : 'pin', ucfirst( trim( str_replace( 'Vakantieparken', '', $d[1] ) ) ), $n . ' parken' );
-		}
-	}
-	foreach ( wkp_vergelijk_paren() as $paar ) {
-		if ( wkp_vergelijk_klaar( $paar[0], $paar[1] ) ) {
-			$kd        = wkp_keten_defs();
-			$kaarten[] = array( wkp_vergelijk_url( $paar[0], $paar[1] ), 'zoek', $kd[ $paar[0] ][0] . ' of ' . $kd[ $paar[1] ][0] . '?', 'De verschillen op een rij' );
-		}
-	}
-}
-if ( $kaarten ) :
-	?>
-<section class="wkp-blok wkp-wrap" aria-labelledby="lijsten">
-	<div class="wkp-blok__kop"><h2 id="lijsten">Of kies meteen een lijst</h2><p>Alleen parken die we hebben nagekeken.</p></div>
-	<div class="wkp-snel">
-		<?php foreach ( array_slice( $kaarten, 0, 8 ) as $k ) : ?>
-			<a href="<?php echo esc_url( $k[0] ); ?>">
-				<?php echo wkp_icoon( $k[1], 26 ); // Al ontsnapt. ?>
-				<span><strong><?php echo esc_html( $k[2] ); ?></strong><small><?php echo esc_html( $k[3] ); ?></small></span>
-			</a>
-		<?php endforeach; ?>
-	</div>
-</section>
-<?php endif; ?>
 
 <?php
 $gidsen = get_posts( array( 'numberposts' => 3, 'post_status' => 'publish' ) );
