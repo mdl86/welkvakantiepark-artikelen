@@ -1,9 +1,172 @@
 {
  "slug": "bospark-t-wolfsven",
  "naam": "Bospark 't Wolfsven",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/bospark-t-wolfsven"
+ "website": "https://www.landal.nl/parken/bospark-t-wolfsven",
+ "plaats": "Mierlo",
+ "ligging": "Bosrijk, aan de Strabrechtse Heide",
+ "status": "volledig",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Familiepark in Mierlo aan de rand van de Strabrechtse Heide. Alle accommodaties liggen tussen de bomen. Het park heeft een overdekt zwembad, een zwemvijver, een restaurant en een supermarkt.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "binnenspeeltuin": true,
+  "bos": true,
+  "water": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Ondiep kleuterbad",
+   "uitleg": "Het overdekte zwembad heeft een ondiep kleuterbad.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, deels",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Er zijn een overdekt zwembad en een indoor speeltuin.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel te doen",
+   "uitleg": "Kids Club, meerdere speeltuintjes en een activiteitenprogramma.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een 20-meterbad en een kleine whirlpool."
+  ],
+  [
+   "Zwemvijver",
+   "Zwemvijver met een strandje met ondiep water. Geopend van 1 mei tot 1 oktober."
+  ],
+  [
+   "Voor de kleinsten",
+   "Ondiep kleuterbad in het overdekte zwembad."
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speeltuin en gamezone."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten",
+   "Restaurant De Wolfshoeve, een snackbar achter het zwembad en een supermarkt op het park."
+  ],
+  [
+   "Sport en spel",
+   "Minigolf, lasergamen, tafeltennis, poolbiljart, een basketbalveld en een jeu de boules-baan."
+  ],
+  [
+   "Adres",
+   "5731 XN Mierlo"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het restaurant op het park."
+  ],
+  [
+   "Animatieprogramma",
+   "Het sport- en animatieprogramma is gratis en bedoeld voor alle leeftijdsgroepen."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Moderne lodge",
+   "Liggen tussen de bomen. Er zijn lodges met een saunahuisje in de tuin."
+  ],
+  [
+   "Safaritent",
+   "Voor wie een stoer avontuur zoekt."
+  ],
+  [
+   "Kampeerplaats",
+   "Plaatsen voor tenten en caravans."
+  ],
+  [
+   "Camperplaats",
+   "Speciale plaatsen voor campers."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Eindhoven",
+   "9 km"
+  ],
+  [
+   "Eindhoven Zoo",
+   "2 km"
+  ],
+  [
+   "Kasteel Geldrop",
+   "3 km"
+  ],
+  [
+   "Speelschuur Brandevoortse Hoeve",
+   "4 km"
+  ],
+  [
+   "preHistorisch Dorp",
+   "8 km"
+  ],
+  [
+   "DippieDoe Familiepark",
+   "13 km"
+  ]
+ ],
+ "lat": 51.43982,
+ "lon": 5.58741,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad heeft een 20-meterbad, een kleine whirlpool en een ondiep kleuterbad. Achter het zwembad zit de snackbar.</p><p>Op zomerse dagen kun je zwemmen in de zwemvijver, die open is van 1 mei tot 1 oktober. Het water bij het strandje is ondiep. Achter de lijn is het water dieper en kun je baantjes zwemmen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Bospark ’t Wolfsven",
+   "url": "https://www.landal.nl/parken/bospark-t-wolfsven",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de omgeving van Bospark 't Wolfsven",
+   "url": "https://www.landal.nl/parken/bospark-t-wolfsven/omgeving",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Bospark 't Wolfsven adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/bospark-t-wolfsven/praktische-info",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Faciliteiten op Bospark 't Wolfsven",
+   "url": "https://www.landal.nl/parken/bospark-t-wolfsven/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
+  }
+ ]
 }

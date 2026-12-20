@@ -1,9 +1,157 @@
 {
  "slug": "beach-resort-nieuwvliet-bad",
  "naam": "Beach Resort Nieuwvliet-Bad",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad"
+ "website": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad",
+ "plaats": "Nieuwvliet-Bad",
+ "ligging": "aan zee, bij de duinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Park aan zee in Nieuwvliet-Bad met een overdekt zwembad met drie glijbanen, een peuterbad, een indoor speelparadijs en hondenlodges met omheinde tuin.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "tieners": true,
+  "hond": "deels",
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Eigen peuterbad",
+   "uitleg": "Peuterbad met kleine glijbaan en een spraypark.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel overdekt",
+   "uitleg": "Overdekt zwembad en een indoor speelparadijs in de vorm van een zandkasteel.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Tieners",
+   "oordeel": "Eigen plek",
+   "uitleg": "Tieners hebben de Hang-out boven het speelparadijs.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad van ruim 400 m² met drie waterglijbanen, een stroomversnelling en een borrelbank."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad met een kleine glijbaan en een spraypark. Ook is er een waterspeeltuin."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Hondenlodges",
+   "Hondenlodges met een omheinde tuin en hondenkussens."
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speelparadijs in de vorm van een gigantisch zandkasteel. Ook is er een Kids Club met knutselen, tekenen en spelletjes."
+  ],
+  [
+   "Eten",
+   "Restaurant met vis- en vleesklassiekers en (vegetarische) specials, een snackbar en een supermarkt op het park."
+  ],
+  [
+   "Sport en fiets",
+   "Minigolf, jeu-de-boules en beachvolleybal. Je huurt op het park een (elektrische) fiets."
+  ],
+  [
+   "Adres",
+   "4504 PN Nieuwvliet-Bad"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het restaurant op het park (actievoorwaarden gelden)."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van huisjes, kosten voor een hond en eventuele extra kosten voor bijvoorbeeld fietshuur of activiteiten staan niet op de pagina.",
+ "huisjes": [
+  [
+   "Hondenlodge",
+   "Met omheinde tuin en hondenkussens, speciaal afgestemd op honden."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Vlaemsche Erfgoed",
+   "6 km"
+  ],
+  [
+   "Sluis",
+   "12 km"
+  ],
+  [
+   "Natuurgebied Het Zwin",
+   "15 km"
+  ],
+  [
+   "Knokke",
+   "15 km"
+  ],
+  [
+   "Sealife Blankenberge",
+   "26 km"
+  ],
+  [
+   "Brugge",
+   "27 km"
+  ]
+ ],
+ "lat": 51.38135,
+ "lon": 3.44575,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad is ruim 400 m². In het recreatiebad zijn een stroomversnelling, een borrelbank en drie waterglijbanen: de Aqua Smash, de Tube-Tube en de Speed Slide. Volgens Landal kun je ook ontspannen in de whirlpool.</p><p>Voor de kleintjes is er een peuterbad met een kleine glijbaan en een spraypark, en er is een waterspeeltuin. Op een ligbed of aan een tafel kijk je uit over het zwembad vanaf de vide.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanaf het park wandel je door de duinen naar het zandstrand. Naast het park ligt de Verdronken Zwarte Polder, een natuurgebied met strand, duin en struweel. Sluis ligt op 12 km, met het Belfort, winkels, terrassen en op vrijdag een markt.</p><p>Over de Belgische grens liggen Brugge (27 km), Knokke (15 km) en Sealife Blankenberge (26 km). Natuurgebied Het Zwin ligt op 15 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Beach Resort Nieuwvliet-Bad",
+   "url": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de omgeving van Beach Resort Nieuwvliet-Bad",
+   "url": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad/omgeving",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Beach Resort Nieuwvliet-Bad adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad/praktische-info",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Faciliteiten op Beach Resort Nieuwvliet-Bad",
+   "url": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
+  }
+ ]
 }

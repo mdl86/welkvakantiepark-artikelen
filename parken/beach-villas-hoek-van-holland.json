@@ -1,9 +1,150 @@
 {
  "slug": "beach-villas-hoek-van-holland",
  "naam": "Beach Villa's Hoek van Holland",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/beach-villas-hoek-van-holland"
+ "website": "https://www.landal.nl/parken/beach-villas-hoek-van-holland",
+ "plaats": "Hoek van Holland",
+ "ligging": "pal aan het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Strandvilla's met twee verdiepingen, pal aan het strand van Hoek van Holland met uitzicht op de Noordzee. Strandtenten liggen op loopafstand en de boulevard van Hoek van Holland heeft veel restaurants.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Strand",
+   "oordeel": "Villa's pal aan het strand",
+   "uitleg": "Het strand ligt voor de deur en is 250 meter breed en 3,5 kilometer lang.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in een aantal villa's",
+   "uitleg": "Maximaal 1 huisdier per accommodatie; op het park aan de lijn.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Slecht ter been",
+   "oordeel": "Lastig te bereiken",
+   "uitleg": "De route naar de villa loopt deels door zacht zand vanaf de parkeerplaats.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Strand",
+   "Het strand van Hoek van Holland is 250 meter breed en 3,5 kilometer lang."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Maximaal 1 huisdier per accommodatie. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Strandtenten",
+   "Strandtenten om te dineren liggen op loopafstand van de accommodatie."
+  ],
+  [
+   "Restaurants",
+   "Hoek van Holland heeft een lange boulevard met veel restaurants."
+  ],
+  [
+   "Broodjes",
+   "Verse broodjes bestel je van tevoren. Ze liggen 's ochtends voor je klaar."
+  ],
+  [
+   "Adres",
+   "3151 HW Hoek Van Holland"
+  ],
+  [
+   "Autovrij park",
+   "Alleen op de dag van aankomst en vertrek mag je kort parkeren achter de receptie om bagage te laden. Daarna zet je de auto op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Route naar villa",
+   "Het verharde pad vanaf de parkeerplaats in de duinen loopt deels door zacht zand. Dat kan lastig zijn voor gasten die slecht of minder ter been zijn.",
+   "nee"
+  ],
+  [
+   "Openbaar vervoer",
+   "Met de Metro aan Zee reis je vanaf Rotterdam rechtstreeks naar het strand van Hoek van Holland."
+  ],
+  [
+   "Duurzaamheid",
+   "Het park heeft het Green-Key duurzaamheidscertificaat."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Strandvilla",
+   "Twee verdiepingen met twee slaapkamers boven en een slaapbank beneden, ruime keuken, terras en balkon aan het strand. De villa's zijn in paren verbonden."
+  ]
+ ],
+ "afstanden": [
+  [
+   "De Surfschool",
+   "1 km"
+  ],
+  [
+   "Portlantis",
+   "7 km"
+  ],
+  [
+   "Den Haag",
+   "17 km"
+  ],
+  [
+   "Familiepark Drievliet",
+   "19 km"
+  ],
+  [
+   "Rotterdam",
+   "27 km"
+  ]
+ ],
+ "lat": 51.98575,
+ "lon": 4.10044,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Strand en water",
+   "anker": "strand",
+   "tekst": "<p>De villa's liggen pal aan het strand van Hoek van Holland, met een terras en balkon aan het strand. Het strand is 250 meter breed en 3,5 kilometer lang. Je kunt er wandelen of hardlopen, of kiezen voor een wandel- of fietspad door de duinen.</p><p>Bij het strand bij de Rechtestraat zitten verschillende surf- en kitescholen. Bij de Surfschool (1 km van het park) zijn er lessen voor jong en oud. Boards en wetsuits huur je ter plekke.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Een metrolijn komt uit op de boulevard van Hoek van Holland en brengt je naar het centrum van Rotterdam (27 km). Den Haag ligt 17 km van het park. Bij regen zijn Rotterdam, Delft en Den Haag vlakbij voor een uitstapje. Familiepark Drievliet ligt 19 km van het park, Portlantis 7 km en De Uithof, een overdekt sportcentrum in Den Haag, 11 km.</p><p>Tussen mei en september vaart een fiets-voetveer (Hoeksveer, 2 km van het park) tussen Hoek van Holland en Maasvlakte II. De overtocht duurt 50 minuten.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Beach Villa’s Hoek van Holland",
+   "url": "https://www.landal.nl/parken/beach-villas-hoek-van-holland",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de omgeving van Beach Villa's Hoek van Holland",
+   "url": "https://www.landal.nl/parken/beach-villas-hoek-van-holland/omgeving",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Beach Villa's Hoek van Holland adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/beach-villas-hoek-van-holland/praktische-info",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Faciliteiten op Beach Villa's Hoek van Holland",
+   "url": "https://www.landal.nl/parken/beach-villas-hoek-van-holland/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
+  }
+ ]
 }

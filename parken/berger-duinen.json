@@ -1,9 +1,155 @@
 {
  "slug": "berger-duinen",
  "naam": "Berger Duinen",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/berger-duinen"
+ "website": "https://www.landal.nl/parken/berger-duinen",
+ "plaats": "Schoorl",
+ "ligging": "in de Schoorlse Duinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Landal Berger Duinen ligt in de Schoorlse Duinen bij Schoorl, omringd door bossen, heide, duinen en strand. Het park heeft 72 vrijstaande accommodaties, met een sauna in alle luxe accommodaties.",
+ "voorzieningen": {
+  "bos": true,
+  "wellness": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren mogen in een aantal accommodaties; op het park houd je de hond aangelijnd.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin en klimduin",
+   "uitleg": "Speeltuin op het park en de 51 meter hoge klimduin om vanaf te rollen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad in Alkmaar",
+   "uitleg": "Het overdekte zwembad Hoornse Vaart ligt in Alkmaar, niet op het park.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad in de buurt",
+   "Overdekt zwembad Hoornse Vaart in Alkmaar, met glijbaan met lichteffecten, whirlpools en golfslagbad."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Speeltuin",
+   "Er is een speeltuin op het park."
+  ],
+  [
+   "Fietsverhuur",
+   "Je kunt op het park een fiets huren."
+  ],
+  [
+   "Eten",
+   "Restaurants en terrassen in Schoorl en in het dorp Bergen."
+  ],
+  [
+   "Adres",
+   "1871 AP Schoorl"
+  ],
+  [
+   "Accommodaties",
+   "In totaal 72 vrijstaande accommodaties."
+  ],
+  [
+   "Sauna",
+   "In alle luxe accommodaties zit een sauna, sunshower en inloopdouche."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's; een aantal accommodaties heeft een eigen laadstation."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het gehele park."
+  ]
+ ],
+ "kosten_toelichting": "De bedragen voor fietsverhuur en huisdieren zijn onbekend.",
+ "huisjes": [
+  [
+   "Vrijstaande luxe accommodatie",
+   "Met sauna, sunshower en inloopdouche."
+  ],
+  [
+   "Wellnesswoning",
+   "Vrijstaande villa met buiten een houtgestookte hottub, sauna en buitendouche, plus een buitenhaard."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Bergen aan Zee",
+   "7 km"
+  ],
+  [
+   "Dorp Bergen",
+   "4 km"
+  ],
+  [
+   "Kaasmarkt Alkmaar",
+   "10 km"
+  ],
+  [
+   "Klimduin",
+   "2 km"
+  ],
+  [
+   "Zee Aquarium Bergen aan Zee",
+   "9 km"
+  ],
+  [
+   "Elfendeurtjesroute",
+   "3 km"
+  ]
+ ],
+ "lat": 52.69346,
+ "lon": 4.70998,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Is het nog te koud om in de zee te zwemmen? Dan kun je naar het overdekte zwembad Hoornse Vaart in Alkmaar.</p><p>Volgens Landal kun je daar van de glijbaan met lichteffecten roetsjen, baantjes zwemmen, ontspannen in de whirlpools en duikelen in het golfslagbad.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in de Schoorlse Duinen, omringd door bossen, heide, duinen en strand. Je kunt er wandelen, fietsen en mountainbiken. De 51 meter hoge klimduin ligt op 2 km van het park.</p><p>Het kunstenaarsdorp Bergen ligt op 4 km, met een kunstmarkt, boetiekjes en restaurants. Bergen aan Zee ligt op 7 km. Alkmaar ligt op 10 km; daar is van maart tot en met september op vrijdagochtend de kaasmarkt.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantievilla's Berger Duinen in Schoorl",
+   "url": "https://www.landal.nl/parken/berger-duinen",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de omgeving van Berger Duinen",
+   "url": "https://www.landal.nl/parken/berger-duinen/omgeving",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Berger Duinen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/berger-duinen/praktische-info",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Berger Duinen",
+   "url": "https://www.landal.nl/parken/berger-duinen/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
+  }
+ ]
 }

@@ -1,9 +1,154 @@
 {
  "slug": "bosheide-domein",
  "naam": "Bosheide Domein",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/bosheide-domein"
+ "website": "https://www.landal.nl/parken/bosheide-domein",
+ "plaats": "Epe",
+ "ligging": "bosrijk, in Epe op de Veluwe",
+ "status": "volledig",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Kleinschalig, autovrij park met vrijstaande boslodges in Epe op de Veluwe. Wandel- en fietsroutes beginnen bij het park; er is een dagcafé, een minishop en een kleine indoorspeelruimte.",
+ "voorzieningen": {
+  "hond": "deels",
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, deels",
+   "uitleg": "Welkom op het park en in een aantal accommodaties; aangelijnd houden.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Kleine indoorspeelruimte",
+   "uitleg": "Bij slecht weer kunnen kinderen binnen spelen in de indoorspeelruimte.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Wandelen",
+   "oordeel": "Routes bij het park",
+   "uitleg": "Fiets- en wandelroutes beginnen zo ongeveer voor de deur.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Kleine indoorspeelruimte; buiten zijn er diverse speelplaatsen en speeltoestellen."
+  ],
+  [
+   "Eten en drinken",
+   "Dagcafé in het receptiegebouw voor koffie en een broodje; broodjes reserveer je bij de receptie."
+  ],
+  [
+   "Boodschappen",
+   "Minishop in de receptie met een selectie van de meest essentiële boodschappen."
+  ],
+  [
+   "Autovrij park",
+   "Auto's mogen alleen bij aankomst en vertrek op het park (voor het in- en uitladen); parkeren kan op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Fietsverhuur",
+   "Je kunt op het park een fiets huren."
+  ],
+  [
+   "Sleutel",
+   "Je opent je accommodatie met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Adres",
+   "8161 NE Epe"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van huisjes, kosten voor huisdieren en fietshuur en tijden van aankomst en vertrek zijn niet bekend.",
+ "huisjes": [
+  [
+   "Vrijstaande lodge",
+   "Luxe ingericht, met overdekt terras met Green Egg-buitenkeuken en vloerverwarming."
+  ],
+  [
+   "Lodge met plunge pool",
+   "Twee typen (4B4 en 4B5) hebben een verwarmde plunge pool."
+  ],
+  [
+   "Lodge met hot tub",
+   "Het type 2-6B2 heeft een hot tub."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Renderklippen",
+   "6 km"
+  ],
+  [
+   "Heerderstrand (recreatieplas)",
+   "8 km"
+  ],
+  [
+   "Zwolle",
+   "22 km"
+  ],
+  [
+   "Paleis het Loo",
+   "22 km"
+  ],
+  [
+   "Apenheul",
+   "26 km"
+  ],
+  [
+   "Walibi Holland",
+   "30 km"
+  ]
+ ],
+ "lat": 52.36934,
+ "lon": 6.00445,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Eigen bad en binnen spelen",
+   "anker": "eigen-bad",
+   "tekst": "<p>In een deel van de lodges heb je een eigen bad: de typen 4B4 en 4B5 hebben een verwarmde plunge pool en het type 2-6B2 een hot tub.</p><p>Bij slecht weer kunnen kinderen binnen spelen in de kleine indoorspeelruimte.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in de bosrijke gemeente Epe. Wandel- en fietsroutes beginnen zo ongeveer voor de deur. Het Heerderstrand is volgens Landal op fietsafstand: een recreatieplas met strandjes, ligweides en een speeltuin, 8 km van het park. De Renderklippen, een heidelandschap, liggen 6 km van het park.</p><p>Epe ligt op een paar minuten rijden, met restaurants voor lunch en diner. Verder weg liggen onder meer Paleis het Loo en Zwolle (beide 22 km), de Apenheul (26 km) en Walibi Holland (30 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Landal Bosheide Domein in Epe | Vakantie op de Veluwe",
+   "url": "https://www.landal.nl/parken/bosheide-domein",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Omgeving Landal Bosheide Domein | Veluwe & Epe",
+   "url": "https://www.landal.nl/parken/bosheide-domein/omgeving",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Parkinformatie Landal Bosheide Domein | Epe",
+   "url": "https://www.landal.nl/parken/bosheide-domein/praktische-info",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Faciliteiten Landal Bosheide Domein | Epe",
+   "url": "https://www.landal.nl/parken/bosheide-domein/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
+  }
+ ]
 }

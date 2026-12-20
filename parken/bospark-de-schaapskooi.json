@@ -1,9 +1,172 @@
 {
  "slug": "bospark-de-schaapskooi",
  "naam": "Bospark De Schaapskooi",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/bospark-de-schaapskooi"
+ "website": "https://www.landal.nl/parken/bospark-de-schaapskooi",
+ "plaats": "Epe",
+ "ligging": "midden in het bos op de Veluwe",
+ "status": "volledig",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Bospark De Schaapskooi ligt midden in het bos op de Veluwe, in Epe. Het park heeft een overdekt zwembad met peuterbad, een indoorspeeltuin, een restaurant en een snackbar. Het is een autovrij park.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "bos": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Naast het zwembad is een peuterbad waar de allerkleinsten kunnen spelen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Er is een overdekt zwembad en een indoorspeeltuin.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Direct de Veluwe op",
+   "uitleg": "Vanaf het park wandel je direct de Veluwe op.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad, dus ook buiten de zomer te gebruiken."
+  ],
+  [
+   "Peuterbad",
+   "Naast het gewone zwembad is er een peuterbad voor de allerkleinste gasten."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeeltuin op het park."
+  ],
+  [
+   "Restaurant",
+   "Restaurant in het centrumgebouw met binnen- en buitenterras, open voor koffie, lunch en diner."
+  ],
+  [
+   "Snackbar",
+   "Snackbar voor onder meer friet. Bestellen via de orderkiosk; betalen kan alleen met pinpas of mobiel."
+  ],
+  [
+   "Boodschappen",
+   "Dagelijks verse broodjes en andere boodschappen op het park; er is een minimarkt."
+  ],
+  [
+   "Autovrij",
+   "Auto alleen toegestaan bij aankomst en vertrek om bagage te laden; daarna parkeren op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "8162 PT Epe"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Eindschoonmaak",
+   "Je kunt zelf schoonmaken of een eindschoonmaak bijboeken in de Mijn Landal-omgeving. Het bedrag staat niet op de pagina."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de accommodaties, de kosten van de eindschoonmaak en van een hond staan niet op de pagina. Ook de prijzen voor verhuur van fietsen en skelters en voor tennis worden niet genoemd.",
+ "huisjes": [
+  [
+   "Accommodaties voor 4 tot 12 personen",
+   "Het park heeft accommodaties voor 4 tot 12 personen."
+  ],
+  [
+   "Kinderaccommodaties",
+   "Speciale accommodaties voor kinderen, waar speelgoed al aanwezig is."
+  ],
+  [
+   "Accommodaties voor huisdieren",
+   "Huisdieren mogen in een aantal accommodaties verblijven."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Kasteel Cannenburch",
+   "6 km"
+  ],
+  [
+   "Zuivelmuseum",
+   "13 km"
+  ],
+  [
+   "Julianatoren (pretpark)",
+   "13 km"
+  ],
+  [
+   "Apenheul",
+   "14 km"
+  ],
+  [
+   "Veluwsche Stoomtrein Maatschappij",
+   "17 km"
+  ],
+  [
+   "Kröller-Müller Museum",
+   "29 km"
+  ]
+ ],
+ "lat": 52.34367,
+ "lon": 5.94004,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het zwembad op Bospark De Schaapskooi is overdekt. Je kunt er baantjes trekken of met het hele gezin zwemmen.</p><p>Naast het gewone zwembad is er een peuterbad waar de allerkleinste gasten kunnen spelen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in het bos. Vanaf het park wandel je direct de Veluwe op. Volgens Landal kun je er wandelen en fietsen door het bos, over de heide en langs kastelen en musea. Op het park kun je fietsen huren.</p><p>Kasteel Cannenburch ligt op 6 km, Apenheul op 14 km en pretpark Julianatoren op 13 km. Het Kröller-Müller Museum ligt op 29 km. In de buurt liggen ook Apeldoorn en Zwolle.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Bospark De Schaapskooi",
+   "url": "https://www.landal.nl/parken/bospark-de-schaapskooi",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de omgeving van Bospark De Schaapskooi",
+   "url": "https://www.landal.nl/parken/bospark-de-schaapskooi/omgeving",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Bospark De Schaapskooi adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/bospark-de-schaapskooi/praktische-info",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Faciliteiten op Bospark De Schaapskooi",
+   "url": "https://www.landal.nl/parken/bospark-de-schaapskooi/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
+  }
+ ]
 }

@@ -1,121 +1,181 @@
 {
  "slug": "coldenhove",
  "naam": "Landal Coldenhove",
- "plaats": "Eerbeek",
  "provincie": "gelderland",
  "keten": "Landal en Roompot",
- "ligging": "in het bos op de Veluwe",
  "website": "https://www.landal.nl/parken/coldenhove",
+ "lat": 52.0928,
+ "lon": 6.03965,
+ "plaats": "Eerbeek",
+ "ligging": "in het bos op de Veluwe",
  "status": "volledig",
- "nagekeken": "2026-12-16",
- "samenvatting": "Bospark midden op de Veluwe bij Eerbeek, met een overdekt zwembad met peuterbad en kinderglijbaan, een spraypark, een groot indoorspeelparadijs en honden welkom op het park.",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Landal Coldenhove ligt tussen de bomen bij Eerbeek, op de Veluwe. Het park heeft een overdekt zwembad met peuterbad, een indoorspeelparadijs en een hondenbungalow.",
  "voorzieningen": {
   "zwembad": "binnen",
   "peuterbad": true,
   "glijbaan": true,
-  "hond": "deels",
-  "bos": true,
   "binnenspeeltuin": true,
-  "restaurant": true
+  "restaurant": true,
+  "hond": "ja",
+  "bos": true
  },
  "geschikt": [
   {
    "voor": "Peuters",
-   "oordeel": "Heel geschikt",
-   "uitleg": "Peuterbad en kinderglijbaan, plus een spraypark",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Er is een peuterbad en een spraypark waar kinderen kunnen spetteren.",
    "toon": "goed"
   },
   {
    "voor": "Hond",
-   "oordeel": "Welkom",
-   "uitleg": "Op het park en in een deel van de huisjes; aan de lijn",
+   "oordeel": "Honden welkom",
+   "uitleg": "Hondenbungalow met welkomstpakket en een hondendouche op het park.",
    "toon": "goed"
   },
   {
    "voor": "Bij regen",
    "oordeel": "Veel binnen te doen",
-   "uitleg": "Overdekt zwembad en indoorspeelparadijs",
+   "uitleg": "Overdekt zwembad, indoorspeelparadijs en indoorklimwand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Bos vlak naast het park",
+   "uitleg": "Het wildhek naar de Loenermark ligt op 50 meter van het park.",
    "toon": "goed"
   }
  ],
  "feiten": [
   [
    "Zwembad",
-   "Overdekt binnenzwembad met waterattracties, bubbelbad en stroomversnelling"
+   "Overdekt zwembad met waterattracties, kinderglijbaan en stroomversnelling. Ook is er een spraypark."
   ],
   [
    "Voor de kleinsten",
-   "Peuterbad en kinderglijbaan in het zwembad; daarnaast een spraypark (sinds juni)"
-  ],
-  [
-   "Zwembad in de prijs",
-   "Ja, onbeperkt zwemmen tijdens je verblijf"
+   "Peuterbad en een spraypark met stromend water, fonteintjes en waterstroompjes."
   ],
   [
    "Honden",
-   "Welkom op het park en in een deel van de accommodaties, aan de lijn; er zijn hondenbungalows en een hondendouche"
+   "Speciale hondenbungalow met bench, mand, omheining en welkomstpakket."
+  ],
+  [
+   "Hondendouche",
+   "Hondendouche op het park. Een hond is welkom in de receptie en in de kas van de Brasserie."
   ],
   [
    "Binnen spelen",
-   "Groot indoorspeelparadijs met ballenbak, gamehal en bioscoop; klimwand en boogschieten vanaf 8 jaar"
+   "Groot indoorspeelparadijs met glijbaan, ballenbak en touwbruggen, plus een indoorklimwand."
   ],
   [
    "Eten",
-   "Brasserie, Pizza Limone, snackbar en een parkshop"
+   "Restaurant De Brasserie, een Snackbar en een terras om te lunchen."
   ],
   [
-   "Aankomst",
-   "Inchecken vanaf 16.00 uur, uitchecken tot 10.30 uur"
+   "Pizza",
+   "Italiaanse gerechten bij Pizza Limone."
+  ],
+  [
+   "Sport en spel",
+   "Adventure Golf, bowlingbaan, jeu-de-boulesbaan, boogschietbaan, basketbal- en voetbalveld."
   ],
   [
    "Adres",
-   "Boshoffweg 6, Eerbeek"
+   "6961 LD Eerbeek"
   ]
  ],
  "kosten": [
   [
-   "Eindschoonmaak",
-   "Doet het park; je laat het huisje bezemschoon achter"
+   "Zwembad",
+   "Tijdens je verblijf heb je onbeperkt gratis toegang tot het zwembad."
   ],
   [
-   "Zwembad",
-   "Inbegrepen"
+   "Kinderen eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis."
   ],
   [
    "Wifi",
-   "Gratis op het hele park"
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
   ]
  ],
- "kosten_toelichting": "Beddengoed, handdoeken, toeristenbelasting, reserveringskosten en kosten voor de hond staan niet op de parkpagina's. Kijk dit na bij het boeken.",
+ "kosten_toelichting": "Het zwembad en de wifi zijn gratis. De wasserette kost geld.",
+ "huisjes": [
+  [
+   "Bungalow",
+   "Ruime bungalow in een bos."
+  ],
+  [
+   "Hondenbungalow",
+   "Met bench, mand, omheining en welkomstpakket voor de hond."
+  ],
+  [
+   "Campingplek",
+   "Kampeerplaatsen op het park, te boeken via www.landalcamping.nl."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Wildhek naar de Loenermark",
+   "50 meter"
+  ],
+  [
+   "Loenense waterval",
+   "7 km"
+  ],
+  [
+   "Apenheul",
+   "19 km"
+  ],
+  [
+   "Julianatoren",
+   "23 km"
+  ],
+  [
+   "Burgers' Zoo",
+   "26 km"
+  ],
+  [
+   "Arnhem",
+   "29 km"
+  ]
+ ],
+ "schema": 2,
  "secties": [
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het zwembad is overdekt en warm. Er zijn een peuterbad, een kinderglijbaan, een waterglijbaan, een stroomversnelling en een bubbelbad. Als gast van het park zwem je onbeperkt. Sinds juni is er ook een spraypark; de parkpagina zegt niet of dat binnen of buiten ligt.</p>"
+   "tekst": "<p>Het park heeft een overdekt zwembad met een peuterbad, waterattracties, een kinderglijbaan en een stroomversnelling. Er is ook een waterglijbaan.</p><p>Tijdens je verblijf heb je onbeperkt gratis toegang tot het zwembad. Daarnaast is er een spraypark voor kinderen.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt in het bos, midden op de Veluwe bij Eerbeek. In de buurt liggen heidevelden en het natuurgebied de Loenermark. Voor honden is er een losloopgebied in het Webersbos, op ongeveer 4,5 km.</p>"
+   "tekst": "<p>Het park ligt tussen dennen- en loofbossen bij Eerbeek. Het wildhek naar natuurgebied de Loenermark ligt op 50 meter. Onderweg kun je reeën en wilde zwijnen zien. Op het park kun je fietsen huren.</p><p>In de buurt liggen de Loenense waterval (7 km), Apenheul (19 km) en Burgers' Zoo (26 km).</p>"
   }
  ],
  "bronnen": [
   {
-   "naam": "Landal Coldenhove",
+   "naam": "Ontdek Vakantiepark Coldenhove in Eerbeek",
    "url": "https://www.landal.nl/parken/coldenhove",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-20"
   },
   {
-   "naam": "Landal Coldenhove: op en rond het park",
-   "url": "https://www.landal.nl/parken/coldenhove/op-en-rond-het-park",
-   "bekeken": "2026-12-16"
+   "naam": "Ontdek de omgeving van Coldenhove",
+   "url": "https://www.landal.nl/parken/coldenhove/omgeving",
+   "bekeken": "2026-12-20"
   },
   {
-   "naam": "Landal Coldenhove: praktische info",
+   "naam": "Coldenhove adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/coldenhove/praktische-info",
-   "bekeken": "2026-12-16"
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Coldenhove",
+   "url": "https://www.landal.nl/parken/coldenhove/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
   }
- ],
- "lat": 52.0896,
- "lon": 6.03043
+ ]
 }

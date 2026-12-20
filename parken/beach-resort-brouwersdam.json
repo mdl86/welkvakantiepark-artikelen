@@ -1,9 +1,145 @@
 {
  "slug": "beach-resort-brouwersdam",
  "naam": "Beach Resort Brouwersdam",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/beach-resort-brouwersdam"
+ "website": "https://www.landal.nl/parken/beach-resort-brouwersdam",
+ "plaats": "Scharendijke",
+ "ligging": "bij de Brouwersdam in Zeeland",
+ "status": "volledig",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Beach Resort Brouwersdam is een park met lodges in Scharendijke, bij de Brouwersdam. Er is een speeltuin, maar geen eigen restaurant.",
+ "voorzieningen": {
+  "restaurant": false,
+  "hond": "deels",
+  "wellness": true
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin op het park",
+   "uitleg": "Er is een speeltuin om te klimmen, klauteren en spelen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Watersport",
+   "oordeel": "Veel mogelijkheden",
+   "uitleg": "Windsurfen, zeilen en lessen bij Brouwersdam Active Lakeside, 3 km.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwemparadijs Kamperland",
+   "Landal Beach Resort in Kamperland, 25 minuten rijden. Het heeft een golfslagbad, een 63 meter lange superglijbaan en een kinderbad met speeltoestellen."
+  ],
+  [
+   "Speeltuin",
+   "Er is een speeltuin op het park om te klimmen, klauteren en spelen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park hou je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Het park heeft geen eigen restaurant. In de omgeving zijn (strand)paviljoens, en Renesse heeft terrassen, restaurants en cafés.",
+   "nee"
+  ],
+  [
+   "Adres",
+   "4322 NB Scharendijke"
+  ],
+  [
+   "Autovrij park",
+   "Met de auto mag je alleen bij aankomst en vertrek het park op, om bagage in en uit te laden. Parkeren kan op de centrale parkeerplaats."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Fietsverhuur",
+   "Je kunt op het park een fiets huren."
+  ]
+ ],
+ "kosten": [
+  [
+   "Zwemparadijs Kamperland",
+   "Gasten van Beach Resort Brouwersdam hebben gratis toegang."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Lodge",
+   "Moderne, luxe lodge met grote ramen en woonkeuken. In bepaalde accommodaties is een privésauna of hottub."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand van Renesse",
+   "6 km"
+  ],
+  [
+   "Renesse",
+   "5 km"
+  ],
+  [
+   "Brouwersdam Active Lakeside",
+   "3 km"
+  ],
+  [
+   "Waterjump Brouwersdam",
+   "3 km"
+  ],
+  [
+   "Museum Haven Zeeland (Zierikzee)",
+   "11 km"
+  ],
+  [
+   "Kinderboerderij De Punt",
+   "10 km"
+  ]
+ ],
+ "lat": 51.7314,
+ "lon": 3.8413,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Gasten hebben gratis toegang tot het zwemparadijs van Landal Beach Resort in Kamperland, 25 minuten rijden. Het heeft een golfslagbad, een 63 meter lange superglijbaan en een kinderbad met speeltoestellen.</p><p>Zwemmen in natuurwater kan ook: het Grevelingenmeer en de Noordzee liggen volgens Landal om de hoek.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Bij Brouwersdam Active Lakeside, 3 km van het park, kun je windsurfen en zeilen. Er worden ook lessen gegeven. Het strand van Renesse is 6 km van het park en 17 kilometer lang. Het dorp Renesse is 5 km van het park, met terrassen, winkels en restaurants.</p><p>Wandelaars en fietsers kunnen terecht in Nationaal Park Oosterschelde en Boswachterij Westenschouwen. Zierikzee is een historisch havenstadje met 500 monumenten, leuke winkels en terrasjes. Rond de Brouwersdam kun je zeehonden spotten.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Beach Resort Brouwersdam",
+   "url": "https://www.landal.nl/parken/beach-resort-brouwersdam",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de omgeving van Beach Resort Brouwersdam",
+   "url": "https://www.landal.nl/parken/beach-resort-brouwersdam/omgeving",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Beach Resort Brouwersdam adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/beach-resort-brouwersdam/praktische-info",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Faciliteiten op Beach Resort Brouwersdam",
+   "url": "https://www.landal.nl/parken/beach-resort-brouwersdam/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
+  }
+ ]
 }

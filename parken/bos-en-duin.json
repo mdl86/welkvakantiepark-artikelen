@@ -1,9 +1,156 @@
 {
  "slug": "bos-en-duin",
- "naam": "Bos en Duin",
- "plaats": "",
+ "naam": "Landal Bos en Duin",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/bos-en-duin"
+ "website": "https://www.landal.nl/parken/bos-en-duin",
+ "plaats": "Oostkapelle",
+ "ligging": "bij strand en natuurgebieden, Oostkapelle",
+ "status": "volledig",
+ "nagekeken": "2026-12-20",
+ "samenvatting": "Bos en Duin ligt in Oostkapelle, direct achter de natuurgebieden De Manteling en Oranjezon en op 10 minuten lopen van het strand. Het park heeft volgens Landal niet veel faciliteiten en geen eigen restaurant.",
+ "voorzieningen": {
+  "restaurant": false,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Strand",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Het strand van Oostkapelle ligt op 10 minuten lopen door het bos en heeft de Blauwe Vlag.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Wandelen en fietsen",
+   "uitleg": "Het park ligt direct achter natuurgebieden De Manteling en Oranjezon.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, in sommige huisjes",
+   "uitleg": "Honden zijn welkom op het park en in een aantal accommodaties, aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Eten",
+   "oordeel": "Geen eigen restaurant",
+   "uitleg": "Strandpaviljoens op loopafstand; Domburg ligt een kwartiertje fietsen weg.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "4356 ET Oostkapelle"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Restaurant",
+   "Het park heeft geen eigen restaurant. Op loopafstand zijn verschillende (strand)paviljoens die het hele jaar open zijn.",
+   "nee"
+  ],
+  [
+   "Eten in Domburg",
+   "Domburg ligt een kwartiertje fietsen weg, met restaurantjes en cafés."
+  ],
+  [
+   "Voor kinderen",
+   "Er is een speeltuin. Het strand op loopafstand dient als grote zandbak."
+  ],
+  [
+   "Sport en spel",
+   "Gasten gebruiken de faciliteiten van het nabijgelegen park Hof Domburg: squash, tennis, minigolf en lasergamen."
+  ],
+  [
+   "Autovrij park",
+   "Parkeren mag alleen op de parkeerplaats bij de ingang. Per verblijf is 1 auto toegestaan; andere auto's staan op de openbare parkeerplaats."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Digitale sleutel",
+   "Je opent je accommodatie met de digitale sleutel in de Landal-app."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van verblijven, kosten voor een hond en tijden van aankomst en vertrek staan niet op de pagina. Wel noemt Landal gratis wifi.",
+ "afstanden": [
+  [
+   "Strand Oostkapelle",
+   "10 minuten lopen"
+  ],
+  [
+   "De Manteling van Walcheren",
+   "1 km"
+  ],
+  [
+   "Domburg",
+   "4 km"
+  ],
+  [
+   "Watersportcentrum Schotsman",
+   "7 km"
+  ],
+  [
+   "Middelburg",
+   "10 km"
+  ],
+  [
+   "Mini Mundi",
+   "12 km"
+  ]
+ ],
+ "lat": 51.57833,
+ "lon": 3.54891,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand van Oostkapelle ligt op ongeveer 10 minuten lopen door het bos. Volgens Landal staan de stranden van Oostkapelle bekend als de breedste van Nederland, en wappert er de Blauwe Vlag. Het park ligt direct achter de natuurgebieden De Manteling en Oranjezon, met duinvalleien, bos en wilde dieren zoals damherten en konikpaarden.</p><p>Domburg ligt op 4 km, of een kwartiertje fietsen, met een historisch centrum, terrassen en het museum Marie Tak van Poortvliet. Middelburg ligt op 10 km. Voor een uitje zijn er onder meer Mini Mundi (12 km), Watersportcentrum Schotsman (7 km) en Reptielenzoo IGUANA (15 km).</p>"
+  },
+  {
+   "titel": "Faciliteiten en eten",
+   "anker": "faciliteiten",
+   "tekst": "<p>Bos en Duin heeft volgens Landal niet veel faciliteiten. Er is een speeltuin en het park heeft geen eigen restaurant. Op loopafstand liggen (strand)paviljoens die het hele jaar open zijn.</p><p>Gasten kunnen gebruikmaken van het nabijgelegen park Hof Domburg, een kwartiertje fietsen. Daar kun je squashen, tennissen, minigolfen en lasergamen.</p>"
+  },
+  {
+   "titel": "Praktisch",
+   "anker": "praktisch",
+   "tekst": "<p>Het park is autovrij. Parkeren kan alleen bij de ingang, met 1 auto per verblijf. Er zijn laadstations voor elektrische auto's. Je opent je accommodatie met de digitale sleutel in de Landal-app, en in alle accommodaties is gratis wifi.</p><p>Op oudejaarsavond is vuurwerk afsteken op dit park niet toegestaan.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Bos en Duin",
+   "url": "https://www.landal.nl/parken/bos-en-duin",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Ontdek de omgeving van Bos en Duin",
+   "url": "https://www.landal.nl/parken/bos-en-duin/omgeving",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Bos en Duin adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/bos-en-duin/praktische-info",
+   "bekeken": "2026-12-20"
+  },
+  {
+   "naam": "Faciliteiten op Bos en Duin",
+   "url": "https://www.landal.nl/parken/bos-en-duin/op-en-rond-het-park",
+   "bekeken": "2026-12-20"
+  }
+ ]
 }
