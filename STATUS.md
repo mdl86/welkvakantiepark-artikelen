@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 20 december 2026 (ochtendcontrole; thema 1.2.1 en plugin 1.0.2 live, 266 parken in het bestand).
+Laatst bijgewerkt: 20 december 2026 (ochtendcontrole; thema 1.2.2 en plugin 1.0.2 live, 266 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -87,6 +87,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 - Dagelijkse controle: geplande taak 'Dagelijkse controle welkvakantiepark' elke ochtend 8:52 (Amsterdam), alleen melding in de app.
 
 - 19 december 2026: thema 1.2.0. Nieuw: toplijsten /vakantieparken-met-subtropisch-zwembad/, -met-hond/, -met-peuterbad/, -in-het-bos/, -aan-zee/, -met-wellness/, -met-veel-binnen/ en per provincie /vakantieparken/<provincie>/<achtervoegsel>/ (alleen nagekeken parken; in Google vanaf 3 parken landelijk, 4 per provincie; eigen sitemap 'lijsten'). Vergelijkingen /vergelijk/<a>-of-<b>/ (center-parcs, landal, roompot, europarcs, topparken, molecaten, dormio; in Google als beide ketens minstens 5 nagekeken parken hebben; nu alleen Center Parcs of Landal). Links in de voettekst en op provinciepagina's. Partnerlinks: affiliate-parken.json in de map koppelt de site van een park aan een netwerk; zodra daar een 'sjabloon' (deeplink met {url}) staat, wordt 'Naar de site van het park' een gemarkeerde partnerlink (rel=sponsored, label 'partnerlink', uitlegzin). De site leest het bestand elke 6 uur. Parkenrobot: 10 parken per run.
+
+- 20 december 2026: thema 1.2.2, homepage heeft een blok 'Snel kiezen' met de vergelijkingen en toplijsten die klaar zijn (max. 6). Robot (alle sites): onderwerpen in ONDERWERPEN.md kunnen een veld 'aanwijzing:' hebben; ook herzieningen (HERZIEN.md) kunnen 'domeinen:' hebben.
 
 ## Nog te doen
 

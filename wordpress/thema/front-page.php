@@ -194,6 +194,39 @@ $volledig  = array_values( array_filter( $parken, function ( $r ) {
 <?php endif; ?>
 
 <?php
+// Kant-en-klare lijsten en vergelijkingen, alleen als ze genoeg nagekeken parken hebben.
+$kaarten = array();
+if ( function_exists( 'wkp_lijst_defs' ) ) {
+	foreach ( wkp_vergelijk_paren() as $paar ) {
+		if ( wkp_vergelijk_klaar( $paar[0], $paar[1] ) ) {
+			$kd        = wkp_keten_defs();
+			$kaarten[] = array( wkp_vergelijk_url( $paar[0], $paar[1] ), 'Vergelijking', $kd[ $paar[0] ][0] . ' of ' . $kd[ $paar[1] ][0] . '?', 'De verschillen op een rij' );
+		}
+	}
+	foreach ( wkp_lijst_defs() as $suf => $d ) {
+		$n = wkp_lijst_aantal( $suf );
+		if ( $n >= wkp_lijst_min() ) {
+			$kaarten[] = array( wkp_lijst_url( $suf ), 'Lijst', $d[1], $n . ' nagekeken parken' );
+		}
+	}
+}
+if ( $kaarten ) :
+	?>
+<section class="wkp-blok wkp-wrap" aria-labelledby="lijsten">
+	<div class="wkp-blok__kop"><h2 id="lijsten">Snel kiezen</h2><p>Lijsten met alleen nagekeken parken.</p></div>
+	<div class="wkp-weten">
+		<?php foreach ( array_slice( $kaarten, 0, 6 ) as $k ) : ?>
+			<a href="<?php echo esc_url( $k[0] ); ?>">
+				<span class="wkp-label"><?php echo esc_html( $k[1] ); ?></span>
+				<h3><?php echo esc_html( $k[2] ); ?></h3>
+				<span class="wkp-klein"><?php echo esc_html( $k[3] ); ?></span>
+			</a>
+		<?php endforeach; ?>
+	</div>
+</section>
+<?php endif; ?>
+
+<?php
 $gidsen = get_posts( array( 'numberposts' => 3, 'post_status' => 'publish' ) );
 if ( $gidsen ) :
 	?>
