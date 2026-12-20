@@ -408,17 +408,28 @@ function wkp_sfeer_img( $slug, $maat = 'large', $laden = 'lazy' ) {
 	}
 	$g          = &wkp_sfeer_gebruikt();
 	$g[ $slug ] = isset( $g[ $slug ] ) ? $g[ $slug ] + 1 : 1;
-	$ids        = wkp_sfeer_ids();
-	$alt        = (string) get_post_meta( $ids[ $slug ], '_wp_attachment_image_alt', true );
-	if ( '' === $alt ) {
-		$vast = wkp_sfeer_alt();
-		$alt  = isset( $vast[ $slug ] ) ? $vast[ $slug ] : '';
-	}
+	$alt        = wkp_sfeer_alttekst( $slug );
 	return '<img src="' . esc_url( $url ) . '" alt="' . esc_attr( $alt ) . '" loading="' . esc_attr( $laden ) . '" decoding="async">';
 }
 
-/** Kiest voor een provincie een sfeerbeeld dat op deze pagina nog niet staat; daarna algemene beelden. */
-function wkp_sfeer_wissel( $prov ) {
+/** Beschrijving (alt-tekst) van een sfeerbeeld; daarin staat wat er op de foto te zien is. */
+function wkp_sfeer_alttekst( $slug ) {
+	static $alts = array();
+	if ( ! isset( $alts[ $slug ] ) ) {
+		$ids           = wkp_sfeer_ids();
+		$alt           = isset( $ids[ $slug ] ) ? (string) get_post_meta( $ids[ $slug ], '_wp_attachment_image_alt', true ) : '';
+		$vast          = wkp_sfeer_alt();
+		$alts[ $slug ] = '' !== $alt ? $alt : ( isset( $vast[ $slug ] ) ? $vast[ $slug ] : '' );
+	}
+	return $alts[ $slug ];
+}
+
+/**
+ * Kiest voor een provincie een sfeerbeeld dat op deze pagina nog niet staat; daarna algemene beelden.
+ * Met $park erbij krijgt een park aan zee liefst een kustfoto en een park in het bos een bosfoto,
+ * en een park aan zee nooit eerst een molen of een stadsgezicht.
+ */
+function wkp_sfeer_wissel( $prov, $park = null ) {
 	$ids  = array_keys( wkp_sfeer_ids() );
 	$eigen = array_values( array_filter( $ids, function ( $k ) use ( $prov ) {
 		return (bool) preg_match( '/^' . preg_quote( $prov, '/' ) . '(-[0-9]+)?$/', $k );
@@ -426,25 +437,41 @@ function wkp_sfeer_wissel( $prov ) {
 	$alg  = array_values( array_filter( $ids, function ( $k ) {
 		return 0 === strpos( $k, 'algemeen-' );
 	} ) );
-	$g    = &wkp_sfeer_gebruikt();
-	foreach ( array_merge( $eigen, $alg ) as $k ) {
-		if ( empty( $g[ $k ] ) ) {
-			return $k;
-		}
-	}
 	$alle = array_merge( $eigen, $alg );
 	if ( ! $alle ) {
 		return '';
 	}
-	usort( $alle, function ( $a, $b ) use ( $g ) {
-		return ( isset( $g[ $a ] ) ? $g[ $a ] : 0 ) - ( isset( $g[ $b ] ) ? $g[ $b ] : 0 );
+	$v      = is_array( $park ) && isset( $park['voorzieningen'] ) ? (array) $park['voorzieningen'] : array();
+	$patroon = '';
+	if ( ! empty( $v['zee'] ) ) {
+		$patroon = '/strand|zee\b|kust|duin|pier|branding|vuurtoren|golven/i';
+	} elseif ( ! empty( $v['bos'] ) ) {
+		$patroon = '/bos|heide|bomen|ven\b|woud|veluwe/i';
+	}
+	$g     = &wkp_sfeer_gebruikt();
+	$score = array();
+	foreach ( $alle as $i => $k ) {
+		$past        = $patroon && preg_match( $patroon, wkp_sfeer_alttekst( $k ) ) ? 1 : 0;
+		$keer        = isset( $g[ $k ] ) ? $g[ $k ] : 0;
+		// Eerst wat past en nog niet getoond is, dan de rest die nog niet getoond is, dan wat het minst getoond is.
+		$score[ $k ] = array( $keer - $past, $keer, $i );
+	}
+	usort( $alle, function ( $a, $b ) use ( $score ) {
+		return $score[ $a ] <=> $score[ $b ];
 	} );
 	return $alle[0];
 }
 
-/** Sfeerbeeld plus label voor een park in een lijst of tegel. */
-function wkp_sfeer_park_html( $prov, $maat = 'medium_large' ) {
-	$k = wkp_sfeer_wissel( $prov );
+/**
+ * Sfeerbeeld plus label voor een park in een lijst of tegel. $park is het park (array) of alleen de provincie.
+ * Parken op een Waddeneiland krijgen een beeld van de eilanden, ook als ze bij Friesland of Noord-Holland horen.
+ */
+function wkp_sfeer_park_html( $park, $maat = 'medium_large' ) {
+	$prov = is_array( $park ) ? ( isset( $park['provincie'] ) ? $park['provincie'] : '' ) : (string) $park;
+	if ( is_array( $park ) && ! empty( $park['eiland'] ) && wkp_sfeerfoto( 'waddeneilanden' ) ) {
+		$prov = 'waddeneilanden';
+	}
+	$k = wkp_sfeer_wissel( $prov, is_array( $park ) ? $park : null );
 	if ( ! $k ) {
 		return '';
 	}

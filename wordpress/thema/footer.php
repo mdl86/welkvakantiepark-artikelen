@@ -15,7 +15,8 @@
 			</nav>
 		</div>
 		<?php
-		$lijsten = function_exists( 'wkp_lijst_links' ) ? wkp_lijst_links() + wkp_vergelijk_links() : array();
+		// Op de homepage staan de lijsten al in een eigen blok.
+		$lijsten = ( function_exists( 'wkp_lijst_links' ) && ! is_front_page() ) ? wkp_lijst_links() + wkp_vergelijk_links() : array();
 		if ( $lijsten ) :
 			?>
 			<nav class="wkp-voet__lijsten" aria-label="Lijsten en vergelijkingen">

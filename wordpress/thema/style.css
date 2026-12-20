@@ -2,7 +2,7 @@
 Theme Name: Welk vakantiepark
 Theme URI: https://welkvakantiepark.nl
 Description: Thema van welkvakantiepark.nl: keuzehulp, parkpagina's en artikelen. Eigen lettertypen, geen externe bronnen.
-Version: 1.2.2
+Version: 1.2.3
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: welkvakantiepark
@@ -130,7 +130,7 @@ h3 { font-size: 22px; }
 .wkp-wensen__actie p { margin: 0; font-size: 14px; color: var(--grijs); }
 
 .wkp-stap2 { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; align-items: stretch; }
-.wkp-kaartgrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: 52px; gap: 8px; padding: 22px; border-radius: 22px; background: #F5FAFA; border: 1px solid #E3EFEF; }
+.wkp-kaartgrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: minmax(52px, 1fr); gap: 8px; padding: 22px; border-radius: 22px; background: #F5FAFA; border: 1px solid #E3EFEF; }
 .wkp-prov { border: 0; border-radius: 10px; background: #E3F0F0; color: var(--meer-donker); font: 600 13px var(--sans); cursor: pointer; padding: 4px; line-height: 1.15; }
 .wkp-prov:hover { background: #D3E8E8; }
 .wkp-prov[aria-pressed="true"] { background: var(--meer); color: #fff; }
@@ -153,6 +153,12 @@ h3 { font-size: 22px; }
 .wkp-tegel__sub { display: block; margin-top: 4px; font-size: 13px; color: var(--grijs); }
 .wkp-tegel:hover .wkp-tegel__naam { color: var(--meer); }
 
+.wkp-snel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.wkp-snel a { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border: 1.5px solid var(--lijn); border-radius: 14px; background: #fff; color: var(--inkt); text-decoration: none; }
+.wkp-snel a:hover { border-color: var(--meer); }
+.wkp-snel svg { flex: none; color: var(--meer); }
+.wkp-snel strong { display: block; font: 500 15px/1.3 var(--sans); }
+.wkp-snel small { display: block; margin-top: 2px; font-size: 13px; color: var(--grijs); }
 .wkp-weten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .wkp-weten a { display: block; border-top: 2px solid var(--inkt); padding-top: 14px; text-decoration: none; color: var(--inkt); }
 .wkp-weten a:hover h3 { color: var(--meer); }
@@ -384,4 +390,10 @@ body.wkp-heeft-boekbalk { padding-bottom: 84px; }
 }
 @media (max-width: 340px) {
 	.wkp-logo svg { display: none; }
+}
+@media (max-width: 900px) {
+	.wkp-snel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+	.wkp-snel { grid-template-columns: 1fr; }
 }
