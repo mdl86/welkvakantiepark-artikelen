@@ -17,7 +17,8 @@
   "water": true,
   "restaurant": true,
   "supermarkt": true,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": false
  },
  "geschikt": [
   {

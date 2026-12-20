@@ -18,7 +18,8 @@
   "restaurant": true,
   "bos": true,
   "binnenspeeltuin": true,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": false
  },
  "geschikt": [
   {

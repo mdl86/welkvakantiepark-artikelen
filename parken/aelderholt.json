@@ -16,7 +16,8 @@
   "binnenspeeltuin": true,
   "restaurant": true,
   "water": true,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": false
  },
  "geschikt": [
   {

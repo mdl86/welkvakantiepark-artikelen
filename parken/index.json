@@ -1,7 +1,7 @@
 [
 {
 "slug": "aelderholt",
-"versie": 3
+"versie": 4
 },
 {
 "slug": "ameland-state",
@@ -9,7 +9,7 @@
 },
 {
 "slug": "amerongse-berg",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "appartementencomplex-bosch-en-zee",
@@ -33,7 +33,7 @@
 },
 {
 "slug": "beach-resort-ooghduyne",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "beach-villas-hoek-van-holland",
@@ -45,15 +45,15 @@
 },
 {
 "slug": "bos-en-duin",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "bosheide-domein",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "bospark-de-schaapskooi",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "bospark-lunsbergen",
@@ -61,7 +61,7 @@
 },
 {
 "slug": "bospark-t-wolfsven",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "brinckerduyn",
@@ -105,31 +105,31 @@
 },
 {
 "slug": "center-parcs-de-eemhof",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "center-parcs-de-huttenheugte",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "center-parcs-de-kempervennen",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "center-parcs-het-heijderbos",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "center-parcs-het-meerdal",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "center-parcs-limburgse-peel",
-"versie": 5
+"versie": 6
 },
 {
 "slug": "center-parcs-parc-sandur",
-"versie": 5
+"versie": 6
 },
 {
 "slug": "center-parcs-park-zandvoort",
@@ -141,7 +141,7 @@
 },
 {
 "slug": "coldenhove",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "cuber-veluwe",
@@ -161,11 +161,11 @@
 },
 {
 "slug": "de-katjeskelder",
-"versie": 5
+"versie": 6
 },
 {
 "slug": "de-lommerbergen",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "de-reeuwijkse-plassen",
@@ -489,7 +489,7 @@
 },
 {
 "slug": "het-land-van-bartje",
-"versie": 6
+"versie": 7
 },
 {
 "slug": "het-vennenbos",
@@ -501,7 +501,7 @@
 },
 {
 "slug": "hof-van-saksen",
-"versie": 7
+"versie": 8
 },
 {
 "slug": "hoog-vaals",
@@ -569,7 +569,7 @@
 },
 {
 "slug": "landgoed-het-grote-zand",
-"versie": 5
+"versie": 6
 },
 {
 "slug": "landgoed-t-loo",
@@ -597,7 +597,7 @@
 },
 {
 "slug": "miggelenberg",
-"versie": 6
+"versie": 7
 },
 {
 "slug": "molecaten-bosbad-hoeven",
@@ -741,7 +741,7 @@
 },
 {
 "slug": "port-greve",
-"versie": 3
+"versie": 4
 },
 {
 "slug": "puur-exloo",
@@ -1021,7 +1021,7 @@
 },
 {
 "slug": "waterpark-sneekermeer",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "waterpark-terherne",

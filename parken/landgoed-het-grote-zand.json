@@ -17,7 +17,8 @@
   "wellness": true,
   "restaurant": true,
   "bos": true,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": false
  },
  "geschikt": [
   {

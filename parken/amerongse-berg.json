@@ -14,7 +14,8 @@
   "peuterbad": true,
   "binnenspeeltuin": true,
   "restaurant": false,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": false
  },
  "geschikt": [
   {

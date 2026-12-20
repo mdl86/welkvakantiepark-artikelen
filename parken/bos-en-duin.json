@@ -11,7 +11,8 @@
  "samenvatting": "Bos en Duin ligt in Oostkapelle, direct achter de natuurgebieden De Manteling en Oranjezon en op 10 minuten lopen van het strand. Het park heeft volgens Landal niet veel faciliteiten en geen eigen restaurant.",
  "voorzieningen": {
   "restaurant": false,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": true
  },
  "geschikt": [
   {

@@ -90,6 +90,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - 20 december 2026: thema 1.2.2, homepage heeft een blok 'Snel kiezen' met de vergelijkingen en toplijsten die klaar zijn (max. 6). Robot (alle sites): onderwerpen in ONDERWERPEN.md kunnen een veld 'aanwijzing:' hebben; ook herzieningen (HERZIEN.md) kunnen 'domeinen:' hebben.
 
+- 20 december 2026, avond: gaten in de voorzieningen. 23 nagekeken parken aangevuld waar het zeker is (zee=nee in provincies zonder kust, zee/bos uit de eigen liggingstekst, 4 kustparken met de hand nagekeken). Parkenrobot: REGELS vragen nu om zwembad, hond, peuterbad, bos, zee en wellness altijd in te vullen (ook nee); zee=False automatisch in binnenlandse provincies; nieuw veld 'aangevuld'. Parken zonder 'aangevuld' waar nog minstens 2 van die zes ontbreken, worden opnieuw nagekeken (3 per run, nu 16 parken); centerparcs.nl wordt daarbij overgeslagen (robot.json niet_opnieuw_domeinen).
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)

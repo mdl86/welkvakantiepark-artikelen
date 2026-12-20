@@ -11,7 +11,8 @@
  "samenvatting": "Landal Waterpark Sneekermeer ligt in Terherne direct aan het water. Elke accommodatie heeft een eigen aanlegsteiger, van waaruit je het Sneekermeer op vaart.",
  "voorzieningen": {
   "water": true,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": false
  },
  "geschikt": [
   {

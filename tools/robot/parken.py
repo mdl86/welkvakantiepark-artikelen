@@ -109,8 +109,18 @@ def kandidaten(slug=None):
     oud = sorted([p for p in alle.values() if p.get("status") == "volledig" and p.get("nagekeken", "") < herzien_grens
                   and p.get("website")], key=lambda p: p.get("nagekeken", ""))
     # Parken uit een ouder schema (zonder huisjes, afstanden, kaart) krijgen voorrang bij het opnieuw nakijken.
-    verouderd = [p for p in alle.values() if p.get("status") == "volledig" and int(p.get("schema", 1)) < SCHEMA
-                 and p.get("website") and mislukt.get(p["slug"], "") < grens and p not in oud]
+    # Ook parken die nagekeken zijn vóór de regel 'vul zwembad, hond, peuterbad, bos, zee en wellness altijd in'
+    # (zonder veld 'aangevuld') en waar er nog minstens twee van ontbreken. Sites die de robot weigeren, slaan we over.
+    weigeren = set(CFG.get("niet_opnieuw_domeinen", []))
+
+    def ontbreekt(p):
+        v = p.get("voorzieningen") or {}
+        return sum(1 for k in ("zwembad", "hond", "peuterbad", "bos", "zee", "wellness") if k not in v)
+
+    verouderd = [p for p in alle.values() if p.get("status") == "volledig" and p.get("website")
+                 and (int(p.get("schema", 1)) < SCHEMA or ("aangevuld" not in p and ontbreekt(p) >= 2))
+                 and domein(p["website"]).removeprefix("www.") not in weigeren
+                 and mislukt.get(p["slug"], "") < grens and p not in oud]
     verouderd.sort(key=lambda p: (p.get("nagekeken", ""), sleutel(p)))
     return (oud[:1] + verouderd)[: int(CFG.get("herzien_per_run", 3))] + basis
 
@@ -296,6 +306,10 @@ Regels:
 - Vul de voorzieningen in die bij je feiten horen: noemt een bron een overdekt of indoor zwembad, zet dan zwembad
   op 'binnen' (of 'subtropisch' als de bron dat zegt); een kinderbad of peuterbad geeft peuterbad: true; sauna of
   wellness op het park geeft wellness: true; honden welkom geeft hond 'ja' of 'deels'. De filters op de site werken hierop.
+- Vul zwembad, hond, peuterbad, bos, zee en wellness altijd in als de bronnen of de ligging het laten zien, ook als
+  het antwoord nee is: 'geen' zwembad, hond 'nee', of false als de bron duidelijk zegt dat iets er niet is. Bos is true
+  als het park volgens de bron in of direct aan het bos ligt; zee is true als het strand of de zee volgens de bron op
+  loopafstand of binnen een paar kilometer ligt. Laat een sleutel alleen weg als de bronnen er echt niets over zeggen.
 - Geen afkortingen of codes die een lezer niet begrijpt; geen vage kaartjes zonder concreet feit (zoals 'rust en ruimte').
 """
 
@@ -355,6 +369,8 @@ def controleren(park, uit, bronnen):
 # ---------------------------------------------------------------- opslaan
 
 SCHEMA = 2  # Parken met een lager schema worden opnieuw nagekeken (zie kandidaten).
+# Provincies zonder Noordzeekust.
+BINNENLAND = {"drenthe", "overijssel", "gelderland", "utrecht", "flevoland", "noord-brabant", "limburg"}
 
 
 def geocode(postcode):
@@ -392,8 +408,12 @@ def samenvoegen(park, uit, bronnen):
     nieuw["ligging"] = tekst_schoon(uit.get("ligging"), 80)
     nieuw["status"] = "volledig"
     nieuw["nagekeken"] = VANDAAG
+    nieuw["aangevuld"] = VANDAAG
     nieuw["samenvatting"] = tekst_schoon(uit.get("samenvatting"), 400)
     nieuw["voorzieningen"] = {k: v for k, v in (uit.get("voorzieningen") or {}).items() if v is not None}
+    # Provincies zonder Noordzeekust: daar ligt een park nooit aan zee.
+    if "zee" not in nieuw["voorzieningen"] and nieuw.get("provincie") in BINNENLAND:
+        nieuw["voorzieningen"]["zee"] = False
     nieuw["geschikt"] = [{k: tekst_schoon(g.get(k), 160) for k in ("voor", "oordeel", "uitleg", "toon")}
                          for g in uit.get("geschikt", [])][:4]
     nieuw["feiten"] = [[tekst_schoon(f["wat"], 80), tekst_schoon(f["waarde"], 240)] + (["nee"] if f.get("nee") else [])

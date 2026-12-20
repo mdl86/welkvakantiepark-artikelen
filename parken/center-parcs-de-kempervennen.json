@@ -17,7 +17,8 @@
   "water": true,
   "binnenspeeltuin": true,
   "restaurant": true,
-  "supermarkt": true
+  "supermarkt": true,
+  "zee": false
  },
  "geschikt": [
   {

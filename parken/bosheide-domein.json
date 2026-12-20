@@ -11,7 +11,9 @@
  "samenvatting": "Kleinschalig, autovrij park met vrijstaande boslodges in Epe op de Veluwe. Wandel- en fietsroutes beginnen bij het park; er is een dagcafé, een minishop en een kleine indoorspeelruimte.",
  "voorzieningen": {
   "hond": "deels",
-  "binnenspeeltuin": true
+  "binnenspeeltuin": true,
+  "zee": false,
+  "bos": true
  },
  "geschikt": [
   {

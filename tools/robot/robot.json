@@ -45,5 +45,8 @@
     "geld-en-boeken": "holiday cottage forest",
     "vakanties": "family holiday cottage"
   },
-  "herzien_per_run": 3
+  "herzien_per_run": 3,
+  "niet_opnieuw_domeinen": [
+    "centerparcs.nl"
+  ]
 }

@@ -16,7 +16,8 @@
   "bos": true,
   "restaurant": true,
   "supermarkt": true,
-  "peuterbad": true
+  "peuterbad": true,
+  "zee": false
  },
  "geschikt": [
   {
