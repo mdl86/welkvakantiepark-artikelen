@@ -11,7 +11,8 @@
  "nagekeken": "2026-12-19",
  "samenvatting": "Beach Park Texel ligt in De Koog op Texel, 15 minuten lopen van het strand. Op het park zijn een airtrampoline, een speelboot, speeltuinen en een visvijver; huisdieren zijn welkom.",
  "voorzieningen": {
-  "hond": "deels"
+  "hond": "deels",
+  "zee": true
  },
  "geschikt": [
   {
@@ -58,11 +59,7 @@
   ],
   [
    "Eten in De Koog",
-   "Badplaats De Koog heeft restaurants met onder meer Italiaans, pannenkoeken en verse vis."
-  ],
-  [
-   "Dorpsstraat",
-   "Vanuit de villa wandel je zo de Dorpsstraat in, met cafés en restaurants."
+   "Vanuit de villa wandel je zo de Dorpsstraat in. Badplaats De Koog heeft cafés en restaurants met onder meer Italiaans, pannenkoeken en verse vis."
   ],
   [
    "Vissen",
@@ -99,7 +96,7 @@
   ],
   [
    "Bungalow",
-   "Vanuit de bungalow loop je Nationaal Park Duinen in."
+   "Vanuit de bungalow loop je Nationaal Park Duinen van Texel in."
   ]
  ],
  "afstanden": [
