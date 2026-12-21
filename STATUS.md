@@ -97,6 +97,8 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 
 - 20 december 2026, 20:40: thema 1.2.4. Homepage ingekort op verzoek: blok 'Stap 1: Wat moet er zeker zijn?' is weg (zoekbalk en lijsttegels doen hetzelfde). Volgorde nu: zoekbalk met foto's, Nieuw nagekeken, Kies een lijst, Per provincie (was Stap 2), gidsen. Lijsttegels op telefoon in twee kolommen.
 
+- 21 december 2026, 10:30 (hoofdgesprek, Chrome): de Chrome-stappen van de ochtendcontrole gedaan, want de geplande taak draait in de cloud en kan niet bij Chrome. Site heeft de correcties van vanochtend; privacyscan 77 pagina's schoon. Search Console (account info@): indexering aangevraagd voor /vergelijk/center-parcs-of-landal/, de lijsten met-subtropisch-zwembad, met-hond, aan-zee, in-het-bos, met-peuterbad en de parken beach-resort-brouwersdam en beach-resort-nieuwvliet-bad. Niet gelukt, morgen opnieuw: beach-resort-ooghduyne (Google ziet nog de oude noindex) en berger-duinen ('probeer het later opnieuw', waarschijnlijk daglimiet). Nog aan te vragen: beach-villas-hoek-van-holland, de overige lijsten en de provincielijsten uit wp-sitemap-lijsten-1.xml, de zes overige Center Parcs-parken. Netwerken: TradeTracker nog 'moet nog goedgekeurd worden'; Daisycon en Awin uitgelogd, niet bekeken.
+
 ## Nog te doen
 
 1. (klaar: info@welkvakantiepark.nl is een doorstuuradres, 15 december 2026)
