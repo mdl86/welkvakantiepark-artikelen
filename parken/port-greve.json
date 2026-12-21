@@ -4,39 +4,42 @@
  "provincie": "zeeland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/port-greve",
+ "lat": 51.7338,
+ "lon": 3.90002,
  "plaats": "Brouwershaven",
- "ligging": "direct aan het Grevelingenmeer",
+ "ligging": "aan het Grevelingenmeer in Zeeland",
  "status": "volledig",
- "nagekeken": "2026-12-17",
- "samenvatting": "Port Greve in Brouwershaven heeft 575 accommodaties en ligt direct aan het Grevelingenmeer in Zeeland. Het binnenzwembad is sinds 5 januari 2026 gesloten en per 1 april 2026 vervallen ook de eet- en drinkvoorzieningen en het entertainmentprogramma.",
+ "nagekeken": "2026-12-21",
+ "aangevuld": "2026-12-21",
+ "samenvatting": "Port Greve in Brouwershaven heeft 575 accommodaties en ligt direct aan het Grevelingenmeer. Het binnenzwembad is gesloten en per 1 april 2026 vervallen ook de eet- en drinkvoorzieningen en het entertainmentprogramma.",
  "voorzieningen": {
+  "zwembad": "geen",
   "hond": "deels",
-  "water": true,
-  "zee": false
+  "water": true
  },
  "geschikt": [
   {
    "voor": "Watersport",
-   "oordeel": "Veel mogelijkheden",
+   "oordeel": "Veel keuze",
    "uitleg": "Suppen, surfen, blokarten, kitebuggy'en, zeilen en duiken op het Grevelingenmeer.",
    "toon": "goed"
   },
   {
-   "voor": "Hond",
-   "oordeel": "Deels welkom",
-   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aangelijnd.",
-   "toon": "matig"
-  },
-  {
-   "voor": "Fietsen",
-   "oordeel": "Fietsen te huur",
-   "uitleg": "Je kunt op het park een fiets huren.",
+   "voor": "Ligging",
+   "oordeel": "Direct aan het water",
+   "uitleg": "Het park ligt aan het Grevelingenmeer, met een strand om te zonnen en zwemmen.",
    "toon": "goed"
   },
   {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
    "voor": "Bij regen",
-   "oordeel": "Binnenzwembad dicht",
-   "uitleg": "Het binnenzwembad is sinds 5 januari 2026 tot nader order gesloten.",
+   "oordeel": "Weinig binnen",
+   "uitleg": "Binnenzwembad gesloten; eten en entertainment vervallen per 1 april 2026.",
    "toon": "nee"
   }
  ],
@@ -48,46 +51,49 @@
   ],
   [
    "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
   ],
   [
    "Eten en drinken",
-   "Per 1 april 2026 zijn de eet- en drinkvoorzieningen niet meer beschikbaar. De Minimarkt blijft open.",
+   "Per 1 april 2026 zijn de eet- en drinkvoorzieningen niet meer beschikbaar. De Minimarkt blijft wel open.",
+   "nee"
+  ],
+  [
+   "Entertainment",
+   "Het Fun & Entertainment-programma is per 1 april 2026 niet meer beschikbaar.",
    "nee"
   ],
   [
    "Sport en spel",
-   "Per 1 april 2026 vervallen het Fun & Entertainment-programma en de Sport & Spel-faciliteiten. Fietsen huren, tennis en jeu de boules blijven mogelijk.",
-   "nee"
+   "Je kunt fietsen huren, tennissen en jeu de boules spelen. De overige Sport & Spel-faciliteiten vervallen per 1 april 2026."
   ],
   [
    "Adres",
    "4318 TN Brouwershaven"
   ],
   [
-   "Privé-sauna",
-   "Sommige accommodaties hebben een privé-sauna."
-  ],
-  [
-   "Laadstations",
-   "Op het park zijn laadstations voor elektrische auto's. Een aantal accommodaties heeft een eigen laadstation."
-  ],
-  [
    "Aantal accommodaties",
-   "575 accommodaties."
+   "575 accommodaties, volgens Landal direct aan het Grevelingenmeer."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's. Een aantal accommodaties heeft een eigen laadstation."
   ]
  ],
  "kosten": [
   [
    "Wifi",
-   "Gratis wifi op het gehele park."
+   "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Prijzen van het verblijf, van een hond en van fietsverhuur zijn niet bekend. Kijk voor actuele bedragen bij de aanbieder.",
  "huisjes": [
   [
    "Bungalows en appartementen",
    "Voor 4 tot 12 personen, compleet ingericht met woonkamer, volledig uitgeruste keuken en ruime slaapkamers."
+  ],
+  [
+   "Accommodatie met privé-sauna",
+   "Sommige accommodaties hebben een privé-sauna."
   ]
  ],
  "afstanden": [
@@ -116,36 +122,39 @@
    "23 km"
   ]
  ],
- "lat": 51.7338,
- "lon": 3.90002,
  "schema": 2,
  "secties": [
   {
-   "titel": "Zwembad",
+   "titel": "Zwembad en voorzieningen",
    "anker": "zwembad",
-   "tekst": "<p>Het binnenzwembad van Port Greve is vanaf maandag 5 januari 2026 tot nader order gesloten. Het overdekte zwembad is dus niet beschikbaar.</p><p>Per 1 april 2026 vervallen ook de eet- en drinkvoorzieningen, het Fun & Entertainment-programma en de Sport & Spel-faciliteiten. De Minimarkt blijft open. Je kunt nog wel fietsen huren, tennissen en jeu de boules spelen.</p>"
+   "tekst": "<p>Het binnenzwembad van Port Greve is vanaf maandag 5 januari 2026 tot nader order gesloten.</p><p>Per 1 april 2026 zijn ook de eet- en drinkvoorzieningen, het Fun & Entertainment-programma en de Sport & Spel-faciliteiten niet meer beschikbaar. De Minimarkt blijft open. Je kunt nog wel fietsen huren, tennissen en jeu de boules spelen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt direct aan het Grevelingenmeer, volgens Landal het grootste zoutwatermeer van West-Europa. Je kunt er wandelen op het strand, zwemmen, surfen, zeilen, kitebuggyen en duiken.</p><p>Zierikzee ligt op 13 km, de Brouwersdam op 13 km en Deltapark Neeltje Jans op 23 km. Een rondvaart over het Grevelingenmeer start op 3 km van het park.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek Vakantiepark Port Greve in Brouwershaven",
    "url": "https://www.landal.nl/parken/port-greve",
-   "bekeken": "2026-12-17"
+   "bekeken": "2026-12-21"
   },
   {
    "naam": "Omgeving van vakantiepark Port Greve",
    "url": "https://www.landal.nl/parken/port-greve/omgeving",
-   "bekeken": "2026-12-17"
+   "bekeken": "2026-12-21"
   },
   {
    "naam": "Vakantiepark Port Greve adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/port-greve/praktische-info",
-   "bekeken": "2026-12-17"
+   "bekeken": "2026-12-21"
   },
   {
    "naam": "Ontdek de faciliteiten op Port Greve",
    "url": "https://www.landal.nl/parken/port-greve/op-en-rond-het-park",
-   "bekeken": "2026-12-17"
+   "bekeken": "2026-12-21"
   }
  ]
 }

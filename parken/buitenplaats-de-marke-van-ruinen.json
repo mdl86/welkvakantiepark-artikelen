@@ -1,9 +1,155 @@
 {
  "slug": "buitenplaats-de-marke-van-ruinen",
  "naam": "Buitenplaats de Marke van Ruinen",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/buitenplaats-de-marke-van-ruinen"
+ "website": "https://www.landal.nl/parken/buitenplaats-de-marke-van-ruinen",
+ "plaats": "Ruinen",
+ "ligging": "midden in Boswachterij Ruinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-21",
+ "aangevuld": "2026-12-21",
+ "samenvatting": "Kleinschalig park midden in Boswachterij Ruinen in Drenthe met villa's voor 4 tot 8 personen. Een villa kan een privésauna, bubbelbad en sunshower hebben.",
+ "voorzieningen": {
+  "bos": true,
+  "wellness": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Kleinschalig, in het bos",
+   "uitleg": "Kleinschalig park midden in Boswachterij Ruinen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wellness",
+   "oordeel": "Privésauna mogelijk",
+   "uitleg": "Villa's met privésauna, bubbelbad en sunshower.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen in een aantal accommodaties; aangelijnd op het park.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Attractieparken dichtbij",
+   "uitleg": "Slagharen, WILDLANDS en Plopsa Indoor Coevorden liggen binnen 30 minuten rijden.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "7963 PE Ruinen"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Je kunt een luxe tapasmenu of een Italiaanse pizza bestellen. De pizza wordt bij je villa bezorgd."
+  ],
+  [
+   "Wellness",
+   "Villa's kunnen een privésauna, bubbelbad en sunshower hebben."
+  ],
+  [
+   "Fietsverhuur",
+   "Je kunt op het park een fiets of mountainbike huren."
+  ],
+  [
+   "Boodschappen",
+   "Boodschappen doe je in Ruinen en Hoogeveen."
+  ],
+  [
+   "Laadstations",
+   "Op het park staan laadstations voor elektrische auto's."
+  ],
+  [
+   "Bouwwerkzaamheden",
+   "Naast het park worden accommodaties uitgebreid. Landal probeert overlast te beperken.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de villa's, fietsverhuur, huisdieren, het tapasmenu en de pizza staan niet op de pagina.",
+ "huisjes": [
+  [
+   "Villa met eigen tuin",
+   "Ruime villa voor 4 tot 8 personen, met eigen tuin."
+  ],
+  [
+   "Villa met privéwellness",
+   "Villa met privésauna, bubbelbad en sunshower."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Gijsselterkoelen",
+   "5 minuten lopen"
+  ],
+  [
+   "Nationaal Park Dwingelderveld",
+   "20 minuten fietsen"
+  ],
+  [
+   "Papiliorama",
+   "13 km"
+  ],
+  [
+   "Attractiepark Slagharen",
+   "17 km"
+  ],
+  [
+   "Giethoorn",
+   "22 km"
+  ],
+  [
+   "WILDLANDS Adventure Zoo Emmen",
+   "32 km"
+  ]
+ ],
+ "lat": 52.75157,
+ "lon": 6.40947,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in Boswachterij Ruinen, een natuurgebied met water, heidevelden en bossen. Je wandelt in 5 minuten naar de Gijsselterkoelen en fietst binnen 20 minuten naar Nationaal Park Dwingelderveld.</p><p>Voor uitjes noemt Landal onder meer Giethoorn (22 km), Kamp Westerbork (22 km), Attractiepark Slagharen (17 km) en Papiliorama (13 km). Volgens Landal liggen Slagharen, Plopsa Indoor Coevorden, Attractiepark Duinen Zathe en WILDLANDS Adventure Zoo binnen 30 minuten rijden. Sauna Thermen Zuidwolde ligt op 12 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Buitenplaats de Marke van Ruinen in Ruinen | Landal",
+   "url": "https://www.landal.nl/parken/buitenplaats-de-marke-van-ruinen",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Omgeving | Buitenplaats de Marke van Ruinen | Landal",
+   "url": "https://www.landal.nl/parken/buitenplaats-de-marke-van-ruinen/omgeving",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Praktische informatie | Buitenplaats de Marke van Ruinen | Landal",
+   "url": "https://www.landal.nl/parken/buitenplaats-de-marke-van-ruinen/praktische-info",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Faciliteiten | Buitenplaats de Marke van Ruinen | Landal",
+   "url": "https://www.landal.nl/parken/buitenplaats-de-marke-van-ruinen/op-en-rond-het-park",
+   "bekeken": "2026-12-21"
+  }
+ ]
 }

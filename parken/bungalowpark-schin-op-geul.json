@@ -1,9 +1,155 @@
 {
  "slug": "bungalowpark-schin-op-geul",
  "naam": "Bungalowpark Schin op Geul",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/bungalowpark-schin-op-geul"
+ "website": "https://www.landal.nl/parken/bungalowpark-schin-op-geul",
+ "plaats": "Walem",
+ "ligging": "in het Heuvelland van Zuid-Limburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-21",
+ "aangevuld": "2026-12-21",
+ "samenvatting": "Bungalowpark Schin op Geul ligt in Walem, aan de zonzijde van een heuvel in Zuid-Limburg. Het park heeft een binnenspeeltuin van 800 m², een restaurant met bowlingbanen en sportvelden.",
+ "voorzieningen": {
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Binnen- en buitenspeeltuin",
+   "uitleg": "Binnenspeeltuin van 800 m², buiten een speeltuin en een luchttrampoline.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "In een aantal huisjes; op het park aangelijnd, tenzij anders aangegeven.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnenspeeltuin en bowlen",
+   "uitleg": "Indoor speeltuin en bowlingbanen bij restaurant Los Bolos.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wandelen, fietsen",
+   "oordeel": "Fietsverhuur op het park",
+   "uitleg": "Gewone en elektrische fietsen te huur; omgeving met bossen, heide en heuvels.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "6342 PA Walem"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speeltuin van 800 m² om te klimmen, glijden en springen. Ook bowlingbanen bij restaurant Los Bolos."
+  ],
+  [
+   "Buiten spelen",
+   "Luchttrampoline en een speeltuin met verschillende speeltoestellen. Ook sportvelden voor voetbal en basketbal, tafeltennis en tennis."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant Los Bolos, een snackbar met frietjes, een café en een minimarkt op het park."
+  ],
+  [
+   "Zwemmen",
+   "Subtropisch zwemparadijs Mosaqua in Gulpen, op 7 km van het park."
+  ],
+  [
+   "Auto",
+   "Autovrij park: de auto mag alleen bij aankomst en vertrek op het park om bagage in en uit te laden. Parkeren kan op de centrale parkeerplaats."
+  ],
+  [
+   "Fietsverhuur",
+   "Verhuur van gewone en elektrische fietsen, en van scooters."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
+  ],
+  [
+   "Mosaqua",
+   "Gasten kunnen bij de receptie met korting entreekaarten kopen voor Mosaqua in Gulpen."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Valkenburg",
+   "3 km"
+  ],
+  [
+   "Thermae 2000",
+   "3 km"
+  ],
+  [
+   "Mosaqua (Gulpen)",
+   "7 km"
+  ],
+  [
+   "Maastricht",
+   "12 km"
+  ],
+  [
+   "Mondo Verde",
+   "12 km"
+  ],
+  [
+   "Drielandenpunt",
+   "16 km"
+  ]
+ ],
+ "lat": 50.86085,
+ "lon": 5.86611,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in het Heuvelland van Zuid-Limburg. Valkenburg ligt op 3 km, met het historische centrum en de gemeente- en fluweelgrotten. Maastricht ligt op 12 km, Aken en Luik zijn ook te bereiken. Valkenburg is volgens Landal de wandelgemeente van Nederland.</p><p>Voor kinderen zijn er onder meer familiepark Mondo Verde (12 km), GaiaZOO (13 km) en het Drielandenpunt (16 km). Kasteel Hoensbroek ligt op 8 km en Gulpener Bierbrouwerij op 5 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Bungalowpark Schin op Geul in Walem",
+   "url": "https://www.landal.nl/parken/bungalowpark-schin-op-geul",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Ontdek de omgeving van Bungalowpark Schin op Geul",
+   "url": "https://www.landal.nl/parken/bungalowpark-schin-op-geul/omgeving",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Bungalowpark Schin op Geul adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/bungalowpark-schin-op-geul/praktische-info",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Bungalowpark Schin op Geul",
+   "url": "https://www.landal.nl/parken/bungalowpark-schin-op-geul/op-en-rond-het-park",
+   "bekeken": "2026-12-21"
+  }
+ ]
 }

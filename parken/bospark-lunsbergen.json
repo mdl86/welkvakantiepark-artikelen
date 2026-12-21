@@ -1,9 +1,168 @@
 {
  "slug": "bospark-lunsbergen",
  "naam": "Bospark Lunsbergen",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/bospark-lunsbergen"
+ "website": "https://www.landal.nl/parken/bospark-lunsbergen",
+ "plaats": "Borger",
+ "ligging": "midden in de bossen bij Borger",
+ "status": "volledig",
+ "nagekeken": "2026-12-21",
+ "aangevuld": "2026-12-21",
+ "samenvatting": "Bospark Lunsbergen ligt midden in de bossen bij Borger in Drenthe. Het park heeft een binnenzwembad met peuterbad, een restaurant, een Kids Club en minigolf.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "bos": true,
+  "restaurant": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Bij het zwembad zit een peuterbad voor de allerjongste gasten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Rustig en ruim",
+   "uitleg": "Volgens Landal is het park rustig en ruim opgezet.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnenzwembad en restaurant",
+   "uitleg": "Je kunt zwemmen in het binnenzwembad of eten in het restaurant.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Binnenzwembad met een rechthoekige vorm, handig om baantjes te trekken."
+  ],
+  [
+   "Voor de kleinsten",
+   "Bij het zwembad zit een peuterbad voor de allerjongste gasten."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Kinderen",
+   "Kids Club, speeltuin, luchttrampoline en kinderdisco met Koos. In de schoolvakanties en het hoogseizoen zijn er extra activiteiten."
+  ],
+  [
+   "Eten",
+   "Restaurant in het centrumgebouw en een snackbar. Bestellen bij de snackbar kan via de orderkiosk; betalen kan alleen met pinpas of mobiel."
+  ],
+  [
+   "Sport en spel",
+   "Minigolf, jeu de boules, tafeltennis, beachvolleybalveld en een sport- en speelveld."
+  ],
+  [
+   "Elektrische auto",
+   "Op het park zijn laadstations om een elektrische auto op te laden."
+  ],
+  [
+   "Adres",
+   "9531 TC Borger"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Verhuur",
+   "Fietsen, elektrische fietsen en skelters zijn te huur."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Chalet",
+   "Een comfortabel chalet."
+  ],
+  [
+   "Bungalow",
+   "Vanuit de bungalows stap je direct de natuur in zodra je de achterdeuren opent."
+  ],
+  [
+   "Safaritent",
+   "Je slaapt in de tent, maar hebt het comfort van een eigen keuken."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Boomkroonpad",
+   "2 km"
+  ],
+  [
+   "Hunebedcentrum Borger",
+   "4 km"
+  ],
+  [
+   "Attractiepark Drouwenerzand",
+   "4 km"
+  ],
+  [
+   "Kabouterland Exloo",
+   "10 km"
+  ],
+  [
+   "Drents Museum",
+   "14 km"
+  ],
+  [
+   "Groningen",
+   "34 km"
+  ]
+ ],
+ "lat": 52.931,
+ "lon": 6.74905,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een binnenzwembad met een rechthoekige vorm, waarin je ook baantjes kunt trekken. Bij het zwembad zit een peuterbad voor de allerjongste gasten.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in de bossen bij Borger. Het Boomkroonpad ligt volgens Landal op 2 km en het Hunebedcentrum in Borger op 4 km. Attractiepark Drouwenerzand ligt op 4 km en is volgens Landal geschikt voor kinderen vanaf circa 3 jaar.</p><p>Verder weg liggen Kabouterland in Exloo (10 km), het Drents Museum in Assen (14 km) en Groningen (34 km). Je kunt ook een mountainbike of fiets huren om de Drentse Hondsrug te verkennen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Bospark Lunsbergen",
+   "url": "https://www.landal.nl/parken/bospark-lunsbergen",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Ontdek de omgeving van Bospark Lunsbergen",
+   "url": "https://www.landal.nl/parken/bospark-lunsbergen/omgeving",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Bospark Lunsbergen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/bospark-lunsbergen/praktische-info",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Faciliteiten op Bospark Lunsbergen",
+   "url": "https://www.landal.nl/parken/bospark-lunsbergen/op-en-rond-het-park",
+   "bekeken": "2026-12-21"
+  }
+ ]
 }

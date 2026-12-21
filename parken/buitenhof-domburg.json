@@ -1,9 +1,157 @@
 {
  "slug": "buitenhof-domburg",
  "naam": "Buitenhof Domburg",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/buitenhof-domburg"
+ "website": "https://www.landal.nl/parken/buitenhof-domburg",
+ "plaats": "Domburg",
+ "ligging": "op 1 km van strand en Domburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-21",
+ "aangevuld": "2026-12-21",
+ "samenvatting": "Buitenhof Domburg heeft villa's en landhuizen met tuin, op ongeveer 1 kilometer van het strand en van Domburg. Op het park zijn onder meer een restaurant, een indoorspeelplaats en een Kids Club.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels",
+  "restaurant": true,
+  "supermarkt": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel te doen",
+   "uitleg": "Buitenspeeltuin, Kids Club, trampoline en Playfountain voor waterpret.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, deels",
+   "uitleg": "Honden zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op 1 km",
+   "uitleg": "Strand Noordduine ligt op 912 m en Domburg op 1 km van het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "4357 RD Domburg"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant, eetcafé/bar, pizzeria (pizza afhaal), snackbar De Kombuis en koffie van Starbucks."
+  ],
+  [
+   "Supermarkt",
+   "Er is een supermarkt op het park."
+  ],
+  [
+   "Voor kinderen",
+   "Kids Club, activiteitenprogramma, buitenspeeltuin, trampoline en Playfountain (waterpret vanaf 10.00 uur tot het sluiten van de restaurants)."
+  ],
+  [
+   "Sport en spel",
+   "Minigolf, lasergamen, poolbiljart en een sport-/speelveld."
+  ],
+  [
+   "Parkeren",
+   "Parkeren bij of in de buurt van de accommodatie; extra auto's op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Digitale sleutel",
+   "Je opent de accommodatie met de digitale sleutel in de Landal-app."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Eindschoonmaak",
+   "Je kunt zelf schoonmaken of een eindschoonmaak bijboeken in de Mijn Landal-omgeving."
+  ],
+  [
+   "Verhuur",
+   "Fietsen, elektrische fietsen, e-choppers en skelters zijn te huur."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Villa's en landhuizen",
+   "Elegante villa's of landhuizen met tuin."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand Noordduine",
+   "912m"
+  ],
+  [
+   "Domburg",
+   "1 km"
+  ],
+  [
+   "Polderhuis Westkapelle",
+   "5 km"
+  ],
+  [
+   "Middelburg",
+   "10 km"
+  ],
+  [
+   "Watersportcentrum Schotsman",
+   "11 km"
+  ],
+  [
+   "Mini Mundi",
+   "13 km"
+  ]
+ ],
+ "lat": 51.55904,
+ "lon": 3.48993,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand Noordduine ligt op 912 meter van het park, en Domburg op 1 kilometer. Volgens Landal kun je via de duinen terugfietsen. Middelburg ligt op 10 kilometer en Mini Mundi op 13 kilometer.</p><p>Het Polderhuis in Westkapelle (dijk- en oorlogsmuseum) ligt op 5 kilometer. Watersportcentrum Schotsman, met een kabelbaan voor waterskiën en wakeboarden, ligt op 11 kilometer.</p>"
+  },
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>Op het park zijn een restaurant, een pizzeria, snackbar De Kombuis en Starbucks-koffie. Kinderen kunnen naar de Kids Club, de buitenspeeltuin, de trampoline en de Playfountain. Bij slecht weer is er een indoorspeeltuin.</p><p>Voor sport zijn er minigolf, lasergamen en poolbiljart. Volgens Landal is er ook een squashbaan.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Buitenhof Domburg",
+   "url": "https://www.landal.nl/parken/buitenhof-domburg",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Ontdek de omgeving van Buitenhof Domburg",
+   "url": "https://www.landal.nl/parken/buitenhof-domburg/omgeving",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Buitenhof Domburg adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/buitenhof-domburg/praktische-info",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Faciliteiten op Buitenhof Domburg",
+   "url": "https://www.landal.nl/parken/buitenhof-domburg/op-en-rond-het-park",
+   "bekeken": "2026-12-21"
+  }
+ ]
 }

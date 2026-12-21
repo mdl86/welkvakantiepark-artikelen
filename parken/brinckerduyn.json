@@ -1,9 +1,183 @@
 {
  "slug": "brinckerduyn",
  "naam": "Brinckerduyn",
- "plaats": "",
  "provincie": "friesland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/brinckerduyn"
+ "website": "https://www.landal.nl/parken/brinckerduyn",
+ "plaats": "Appelscha",
+ "ligging": "aan de rand van het Drents-Friese Wold",
+ "status": "volledig",
+ "nagekeken": "2026-12-21",
+ "aangevuld": "2026-12-21",
+ "samenvatting": "Luxe vakantievilla's met privé-opgietsauna in Appelscha, tussen bossen, stuifduinen en heidevelden. Honden zijn welkom en op het park zijn een Clubhuis, een padelbaan en een waterspeeltuin voor kinderen.",
+ "voorzieningen": {
+  "hond": "ja",
+  "bos": true,
+  "wellness": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom op het park",
+   "uitleg": "Huisdieren mogen mee op het park en in een aantal accommodaties.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wellness",
+   "oordeel": "Sauna in elke villa",
+   "uitleg": "Alle woningen hebben een privé-opgietsauna; jacuzzi of privézwembad is een keuze.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Midden in het groen",
+   "uitleg": "Wandel of fiets vanaf de villa het Nationaal Park Drents-Friese Wold in.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Waterspeeltuin en pannakooi",
+   "uitleg": "De Kinderjungle is een waterspeeltuin; ook is er een pannakooi.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Sommige villa's hebben een verwarmd privézwembad. Bosbad Appelscha, een verwarmd openluchtzwembad, ligt op loopafstand van het park."
+  ],
+  [
+   "Voor de kleinsten",
+   "Waterspeeltuin 'Kinderjungle' met obstakels voor de jongste gasten."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Het Clubhuis is 24/7 open als honesty shop: afbakcroissants, maaltijden van Botmas en wijn."
+  ],
+  [
+   "Sport en spel",
+   "Padelbaan, hockey- en voetbalveld, bootcamp station, jeu de boules en pannakooi. Fietsen huur je op het park."
+  ],
+  [
+   "Sauna en jacuzzi",
+   "Alle woningen hebben een privé-opgietsauna. Daarnaast kies je voor een jacuzzi of een verwarmd privézwembad."
+  ],
+  [
+   "Aankomst",
+   "Inchecken kan vanaf 16:00 uur tot 20:00 uur."
+  ],
+  [
+   "Receptie",
+   "Er is geen fysieke receptie. De parkmanager is dagelijks tussen 9.00 en 21.00 telefonisch bereikbaar."
+  ],
+  [
+   "Adres",
+   "8426 GK Appelscha"
+  ]
+ ],
+ "kosten": [
+  [
+   "Vroege check-in",
+   "Inchecken vanaf 13:00 uur kost €75 en voeg je toe tijdens het boeken."
+  ],
+  [
+   "Late check-out",
+   "Uitchecken tot 13:00 uur kost €75 en voeg je toe tijdens het boeken."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Padelmateriaal",
+   "Padelrackets en ballen zijn gratis te leen."
+  ],
+  [
+   "Comfortpakket",
+   "Opgemaakte bedden, badjassen, keukenlinnen en badhanddoeken zijn inbegrepen bij het comfortpakket."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de villa's, kosten voor een hond en de prijs van het comfortpakket en de fietsverhuur staan niet op de pagina's.",
+ "huisjes": [
+  [
+   "Luxe vakantievilla",
+   "Alle villa's hebben een privé-opgietsauna, keyless entry, laadpaal en zonnepanelen. Je kiest daarnaast voor een jacuzzi of verwarmd privézwembad."
+  ],
+  [
+   "6-persoonsvilla",
+   "Voor 6 personen, met een eigen loungenet waar kinderen kunnen spelen en klimmen."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Bosbad Appelscha",
+   "op loopafstand"
+  ],
+  [
+   "Klimbos Appelscha",
+   "3 km"
+  ],
+  [
+   "Verkeers- en attractiepark Duinen Zathe",
+   "4 km"
+  ],
+  [
+   "Uitkijktoren 'De Zeven'",
+   "9 km"
+  ],
+  [
+   "Diever",
+   "12 km"
+  ],
+  [
+   "Assen",
+   "23 km"
+  ]
+ ],
+ "lat": 52.93654,
+ "lon": 6.34141,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Sommige villa's hebben een verwarmd privézwembad. Alle woningen hebben een privé-opgietsauna en je kunt kiezen voor een jacuzzi. Volgens Landal kun je ook gebruikmaken van de faciliteiten van het naastgelegen RCN de Roggeberg.</p><p>Op loopafstand ligt Bosbad Appelscha, een verwarmd openluchtzwembad met familieglijbaan, duikplanken, waterspeeltuin en een grote zonneweide. Op het park zelf is de waterspeeltuin 'Kinderjungle' voor de jongste gasten.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan de rand van Nationaal Park Drents-Friese Wold, tussen bossen, stuifduinen en heidevelden. Je wandelt en fietst vanaf de villa de natuur in. Een fiets huur je op het park.</p><p>In de buurt zijn onder meer Klimbos Appelscha (3 km), Verkeers- en attractiepark Duinen Zathe (4 km), Uitkijktoren 'De Zeven' (9 km) en Diever (12 km). Assen ligt op 23 km.</p>"
+  },
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>In het Clubhuis, een honesty shop die 24/7 open is, haal je afbakcroissants, maaltijden van Botmas of een fles wijn. Je leent er een padelracket, hockeystick, yogamat of spel. Sporten kan op de padelbaan, het hockey- en voetbalveld, het bootcamp station en bij de jeu de boules. Kinderen kunnen terecht in de pannakooi.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Vakantie bij resort Landal Brinckerduyn",
+   "url": "https://www.landal.nl/parken/brinckerduyn",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Ontdek de omgeving van Landal Brinckerduyn",
+   "url": "https://www.landal.nl/parken/brinckerduyn/omgeving",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Landal Brinckerduyn adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/brinckerduyn/praktische-info",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Landal Brinckerduyn",
+   "url": "https://www.landal.nl/parken/brinckerduyn/op-en-rond-het-park",
+   "bekeken": "2026-12-21"
+  }
+ ]
 }

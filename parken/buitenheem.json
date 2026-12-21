@@ -1,9 +1,159 @@
 {
  "slug": "buitenheem",
  "naam": "Buitenheem",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/buitenheem"
+ "website": "https://www.landal.nl/parken/buitenheem",
+ "plaats": "Renesse",
+ "ligging": "tussen Renesse en Burgh-Haamstede",
+ "status": "volledig",
+ "nagekeken": "2026-12-21",
+ "aangevuld": "2026-12-21",
+ "samenvatting": "Landal Buitenheem is een autovrij park met vrijstaande woningen, omringd door groen, tussen Renesse en Burgh-Haamstede. Het strand van Renesse ligt binnen tien minuten fietsen.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Strand",
+   "oordeel": "Binnen 10 minuten fietsen",
+   "uitleg": "Het strand van Renesse met Blauwe Vlag ligt op fietsafstand van het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Honden mogen op het park en in een aantal huisjes; houd ze aangelijnd.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuinen op het park",
+   "uitleg": "Het park heeft speeltuinen; het strand ligt op fietsafstand.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Jongerengroepen",
+   "oordeel": "Niet geschikt",
+   "uitleg": "Niet geschikt voor groepen jongeren t/m 25 jaar.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "4325 CP Renesse"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal huisjes. Houd de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Spelen",
+   "Speeltuinen op het park."
+  ],
+  [
+   "Eten en drinken",
+   "Broodjesservice met warme broodjes, koffiecorner met terras en een minishop voor kleine boodschappen."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park kun je een fiets huren."
+  ],
+  [
+   "Autovrij park",
+   "Auto alleen toegestaan bij aankomst en vertrek om bagage in of uit te laden; parkeren op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Digitale sleutel",
+   "Je opent je huisje met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Deels in aanbouw",
+   "Het park is nog deels in aanbouw; er kunnen werkzaamheden zijn op bepaalde plekken.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van huisjes, fietshuur en honden zijn niet bekend. Bij aankomst kan een borgsom gevraagd worden; het bedrag staat er niet bij.",
+ "huisjes": [
+  [
+   "Vrijstaande woning",
+   "Omringd door groen, met lichte kleuren en moderne inrichting. Vanuit verschillende woningen kijk je uit op de natuur. Aantal personen niet genoemd."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand van Renesse",
+   "Binnen tien minuten fietsen"
+  ],
+  [
+   "Renesse",
+   "2 km"
+  ],
+  [
+   "Slot Haamstede",
+   "6 km"
+  ],
+  [
+   "Boswachterij Westerschouwen",
+   "9 km"
+  ],
+  [
+   "Deltapark Neeltje Jans",
+   "14 km"
+  ],
+  [
+   "Zierikzee",
+   "19 km"
+  ]
+ ],
+ "lat": 51.71831,
+ "lon": 3.76371,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt tussen het levendige Renesse en het schilderachtige Burgh-Haamstede. Renesse ligt 2 km van het park, met terrassen, winkels en restaurants. Slot Haamstede ligt op 6 km, de rondvaart over de Oosterschelde op 7 km, Boswachterij Westerschouwen op 9 km en Deltapark Neeltje Jans op 14 km.</p><p>Zierikzee ligt op 19 km, Veere op 30 km. Bij de Brouwersdam (10 km) kun je watersporten.</p>"
+  },
+  {
+   "titel": "Strand en fietsen",
+   "anker": "strand",
+   "tekst": "<p>Vanaf het park fiets je in ongeveer tien minuten naar het strand van Renesse. De stranden van Renesse hebben volgens Landal de Blauwe Vlag. Op het park kun je een fiets huren om door de duinen of langs de dijken te fietsen.</p>"
+  },
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>Het park is autovrij. Voor het ontbijt is er een broodjesservice en bij de koffiecorner zit je op het terras. Voor kleine boodschappen is er een minishop. Kinderen kunnen terecht in de speeltuinen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Landal Buitenheem | Vakantiepark bij Renesse aan de Zeeuwse kust",
+   "url": "https://www.landal.nl/parken/buitenheem",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Omgeving Landal Buitenheem | Renesse, duinen en Zeeuwse kust",
+   "url": "https://www.landal.nl/parken/buitenheem/omgeving",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Landal Buitenheem adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/buitenheem/praktische-info",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Faciliteiten op Landal Buitenheem",
+   "url": "https://www.landal.nl/parken/buitenheem/op-en-rond-het-park",
+   "bekeken": "2026-12-21"
+  }
+ ]
 }

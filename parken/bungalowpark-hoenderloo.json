@@ -1,9 +1,160 @@
 {
  "slug": "bungalowpark-hoenderloo",
  "naam": "Bungalowpark Hoenderloo",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/bungalowpark-hoenderloo"
+ "website": "https://www.landal.nl/parken/bungalowpark-hoenderloo",
+ "plaats": "Hoenderloo",
+ "ligging": "in het bos op de Veluwe",
+ "status": "volledig",
+ "nagekeken": "2026-12-21",
+ "aangevuld": "2026-12-21",
+ "samenvatting": "Autovrij bungalowpark tussen de heide en bossen van de Veluwe, met een verwarmd zwembad met schuifdak, een binnenspeeltuin en een restaurant. Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "hond": "deels",
+  "bos": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen",
+   "uitleg": "Binnenspeeltuin, spelruimte Adventurers’ Outpost en zwembad met schuifdak.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Zo het bos in",
+   "uitleg": "Vanaf de vrijstaande accommodatie loop je zo het bos in.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Autovrij",
+   "oordeel": "Autovrij park",
+   "uitleg": "Auto's zijn alleen bij aankomst en vertrek toegestaan op het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Buitenzwembad met schuifdak. Wordt het kouder, dan gaat het dak dicht en is het een verwarmd binnenbad."
+  ],
+  [
+   "Binnen spelen",
+   "Binnenspeeltuin en Adventurers’ Outpost, een indoor spelruimte waar kinderen kunnen puzzelen, bouwen en testen."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant De Boskantine voor diner, een lunchkiosk overdag en maaltijden om af te halen."
+  ],
+  [
+   "Boodschappen",
+   "Minimarkt met een klein assortiment en dagelijks verse broodjes."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Sport en spel",
+   "Minigolf, tafeltennis, sport-/speelveld, speeltuin en airtrampoline."
+  ],
+  [
+   "Verhuur",
+   "Fietsen, elektrische fietsen en skelters te huur op het park."
+  ],
+  [
+   "Auto",
+   "Autovrij park; op de centrale parkeerplaats kun je de auto parkeren. Laadstations voor elektrische auto's aanwezig."
+  ],
+  [
+   "Adres",
+   "7351 TM Hoenderloo"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vrijstaande accommodatie",
+   "Vanaf de vrijstaande accommodatie loop je zo het bos in."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Nationaal Park Hoge Veluwe",
+   "2 km"
+  ],
+  [
+   "Kröller-Müller Museum",
+   "7 km"
+  ],
+  [
+   "Apenheul",
+   "10 km"
+  ],
+  [
+   "Julianatoren",
+   "12 km"
+  ],
+  [
+   "Burgers Zoo",
+   "12 km"
+  ],
+  [
+   "Paleis Het Loo",
+   "13 km"
+  ]
+ ],
+ "lat": 52.1201,
+ "lon": 5.92407,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een buitenzwembad met schuifdak. In de zomer kun je zonnen en zwemmen in het buitenbad. Wordt het kouder, dan gaat het dak dicht en is het een verwarmd binnenbad.</p><p>Op het ruime zonneterras staan ligstoelen, zodat je de kinderen in het oog houdt.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden tussen de heide en bossen van de Veluwe. Je wandelt en fietst zo de natuur in. Het Kabouterpad Hoenderloo is een wandelroute van 800 meter met zes opdrachten; de opdrachten zijn verkrijgbaar bij het park.</p><p>Voor een dagje uit zijn er onder meer het Kröller-Müller Museum (7 km), Apenheul (10 km) en Julianatoren (12 km). Volgens Landal liggen Apenheul en Julianatoren twintig minuten rijden van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Bungalowpark Hoenderloo",
+   "url": "https://www.landal.nl/parken/bungalowpark-hoenderloo",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Ontdek de omgeving van Bungalowpark Hoenderloo",
+   "url": "https://www.landal.nl/parken/bungalowpark-hoenderloo/omgeving",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Bungalowpark Hoenderloo adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/bungalowpark-hoenderloo/praktische-info",
+   "bekeken": "2026-12-21"
+  },
+  {
+   "naam": "Faciliteiten op Bungalowpark Hoenderloo",
+   "url": "https://www.landal.nl/parken/bungalowpark-hoenderloo/op-en-rond-het-park",
+   "bekeken": "2026-12-21"
+  }
+ ]
 }
