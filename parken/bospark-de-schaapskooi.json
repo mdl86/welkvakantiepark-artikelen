@@ -86,13 +86,9 @@
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Eindschoonmaak",
-   "Je kunt zelf schoonmaken of een eindschoonmaak bijboeken in de Mijn Landal-omgeving. Het bedrag staat niet op de pagina."
   ]
  ],
- "kosten_toelichting": "Prijzen van de accommodaties, de kosten van de eindschoonmaak en van een hond staan niet op de pagina. Ook de prijzen voor verhuur van fietsen en skelters en voor tennis worden niet genoemd.",
+ "kosten_toelichting": "Schoonmaken aan het eind doe je zelf, of je boekt een eindschoonmaak bij in Mijn Landal. Wat die eindschoonmaak, een verblijf, een hond, fiets- of skelterhuur en tennis kosten, is niet bekend. Kijk dat na bij het boeken.",
  "huisjes": [
   [
    "Accommodaties voor 4 tot 12 personen",
@@ -145,7 +141,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt midden in het bos. Vanaf het park wandel je direct de Veluwe op. Volgens Landal kun je er wandelen en fietsen door het bos, over de heide en langs kastelen en musea. Op het park kun je fietsen huren.</p><p>Kasteel Cannenburch ligt op 6 km, Apenheul op 14 km en pretpark Julianatoren op 13 km. Het Kröller-Müller Museum ligt op 29 km. In de buurt liggen ook Apeldoorn en Zwolle.</p>"
+   "tekst": "<p>Het park ligt midden in het bos. Vanaf het park wandel je direct de Veluwe op. Je kunt er wandelen en fietsen door het bos, over de heide en langs kastelen en musea. Op het park kun je fietsen huren.</p><p>Kasteel Cannenburch ligt op 6 km, Apenheul op 14 km en pretpark Julianatoren op 13 km. Het Kröller-Müller Museum ligt op 29 km. In de buurt liggen ook Apeldoorn en Zwolle.</p>"
   }
  ],
  "bronnen": [
