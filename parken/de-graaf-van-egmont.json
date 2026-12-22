@@ -1,9 +1,174 @@
 {
  "slug": "de-graaf-van-egmont",
  "naam": "De Graaf van Egmont",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-graaf-van-egmont"
+ "website": "https://www.landal.nl/parken/de-graaf-van-egmont",
+ "plaats": "Egmond aan Zee",
+ "ligging": "op 370m van het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-22",
+ "aangevuld": "2026-12-22",
+ "samenvatting": "Appartementenpark in Egmond aan Zee, met het strand op 370m. De meeste appartementen hebben uitzicht op zee. De parkfaciliteiten zijn in het nabijgelegen Kustpark Egmond aan Zee.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op 370m",
+   "uitleg": "Volgens Landal ligt het strand van Egmond aan Zee 370m van het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Uitjes",
+   "oordeel": "Kaasmarkt op 9 km",
+   "uitleg": "Kaasmarkt Alkmaar ligt op 9 km, de Zaanse Schans op 21 km.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Bouwwerkzaamheden",
+   "uitleg": "Doordeweeks wordt naast het park gebouwd; enige geluidsoverlast is mogelijk.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Strand",
+   "Het strand van Egmond aan Zee heeft de Blauwe Vlag en volgens Landal goed zwemwater."
+  ],
+  [
+   "Parkfaciliteiten",
+   "Je gebruikt de faciliteiten van het nabijgelegen Kustpark Egmond aan Zee, zo'n 20 minuten lopen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park hou je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Op de boulevard zijn restaurantjes."
+  ],
+  [
+   "Strandtenten",
+   "Bij het strand van Egmond aan Zee zijn volgens Landal vele strandtenten."
+  ],
+  [
+   "Adres",
+   "1931 CM Egmond Aan Zee"
+  ],
+  [
+   "Parkeren",
+   "Per accommodatie één parkeerplaats op de centrale parkeerplaats of in de ondergrondse garage. Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Lift",
+   "Het appartementencomplex heeft een lift."
+  ],
+  [
+   "Bouwwerkzaamheden",
+   "Doordeweeks (maandag t/m vrijdag) wordt op het naastgelegen perceel gebouwd. Dat kan enige geluidsoverlast geven.",
+   "nee"
+  ],
+  [
+   "Vuurwerk",
+   "Vuurwerk afsteken op oudejaarsavond is niet toegestaan."
+  ]
+ ],
+ "kosten": [
+  [
+   "Parkfaciliteiten",
+   "Gasten gebruiken de faciliteiten van Kustpark Egmond aan Zee gratis."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Parkeren buiten het park",
+   "Extra auto's staan op de openbare parkeerplaats buiten het park; daar is het betaald parkeren."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de appartementen, van huisdieren en van het opladen van een elektrische auto staan niet op de pagina's. Het bedrag voor parkeren buiten het park wordt ook niet genoemd.",
+ "huisjes": [
+  [
+   "Appartementen",
+   "Volledig vernieuwde appartementen, de meeste met uitzicht op zee."
+  ],
+  [
+   "Huisdieraccommodaties",
+   "In een aantal accommodaties mogen huisdieren verblijven."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand Egmond aan Zee",
+   "370m"
+  ],
+  [
+   "Kaasmarkt Alkmaar",
+   "9 km"
+  ],
+  [
+   "Museummolen Schermerhorn",
+   "17 km"
+  ],
+  [
+   "Zaanse Schans",
+   "21 km"
+  ],
+  [
+   "Rondvaart Haarlem",
+   "27 km"
+  ],
+  [
+   "Dierenpark Hoenderdaell",
+   "30 km"
+  ]
+ ],
+ "lat": 52.62183,
+ "lon": 4.62197,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Volgens Landal ligt het strand van Egmond aan Zee op 370m van het park en heeft het de Blauwe Vlag. Op de boulevard vind je souvenirwinkels en restaurantjes, en bij het strand zijn vele strandtenten. Je kunt wandelen of fietsen langs de kust, bijvoorbeeld naar de Schoorlse duinen.</p><p>Voor een uitstapje zijn er de kaasmarkt en het Hollands Kaasmuseum in Alkmaar (9 km), de Museummolen in Schermerhorn (17 km) en de Zaanse Schans (21 km).</p>"
+  },
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>De parkfaciliteiten zijn in het nabijgelegen Kustpark Egmond aan Zee, zo'n 20 minuten lopen. Gasten gebruiken die gratis. Bij aankomst meld je je bij de receptie van het park voor de sleutel.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Appartementen De Graaf van Egmont",
+   "url": "https://www.landal.nl/parken/de-graaf-van-egmont",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Graaf van Egmont",
+   "url": "https://www.landal.nl/parken/de-graaf-van-egmont/omgeving",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "De Graaf van Egmont adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-graaf-van-egmont/praktische-info",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Faciliteiten op De Graaf van Egmont",
+   "url": "https://www.landal.nl/parken/de-graaf-van-egmont/op-en-rond-het-park",
+   "bekeken": "2026-12-22"
+  }
+ ]
 }

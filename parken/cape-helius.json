@@ -1,9 +1,174 @@
 {
  "slug": "cape-helius",
  "naam": "Cape Helius",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/cape-helius"
+ "website": "https://www.landal.nl/parken/cape-helius",
+ "plaats": "Hellevoetsluis",
+ "ligging": "aan het Haringvliet, bij de jachthaven",
+ "status": "volledig",
+ "nagekeken": "2026-12-22",
+ "aangevuld": "2026-12-22",
+ "samenvatting": "Cape Helius ligt in Hellevoetsluis aan het Haringvliet, met jachthaven, strandje, restaurant en minimarkt. Het zwemparadijs van Beach Resort Kamperland is gratis voor gasten, maar ligt 50 minuten rijden van het park.",
+ "voorzieningen": {
+  "hond": "deels",
+  "restaurant": true,
+  "water": true
+ },
+ "geschikt": [
+  {
+   "voor": "Watersport",
+   "oordeel": "Direct aan het water",
+   "uitleg": "Jachthaven op het park; huur een bootje voor het Haringvliet.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speelplekken bij het park",
+   "uitleg": "Waterspeelplaats, piratenschip en een strandje bij het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad is ver weg",
+   "uitleg": "Zwemparadijs Kamperland is gratis, maar 50 minuten rijden.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Zwemparadijs van Beach Resort Kamperland, 50 minuten rijden, met 63 meter lange glijbaan, golfslagbad, stroomversnelling, sauna en Turks stoombad."
+  ],
+  [
+   "Voor kinderen",
+   "Waterspeelplaats, piratenschip, speeltuin en een strandje bij het park."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Restaurant met uitgebreid menu, driegangendiner en borrel. Ook afhaalmaaltijden (takeaway)."
+  ],
+  [
+   "Ontbijt",
+   "Ontbijtbuffet, en verse broodjes uit de minimarkt."
+  ],
+  [
+   "Watersport",
+   "Jachthaven met directe toegang tot het Haringvliet en waterrecreatie."
+  ],
+  [
+   "Fietsen",
+   "Verhuur van fietsen en elektrische fietsen."
+  ],
+  [
+   "Aankomst",
+   "Meld je bij het Service Point voor de sleutel. Hotelgasten zijn iets eerder welkom; de exacte tijd staat in de bevestigingsmail."
+  ],
+  [
+   "Adres",
+   "3221 LZ Hellevoetsluis"
+  ]
+ ],
+ "kosten": [
+  [
+   "Zwemparadijs Kamperland",
+   "Gratis toegang voor gasten van Cape Helius."
+  ],
+  [
+   "Wifi",
+   "Gratis in alle accommodaties."
+  ],
+  [
+   "Eindschoonmaak",
+   "Optioneel bij te boeken in de Mijn Landal-omgeving; je kunt ook zelf schoonmaken. Bedrag niet genoemd."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van verblijven en het bedrag van de eindschoonmaak staan niet in de bronnen. Kosten voor een huisdier worden ook niet genoemd.",
+ "huisjes": [
+  [
+   "Hotelkamer",
+   "Hotelgasten zijn iets eerder welkom bij het Service Point. Aantal personen noemt Landal niet."
+  ],
+  [
+   "Groepsvilla",
+   "Voor groepen. Aantal personen noemt Landal niet."
+  ],
+  [
+   "Villa rond de haven",
+   "Levendig gekleurde villa's rond de haven, met een veranda aan de haven."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Nationaal Brandweermuseum",
+   "493m"
+  ],
+  [
+   "Historyland",
+   "4 km"
+  ],
+  [
+   "A Seal (zeehondenopvang)",
+   "6 km"
+  ],
+  [
+   "Badstrand Rockanje",
+   "7 km"
+  ],
+  [
+   "Rotterdam",
+   "27 km"
+  ],
+  [
+   "Familiepark Drievliet",
+   "30 km"
+  ]
+ ],
+ "lat": 51.82445,
+ "lon": 4.12349,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Volgens Landal hebben gasten van Cape Helius gratis toegang tot het zwemparadijs van Beach Resort Kamperland. Dat is 50 minuten rijden van het park.</p><p>Daar vind je een glijbaan van 63 meter, een golfslagbad en een stroomversnelling. Je kunt er ook iets drinken bij de bar of naar de sauna en het Turks stoombad.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Bij het park ligt een jachthaven aan het Haringvliet. Vanuit de haven kun je een bootje huren om de oude forten, de jachthaven en de vuurtoren van Hellevoetsluis te zien. Op een half uurtje fietsen ligt het strand van Rockanje, 7 km van het park.</p><p>Rotterdam is 27 km van het park, met onder meer de Markthal, de Koopgoot en Diergaarde Blijdorp. Dichterbij liggen het Nationaal Brandweermuseum (493m), Historyland (4 km) en zeehondenopvang A Seal (6 km). Familiepark Drievliet is 30 km van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Cape Helius",
+   "url": "https://www.landal.nl/parken/cape-helius",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Ontdek de omgeving van Cape Helius",
+   "url": "https://www.landal.nl/parken/cape-helius/omgeving",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Cape Helius adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/cape-helius/praktische-info",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Faciliteiten op Cape Helius",
+   "url": "https://www.landal.nl/parken/cape-helius/op-en-rond-het-park",
+   "bekeken": "2026-12-22"
+  }
+ ]
 }

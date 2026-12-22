@@ -1,9 +1,159 @@
 {
  "slug": "buytenplaets-rhenen",
  "naam": "Buytenplaets Rhenen",
- "plaats": "",
  "provincie": "utrecht",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/buytenplaets-rhenen"
+ "website": "https://www.landal.nl/parken/buytenplaets-rhenen",
+ "plaats": "Rhenen",
+ "ligging": "aan de Utrechtse Heuvelrug",
+ "status": "volledig",
+ "nagekeken": "2026-12-22",
+ "aangevuld": "2026-12-22",
+ "samenvatting": "Landal Buytenplaets Rhenen heeft luxe lodges aan de rand van de Utrechtse Heuvelrug, aan de voet van de Grebbeberg. Gasten gebruiken gratis de faciliteiten van het nabijgelegen Landal De Thijmse Berg.",
+ "voorzieningen": {
+  "zwembad": "buiten",
+  "hond": "deels",
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; houd je hond aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt speelparadijs",
+   "uitleg": "Kinderen kunnen spelen in het overdekte speelparadijs van De Thijmse Berg.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Gericht op ontspannen",
+   "uitleg": "Volgens Landal ligt het park omringd door natuur, vogels en frisse lucht.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Buitenzwembad van het nabijgelegen De Thijmse Berg. Vanaf de meivakantie zijn de (verwarmde) zwembaden geopend."
+  ],
+  [
+   "Voor kinderen",
+   "Waterspraypark, speeltuinen en een overdekt speelparadijs bij De Thijmse Berg. In de zomer organiseert het animatieteam dagelijks activiteiten."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Brasserie van De Thijmse Berg met bijvoorbeeld friet, pizza, salade en burger. In het laagseizoen alleen afhalen."
+  ],
+  [
+   "Broodjes",
+   "Verse broodjes van de bakker bij de receptiewinkel, dagelijks tussen 09:00 en 12:00 uur zolang de voorraad strekt."
+  ],
+  [
+   "Supermarkt",
+   "Een supermarkt, laadpalen en wasservice vind je dichtbij."
+  ],
+  [
+   "Fietsen",
+   "Je kunt een fiets of e-chopper huren."
+  ],
+  [
+   "Sport",
+   "Multifunctioneel sportveld voor tennis en voetbal."
+  ],
+  [
+   "Adres",
+   "3911 MJ Rhenen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Faciliteiten De Thijmse Berg",
+   "Gasten van Buytenplaets Rhenen gebruiken gratis de faciliteiten van De Thijmse Berg."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de verblijven en eventuele extra kosten, zoals voor een huisdier, staan hier niet. Die vind je bij het boeken.",
+ "huisjes": [
+  [
+   "Lodges",
+   "Geïnspireerd op traditionele tabaksschuren, met openslaande deuren naar een privéterras met uitzicht."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Kwintelooijen",
+   "3 km"
+  ],
+  [
+   "Grebbeberg",
+   "4 km"
+  ],
+  [
+   "Ouwehands Dierenpark",
+   "6 km"
+  ],
+  [
+   "Kasteel Amerongen",
+   "9 km"
+  ],
+  [
+   "De Betuwe",
+   "10 km"
+  ],
+  [
+   "Arnhem",
+   "33 km"
+  ]
+ ],
+ "lat": 51.97642,
+ "lon": 5.56151,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Gasten gebruiken gratis het buitenzwembad van het nabijgelegen De Thijmse Berg. Vanaf de meivakantie zijn de (verwarmde) zwembaden geopend.</p><p>Kinderen kunnen ook afkoelen in het waterspraypark.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt op de Utrechtse Heuvelrug, aan de voet van de Grebbeberg. Vanaf het park wandel je naar Kwintelooijen (3 km) of naar Rhenen, een historisch stadje aan de Rijn.</p><p>In de buurt liggen Ouwehands Dierenpark (6 km), Kasteel Amerongen (9 km) en De Betuwe (10 km). Arnhem ligt op 33 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Landal | Buytenplaets Rhenen in Utrecht",
+   "url": "https://www.landal.nl/parken/buytenplaets-rhenen",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Omgeving van Landal Buytenplaets Rhenen",
+   "url": "https://www.landal.nl/parken/buytenplaets-rhenen/omgeving",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Praktische informatie over Landal Buytenplaets Rhenen",
+   "url": "https://www.landal.nl/parken/buytenplaets-rhenen/praktische-info",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Faciliteiten Buytenplaets Rhenen – Op en rond het park",
+   "url": "https://www.landal.nl/parken/buytenplaets-rhenen/op-en-rond-het-park",
+   "bekeken": "2026-12-22"
+  }
+ ]
 }

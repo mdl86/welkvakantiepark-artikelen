@@ -1,9 +1,164 @@
 {
  "slug": "de-bloemert",
  "naam": "De Bloemert",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-bloemert"
+ "website": "https://www.landal.nl/parken/de-bloemert",
+ "plaats": "Midlaren",
+ "ligging": "aan het Zuidlaardermeer in Drenthe",
+ "status": "volledig",
+ "nagekeken": "2026-12-22",
+ "aangevuld": "2026-12-22",
+ "samenvatting": "Waterpark De Bloemert in Midlaren ligt aan het Zuidlaardermeer, met jachthaven en zeilschool. In de 8-persoonsbungalow 8LZ en de 10-persoonsbungalow 10LZ zit een eigen overdekt privézwembad.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "water": true,
+  "hond": "deels",
+  "restaurant": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in een deel",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Watersport",
+   "oordeel": "Goed te doen",
+   "uitleg": "Zeilschool en bootverhuur op het park; je vaart zo het Zuidlaardermeer op.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Uitwijken kan",
+   "uitleg": "Sprookjeshof Zuidlaren met indoor speelparadijs ligt op 3 km.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Wandelen",
+   "oordeel": "Bos tegenover het park",
+   "uitleg": "De Noordlaarderbossen liggen tegenover het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Eigen overdekt privézwembad in de 8-persoonsbungalow 8LZ en de 10-persoonsbungalow 10LZ."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Paviljoen De Bloemert heeft een terras aan het meer; in de winter zit je binnen."
+  ],
+  [
+   "Watersport",
+   "Jachthaven, zeilschool en bootverhuur op het park; je vaart zo het Zuidlaardermeer op."
+  ],
+  [
+   "Sport en spel",
+   "Tennisbaan, sportvelden voor volleybal en basketbal en een minigolfbaan; ballen en clubs huur je bij de receptie."
+  ],
+  [
+   "Fietsverhuur",
+   "Van elektrische fiets tot skelter te huur op het park."
+  ],
+  [
+   "Bereikbaarheid",
+   "Het park is gedeeltelijk autovrij. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "9475 TG Midlaren"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Bij of voor aankomst kan een borgsom worden gevraagd; het bedrag is niet bekend. Ook de huurprijzen van fietsen en boten zijn niet bekend.",
+ "huisjes": [
+  [
+   "Bungalow 8LZ",
+   "Voor 8 personen, met eigen overdekt privézwembad."
+  ],
+  [
+   "Bungalow 10LZ",
+   "Voor 10 personen, met eigen overdekt privézwembad."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Sprookjeshof Zuidlaren",
+   "3 km"
+  ],
+  [
+   "Nationaal Park Drentsche Aa",
+   "6 km"
+  ],
+  [
+   "Subtropisch waterparadijs Aqualaren",
+   "7 minuten rijden"
+  ],
+  [
+   "Drents Museum",
+   "13 km"
+  ],
+  [
+   "Assen",
+   "20 km"
+  ],
+  [
+   "Familiepark Drouwenersand",
+   "25 km"
+  ]
+ ],
+ "lat": 53.11614,
+ "lon": 6.6807,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>In de 8-persoonsbungalow 8LZ en de 10-persoonsbungalow 10LZ zit een eigen overdekt privézwembad.</p><p>Op 7 minuten rijden van het park ligt het subtropische waterparadijs Aqualaren. Daar zijn een wedstrijdbad, een recreatiebad, een glijbaan en een stroomversnelling.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanuit de jachthaven van het park vaar je het Zuidlaardermeer op. Tegenover het park liggen de Noordlaarderbossen voor een wandeling.</p><p>Op 3 km ligt Sprookjeshof Zuidlaren met een sprookjesbos, speeltuin, indoor speelparadijs en kinderboerderij. Nationaal Park Drentsche Aa ligt op 6 km, het Drents Museum op 13 km en Assen op 20 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Waterpark De Bloemert in Midlaren",
+   "url": "https://www.landal.nl/parken/de-bloemert",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Omgeving van vakantiepark De Bloemert",
+   "url": "https://www.landal.nl/parken/de-bloemert/omgeving",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Waterpark De Bloemert adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-bloemert/praktische-info",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Bloemert",
+   "url": "https://www.landal.nl/parken/de-bloemert/op-en-rond-het-park",
+   "bekeken": "2026-12-22"
+  }
+ ]
 }

@@ -1,9 +1,162 @@
 {
  "slug": "camping-dishoek",
  "naam": "Camping Dishoek",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/camping-dishoek"
+ "website": "https://www.landal.nl/parken/camping-dishoek",
+ "plaats": "Dishoek",
+ "ligging": "aan de duinen, bij het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-22",
+ "aangevuld": "2026-12-22",
+ "samenvatting": "Familiecamping aan de rand van de duinen in Dishoek, met het strand van Dishoek op 253m van het park. Op de camping zijn een speeltuin, snackbar, pizzeria en supermarkt.",
+ "voorzieningen": {
+  "hond": "ja",
+  "zee": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Huisdieren welkom",
+   "uitleg": "Huisdieren zijn welkom op de camping; houd je hond aangelijnd.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Strand",
+   "oordeel": "Op loopafstand",
+   "uitleg": "Het strand van Dishoek ligt 253m van de camping.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speelruimte op de camping",
+   "uitleg": "Speeltuin en sport-/speelveld op de camping.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Eten",
+   "oordeel": "Eten op de camping",
+   "uitleg": "Pizzeria, snackbar en supermarkt op de camping.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Honden",
+   "Huisdieren zijn welkom op de camping. Houd je hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Pizzeria en snackbar op de camping, plus een terras."
+  ],
+  [
+   "Afhalen",
+   "Pizza's kun je afhalen bij de snackbar. Een drankje haal je bij de receptie, tijdens de openingstijden."
+  ],
+  [
+   "Supermarkt",
+   "Supermarkt op de camping."
+  ],
+  [
+   "Kinderen",
+   "Speeltuin, sport-/speelveld en tafeltennis. Als de camping geopend is zijn er do-it-yourself-activiteiten."
+  ],
+  [
+   "Fietsverhuur",
+   "Verhuur van fietsen en elektrische fietsen."
+  ],
+  [
+   "Strand",
+   "Het strand van Dishoek heeft een Blauwe Vlag."
+  ],
+  [
+   "Auto's",
+   "Per plaats is één auto toegestaan, op de aangewezen parkeerplaats. Met een camper mag nog een auto op het park staan."
+  ],
+  [
+   "Adres",
+   "4371 NT Dishoek"
+  ]
+ ],
+ "kosten": [
+  [
+   "Warme douches",
+   "Gratis warme douches op de camping."
+  ],
+  [
+   "Zwemparadijs Hof Domburg",
+   "Gratis te gebruiken op vakantiepark Hof Domburg."
+  ],
+  [
+   "Openbare parkeerplaats",
+   "Voor extra auto's of bezoek is er een betaalde openbare parkeerplaats nabij de camping."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van campingplaatsen, fietsverhuur en parkeren staan niet op deze pagina's. Boeken van een campingplaats gaat via de Landal Camping-parkpagina.",
+ "huisjes": [
+  [
+   "Campingplaats",
+   "Eigen plek op de camping; per plaats is één auto toegestaan. Ook met camper."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand van Dishoek",
+   "253m"
+  ],
+  [
+   "Vuurtorens van Kaapduinen",
+   "876m"
+  ],
+  [
+   "Zeeuws Maritiem MuZEEum",
+   "5 km"
+  ],
+  [
+   "Middelburg",
+   "7 km"
+  ],
+  [
+   "Mini Mundi",
+   "8 km"
+  ],
+  [
+   "Polderhuis Westkapelle",
+   "9 km"
+  ]
+ ],
+ "lat": 51.4686,
+ "lon": 3.52426,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>De camping ligt aan de voet van de duinen. Het strand van Dishoek ligt 253m van het park en de vuurtorens van Kaapduinen 876m. Het natuurgebied in de buurt is volgens Landal geschikt voor wandelingen en fietstochten.</p><p>Middelburg ligt 7 km van het park en het Zeeuws Maritiem MuZEEum 5 km. Mini Mundi is 8 km van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Camping Dishoek",
+   "url": "https://www.landal.nl/parken/camping-dishoek",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Ontdek de omgeving van Camping Dishoek",
+   "url": "https://www.landal.nl/parken/camping-dishoek/omgeving",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Camping Dishoek adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/camping-dishoek/praktische-info",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Faciliteiten op Camping Dishoek",
+   "url": "https://www.landal.nl/parken/camping-dishoek/op-en-rond-het-park",
+   "bekeken": "2026-12-22"
+  }
+ ]
 }

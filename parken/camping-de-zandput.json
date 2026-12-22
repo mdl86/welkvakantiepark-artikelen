@@ -1,9 +1,172 @@
 {
  "slug": "camping-de-zandput",
  "naam": "Camping De Zandput",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/camping-de-zandput"
+ "website": "https://www.landal.nl/parken/camping-de-zandput",
+ "plaats": "Vrouwenpolder",
+ "ligging": "midden in de duinen, bij het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-22",
+ "aangevuld": "2026-12-22",
+ "samenvatting": "Familiecamping midden in de duinen bij Vrouwenpolder op Walcheren, met zee en strand op loopafstand. Er zijn kampeerplekken, safaritenten en vrijstaande bungalows; het zwemparadijs van Beach Resort Kamperland ligt op 10 km.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels",
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Zee en strand op loopafstand; het strand heeft de Blauwe Vlag.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Honden welkom op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Gratis zwemparadijs",
+   "uitleg": "Gratis zwemparadijs in Kamperland, 10 km rijden.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbadje op 10 km",
+   "uitleg": "Peuterbadje in zwemparadijs Kamperland; buitenspeeltuin op de camping.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwemparadijs",
+   "Beach Resort Kamperland, 10 km rijden: golfslagbad, 63 meter lange glijbaan, stroomversnelling, buitenbad, twee sauna's en een Turks stoombad."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart peuterbadje naast het ondiepe deel van het golfslagbad in Kamperland. Op de camping: buitenspeeltuin, babywasgelegenheid en Do-it-yourself-activiteiten."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "GlowGolf, een overdekte golfbaan met 18 holes, ligt op 12 km. Mini Mundi (12 km) heeft binnen een speeltuin."
+  ],
+  [
+   "Eten",
+   "Eetcafé met gebak, lunch en diner (vlees of pizza), met een kindermenu. Er is ook een supermarkt."
+  ],
+  [
+   "Adres",
+   "4354 NN Vrouwenpolder"
+  ],
+  [
+   "Aankomst",
+   "Kampeerplaats: welkom vanaf 13.00 uur."
+  ],
+  [
+   "Vertrek",
+   "Op de camping uitchecken tot 11.00 uur."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Zwemparadijs Kamperland",
+   "Gratis toegang voor gasten van de camping."
+  ],
+  [
+   "Warme douches",
+   "Gratis."
+  ],
+  [
+   "Wifi",
+   "Gratis in alle accommodaties."
+  ],
+  [
+   "Eindschoonmaak",
+   "Zelf schoonmaken of een eindschoonmaak bijboeken in de Mijn Landal-omgeving."
+  ],
+  [
+   "Verhuur",
+   "Te huur: fietsen, elektrische fietsen, kinderfietsen, skelters en bolderwagens."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van kampeerplaatsen, safaritenten en bungalows zijn niet bekend. Ook de huurprijzen van fietsen en eventuele kosten voor een hond ontbreken.",
+ "huisjes": [
+  [
+   "Kampeerplek",
+   "Ruime kampeerplek, omringd door de natuur."
+  ],
+  [
+   "Safaritent",
+   "Compleet met bedden, badkamer en keuken."
+  ],
+  [
+   "Vrijstaande bungalow",
+   "Meer comfort, dicht bij zee en duinen."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Watersportcentrum Schotsman",
+   "3 km"
+  ],
+  [
+   "Banjaardstrand",
+   "4 km"
+  ],
+  [
+   "Oosterschelde Rondvaart",
+   "7 km"
+  ],
+  [
+   "Zwemparadijs Beach Resort Kamperland",
+   "10 km"
+  ],
+  [
+   "Middelburg",
+   "10 km"
+  ],
+  [
+   "Mini Mundi",
+   "12 km"
+  ]
+ ],
+ "lat": 51.58549,
+ "lon": 3.60617,
+ "schema": 2,
+ "secties": [],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Camping De Zandput",
+   "url": "https://www.landal.nl/parken/camping-de-zandput",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Ontdek de omgeving van Camping De Zandput",
+   "url": "https://www.landal.nl/parken/camping-de-zandput/omgeving",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Camping De Zandput adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/camping-de-zandput/praktische-info",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Faciliteiten op Camping De Zandput",
+   "url": "https://www.landal.nl/parken/camping-de-zandput/op-en-rond-het-park",
+   "bekeken": "2026-12-22"
+  }
+ ]
 }

@@ -52,3 +52,13 @@
 2026-12-21 10:55 parken: bungalowpark-schin-op-geul nagekeken
 21 december 2026 | subtropisch-zwembad-met-peuter | publish | GOEDGEKEURD_NA_VERBETERING | 7 bronnen | 10 aanroepen, 69557 in (+5385 uit cache), 16469 uit
   De kern klopt met VeiligheidNL, het RIVM en Landal (Seawest). Ik heb een paar beweringen geschrapt of afgezwakt die de bronnen niet dragen: 'veel parken' (er is één park als bron), 'het is druk', 'zwemluiers kosten geld', 'toegang zit op veel parken bij de huur', 'in een schoolvakantie drukker', de geur in zwembaden, 'bij alle hulpmiddelen' blijft de ouder erbij (bij de zwemband staat dat niet) en een eigen adviesje over afspraken met meer volwassenen. Ook een tikfout hersteld. Zes bronnen blijven over, waarvan vijf officieel (drie VeiligheidNL, twee RIVM), plus Landal. Het artikel telt nog ruim boven de 600 woorden.
+2026-12-22 10:42 parken: waterpark-sneekermeer nagekeken
+2026-12-22 10:44 parken: aelderholt nagekeken
+2026-12-22 10:46 parken: ameland-state nagekeken
+2026-12-22 10:48 parken: buytenplaets-rhenen nagekeken
+2026-12-22 10:49 parken: camping-de-zandput nagekeken
+2026-12-22 10:51 parken: camping-dishoek nagekeken
+2026-12-22 10:52 parken: cape-helius nagekeken
+2026-12-22 10:53 parken: cuber-veluwe nagekeken
+2026-12-22 10:55 parken: de-bloemert nagekeken
+2026-12-22 10:57 parken: de-graaf-van-egmont nagekeken

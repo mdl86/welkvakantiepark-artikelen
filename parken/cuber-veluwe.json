@@ -1,9 +1,163 @@
 {
  "slug": "cuber-veluwe",
  "naam": "Cuber Veluwe",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/cuber-veluwe"
+ "website": "https://www.landal.nl/parken/cuber-veluwe",
+ "plaats": "Hoenderloo",
+ "ligging": "midden op de Veluwe",
+ "status": "volledig",
+ "nagekeken": "2026-12-22",
+ "aangevuld": "2026-12-22",
+ "samenvatting": "Cuber Veluwe in Hoenderloo is een autovrij park met luxe design cabins ('Cuber Outdoor Suites') tussen heide en bos. Sommige suites hebben een privésauna of hottub; huisdieren zijn niet toegestaan.",
+ "voorzieningen": {
+  "hond": "nee",
+  "bos": true,
+  "wellness": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Veel natuur en stilte",
+   "uitleg": "Het park ligt omringd door heide en bos, ver weg van de drukte.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Koppels",
+   "oordeel": "Romantische cabins",
+   "uitleg": "Volgens Landal is de suite perfect voor een romantische getaway in de natuur.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Natuur vlak bij",
+   "uitleg": "Nationaal Park De Hoge Veluwe en het dorp Hoenderloo liggen op 2 km.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Geen huisdieren",
+   "uitleg": "Het is een huisdiervrij park; huisdieren zijn niet toegestaan.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "7351 TM Hoenderloo"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn niet toegestaan op dit park.",
+   "nee"
+  ],
+  [
+   "Autovrij",
+   "Parkeren kan op de centrale parkeerplaats. Bolderkarren zijn beschikbaar om spullen naar de accommodatie te brengen."
+  ],
+  [
+   "Laadstations",
+   "Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Inchecken",
+   "Met de Cuber-app open je je accommodatie. Los inchecken is niet nodig."
+  ],
+  [
+   "Eten",
+   "Ontbijt bestel je via de Cuber-app. Via dezelfde app laat je sushi bij je accommodatie bezorgen."
+  ],
+  [
+   "Wellness",
+   "Sommige suites hebben een Welvaere barrelsauna of een Weltevree Dutchtub op het terras."
+  ],
+  [
+   "Yoga",
+   "Marber Balance Studio geeft Hatha, Yin, Easy Flow, Power en Pilates, voor alle niveaus."
+  ],
+  [
+   "Hulp via chat",
+   "Lokale gidsen zijn dagelijks van 9.00 tot 21.00 uur bereikbaar via de chat."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Cuber Outdoor Suite",
+   "Luxe design cabin met hotelcomfort, metershoge ramen, grote schuifdeuren en een douche onder de sterren."
+  ],
+  [
+   "Suite met sauna of hottub",
+   "Sommige suites hebben een privésauna (Welvaere barrelsauna) of hottub (Weltevree Dutchtub) met panoramisch uitzicht."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Hoenderloo (dorp)",
+   "2 km"
+  ],
+  [
+   "Nationaal Park Hoge Veluwe",
+   "2 km"
+  ],
+  [
+   "Loenense waterval",
+   "6 km"
+  ],
+  [
+   "Kröller-Müller Museum",
+   "7 km"
+  ],
+  [
+   "Apeldoorn",
+   "11 km"
+  ],
+  [
+   "Nationaal Park Veluwezoom",
+   "11 km"
+  ]
+ ],
+ "lat": 52.1201,
+ "lon": 5.92407,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Cuber Veluwe ligt tussen de natuurgebieden Nationaal Park Veluwezoom en De Hoge Veluwe. Je wandelt of fietst vanaf je cabin de natuur in. Volgens Landal kun je er edelhert, wild zwijn, moeflon en ree zien.</p><p>Hoenderloo is 2 km van het park en Apeldoorn 11 km. Het Kröller-Müller Museum ligt op 7 km en de Loenense waterval op 6 km.</p>"
+  },
+  {
+   "titel": "Wellness en eten",
+   "anker": "wellness",
+   "tekst": "<p>Sommige suites hebben een privésauna of hottub op het terras. In de yogastudio Marber Balance Studio kun je verschillende vormen van yoga volgen.</p><p>Ontbijt bestel je via de Cuber-app, en sushi kun je laten bezorgen. Voor lunch of diner zijn er eetgelegenheden in de omgeving, bijvoorbeeld in Apeldoorn of Arnhem.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Cuber Veluwe in Hoenderloo",
+   "url": "https://www.landal.nl/parken/cuber-veluwe",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Ontdek de omgeving van Cuber Veluwe",
+   "url": "https://www.landal.nl/parken/cuber-veluwe/omgeving",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Cuber Veluwe: prijzen en beschikbaarheid",
+   "url": "https://www.landal.nl/parken/cuber-veluwe/praktische-info",
+   "bekeken": "2026-12-22"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Cuber Veluwe",
+   "url": "https://www.landal.nl/parken/cuber-veluwe/op-en-rond-het-park",
+   "bekeken": "2026-12-22"
+  }
+ ]
 }
