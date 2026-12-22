@@ -81,11 +81,11 @@
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Prijzen van huisjes, fietshuur en honden zijn niet bekend. Bij aankomst kan een borgsom gevraagd worden; het bedrag staat er niet bij.",
+ "kosten_toelichting": "Wat een huisje, een hond of een huurfiets kost, is niet bekend. Bij aankomst kan om een borg worden gevraagd. Kijk de bedragen na bij het boeken.",
  "huisjes": [
   [
    "Vrijstaande woning",
-   "Omringd door groen, met lichte kleuren en moderne inrichting. Vanuit verschillende woningen kijk je uit op de natuur. Aantal personen niet genoemd."
+   "Omringd door groen, met lichte kleuren en moderne inrichting. Vanuit verschillende woningen kijk je uit op de natuur."
   ]
  ],
  "afstanden": [
@@ -126,7 +126,7 @@
   {
    "titel": "Strand en fietsen",
    "anker": "strand",
-   "tekst": "<p>Vanaf het park fiets je in ongeveer tien minuten naar het strand van Renesse. De stranden van Renesse hebben volgens Landal de Blauwe Vlag. Op het park kun je een fiets huren om door de duinen of langs de dijken te fietsen.</p>"
+   "tekst": "<p>Vanaf het park fiets je in ongeveer tien minuten naar het strand van Renesse. De stranden van Renesse hebben de Blauwe Vlag. Op het park kun je een fiets huren om door de duinen of langs de dijken te fietsen.</p>"
   },
   {
    "titel": "Op het park",

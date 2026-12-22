@@ -39,7 +39,7 @@
   {
    "voor": "Tieners",
    "oordeel": "Eigen host voor tieners",
-   "uitleg": "Volgens Hof van Saksen is er een 10-er host speciaal voor tieners.",
+   "uitleg": "Er is een 10-er host speciaal voor tieners.",
    "toon": "goed"
   },
   {
@@ -96,11 +96,11 @@
  "huisjes": [
   [
    "Bungalow",
-   "Hof van Saksen noemt ook een comfortabele bungalow."
+   "Naast de boerderijen zijn er ook comfortabele bungalows."
   ],
   [
    "Kinderboerderij",
-   "Accommodaties speciaal voor kinderen, waaronder de typen 4CK, 6CK en 8CK."
+   "Boerderijen die speciaal voor kinderen zijn ingericht, in verschillende groottes (typen 4CK, 6CK en 8CK)."
   ],
   [
    "Newborn boerderij",
@@ -117,7 +117,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het resort ligt in de Drentse omgeving. Er zijn boerderijen als verblijf. Je kunt wandelen over het strand langs het meer van het resort.</p>"
+   "tekst": "<p>Het resort ligt bij Nooitgedacht in Drenthe. Je slaapt in een boerderij of bungalow en kunt wandelen over het strand langs het meer van het resort.</p>"
   }
  ],
  "bronnen": [

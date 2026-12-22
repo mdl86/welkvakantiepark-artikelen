@@ -33,7 +33,7 @@
   {
    "voor": "Ligging",
    "oordeel": "Strand op 1 km",
-   "uitleg": "Strand Noordduine ligt op 912 m en Domburg op 1 km van het park.",
+   "uitleg": "Strand Noordduine ligt op ruim 900 m en Domburg op 1 km van het park.",
    "toon": "goed"
   }
  ],
@@ -69,20 +69,16 @@
   [
    "Digitale sleutel",
    "Je opent de accommodatie met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Verhuur",
+   "Fietsen, elektrische fietsen, e-choppers en skelters zijn te huur."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Eindschoonmaak",
-   "Je kunt zelf schoonmaken of een eindschoonmaak bijboeken in de Mijn Landal-omgeving."
-  ],
-  [
-   "Verhuur",
-   "Fietsen, elektrische fietsen, e-choppers en skelters zijn te huur."
   ]
  ],
  "huisjes": [
@@ -94,7 +90,7 @@
  "afstanden": [
   [
    "Strand Noordduine",
-   "912m"
+   "900 m"
   ],
   [
    "Domburg",
@@ -124,12 +120,12 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het strand Noordduine ligt op 912 meter van het park, en Domburg op 1 kilometer. Volgens Landal kun je via de duinen terugfietsen. Middelburg ligt op 10 kilometer en Mini Mundi op 13 kilometer.</p><p>Het Polderhuis in Westkapelle (dijk- en oorlogsmuseum) ligt op 5 kilometer. Watersportcentrum Schotsman, met een kabelbaan voor waterskiën en wakeboarden, ligt op 11 kilometer.</p>"
+   "tekst": "<p>Het strand Noordduine ligt op ruim 900 meter van het park, en Domburg op 1 kilometer. Terug kun je door de duinen fietsen. Middelburg ligt op 10 kilometer en Mini Mundi op 13 kilometer.</p><p>Het Polderhuis in Westkapelle (dijk- en oorlogsmuseum) ligt op 5 kilometer. Watersportcentrum Schotsman, met een kabelbaan voor waterskiën en wakeboarden, ligt op 11 kilometer.</p>"
   },
   {
    "titel": "Op het park",
    "anker": "op-het-park",
-   "tekst": "<p>Op het park zijn een restaurant, een pizzeria, snackbar De Kombuis en Starbucks-koffie. Kinderen kunnen naar de Kids Club, de buitenspeeltuin, de trampoline en de Playfountain. Bij slecht weer is er een indoorspeeltuin.</p><p>Voor sport zijn er minigolf, lasergamen en poolbiljart. Volgens Landal is er ook een squashbaan.</p>"
+   "tekst": "<p>Op het park zijn een restaurant, een pizzeria, snackbar De Kombuis en Starbucks-koffie. Kinderen kunnen naar de Kids Club, de buitenspeeltuin, de trampoline en de Playfountain. Bij slecht weer is er een indoorspeeltuin.</p><p>Voor sport zijn er minigolf, lasergamen en poolbiljart. Er is ook een squashbaan.</p>"
   }
  ],
  "bronnen": [
@@ -153,5 +149,6 @@
    "url": "https://www.landal.nl/parken/buitenhof-domburg/op-en-rond-het-park",
    "bekeken": "2026-12-21"
   }
- ]
+ ],
+ "kosten_toelichting": "Schoonmaken aan het eind doe je zelf, of je boekt een eindschoonmaak bij in Mijn Landal. Wat die eindschoonmaak, een verblijf, een hond of een huurfiets kost, is niet bekend. Kijk dat na bij het boeken."
 }

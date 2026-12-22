@@ -78,12 +78,6 @@
   [
    "Laadstations",
    "Op het park zijn laadstations voor elektrische auto's."
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis wifi op het hele park."
   ],
   [
    "Wasserette",
@@ -91,7 +85,13 @@
   ],
   [
    "Mosaqua",
-   "Gasten kunnen bij de receptie met korting entreekaarten kopen voor Mosaqua in Gulpen."
+   "Bij de receptie koop je met korting entreekaarten voor Mosaqua in Gulpen."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
   ]
  ],
  "afstanden": [
@@ -151,5 +151,6 @@
    "url": "https://www.landal.nl/parken/bungalowpark-schin-op-geul/op-en-rond-het-park",
    "bekeken": "2026-12-21"
   }
- ]
+ ],
+ "kosten_toelichting": "Wat een verblijf, een hond, de wasserette of een huurfiets kost, is niet bekend. Kijk dat na bij het boeken."
 }

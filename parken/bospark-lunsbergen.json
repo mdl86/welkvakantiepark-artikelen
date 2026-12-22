@@ -76,16 +76,16 @@
   [
    "Adres",
    "9531 TC Borger"
+  ],
+  [
+   "Verhuur",
+   "Fietsen, elektrische fietsen en skelters zijn te huur."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Verhuur",
-   "Fietsen, elektrische fietsen en skelters zijn te huur."
   ]
  ],
  "huisjes": [
@@ -140,7 +140,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt in de bossen bij Borger. Het Boomkroonpad ligt volgens Landal op 2 km en het Hunebedcentrum in Borger op 4 km. Attractiepark Drouwenerzand ligt op 4 km en is volgens Landal geschikt voor kinderen vanaf circa 3 jaar.</p><p>Verder weg liggen Kabouterland in Exloo (10 km), het Drents Museum in Assen (14 km) en Groningen (34 km). Je kunt ook een mountainbike of fiets huren om de Drentse Hondsrug te verkennen.</p>"
+   "tekst": "<p>Het park ligt in de bossen bij Borger. Het Boomkroonpad ligt op 2 km en het Hunebedcentrum in Borger op 4 km. Attractiepark Drouwenerzand ligt op 4 km en is volgens Landal geschikt voor kinderen vanaf circa 3 jaar.</p><p>Verder weg liggen Kabouterland in Exloo (10 km), het Drents Museum in Assen (14 km) en Groningen (34 km). Je kunt ook een mountainbike of fiets huren om de Drentse Hondsrug te verkennen.</p>"
   }
  ],
  "bronnen": [

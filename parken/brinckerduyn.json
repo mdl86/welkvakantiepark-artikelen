@@ -11,14 +11,14 @@
  "aangevuld": "2026-12-21",
  "samenvatting": "Luxe vakantievilla's met privé-opgietsauna in Appelscha, tussen bossen, stuifduinen en heidevelden. Honden zijn welkom en op het park zijn een Clubhuis, een padelbaan en een waterspeeltuin voor kinderen.",
  "voorzieningen": {
-  "hond": "ja",
+  "hond": "deels",
   "bos": true,
   "wellness": true
  },
  "geschikt": [
   {
    "voor": "Hond",
-   "oordeel": "Welkom op het park",
+   "oordeel": "Welkom in een aantal villa's",
    "uitleg": "Huisdieren mogen mee op het park en in een aantal accommodaties.",
    "toon": "goed"
   },
@@ -95,13 +95,9 @@
   [
    "Padelmateriaal",
    "Padelrackets en ballen zijn gratis te leen."
-  ],
-  [
-   "Comfortpakket",
-   "Opgemaakte bedden, badjassen, keukenlinnen en badhanddoeken zijn inbegrepen bij het comfortpakket."
   ]
  ],
- "kosten_toelichting": "Prijzen van de villa's, kosten voor een hond en de prijs van het comfortpakket en de fietsverhuur staan niet op de pagina's.",
+ "kosten_toelichting": "Opgemaakte bedden, badjassen, keukenlinnen en badhanddoeken zitten in het comfortpakket. Wat dat pakket, een villa, een hond of een huurfiets kost, is niet bekend. Kijk dat na bij het boeken.",
  "huisjes": [
   [
    "Luxe vakantievilla",
