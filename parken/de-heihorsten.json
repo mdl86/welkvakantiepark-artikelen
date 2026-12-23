@@ -1,9 +1,139 @@
 {
  "slug": "de-heihorsten",
  "naam": "De Heihorsten",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-heihorsten"
+ "website": "https://www.landal.nl/parken/de-heihorsten",
+ "plaats": "Someren",
+ "ligging": "tussen heide, vennen en bossen",
+ "status": "volledig",
+ "nagekeken": "2026-12-23",
+ "aangevuld": "2026-12-23",
+ "samenvatting": "De Heihorsten ligt in Someren, tussen heidevelden, vennen en bossen. Het park heeft een overdekt zwembad met apart peuterbad en een minimarkt. Honden zijn welkom in een aantal accommodaties.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "bos": true,
+  "hond": "deels",
+  "supermarkt": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Apart peuterbad",
+   "uitleg": "Het overdekte zwembad heeft een apart peuterbad om in te spetteren.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Het zwembad is overdekt, dus zwemmen kan ook met slecht weer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Fietsers",
+   "oordeel": "Direct de natuur in",
+   "uitleg": "Vanaf het park fiets of wandel je direct de heide en bossen in.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een groot bad voor oudere kinderen en volwassenen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart peuterbad in het overdekte zwembad en een speeltuin op het park."
+  ],
+  [
+   "Honden",
+   "Welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Sport en spel",
+   "Sport- en speelveld op het park. Bij De Soete Inval: 18-holes adventureminigolf, biljartgolf en petanque."
+  ],
+  [
+   "Verhuur",
+   "Fietsen, elektrische fietsen, bolderwagens en skelters (skelters huur je bij de receptie)."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Paardenhotel",
+   "Paardenhotel Vennen en Heide heeft 8 boxen, te boeken met je verblijf."
+  ],
+  [
+   "Adres",
+   "5711 RJ Someren"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Stabrechtse Heide",
+   "4 km"
+  ],
+  [
+   "Kasteel Geldrop",
+   "8 km"
+  ],
+  [
+   "Eindhoven",
+   "14 km"
+  ],
+  [
+   "Safaripark Beekse Bergen",
+   "41 km"
+  ],
+  [
+   "Frisbeegolf",
+   "1 km"
+  ],
+  [
+   "Manege Het Keelven",
+   "2 km"
+  ]
+ ],
+ "lat": 51.38306,
+ "lon": 5.66049,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het zwembad op De Heihorsten is overdekt. Oudere kinderen en volwassenen zwemmen en spelen in het grote bad. Voor de jongste bezoekers is er een apart peuterbad. Aan de kant zijn plekken om toe te kijken.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Vakantiepark De Heihorsten in Someren, Noord-Brabant | Landal",
+   "url": "https://www.landal.nl/parken/de-heihorsten",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Heihorsten",
+   "url": "https://www.landal.nl/parken/de-heihorsten/omgeving",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "De Heihorsten adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-heihorsten/praktische-info",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Heihorsten",
+   "url": "https://www.landal.nl/parken/de-heihorsten/op-en-rond-het-park",
+   "bekeken": "2026-12-23"
+  }
+ ]
 }

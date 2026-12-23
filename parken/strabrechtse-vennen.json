@@ -1,9 +1,190 @@
 {
  "slug": "strabrechtse-vennen",
  "naam": "De Strabrechtse Vennen",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/strabrechtse-vennen"
+ "website": "https://www.landal.nl/parken/strabrechtse-vennen",
+ "plaats": "Someren",
+ "ligging": "naast natuurpark Strabrechtse Heide",
+ "status": "volledig",
+ "nagekeken": "2026-12-23",
+ "aangevuld": "2026-12-23",
+ "samenvatting": "Vakantiepark in Someren naast natuurpark Strabrechtse Heide, met een overdekt verwarmd zwembad, peuterbad en recreatiemeer. Door een brand zijn het restaurant en de snackbar tijdelijk buiten gebruik.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "binnenspeeltuin": true,
+  "water": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad met glijbaan",
+   "uitleg": "Het overdekte, verwarmde zwembad heeft een peuterbad met glijbaan.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnen zwemmen en spelen",
+   "uitleg": "Overdekt zwembad, indoor speelkamer en een speeltuin binnen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Alleen in sommige huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Rustige natuur naast het park",
+   "uitleg": "Volgens Landal straalt de naastgelegen Strabrechtse Heide rust uit.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt en het hele jaar verwarmd, met bruisbank en waterval. Tijdelijk gesloten van 4/1/2027 tot en met 5/2/2027."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad met glijbaan."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aan de lijn, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speelkamer, speeltuin binnen en buiten en een airtrampoline."
+  ],
+  [
+   "Eten",
+   "Restaurant en snackbar zijn door een brand in het hoofdgebouw tot juni buiten gebruik. Vanaf 2 minuten rijden zijn er andere eetgelegenheden.",
+   "nee"
+  ],
+  [
+   "Recreatiemeer",
+   "Recreatiemeer midden op het park met een aangelegd strand bij het centrumgebouw en een ligweide."
+  ],
+  [
+   "Parkshop",
+   "Parkshop voor verse croissants en kleine boodschappen, tijdelijk op een andere plek vlak bij het hoofdgebouw."
+  ],
+  [
+   "Animatie",
+   "Animatieprogramma en Fun & Entertainment in de Nederlandse schoolvakanties."
+  ],
+  [
+   "Adres",
+   "5711 RA Someren"
+  ]
+ ],
+ "kosten": [
+  [
+   "Padelbaan",
+   "Tegen betaling; reserveren is nodig."
+  ],
+  [
+   "Adventure minigolf",
+   "Tegen betaling."
+  ],
+  [
+   "Wifi",
+   "Gratis in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vrijstaand, 45 m²",
+   "Twee slaapkamers, één badkamer en een houtgestookte hottub. Eén type ligt aan de vijver."
+  ],
+  [
+   "Vrijstaand, 114 m²",
+   "Twee slaapkamers, één badkamer, houtgestookte hottub en buitenkeuken."
+  ],
+  [
+   "Vrijstaand, 128 m²",
+   "Drie slaapkamers en twee badkamers. Met trampoline, of met hottub en buitenkeuken."
+  ],
+  [
+   "Vrijstaand, 158 m²",
+   "Vier of vijf slaapkamers en sauna. Eén type met laadpaal voor elektrische auto's, een ander met hottub."
+  ],
+  [
+   "Vrijstaand, 200 m²",
+   "Tien slaapkamers, zes badkamers, buitenkeuken en houtgestookte hottub."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Natuurpoort De Vennenhorst",
+   "1 km"
+  ],
+  [
+   "Museum Klok & Peel",
+   "6 km"
+  ],
+  [
+   "Kasteel Heeze",
+   "8 km"
+  ],
+  [
+   "Cacaofabriek",
+   "14 km"
+  ],
+  [
+   "Eindhoven",
+   "20 km"
+  ],
+  [
+   "Toverland",
+   "32 km"
+  ]
+ ],
+ "lat": 51.3831,
+ "lon": 5.67188,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het zwembad is overdekt en het hele jaar verwarmd. Er is een bruisbank, een waterval en een peuterbad met glijbaan. Het zwembad is tijdelijk gesloten van 4/1/2027 tot en met 5/2/2027.</p><p>Bij het centrumgebouw ligt een aangelegd strand aan het recreatiemeer. Sommige accommodaties hebben een verwarmd privézwembad in de tuin, met massagestralen en jetstream.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt naast natuurpark Strabrechtse Heide, met vergezichten en soms de lokale schaapskudde. Natuurpoort De Vennenhorst, het startpunt voor wandel- en fietsroutes in natuurpark De Heihorsten, ligt 1 km van het park.</p><p>Verder weg liggen Museum Klok & Peel (6 km), Kasteel Heeze (8 km), Eindhoven (20 km) en Toverland (32 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark De Strabrechtse Vennen in Someren",
+   "url": "https://www.landal.nl/parken/strabrechtse-vennen",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Strabrechtse Vennen",
+   "url": "https://www.landal.nl/parken/strabrechtse-vennen/omgeving",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Accommodaties van Landal Strabrechtse Vennen",
+   "url": "https://www.landal.nl/parken/strabrechtse-vennen/accommodaties",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "De Strabrechtse Vennen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/strabrechtse-vennen/praktische-info",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Strabrechtse Vennen",
+   "url": "https://www.landal.nl/parken/strabrechtse-vennen/op-en-rond-het-park",
+   "bekeken": "2026-12-23"
+  }
+ ]
 }

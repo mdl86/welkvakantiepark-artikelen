@@ -1,9 +1,162 @@
 {
  "slug": "de-soeten-haert",
  "naam": "De Soeten Haert",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-soeten-haert"
+ "website": "https://www.landal.nl/parken/de-soeten-haert",
+ "plaats": "Renesse",
+ "ligging": "dichtbij het strand op Schouwen-Duiveland",
+ "status": "volledig",
+ "nagekeken": "2026-12-23",
+ "aangevuld": "2026-12-23",
+ "samenvatting": "Bungalowpark in Renesse op Schouwen-Duiveland, vlak bij het strand, met restaurant, minimarkt, minigolf en een indoorspeeltoestel. Het overdekte zwemparadijs ligt in Kamperland, op een klein half uurtje rijden.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "zee": true,
+  "restaurant": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwemparadijs en indoorspeeltoestel",
+   "uitleg": "Zwemparadijs op een klein half uurtje rijden; indoorspeeltoestel in het restaurant",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel te doen",
+   "uitleg": "Kids Club, buitenspeeltuin, indoorspeeltoestel en gratis sport- en animatieactiviteiten",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "In een aantal huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Geen zwembad op het park. Het overdekte zwemparadijs van Beach Resort Kamperland ligt op een klein half uurtje rijden."
+  ],
+  [
+   "Voor de kleinsten",
+   "Buitenspeeltuin, Kids Club en in de schoolvakanties (behalve de kerstvakantie) een activiteitenprogramma met mascotte Koos."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeeltoestel in het restaurant, het hele jaar open."
+  ],
+  [
+   "Eten",
+   "Restaurant op het park, vanaf het einde van de middag open, met onder meer pizza, kindermenu en driegangendiner."
+  ],
+  [
+   "Minimarkt",
+   "Op het park voor warme broodjes en essentiële boodschappen."
+  ],
+  [
+   "Adres",
+   "4325 LH Renesse"
+  ],
+  [
+   "Sport en spel",
+   "Minigolf, tafeltennis en een sport-/speelveld op het park."
+  ],
+  [
+   "Fietsen huren",
+   "Verhuur van fietsen, elektrische fietsen en skelters op het park."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Sport en animatie",
+   "Gratis sport- en animatieactiviteiten."
+  ]
+ ],
+ "kosten_toelichting": "Actuele prijzen en beschikbaarheid van de huisjes vind je op de prijzenpagina van Landal.",
+ "huisjes": [
+  [
+   "Bungalow",
+   "Bungalows op het park; vanaf het park loop je in een kwartiertje naar het strand."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Renesse",
+   "2 km"
+  ],
+  [
+   "Brouwersdam Active Lakeside",
+   "4 km"
+  ],
+  [
+   "Waterjump Brouwersdam",
+   "4 km"
+  ],
+  [
+   "Plan Tureluur",
+   "6 km"
+  ],
+  [
+   "Museum Haven Zeeland",
+   "14 km"
+  ],
+  [
+   "Zwemparadijs Beach Resort Kamperland",
+   "een klein half uurtje rijden"
+  ]
+ ],
+ "lat": 51.7401,
+ "lon": 3.79264,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park zelf is geen zwembad. Het overdekte zwemparadijs van Beach Resort Kamperland ligt op een klein half uurtje rijden.</p><p>Volgens Landal vind je er een golfslagbad en een superglijbaan van 63 meter lang.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan de noordwestkant van Schouwen-Duiveland. Het kustdorp Renesse ligt op 2 km, met terrassen, winkels en restaurants. De stranden van Renesse hebben een Blauwe Vlag.</p><p>Op de Brouwersdam, op 4 km, kun je windsurfen, zeilen en de Waterjump uitproberen. Verder in de buurt liggen Plan Tureluur (6 km), Museum Haven Zeeland (14 km) en Nationaal Park Oosterschelde voor wandel- en fietstochten.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark De Soeten Haert",
+   "url": "https://www.landal.nl/parken/de-soeten-haert",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Soeten Haert",
+   "url": "https://www.landal.nl/parken/de-soeten-haert/omgeving",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "De Soeten Haert adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-soeten-haert/praktische-info",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Faciliteiten op De Soeten Haert",
+   "url": "https://www.landal.nl/parken/de-soeten-haert/op-en-rond-het-park",
+   "bekeken": "2026-12-23"
+  }
+ ]
 }

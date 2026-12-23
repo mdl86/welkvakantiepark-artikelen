@@ -1,9 +1,162 @@
 {
  "slug": "de-veluwse-hoevegaerde",
  "naam": "De Veluwse Hoevegaerde",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-veluwse-hoevegaerde"
+ "website": "https://www.landal.nl/parken/de-veluwse-hoevegaerde",
+ "plaats": "Putten",
+ "ligging": "aan de bossen van de Veluwe",
+ "status": "volledig",
+ "nagekeken": "2026-12-23",
+ "aangevuld": "2026-12-23",
+ "samenvatting": "Vakantiepark in Putten waar je vanaf de voordeur het bos van de Veluwe in loopt. Het park heeft een binnen- en buitenzwembad, peuterbadjes, een restaurant en een kinderboerderij.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "bos": true,
+  "hond": "deels",
+  "restaurant": true,
+  "supermarkt": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad binnen en buiten",
+   "uitleg": "Er is een peuterbadje met speeltoestellen, zowel binnen als buiten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnenzwembad aanwezig",
+   "uitleg": "Zwemmen kan ook bij regen in het binnenbad.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Direct het bos in",
+   "uitleg": "Vanaf de voordeur van de bungalow loop je de Veluwe op.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, maar niet overal",
+   "uitleg": "Honden mogen op het park en in een aantal huisjes; aan de lijn.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembaden",
+   "Binnenbad en buitenbad. Het buitenbad is verwarmd en open van mei tot eind september."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbadje met speeltoestellen, zowel binnen als buiten. Ook kinderboerderij, speeltuin en luchttrampoline."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aan de lijn houden, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant New Life, een snackbar en een minimarkt voor dagelijkse boodschappen."
+  ],
+  [
+   "Sport en spel",
+   "Tennis, minigolf, jeu de boules, tafeltennis, voetbalveld, sport- en speelveld en een visvijver."
+  ],
+  [
+   "Fietsen",
+   "Je kunt je eigen fiets meenemen of fietsen huren op het park."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "3881 PD Putten"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes, fietshuur en eventuele kosten voor een hond staan niet op de pagina's die we gebruikten. Kijk daarvoor op de website van het park.",
+ "huisjes": [
+  [
+   "Rietgedekte boerderijen",
+   "Boerderijen met een rieten dak, volgens Landal afgewisseld met bungalows."
+  ],
+  [
+   "Bungalows",
+   "Gezellige bungalows; vanaf de voordeur loop je het bos in."
+  ]
+ ],
+ "afstanden": [
+  [
+   "De Blokhut (activiteiten)",
+   "2 km"
+  ],
+  [
+   "Dolfinarium Harderwijk",
+   "13 km"
+  ],
+  [
+   "Kröller-Müller Museum",
+   "20 km"
+  ],
+  [
+   "Apenheul",
+   "21 km"
+  ],
+  [
+   "Paleis Het Loo",
+   "22 km"
+  ],
+  [
+   "Nationaal Park Hoge Veluwe",
+   "22 km"
+  ]
+ ],
+ "lat": 52.23307,
+ "lon": 5.61969,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een binnenzwembad en een buitenzwembad. Het buitenbad is verwarmd en open van mei tot eind september.</p><p>Voor de kleinsten is er zowel binnen als buiten een peuterbadje met speeltoestellen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanuit de voordeur van je bungalow loop je het bos van de Veluwe in. Je kunt wandelen en fietsen, bijvoorbeeld naar Landgoed Schovenhorst met de historische bomentuin. De 40 meter hoge Bostoren heeft uitzicht tot Amersfoort en de polder.</p><p>Met de auto of fiets ben je in Harderwijk, Amersfoort of Apeldoorn. Het Dolfinarium in Harderwijk ligt op 13 km, de Apenheul op 21 km en Paleis Het Loo op 22 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark De Veluwse Hoevegaerde in Putten",
+   "url": "https://www.landal.nl/parken/de-veluwse-hoevegaerde",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Veluwse Hoevegaerde",
+   "url": "https://www.landal.nl/parken/de-veluwse-hoevegaerde/omgeving",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "De Veluwse Hoevegaerde adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-veluwse-hoevegaerde/praktische-info",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Veluwse Hoevegaerde",
+   "url": "https://www.landal.nl/parken/de-veluwse-hoevegaerde/op-en-rond-het-park",
+   "bekeken": "2026-12-23"
+  }
+ ]
 }

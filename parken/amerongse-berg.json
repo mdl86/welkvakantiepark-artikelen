@@ -4,100 +4,107 @@
  "provincie": "utrecht",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/amerongse-berg",
+ "lat": 52.02893,
+ "lon": 5.51285,
  "plaats": "Overberg",
  "ligging": "naast de Utrechtse Heuvelrug",
  "status": "volledig",
- "nagekeken": "2026-12-19",
- "samenvatting": "Park in Overberg, naast de Utrechtse Heuvelrug. Met overdekt zwembad, peuterbad en indoorspeelplaats. Er is geen restaurant op het park, wel een koffiecorner en fietsverhuur.",
+ "nagekeken": "2026-12-23",
+ "aangevuld": "2026-12-23",
+ "samenvatting": "Landal Amerongse Berg ligt in Overberg, naast de Utrechtse Heuvelrug. Het park heeft een overdekt zwembad met peuterbad, een indoorspeelplaats en Adventure Golf. Er is geen restaurant op het park.",
  "voorzieningen": {
   "zwembad": "binnen",
   "peuterbad": true,
   "binnenspeeltuin": true,
   "restaurant": false,
+  "wellness": true,
   "hond": "deels",
+  "bos": true,
   "zee": false
  },
  "geschikt": [
   {
    "voor": "Peuters",
    "oordeel": "Peuterbad aanwezig",
-   "uitleg": "Kleintjes kunnen in het peuterbad terecht; er zijn ook kinderwaterspuiters.",
-   "toon": "goed"
-  },
-  {
-   "voor": "Hond",
-   "oordeel": "Welkom, aan de lijn",
-   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "uitleg": "Peuterbad en kinderwaterspuiters bij het overdekte zwembad.",
    "toon": "goed"
   },
   {
    "voor": "Bij regen",
-   "oordeel": "Veel binnen te doen",
-   "uitleg": "Overdekt zwembad en een indoorspeelplaats met klimwand en glijbaan.",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Overdekt zwembad, Turks stoombad en indoorspeelplaats.",
    "toon": "goed"
   },
   {
-   "voor": "Ligging",
-   "oordeel": "Heuvelrug naast het park",
-   "uitleg": "Via het eigen toegangspad loop je de Utrechtse Heuvelrug op.",
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Honden welkom op het park en in een aantal huisjes; aangelijnd houden.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Fietsers",
+   "oordeel": "Mountainbikeroutes dichtbij",
+   "uitleg": "Fietsen en mountainbikes te huur; Utrechtse Heuvelrug naast het park.",
    "toon": "goed"
   }
  ],
  "feiten": [
   [
    "Zwembad",
-   "Overdekt zwembad en een Turks stoombad"
+   "Overdekt zwembad en Turks stoombad."
   ],
   [
    "Voor de kleinsten",
-   "Peuterbad en kinderwaterspuiters"
+   "Peuterbad en kinderwaterspuiters."
   ],
   [
    "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
   ],
   [
    "Binnen spelen",
-   "Indoorspeelplaats met klimwand en glijbaan"
+   "Indoorspeelplaats met klimwand en glijbaan. Ook een airtrampoline en een Adventure Golfbaan met 12 holes."
   ],
   [
-   "Buiten spelen",
-   "Airtrampoline, Kabouterpad, speeltuin(en) en Adventure Golf met 12 holes"
+   "Restaurant",
+   "Geen restaurant op het park; wel restaurants in de omgeving.",
+   "nee"
   ],
   [
-   "Eten",
-   "Koffiecorner, minishop, ontbijt- en broodjesservice en maaltijdbezorging. Geen restaurant op het park."
+   "Eten en drinken",
+   "Koffiecorner, minishop, broodjesservice, ontbijtservice en maaltijdbezorging tot aan de deur."
   ],
   [
    "Fietsverhuur",
-   "Dames-, heren-, kinder-, mountain- en e-bikes te huur op het park; reserveren kan via de Landal-app"
-  ],
-  [
-   "Elektrisch laden",
-   "Laadstations op het park voor elektrische auto's"
+   "Dames-, heren- en kinderfietsen, E-bikes en mountainbikes zijn te huur op het park; reserveren kan via de Landal-app."
   ],
   [
    "Adres",
    "3959 AE Overberg"
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
   ]
  ],
  "kosten": [
   [
    "Wifi",
-   "Gratis wifi op het hele park"
+   "Gratis wifi op het hele park."
   ]
  ],
+ "kosten_toelichting": "Prijzen van huisjes, fietsverhuur, minigolf en maaltijden zijn niet bekend. Of het zwembad is inbegrepen, is ook niet bekend.",
  "huisjes": [
-  [
-   "Kinderaccommodatie",
-   "Met slaaphut, spellentafel en kikkerbadkamer; het interieur sluit aan op de belevingswereld van kinderen."
-  ],
   [
    "Bungalow",
    "Vanuit de bungalow loop je via het eigen toegangspad van het park de Utrechtse Heuvelrug op."
   ],
   [
-   "Huisdieraccommodatie",
+   "Kinderaccommodatie",
+   "Met slaaphut, spellentafel en kikkerbadkamer; sluit aan op de belevingswereld van kinderen."
+  ],
+  [
+   "Accommodatie voor huisdieren",
    "Huisdieren mogen in een aantal accommodaties verblijven."
   ]
  ],
@@ -119,49 +126,47 @@
    "12 km"
   ],
   [
-   "Natuurgebied Blauwe Kamer",
-   "14 km"
+   "Pyramide van Austerlitz",
+   "18 km"
   ],
   [
    "Burgers' Zoo",
    "31 km"
   ]
  ],
- "lat": 52.02893,
- "lon": 5.51285,
  "schema": 2,
  "secties": [
   {
-   "titel": "Zwembad en binnen spelen",
+   "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het park heeft een overdekt zwembad en een Turks stoombad. Voor de kleinsten zijn er een peuterbad en kinderwaterspuiters.</p><p>Binnen spelen kan in de indoorspeelplaats, met een klimwand en een glijbaan. Het park heeft ook een airtrampoline.</p>"
+   "tekst": "<p>Het park heeft een overdekt zwembad en een Turks stoombad. Voor de kleinsten is er een peuterbad en zijn er kinderwaterspuiters.</p><p>Voor kinderen is er ook een indoorspeelplaats met een klimwand en een glijbaan, en een airtrampoline.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Vanuit de bungalow loop je via het eigen toegangspad van het park de Utrechtse Heuvelrug op. Volgens Landal liggen drie van de top-10 mountainbikeroutes van Nederland in de omgeving, en is de Amerongse mountainbikeroute uitgeroepen tot de beste. Mountainbikes en andere fietsen zijn te huur op het park.</p><p>In de buurt liggen onder meer Sauna de Heuvelrug (1 km), The Maxx activiteitencentrum (3 km), Kasteel Amerongen (7 km) en Ouwehands Dierenpark (12 km). Restaurants vind je in de omgeving van het park.</p>"
+   "tekst": "<p>Vanuit de bungalow loop je via het eigen toegangspad van het park de Utrechtse Heuvelrug op. Je kunt er wandelen en fietsen door bossen en heidevelden. Op het park zijn mountainbikes te huur. Volgens Landal liggen drie van de top-10 mountainbikeroutes van Nederland in de omgeving.</p><p>Kasteel Amerongen ligt 7 km van het park en Ouwehands Dierenpark 12 km. Sauna de Heuvelrug is 1 km van het park en activiteitencentrum The Maxx 3 km. Op het park is een Kabouterpad voor kinderen.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek Vakantiepark Amerongse Berg in Overberg",
    "url": "https://www.landal.nl/parken/amerongse-berg",
-   "bekeken": "2026-12-19"
+   "bekeken": "2026-12-23"
   },
   {
    "naam": "Ontdek de omgeving van Amerongse Berg",
    "url": "https://www.landal.nl/parken/amerongse-berg/omgeving",
-   "bekeken": "2026-12-19"
+   "bekeken": "2026-12-23"
   },
   {
    "naam": "Amerongse Berg adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/amerongse-berg/praktische-info",
-   "bekeken": "2026-12-19"
+   "bekeken": "2026-12-23"
   },
   {
    "naam": "Ontdek de faciliteiten op Amerongse Berg",
    "url": "https://www.landal.nl/parken/amerongse-berg/op-en-rond-het-park",
-   "bekeken": "2026-12-19"
+   "bekeken": "2026-12-23"
   }
  ]
 }

@@ -1,9 +1,167 @@
 {
  "slug": "de-schouwse-valleien",
  "naam": "De Schouwse Valleien",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-schouwse-valleien"
+ "website": "https://www.landal.nl/parken/de-schouwse-valleien",
+ "plaats": "Burgh-Haamstede",
+ "ligging": "bij bos, duinen en Zeeuwse kust",
+ "status": "volledig",
+ "nagekeken": "2026-12-23",
+ "aangevuld": "2026-12-23",
+ "samenvatting": "Landal De Schouwse Valleien ligt in Burgh-Haamstede aan de rand van natuurgebied De Kop van Schouwen en Boswachterij Westerschouwen. Het strand is in ongeveer een half uur lopen door de duinen te bereiken.",
+ "voorzieningen": {
+  "bos": true,
+  "zee": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Hondenaccommodatie",
+   "uitleg": "Hondenaccommodatie met omheinde tuin; bos en strand om te wandelen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "In ongeveer een half uur loop je door de duinen naar het strand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Rustige, groene omgeving",
+   "uitleg": "Rustige, groene omgeving vlak bij de Zeeuwse kust.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Strand en buitenspeeltuin",
+   "uitleg": "Spelen op het strand; vanaf augustus ook een buitenspeeltuin.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Aankomst",
+   "Vanaf 16.00 uur kun je direct je accommodatie in."
+  ],
+  [
+   "Adres",
+   "4328 PL Burgh-Haamstede"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Hondenaccommodatie",
+   "Met hondenmand, voer- en drinkbak, bench en een omheinde tuin."
+  ],
+  [
+   "Eten en drinken",
+   "In Burgh-Haamstede zijn diverse restaurants voor verse vis, streekgerechten of een diner, en terrassen voor een lunch of drankje."
+  ],
+  [
+   "Boodschappen",
+   "Verse broodjes van de broodjesservice en dagelijkse benodigdheden bij de minishop."
+  ],
+  [
+   "Fietsverhuur",
+   "Je huurt op het park een fiets voor het bos, de duinen en de steden in de omgeving."
+  ],
+  [
+   "Buitenspeeltuin",
+   "Kinderen kunnen vanaf augustus spelen in de buitenspeeltuin."
+  ],
+  [
+   "Park in aanbouw",
+   "Het park is nog deels in aanbouw: er kunnen werkzaamheden zijn en het groen is nog niet volledig aangelegd.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Moderne duurzame woning",
+   "Lichte woonkamer met grote ramen, volledig uitgeruste keuken, vloerverwarming, airconditioning in de slaapkamer en een tuin."
+  ],
+  [
+   "Hondenaccommodatie",
+   "Met hondenmand, voer- en drinkbak, bench en een omheinde tuin."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "ongeveer een half uur lopen"
+  ],
+  [
+   "Slot Haamstede",
+   "4 km"
+  ],
+  [
+   "Rondvaart Oosterschelde",
+   "5 km"
+  ],
+  [
+   "Deltapark Neeltje Jans",
+   "8 km"
+  ],
+  [
+   "Zierikzee",
+   "19 km"
+  ],
+  [
+   "Goes",
+   "35 km"
+  ]
+ ],
+ "lat": 51.68169,
+ "lon": 3.71644,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan de rand van natuurgebied De Kop van Schouwen en Boswachterij Westerschouwen, waar bos, duinen en strand samenkomen. Je kunt wandelen of fietsen door het grootste bos van Zeeland (volgens Landal).</p><p>Slot Haamstede ligt 4 km van het park, Deltapark Neeltje Jans 8 km en de rondvaart over de Oosterschelde 5 km. Zierikzee ligt op 19 km. Ook Goes (35 km) en Veere (22 km) liggen in de omgeving.</p>"
+  },
+  {
+   "titel": "Strand",
+   "anker": "strand",
+   "tekst": "<p>Vanaf het park wandel je in ongeveer een half uur door het duingebied naar het strand van Burgh-Haamstede. De stranden hebben volgens Landal de Blauwe Vlag. Wil je liever fietsen, dan huur je een fiets op het park.</p>"
+  },
+  {
+   "titel": "Met de hond",
+   "anker": "hond",
+   "tekst": "<p>Huisdieren zijn welkom op het park en in een aantal accommodaties. In de hondenaccommodatie vind je een hondenmand, voer- en drinkbak en bench, en buiten is er een omheinde tuin. Vanaf het park wandel je door het bos of via de duinen naar het strand. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek vakantiepark Landal De Schouwse Valleien aan de Zeeuwse kust",
+   "url": "https://www.landal.nl/parken/de-schouwse-valleien",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Omgeving van Landal De Schouwse Valleien | Strand, duinen en natuur in Burgh-Haamstede",
+   "url": "https://www.landal.nl/parken/de-schouwse-valleien/omgeving",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Landal De Schouwse Valleien adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-schouwse-valleien/praktische-info",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Op en rond Landal De Schouwse Valleien | Faciliteiten | Landal",
+   "url": "https://www.landal.nl/parken/de-schouwse-valleien/op-en-rond-het-park",
+   "bekeken": "2026-12-23"
+  }
+ ]
 }

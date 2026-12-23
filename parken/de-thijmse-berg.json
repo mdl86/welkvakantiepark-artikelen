@@ -1,9 +1,175 @@
 {
  "slug": "de-thijmse-berg",
  "naam": "De Thijmse Berg",
- "plaats": "",
  "provincie": "utrecht",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-thijmse-berg"
+ "website": "https://www.landal.nl/parken/de-thijmse-berg",
+ "plaats": "Rhenen",
+ "ligging": "tussen de bomen, Utrechtse Heuvelrug",
+ "status": "volledig",
+ "nagekeken": "2026-12-23",
+ "aangevuld": "2026-12-23",
+ "samenvatting": "Landal De Thijmse Berg ligt aan de rand van de Utrechtse Heuvelrug in Rhenen, met cottages tussen de bomen. Het park heeft een verwarmd buitenzwembad, peuterbad, spraypark en binnenspeeltuin. Huisdieren zijn niet toegestaan.",
+ "voorzieningen": {
+  "zwembad": "buiten",
+  "peuterbad": true,
+  "binnenspeeltuin": true,
+  "bos": true,
+  "restaurant": true,
+  "hond": "nee",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Eigen peuterbad",
+   "uitleg": "De jongste gasten spetteren veilig in het peuterbad en het spraypark.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnenspeeltuin aanwezig",
+   "uitleg": "Kinderen klauteren, bouwen met reuzenlego of luisteren naar de verhalenboom.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wandelen",
+   "oordeel": "Routes vanaf het park",
+   "uitleg": "Je wandelt of fietst direct vanaf het park door bossen en heidevelden.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Geen huisdieren toegestaan",
+   "uitleg": "Dit is een huisdiervrij park.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Verwarmd openluchtzwembad. Bij een buitentemperatuur onder de 21 graden is het zwembad mogelijk gesloten."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, waterspraypark (vanaf april tot oktober) en een buitenspeeltuin met airtrampoline."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn op dit park niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Binnen spelen",
+   "Binnenspeeltuin met speeltoestel, reuzenlego en een verhalenboom."
+  ],
+  [
+   "Eten",
+   "Brasserie met friet, snacks, pizza, salade en burger. In het laagseizoen alleen afhalen."
+  ],
+  [
+   "Minishop",
+   "Verse broodjes, beleg, versgeperst sinaasappelsap, kleine boodschappen en warme koffie."
+  ],
+  [
+   "Sport en spel",
+   "Multifunctioneel kunstgrasveld voor tennis of voetbal, plus tafeltennis."
+  ],
+  [
+   "Animatie",
+   "Animatieprogramma in de zomervakantie."
+  ],
+  [
+   "Adres",
+   "3911 MJ Rhenen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Borg",
+   "Bij aankomst wordt een borg gevraagd, die je ter plaatse betaalt. Het bedrag staat niet vermeld."
+  ],
+  [
+   "Fietsverhuur",
+   "Je huurt op het park een (elektrische) fiets of Retro Bike. Het tarief staat niet vermeld."
+  ]
+ ],
+ "kosten_toelichting": "De bronnen noemen geen prijzen van huisjes, geen tarieven voor fietsverhuur en geen bedrag voor de borg. Of het zwembad is inbegrepen, staat niet vermeld voor dit park.",
+ "huisjes": [
+  [
+   "Cottage",
+   "Met overdekte veranda en ruime tuin met volop privacy. Het aantal personen noemt Landal niet."
+  ],
+  [
+   "Cottage met hottub of privézwembad",
+   "Extra luxe: cottage met een hottub of een privé-buitenzwembad."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Kwintelooijen (natuurgebied)",
+   "3 km"
+  ],
+  [
+   "Grebbeberg",
+   "4 km"
+  ],
+  [
+   "Ouwehands Dierenpark",
+   "6 km"
+  ],
+  [
+   "Kasteel Amerongen",
+   "9 km"
+  ],
+  [
+   "Nationaal Park De Hoge Veluwe",
+   "27 km"
+  ],
+  [
+   "Arnhem",
+   "33 km"
+  ]
+ ],
+ "lat": 51.97642,
+ "lon": 5.56151,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een verwarmd openluchtzwembad. Bij een buitentemperatuur onder de 21 graden is het zwembad mogelijk gesloten.</p><p>De allerkleinsten spetteren in het peuterbad. Vanaf april tot oktober kunnen kinderen spelen tussen de fonteinen en waterstralen in het spraypark.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan de rand van de Utrechtse Heuvelrug. Direct vanaf het park wandel of fiets je door bossen, heidevelden en landgoederen. Bij de receptie kies je een fietstocht.</p><p>Ouwehands Dierenpark ligt op 6 km, Kasteel Amerongen op 9 km en Arnhem op 33 km. Ook een stadswandeling door Rhenen is mogelijk. De Betuwe ligt op 10 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Landal | De Thijmse Berg in Utrecht",
+   "url": "https://www.landal.nl/parken/de-thijmse-berg",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Landal | De Thijmse Berg | Omgeving",
+   "url": "https://www.landal.nl/parken/de-thijmse-berg/omgeving",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Praktische informatie over Landal De Thijmse Berg",
+   "url": "https://www.landal.nl/parken/de-thijmse-berg/praktische-info",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Landal | De Thijmse Berg | Faciliteiten",
+   "url": "https://www.landal.nl/parken/de-thijmse-berg/op-en-rond-het-park",
+   "bekeken": "2026-12-23"
+  }
+ ]
 }

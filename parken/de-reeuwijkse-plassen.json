@@ -1,9 +1,156 @@
 {
  "slug": "de-reeuwijkse-plassen",
  "naam": "De Reeuwijkse Plassen",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-reeuwijkse-plassen"
+ "website": "https://www.landal.nl/parken/de-reeuwijkse-plassen",
+ "plaats": "Reeuwijk",
+ "ligging": "aan het water in het Groene Hart",
+ "status": "volledig",
+ "nagekeken": "2026-12-23",
+ "aangevuld": "2026-12-23",
+ "samenvatting": "Landal De Reeuwijkse Plassen ligt in Reeuwijk, in het Groene Hart, met woningen direct aan het water. Het park heeft een overdekt zwembad, een peuterbad en een indoorspeelplaats.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "hond": "deels",
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "water": true,
+  "zee": false,
+  "bos": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Het park heeft een overdekt zwembad en een peuterbad.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Honden zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnen genoeg te doen",
+   "uitleg": "Overdekt zwembad en indoorspeelplaats voor kinderen van 3 tot 10 jaar.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Watersport",
+   "oordeel": "Veel te huren",
+   "uitleg": "Op het park huur je een kano, sup board, boot of waterfiets.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad op het park."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad op het park."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelplaats voor kinderen van 3 tot 10 jaar, met glijbaan, boksballen, touwbrug en lachspiegels."
+  ],
+  [
+   "Buiten spelen",
+   "Natuurspeeleiland met klimtoestellen en tokkelbaan, omgeven door water."
+  ],
+  [
+   "Eten",
+   "Restaurant Mercatu met Italiaanse klassiekers, een koffiecorner en een ijssalon."
+  ],
+  [
+   "Minimarkt",
+   "Alleen pinnen is mogelijk in de minimarkt."
+  ],
+  [
+   "Adres",
+   "2811 LR Reeuwijk"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Verhuur",
+   "Op het park huur je een kano, sup board, boot, waterfiets en fiets. Een elektrische sloep huur je ook."
+  ],
+  [
+   "Visvergunning",
+   "Wil je buiten het park vissen, dan koop je een visvergunning bij de receptie."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Ballorig Gouda (binnenspeeltuin)",
+   "6 km"
+  ],
+  [
+   "Gouda",
+   "9 km"
+  ],
+  [
+   "Archeon",
+   "12 km"
+  ],
+  [
+   "Diergaarde Blijdorp",
+   "27 km"
+  ],
+  [
+   "Leiden",
+   "28 km"
+  ]
+ ],
+ "lat": 52.05508,
+ "lon": 4.73319,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad en spelen",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een overdekt zwembad en een peuterbad. Voor kinderen is er een indoorspeelplaats voor 3 tot 10 jaar en een natuurspeeleiland met klimtoestellen en tokkelbaan.</p><p>Verder zijn er het Fun & Entertainment-programma en een Bollo-huis.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Volgens Landal ligt het park midden in het Groene Hart, tussen poldersloten, riet en boerderijen. Je kunt er kanoën, suppen, zeilen en windsurfen op de Reeuwijkse Plassen, of wandelen en fietsen langs het water.</p><p>Gouda ligt op 9 km, met op donderdag de kaasmarkt. Op 6 km zit binnenspeeltuin Ballorig Gouda. Archeon ligt op 12 km, Diergaarde Blijdorp in Rotterdam op 27 km en Leiden op 28 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark De Reeuwijkse Plassen in Reeuwijk",
+   "url": "https://www.landal.nl/parken/de-reeuwijkse-plassen",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Omgeving van De Reeuwijkse Plassen",
+   "url": "https://www.landal.nl/parken/de-reeuwijkse-plassen/omgeving",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "De Reeuwijkse Plassen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-reeuwijkse-plassen/praktische-info",
+   "bekeken": "2026-12-23"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Reeuwijkse Plassen",
+   "url": "https://www.landal.nl/parken/de-reeuwijkse-plassen/op-en-rond-het-park",
+   "bekeken": "2026-12-23"
+  }
+ ]
 }
