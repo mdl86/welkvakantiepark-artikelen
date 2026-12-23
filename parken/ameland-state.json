@@ -69,23 +69,23 @@
   [
    "Naar Ameland",
    "Met de veerdienst vanaf Holwert; de oversteek duurt ongeveer 50 minuten."
+  ],
+  [
+   "Wasserette",
+   "Wasserette met wasmachines en drogers (betaald)."
+  ],
+  [
+   "Parkeren Holwert",
+   "Je auto parkeer je op het vasteland bij Holwert (betaald), of je neemt hem mee op de boot."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers op het park, tegen betaling."
-  ],
-  [
-   "Parkeren Holwert",
-   "Parkeren op het vasteland bij Holwert kan tegen betaling."
   ]
  ],
- "kosten_toelichting": "Prijzen van de appartementen, de veerboot en fietsverhuur staan hier niet bij. Kijk voor actuele prijzen op de website van Landal.",
+ "kosten_toelichting": "De prijs van het appartement, de veerboot en fietshuur zie je bij het boeken.",
  "huisjes": [
   [
    "Appartementen",
@@ -123,7 +123,7 @@
   {
    "titel": "Strand en water",
    "anker": "strand",
-   "tekst": "<p>Om te zwemmen liggen het strand en de zee op 100 meter afstand.</p><p>Aan de kust kun je volgens Landal raften, kitesurfen, kayakken, surfen en strandzeilen. Rijstal Le Cheval organiseert huifkartochten en strandritten.</p>"
+   "tekst": "<p>Om te zwemmen liggen het strand en de zee op 100 meter afstand.</p><p>Aan de kust kun je raften, kitesurfen, kayakken, surfen en strandzeilen. Rijstal Le Cheval organiseert huifkartochten en strandritten.</p>"
   },
   {
    "titel": "Reis naar het park",

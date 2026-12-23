@@ -77,6 +77,10 @@
   [
    "Adres",
    "3221 LZ Hellevoetsluis"
+  ],
+  [
+   "Eindschoonmaak",
+   "Zelf schoonmaken, of een eindschoonmaak bijboeken via Mijn Landal."
   ]
  ],
  "kosten": [
@@ -87,25 +91,21 @@
   [
    "Wifi",
    "Gratis in alle accommodaties."
-  ],
-  [
-   "Eindschoonmaak",
-   "Optioneel bij te boeken in de Mijn Landal-omgeving; je kunt ook zelf schoonmaken. Bedrag niet genoemd."
   ]
  ],
- "kosten_toelichting": "Prijzen van verblijven en het bedrag van de eindschoonmaak staan niet in de bronnen. Kosten voor een huisdier worden ook niet genoemd.",
+ "kosten_toelichting": "De prijs van het verblijf, de eindschoonmaak en eventuele toeslag voor een huisdier zie je bij het boeken.",
  "huisjes": [
   [
    "Hotelkamer",
-   "Hotelgasten zijn iets eerder welkom bij het Service Point. Aantal personen noemt Landal niet."
+   "Hotelkamers op het park; hotelgasten kunnen iets eerder inchecken."
   ],
   [
    "Groepsvilla",
-   "Voor groepen. Aantal personen noemt Landal niet."
+   "Villa voor groepen."
   ],
   [
    "Villa rond de haven",
-   "Levendig gekleurde villa's rond de haven, met een veranda aan de haven."
+   "Levendig gekleurde villa's rond de haven, met een veranda aan het water."
   ]
  ],
  "afstanden": [
@@ -141,7 +141,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Volgens Landal hebben gasten van Cape Helius gratis toegang tot het zwemparadijs van Beach Resort Kamperland. Dat is 50 minuten rijden van het park.</p><p>Daar vind je een glijbaan van 63 meter, een golfslagbad en een stroomversnelling. Je kunt er ook iets drinken bij de bar of naar de sauna en het Turks stoombad.</p>"
+   "tekst": "<p>Gasten van Cape Helius hebben gratis toegang tot het zwemparadijs van Beach Resort Kamperland. Dat is 50 minuten rijden van het park.</p><p>Daar vind je een glijbaan van 63 meter, een golfslagbad en een stroomversnelling. Je kunt er ook iets drinken bij de bar of naar de sauna en het Turks stoombad.</p>"
   },
   {
    "titel": "Omgeving",

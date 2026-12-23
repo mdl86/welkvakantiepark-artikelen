@@ -78,6 +78,14 @@
   [
    "Elektrisch laden",
    "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Verhuur",
+   "Te huur: fietsen, elektrische fietsen, kinderfietsen, skelters en bolderwagens."
+  ],
+  [
+   "Eindschoonmaak",
+   "Zelf schoonmaken, of een eindschoonmaak bijboeken via Mijn Landal."
   ]
  ],
  "kosten": [
@@ -92,17 +100,9 @@
   [
    "Wifi",
    "Gratis in alle accommodaties."
-  ],
-  [
-   "Eindschoonmaak",
-   "Zelf schoonmaken of een eindschoonmaak bijboeken in de Mijn Landal-omgeving."
-  ],
-  [
-   "Verhuur",
-   "Te huur: fietsen, elektrische fietsen, kinderfietsen, skelters en bolderwagens."
   ]
  ],
- "kosten_toelichting": "Prijzen van kampeerplaatsen, safaritenten en bungalows zijn niet bekend. Ook de huurprijzen van fietsen en eventuele kosten voor een hond ontbreken.",
+ "kosten_toelichting": "De prijs van een kampeerplek, safaritent of bungalow, fietshuur en eventuele toeslag voor een hond zie je bij het boeken.",
  "huisjes": [
   [
    "Kampeerplek",

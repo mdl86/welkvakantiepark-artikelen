@@ -15,7 +15,8 @@
   "water": true,
   "hond": "deels",
   "restaurant": true,
-  "zee": false
+  "zee": false,
+  "bos": true
  },
  "geschikt": [
   {
@@ -75,19 +76,19 @@
   [
    "Adres",
    "9475 TG Midlaren"
+  ],
+  [
+   "Wasserette",
+   "Wasserette met wasmachines en drogers (betaald)."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis op het hele park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers op het park, tegen betaling."
   ]
  ],
- "kosten_toelichting": "Bij of voor aankomst kan een borgsom worden gevraagd; het bedrag is niet bekend. Ook de huurprijzen van fietsen en boten zijn niet bekend.",
+ "kosten_toelichting": "Bij of voor aankomst kan een borg worden gevraagd. De prijs van het verblijf en de huur van fietsen en boten zie je bij het boeken.",
  "huisjes": [
   [
    "Bungalow 8LZ",

@@ -15,7 +15,7 @@
   "hond": "deels",
   "binnenspeeltuin": true,
   "restaurant": true,
-  "supermarkt": true,
+  "supermarkt": false,
   "zee": false
  },
  "geschikt": [
@@ -34,7 +34,7 @@
   {
    "voor": "Rust",
    "oordeel": "Gericht op ontspannen",
-   "uitleg": "Volgens Landal ligt het park omringd door natuur, vogels en frisse lucht.",
+   "uitleg": "Het park ligt omringd door natuur, aan de voet van de Grebbeberg.",
    "toon": "goed"
   }
  ],
@@ -86,7 +86,7 @@
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Prijzen van de verblijven en eventuele extra kosten, zoals voor een huisdier, staan hier niet. Die vind je bij het boeken.",
+ "kosten_toelichting": "De prijs van het verblijf en eventuele toeslagen, zoals voor een huisdier, zie je bij het boeken.",
  "huisjes": [
   [
    "Lodges",

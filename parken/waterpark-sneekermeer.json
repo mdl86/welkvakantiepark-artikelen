@@ -14,7 +14,8 @@
  "samenvatting": "Waterpark Sneekermeer ligt in Terherne direct aan het water. Elke accommodatie heeft een eigen aanlegsteiger, vanaf waar je zo het Sneekermeer op vaart.",
  "voorzieningen": {
   "water": true,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": false
  },
  "geschikt": [
   {
@@ -68,16 +69,16 @@
   [
    "Receptie",
    "Bij aankomst meld je je bij de receptie voor de sleutel van je accommodatie."
+  ],
+  [
+   "Wasserette",
+   "Wasserette met wasmachines en drogers (betaald)."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis op het hele park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers tegen betaling."
   ]
  ],
  "afstanden": [
@@ -111,7 +112,7 @@
   {
    "titel": "Op het water",
    "anker": "water",
-   "tekst": "<p>Het park ligt volgens Landal direct aan het water. Elke accommodatie heeft een eigen aanlegsteiger, waar je met een boot kunt aanleggen of je hengel kunt uitgooien. Een boot huur je in de buurt van het park.</p><p>Het Sneekermeer heeft volgens Landal veel watersportfaciliteiten, zoals een speedbootbaan, enkele jachthavens en een starttoren voor zeilwedstrijden. Op het meer kun je zeilen, windsurfen en suppen.</p>"
+   "tekst": "<p>Het park ligt direct aan het water. Elke accommodatie heeft een eigen aanlegsteiger, waar je met een boot kunt aanleggen of je hengel kunt uitgooien. Een boot huur je in de buurt van het park.</p><p>Het Sneekermeer heeft veel watersportfaciliteiten, zoals een speedbootbaan, enkele jachthavens en een starttoren voor zeilwedstrijden. Op het meer kun je zeilen, windsurfen en suppen.</p>"
   },
   {
    "titel": "Omgeving",

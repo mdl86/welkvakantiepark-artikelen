@@ -18,7 +18,7 @@
   {
    "voor": "Ligging",
    "oordeel": "Strand op 370m",
-   "uitleg": "Volgens Landal ligt het strand van Egmond aan Zee 370m van het park.",
+   "uitleg": "Het strand van Egmond aan Zee ligt op 370 meter van het park.",
    "toon": "goed"
   },
   {
@@ -59,11 +59,11 @@
   ],
   [
    "Strandtenten",
-   "Bij het strand van Egmond aan Zee zijn volgens Landal vele strandtenten."
+   "Bij het strand van Egmond aan Zee zijn veel strandtenten."
   ],
   [
    "Adres",
-   "1931 CM Egmond Aan Zee"
+   "1931 CM Egmond aan Zee"
   ],
   [
    "Parkeren",
@@ -81,6 +81,10 @@
   [
    "Vuurwerk",
    "Vuurwerk afsteken op oudejaarsavond is niet toegestaan."
+  ],
+  [
+   "Parkeren buiten het park",
+   "Een extra auto parkeer je op de openbare parkeerplaats buiten het park (betaald parkeren)."
   ]
  ],
  "kosten": [
@@ -91,13 +95,9 @@
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Parkeren buiten het park",
-   "Extra auto's staan op de openbare parkeerplaats buiten het park; daar is het betaald parkeren."
   ]
  ],
- "kosten_toelichting": "Prijzen van de appartementen, van huisdieren en van het opladen van een elektrische auto staan niet op de pagina's. Het bedrag voor parkeren buiten het park wordt ook niet genoemd.",
+ "kosten_toelichting": "De prijs van het appartement, een toeslag voor een huisdier en het laden van een elektrische auto zie je bij het boeken.",
  "huisjes": [
   [
    "Appartementen",
@@ -141,7 +141,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Volgens Landal ligt het strand van Egmond aan Zee op 370m van het park en heeft het de Blauwe Vlag. Op de boulevard vind je souvenirwinkels en restaurantjes, en bij het strand zijn vele strandtenten. Je kunt wandelen of fietsen langs de kust, bijvoorbeeld naar de Schoorlse duinen.</p><p>Voor een uitstapje zijn er de kaasmarkt en het Hollands Kaasmuseum in Alkmaar (9 km), de Museummolen in Schermerhorn (17 km) en de Zaanse Schans (21 km).</p>"
+   "tekst": "<p>Het strand van Egmond aan Zee ligt op 370 meter van het park en heeft het de Blauwe Vlag. Op de boulevard vind je souvenirwinkels en restaurantjes, en bij het strand zijn vele strandtenten. Je kunt wandelen of fietsen langs de kust, bijvoorbeeld naar de Schoorlse duinen.</p><p>Voor een uitstapje zijn er de kaasmarkt en het Hollands Kaasmuseum in Alkmaar (9 km), de Museummolen in Schermerhorn (17 km) en de Zaanse Schans (21 km).</p>"
   },
   {
    "titel": "Op het park",

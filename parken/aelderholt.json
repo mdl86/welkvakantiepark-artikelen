@@ -19,8 +19,8 @@
   "binnenspeeltuin": true,
   "restaurant": true,
   "supermarkt": true,
-  "wellness": true,
-  "hond": "ja",
+  "wellness": false,
+  "hond": "deels",
   "water": true,
   "zee": false
  },
@@ -84,6 +84,10 @@
   [
    "Adres",
    "7854 TZ Aalden"
+  ],
+  [
+   "Wasserette",
+   "Wasserette met wasmachines en drogers (betaald)."
   ]
  ],
  "kosten": [
@@ -92,16 +96,8 @@
    "Tijdens de zomervakantie dineren kinderen tot en met 10 jaar gratis op dit park."
   ],
   [
-   "Golfkorting",
-   "20% korting op de standaardtarieven bij Golfclub 'De Gelpenberg' met het Landal golfarrangement, bij starten tussen 09:00 en 13:00 uur van maart tot oktober."
-  ],
-  [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers op het park, tegen betaling."
   ]
  ],
  "huisjes": [
@@ -113,6 +109,10 @@
  "afstanden": [
   [
    "Museumdorp Orvelte",
+   "8 km"
+  ],
+  [
+   "Zoo Bizar",
    "8 km"
   ],
   [
@@ -130,10 +130,6 @@
   [
    "Herinneringscentrum Kamp Westerbork",
    "23 km"
-  ],
-  [
-   "Zoo Bizar",
-   "8 km"
   ]
  ],
  "schema": 2,

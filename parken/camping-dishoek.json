@@ -78,6 +78,10 @@
   [
    "Adres",
    "4371 NT Dishoek"
+  ],
+  [
+   "Openbare parkeerplaats",
+   "Voor een extra auto of bezoek is er een betaalde openbare parkeerplaats vlak bij de camping."
   ]
  ],
  "kosten": [
@@ -88,13 +92,9 @@
   [
    "Zwemparadijs Hof Domburg",
    "Gratis te gebruiken op vakantiepark Hof Domburg."
-  ],
-  [
-   "Openbare parkeerplaats",
-   "Voor extra auto's of bezoek is er een betaalde openbare parkeerplaats nabij de camping."
   ]
  ],
- "kosten_toelichting": "Prijzen van campingplaatsen, fietsverhuur en parkeren staan niet op deze pagina's. Boeken van een campingplaats gaat via de Landal Camping-parkpagina.",
+ "kosten_toelichting": "De prijs van een kampeerplek, fietshuur en parkeren zie je bij het boeken.",
  "huisjes": [
   [
    "Campingplaats",
@@ -134,7 +134,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>De camping ligt aan de voet van de duinen. Het strand van Dishoek ligt 253m van het park en de vuurtorens van Kaapduinen 876m. Het natuurgebied in de buurt is volgens Landal geschikt voor wandelingen en fietstochten.</p><p>Middelburg ligt 7 km van het park en het Zeeuws Maritiem MuZEEum 5 km. Mini Mundi is 8 km van het park.</p>"
+   "tekst": "<p>De camping ligt aan de voet van de duinen. Het strand van Dishoek ligt 253m van het park en de vuurtorens van Kaapduinen 876m. Het natuurgebied in de buurt is geschikt voor wandelingen en fietstochten.</p><p>Middelburg ligt 7 km van het park en het Zeeuws Maritiem MuZEEum 5 km. Mini Mundi is 8 km van het park.</p>"
   }
  ],
  "bronnen": [
