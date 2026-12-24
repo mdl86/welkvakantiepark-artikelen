@@ -47,7 +47,7 @@
  "feiten": [
   [
    "Zwembad",
-   "Overdekt en het hele jaar verwarmd, met bruisbank en waterval. Tijdelijk gesloten van 4/1/2027 tot en met 5/2/2027."
+   "Overdekt en het hele jaar verwarmd, met bruisbank en waterval. Tijdelijk gesloten van 4 januari tot en met 5 februari 2027."
   ],
   [
    "Voor de kleinsten",
@@ -81,17 +81,17 @@
   [
    "Adres",
    "5711 RA Someren"
-  ]
- ],
- "kosten": [
+  ],
   [
    "Padelbaan",
-   "Tegen betaling; reserveren is nodig."
+   "Padelbaan op het park, tegen betaling; reserveren is nodig."
   ],
   [
    "Adventure minigolf",
-   "Tegen betaling."
-  ],
+   "Adventure minigolf op het park, tegen betaling."
+  ]
+ ],
+ "kosten": [
   [
    "Wifi",
    "Gratis in alle accommodaties."
@@ -152,7 +152,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het zwembad is overdekt en het hele jaar verwarmd. Er is een bruisbank, een waterval en een peuterbad met glijbaan. Het zwembad is tijdelijk gesloten van 4/1/2027 tot en met 5/2/2027.</p><p>Bij het centrumgebouw ligt een aangelegd strand aan het recreatiemeer. Sommige accommodaties hebben een verwarmd privézwembad in de tuin, met massagestralen en jetstream.</p>"
+   "tekst": "<p>Het zwembad is overdekt en het hele jaar verwarmd. Er is een bruisbank, een waterval en een peuterbad met glijbaan. Het zwembad is tijdelijk gesloten van 4 januari tot en met 5 februari 2027.</p><p>Bij het centrumgebouw ligt een aangelegd strand aan het recreatiemeer. Sommige accommodaties hebben een verwarmd privézwembad in de tuin, met massagestralen en jetstream.</p>"
   },
   {
    "titel": "Omgeving",

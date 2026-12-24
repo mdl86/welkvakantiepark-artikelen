@@ -18,7 +18,8 @@
   "restaurant": true,
   "water": true,
   "zee": false,
-  "bos": false
+  "bos": false,
+  "supermarkt": true
  },
  "geschikt": [
   {
@@ -78,12 +79,6 @@
   [
    "Adres",
    "2811 LR Reeuwijk"
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis wifi op het hele park."
   ],
   [
    "Verhuur",
@@ -91,7 +86,13 @@
   ],
   [
    "Visvergunning",
-   "Wil je buiten het park vissen, dan koop je een visvergunning bij de receptie."
+   "Wil je buiten het park vissen, dan koop je een visvergunning bij de receptie (tegen betaling)."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
   ]
  ],
  "afstanden": [
@@ -128,7 +129,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Volgens Landal ligt het park midden in het Groene Hart, tussen poldersloten, riet en boerderijen. Je kunt er kanoën, suppen, zeilen en windsurfen op de Reeuwijkse Plassen, of wandelen en fietsen langs het water.</p><p>Gouda ligt op 9 km, met op donderdag de kaasmarkt. Op 6 km zit binnenspeeltuin Ballorig Gouda. Archeon ligt op 12 km, Diergaarde Blijdorp in Rotterdam op 27 km en Leiden op 28 km.</p>"
+   "tekst": "<p>Het park ligt midden in het Groene Hart, tussen poldersloten, riet en boerderijen. Je kunt er kanoën, suppen, zeilen en windsurfen op de Reeuwijkse Plassen, of wandelen en fietsen langs het water.</p><p>Gouda ligt op 9 km, met op donderdag de kaasmarkt. Op 6 km zit binnenspeeltuin Ballorig Gouda. Archeon ligt op 12 km, Diergaarde Blijdorp in Rotterdam op 27 km en Leiden op 28 km.</p>"
   }
  ],
  "bronnen": [

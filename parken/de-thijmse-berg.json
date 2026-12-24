@@ -82,27 +82,27 @@
   [
    "Adres",
    "3911 MJ Rhenen"
+  ],
+  [
+   "Borg",
+   "Bij aankomst betaal je ter plaatse een borg."
+  ],
+  [
+   "Fietsverhuur",
+   "Je huurt op het park een (elektrische) fiets of Retro Bike."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Borg",
-   "Bij aankomst wordt een borg gevraagd, die je ter plaatse betaalt. Het bedrag staat niet vermeld."
-  ],
-  [
-   "Fietsverhuur",
-   "Je huurt op het park een (elektrische) fiets of Retro Bike. Het tarief staat niet vermeld."
   ]
  ],
- "kosten_toelichting": "De bronnen noemen geen prijzen van huisjes, geen tarieven voor fietsverhuur en geen bedrag voor de borg. Of het zwembad is inbegrepen, staat niet vermeld voor dit park.",
+ "kosten_toelichting": "Prijzen van de huisjes, fietsverhuur en de hoogte van de borg zie je bij het boeken op de site van het park.",
  "huisjes": [
   [
    "Cottage",
-   "Met overdekte veranda en ruime tuin met volop privacy. Het aantal personen noemt Landal niet."
+   "Met overdekte veranda en ruime tuin met volop privacy."
   ],
   [
    "Cottage met hottub of privézwembad",
