@@ -1,9 +1,163 @@
 {
  "slug": "de-vlinderhoeve",
  "naam": "De Vlinderhoeve",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-vlinderhoeve"
+ "website": "https://www.landal.nl/parken/de-vlinderhoeve",
+ "plaats": "Kring van Dorth",
+ "ligging": "in de Achterhoek, grens Gelderland/Overijssel",
+ "status": "volledig",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Landal De Vlinderhoeve ligt in de Achterhoek, in een bosrijke omgeving met wandel- en fietsroutes vanaf het park. Er is een overdekt zwembad en een buitenzwembad, maar geen restaurant op het park.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "hond": "deels",
+  "restaurant": false,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Er is een vernieuwd overdekt zwembad om in te zwemmen als het slecht weer is.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Maar in een deel",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; de hond blijft aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Fietsen",
+   "oordeel": "Routes vanaf het park",
+   "uitleg": "Vanaf het park starten wandel- en fietsroutes; fietsen huur je op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuintjes en sportveld",
+   "uitleg": "Op het park zijn speeltuintjes en een sportveld.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Vernieuwd overdekt zwembad en in de zomer een buitenzwembad."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Restaurant",
+   "Op het park is geen restaurant. Wel zijn er restaurants in de omgeving.",
+   "nee"
+  ],
+  [
+   "Snackbar",
+   "Je haalt er patat en andere snacks af. Ook voor ijsjes, borrelplanken en gourmetarrangementen."
+  ],
+  [
+   "Broodjes en winkel",
+   "Broodjesservice en een vernieuwde mini-ParkShop met specialiteiten uit de omgeving."
+  ],
+  [
+   "Speeltuintjes",
+   "Kinderen kunnen spelen in de speeltuintjes op het park."
+  ],
+  [
+   "Sportveld",
+   "Multifunctioneel sportveld voor voetbal, basketbal of hockey. Ook is er een tafeltennistafel."
+  ],
+  [
+   "Laadstations",
+   "Op het park kun je een elektrische auto opladen."
+  ],
+  [
+   "Adres",
+   "7216 PB Kring van Dorth"
+  ]
+ ],
+ "kosten": [
+  [
+   "Fietsverhuur",
+   "Op het park huur je fietsen, kinderfietsen, kinderzitjes en e-bikes."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Bedragen voor de fietsverhuur, de snackbar en het verblijf staan niet op de pagina's. Ook is niet te lezen of een hond extra kost.",
+ "huisjes": [
+  [
+   "Bungalow",
+   "Volgens Landal kun je vanuit de bungalow de omgeving ontdekken."
+  ],
+  [
+   "Accommodatie voor huisdieren",
+   "Huisdieren mogen in een aantal accommodaties."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Gorssel (dorp)",
+   "nog geen 5 km"
+  ],
+  [
+   "Museum MORE",
+   "5 km"
+  ],
+  [
+   "Adventure Eefde",
+   "5 km"
+  ],
+  [
+   "Deventer",
+   "12 km"
+  ],
+  [
+   "Zutphen",
+   "13 km"
+  ],
+  [
+   "Avonturenpark Hellendoorn",
+   "31 km"
+  ]
+ ],
+ "lat": 52.21949,
+ "lon": 6.26209,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park zwem je in het vernieuwde overdekte zwembad. In de zomer kun je ook in het buitenzwembad terecht.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark De Vlinderhoeve in Kring van Dorth",
+   "url": "https://www.landal.nl/parken/de-vlinderhoeve",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Vlinderhoeve",
+   "url": "https://www.landal.nl/parken/de-vlinderhoeve/omgeving",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "De Vlinderhoeve adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-vlinderhoeve/praktische-info",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Vlinderhoeve",
+   "url": "https://www.landal.nl/parken/de-vlinderhoeve/op-en-rond-het-park",
+   "bekeken": "2026-12-24"
+  }
+ ]
 }

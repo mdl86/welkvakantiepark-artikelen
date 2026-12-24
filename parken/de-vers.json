@@ -1,9 +1,157 @@
 {
  "slug": "de-vers",
  "naam": "De Vers",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-vers"
+ "website": "https://www.landal.nl/parken/de-vers",
+ "plaats": "Overloon",
+ "ligging": "in het groen bij Overloonsche Duinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Landal De Vers ligt in Overloon, midden in het groen met de Overloonsche Duinen direct voor de deur. Het park heeft een overdekt zwembad met peuterbad, een speeltuin en Grand Café Broer & Zus.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "restaurant": true,
+  "bos": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad met glijbaan",
+   "uitleg": "Overdekt zwembad met een peuterbad en een kinderglijbaan.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen mee in een aantal accommodaties; op het park aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad en Atelier",
+   "uitleg": "Overdekt zwembad en een Atelier om te knutselen en te bouwen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een bruisbank."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad met kinderglijbaan."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "In het Atelier kunnen kinderen creatief knutselen en bouwen."
+  ],
+  [
+   "Speeltuin en golf",
+   "Nieuwe uitdagende speeltuin en adventure golf. Bij het terras van het Grand Café is een airtrampoline."
+  ],
+  [
+   "Eten en drinken",
+   "Grand Café Broer & Zus met terras en bar, voor maaltijden, snacks en drankjes. Er is ook takeaway en een broodjesservice."
+  ],
+  [
+   "Escape Koffers",
+   "Op het park worden Escape Koffers verhuurd om in de bungalow mee te spelen."
+  ],
+  [
+   "Fietsverhuur",
+   "Je huurt op het park fietsen, kinderfietsen, bolderwagens, skelters, e-bikes, bakfietsen en mountainbikes."
+  ],
+  [
+   "Entertainment",
+   "Bollo en het Fun & Entertainment-programma, in de weekenden en tijdens de Nederlandse schoolvakanties."
+  ],
+  [
+   "Adres",
+   "5825 AL Overloon"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Oorlogsmuseum Overloon",
+   "1 km"
+  ],
+  [
+   "ZooParc Overloon",
+   "3 km"
+  ],
+  [
+   "Binnenspeeltuin Ballorig Nieuw Bergen",
+   "11 km"
+  ],
+  [
+   "Het Aardbeienland",
+   "14 km"
+  ],
+  [
+   "Nationaal Park De Maasduinen",
+   "20 km"
+  ],
+  [
+   "Attractiepark Toverland",
+   "27 km"
+  ]
+ ],
+ "lat": 51.56785,
+ "lon": 5.95325,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Landal De Vers heeft een overdekt zwembad. De allerkleinsten spelen in het peuterbad met glijbaan, oudere kinderen zwemmen in het grote bad en ouders kunnen op de bruisbank zitten.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in het groen, met de Overloonsche Duinen direct voor de deur. Er zijn bossen met grazende schapen, heidevelden en zandverstuivingen. Een fiets huur je op het park.</p><p>Het Oorlogsmuseum Overloon ligt op 1 km en ZooParc Overloon op 3 km. Golfbaan Overloon is een 9-holesbaan op vijf minuten rijden van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark De Vers in Overloon",
+   "url": "https://www.landal.nl/parken/de-vers",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Vers",
+   "url": "https://www.landal.nl/parken/de-vers/omgeving",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "De Vers adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-vers/praktische-info",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Vers",
+   "url": "https://www.landal.nl/parken/de-vers/op-en-rond-het-park",
+   "bekeken": "2026-12-24"
+  }
+ ]
 }

@@ -4,38 +4,47 @@
  "provincie": "noord-holland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/beach-resort-ooghduyne",
+ "lat": 52.88687,
+ "lon": 4.72772,
  "plaats": "Julianadorp aan Zee",
  "ligging": "aan de Noord-Hollandse kust",
  "status": "volledig",
- "nagekeken": "2026-12-20",
- "samenvatting": "Beach Resort Ooghduyne is een kindvriendelijk Landal-park in Julianadorp aan Zee, op ongeveer 25 minuten lopen van het strand. Het park heeft een overdekt zwembad met peuterbad, een Indoor Playzone en Brasserie Sandz.",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Kindvriendelijk vakantiepark in Julianadorp aan Zee met overdekt zwembad, peuterbad en Indoor Playzone. Het strand ligt op ongeveer 25 minuten lopen.",
  "voorzieningen": {
   "zwembad": "binnen",
   "peuterbad": true,
   "glijbaan": true,
-  "binnenspeeltuin": true,
   "restaurant": true,
+  "binnenspeeltuin": true,
   "tieners": true,
   "hond": "deels",
   "zee": true
  },
  "geschikt": [
   {
+   "voor": "Peuters",
+   "oordeel": "Eigen bad en glijbaan",
+   "uitleg": "Peuterbad en vuurtorenglijbaan voor de kleintjes.",
+   "toon": "goed"
+  },
+  {
    "voor": "Bij regen",
-   "oordeel": "Veel binnen te doen",
+   "oordeel": "Genoeg binnen te doen",
    "uitleg": "Overdekt zwembad, Indoor Playzone en vier bowlingbanen.",
    "toon": "goed"
   },
   {
    "voor": "Hond",
-   "oordeel": "Niet overal welkom",
-   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "oordeel": "Niet in alle huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
    "toon": "matig"
   },
   {
    "voor": "Strand",
-   "oordeel": "25 minuten lopen",
-   "uitleg": "Het strand ligt op ongeveer 25 minuten lopen vanaf het park.",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Vanaf het park loop je in ongeveer 25 minuten naar het strand.",
    "toon": "matig"
   }
  ],
@@ -46,10 +55,10 @@
   ],
   [
    "Voor de kleinsten",
-   "Peuterbad en een vuurtorenglijbaan voor de kleintjes."
+   "Peuterbad en vuurtorenglijbaan."
   ],
   [
-   "Speelhoek peuters",
+   "Speelgedeelte kleinsten",
    "De Indoor Playzone heeft een eigen speelgedeelte voor de allerkleinsten."
   ],
   [
@@ -57,20 +66,16 @@
    "Indoor Playzone met airhockey, basketball, arcadegames, interactieve X-Wall en digitale speelvloer."
   ],
   [
+   "Bowlen",
+   "Vier bowlingbanen op het park."
+  ],
+  [
    "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd, tenzij anders aangegeven."
   ],
   [
    "Eten",
-   "Brasserie Sandz met ruim terras en afhaalpunt voor lunch of diner. Op basis van beschikbaarheid is er elke dag ontbijt."
-  ],
-  [
-   "Sport",
-   "Vier bowlingbanen, tennisbaan, minigolfbaan, 9-holes golfbaan en een par 3 familiebaan."
-  ],
-  [
-   "Activiteiten",
-   "In de schoolvakanties organiseert het Fun & Entertainment-team activiteiten, ook speciale tieneractiviteiten."
+   "Brasserie Sandz met ruim terras en afhaalpunt voor lunch of diner. Op basis van beschikbaarheid elke dag ontbijt."
   ],
   [
    "Adres",
@@ -80,14 +85,13 @@
  "kosten": [
   [
    "Kids eten gratis",
-   "Tijdens de zomervakantie dineren kinderen tot en met 10 jaar gratis op het park. Er gelden actievoorwaarden."
+   "Tijdens de zomervakantie dineren kinderen tot en met 10 jaar gratis op het park."
   ],
   [
    "Wifi",
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Wat een verblijf, een huisdier, fietshuur, bowlen en golf kosten, is niet bekend. Kijk dat na bij het boeken.",
  "afstanden": [
   [
    "Strand",
@@ -114,41 +118,34 @@
    "35 km"
   ]
  ],
- "lat": 52.88687,
- "lon": 4.72772,
  "schema": 2,
  "secties": [
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het park heeft een overdekt zwembad met een lange glijbaan die volgens Landal snel en verlicht is. Verder zijn er een stroomversnelling, een whirlpool en een zwemmersbar.</p><p>Voor de kleinsten is er een peuterbad en een vuurtorenglijbaan. Liever droog blijven? Dan kunnen kinderen in de Indoor Playzone klimmen en klauteren.</p>"
-  },
-  {
-   "titel": "Omgeving",
-   "anker": "omgeving",
-   "tekst": "<p>Het strand ligt op ongeveer 25 minuten lopen van het park. Je kunt fietsen en wandelen door de duinen en langs bollenvelden, die 3 km van het park liggen. Het Zwanenwater ligt op 10 km en Fort Kijkduin op 9 km.</p><p>De KlimVallei met klimparcoursen ligt op 5 km. Met de boot ben je in 20 minuten op Texel.</p>"
+   "tekst": "<p>Het park heeft een overdekt zwembad met een lange glijbaan die verlicht is. Verder zijn er een stroomversnelling, een whirlpool en een zwemmersbar.</p><p>Voor de kleinsten is er een peuterbad en een vuurtorenglijbaan.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek Beach Resort Ooghduyne in Julianadorp aan Zee",
    "url": "https://www.landal.nl/parken/beach-resort-ooghduyne",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Ontdek de omgeving van Beach Resort Ooghduyne",
    "url": "https://www.landal.nl/parken/beach-resort-ooghduyne/omgeving",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Beach Resort Ooghduyne adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/beach-resort-ooghduyne/praktische-info",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Ontdek de faciliteiten op Beach Resort Ooghduyne",
    "url": "https://www.landal.nl/parken/beach-resort-ooghduyne/op-en-rond-het-park",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   }
  ]
 }

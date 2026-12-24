@@ -1,9 +1,173 @@
 {
  "slug": "de-wedderplassen",
  "naam": "De Wedderplassen",
- "plaats": "",
  "provincie": "groningen",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-wedderplassen"
+ "website": "https://www.landal.nl/parken/de-wedderplassen",
+ "plaats": "Wedde",
+ "ligging": "pal naast het Weddermeer, Groningen",
+ "status": "volledig",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Kleinschalig park in het oosten van Groningen, vlak bij de Duitse grens, pal naast het Weddermeer. Zwembad, tennisbaan en restaurant zitten op het naastgelegen Villapark Weddermeer, waar je als gast gebruik van maakt.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "hond": "deels",
+  "water": true,
+  "restaurant": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbadje aanwezig",
+   "uitleg": "Het overdekte zwembad van het naastgelegen park heeft een peuterbadje.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "In een aantal huisjes",
+   "uitleg": "Hond mag in een aantal accommodaties; op het park aan de lijn, tenzij anders aangegeven.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Water",
+   "oordeel": "Meer met zandstranden",
+   "uitleg": "Het Weddermeer grenst aan het park; kano's zijn op het park te huur.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad op het naastgelegen park; als Landal-gast gebruik je de faciliteiten daar onbeperkt."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbadje bij het overdekte zwembad. In juli t/m september is er een Fun & Entertainment-programma."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aan de lijn, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Brasserie Weddermeerhoeve en Restaurant Paviljoen Weddermeer. De brasserie ligt in een boerderij op een landtong in het Weddermeer."
+  ],
+  [
+   "Boodschappen",
+   "Mini-shop. Van april tot oktober bestel je bij de receptie van het naastgelegen park broodjes, die de volgende dag worden bezorgd."
+  ],
+  [
+   "Buiten spelen",
+   "Speeltuin, jeu-de-boulesbaan en een tennisbaan."
+  ],
+  [
+   "Verhuur",
+   "Fietsen en kano's zijn op het park te huur."
+  ],
+  [
+   "Water",
+   "Het Weddermeer heeft twee zandstranden. Je kunt er zwemmen, kanoën en vissen."
+  ],
+  [
+   "Receptie",
+   "Paviljoenweg 2, 9698 XX Wedde, op Villapark Weddermeer."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Accommodaties aan het water",
+   "Alle accommodaties liggen rondom de waterpartij van het park en hebben een eigen (overdekt) terras."
+  ],
+  [
+   "Types met sauna of extra keuken",
+   "Bij bepaalde types heeft de buitenruimte een Green Egg barbecue, extra (buiten)keuken en/of een sauna en buitendouche."
+  ],
+  [
+   "Badkamer per slaapkamer",
+   "Elke slaapkamer heeft een eigen badkamer, vaak ensuite."
+  ],
+  [
+   "Accommodatie voor 20 personen",
+   "De sleutel van deze accommodatie haal je op bij de receptie."
+  ],
+  [
+   "Huisdieraccommodaties",
+   "Huisdieren mogen in een aantal accommodaties."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Landgoed Tenaxx (Dinopark)",
+   "5 km"
+  ],
+  [
+   "Vestingstadje Bourtange",
+   "15 km"
+  ],
+  [
+   "Thermen Bad Nieuweschans",
+   "22 km"
+  ],
+  [
+   "Nationaal Park Nedersaksische Waddenzee",
+   "26 km"
+  ],
+  [
+   "Attractiepark Drouwenerzand",
+   "29 km"
+  ],
+  [
+   "Papenburg",
+   "32 km"
+  ]
+ ],
+ "lat": 53.0837,
+ "lon": 7.07775,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad ligt niet op het park zelf, maar op het naastgelegen Villapark Weddermeer. Als Landal-gast maak je onbeperkt gebruik van de faciliteiten daar. Het zwembad heeft een peuterbadje voor de kleintjes.</p><p>Buiten kun je zwemmen in het Weddermeer, dat twee zandstranden heeft.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in de regio Westerwolde, direct grenzend aan natuurgebied De Hoorndermeeden. Langs het Weddermeer lopen wandelpaden. Het Westerwoldepad is een langeafstandspad van 100 kilometer, verdeeld over vijf etappes.</p><p>Op 5 km ligt Dinopark Landgoed Tenaxx en op 15 km het vestingstadje Bourtange. Op 26 km ligt Nationaal Park Nedersaksische Waddenzee met het kustgebied van de Dollard.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark De Wedderplassen in Wedde",
+   "url": "https://www.landal.nl/parken/de-wedderplassen",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Wedderplassen",
+   "url": "https://www.landal.nl/parken/de-wedderplassen/omgeving",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "De Wedderplassen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-wedderplassen/praktische-info",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Wedderplassen",
+   "url": "https://www.landal.nl/parken/de-wedderplassen/op-en-rond-het-park",
+   "bekeken": "2026-12-24"
+  }
+ ]
 }

@@ -1,9 +1,160 @@
 {
  "slug": "de-weelderik",
  "naam": "De Weelderik",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-weelderik"
+ "website": "https://www.landal.nl/parken/de-weelderik",
+ "plaats": "Hengelo (GLD)",
+ "ligging": "in de Achterhoek",
+ "status": "volledig",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Resort in de Achterhoek bij Hengelo (GLD), waar elke villa een eigen verwarmd zwembad en een Finse infraroodsauna heeft. Honden zijn welkom in bijna alle villa's.",
+ "voorzieningen": {
+  "wellness": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in bijna alle villa's",
+   "uitleg": "In bijna alle villa's is je hond welkom.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Stellen",
+   "oordeel": "Privé wellness bij de villa",
+   "uitleg": "Privézwembad en Finse infraroodsauna maken het volgens Landal romantisch.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Eigen zwembad en sauna",
+   "uitleg": "Elke villa heeft een verwarmd zwembad en een Finse infraroodsauna.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Golfers",
+   "oordeel": "Golfclub op 2 km",
+   "uitleg": "Golfclub 't Zelle heeft een 18-holes baan en een par-3 baan.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Elke villa heeft een eigen verwarmd zwembad. Het water is het hele jaar rond circa 28 graden."
+  ],
+  [
+   "Sauna",
+   "Elke villa heeft een Finse infraroodsauna."
+  ],
+  [
+   "Honden",
+   "Welkom in bijna alle villa's op het park."
+  ],
+  [
+   "Hond aanlijnen",
+   "Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Self-service Clubhouse als honesty shop, 24/7 open met je eigen deurcode. Je vult er je voorraad aan of koopt een fles wijn."
+  ],
+  [
+   "Speeltuin",
+   "Op het park is een speeltuin."
+  ],
+  [
+   "Sport en spel",
+   "Padelbaan, multicourt (tennis, basketbal, volleybal en meer) en jeu de boules."
+  ],
+  [
+   "Aankomst",
+   "Inchecken kan vanaf 16:00 uur tot 20:00 uur."
+  ],
+  [
+   "Adres",
+   "7255 MJ Hengelo (GLD)"
+  ]
+ ],
+ "kosten": [
+  [
+   "Vroege check-in",
+   "€75 extra, dan kun je inchecken vanaf 13:00 uur. Dit voeg je toe tijdens het boeken."
+  ],
+  [
+   "Late check-out",
+   "€75 extra, dan kun je uitchecken tot 13:00 uur. Dit voeg je toe tijdens het boeken."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "De prijzen van de villa's en de kosten voor een hond staan niet op de pagina's. Ook de prijs van het comfortpakket, de fietsverhuur en de wijn uit de koelkast wordt niet genoemd.",
+ "afstanden": [
+  [
+   "Golfclub 't Zelle",
+   "2 km"
+  ],
+  [
+   "Meeneroute (wandelen)",
+   "6 km"
+  ],
+  [
+   "Klimbos Ruurlo",
+   "7 km"
+  ],
+  [
+   "Kasteel Ruurlo | Museum MORE",
+   "8 km"
+  ],
+  [
+   "Acht Kastelenroute (Vorden)",
+   "8 km"
+  ],
+  [
+   "Nationaal Park Veluwezoom",
+   "30 km"
+  ]
+ ],
+ "lat": 52.05972,
+ "lon": 6.35805,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Elke villa op De Weelderik heeft een eigen verwarmd zwembad en een Finse infraroodsauna. Het zwembad is het hele jaar rond verwarmd op circa 28 graden.</p><p>Zwemmen na 22:00 uur 's avonds mag, maar wel zonder lawaai en geplons.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>De Weelderik ligt in het groene landschap van de Achterhoek. Vanuit het resort wandel of fiets je direct door houtwallen, weilanden en bossen. De Hanzesteden Zutphen en Doesburg liggen volgens Landal op korte afstand.</p><p>Op 2 km ligt Golfclub 't Zelle, en op 8 km Kasteel Ruurlo met Museum MORE. Bij de ingang van het park huur je een e-bike; er is één e-bike met kinderzitje.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Resort Landal De Weelderik: je eigen privézwembad",
+   "url": "https://www.landal.nl/parken/de-weelderik",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de omgeving van Landal De Weelderik",
+   "url": "https://www.landal.nl/parken/de-weelderik/omgeving",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Landal De Weelderik adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-weelderik/praktische-info",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Resort De Weelderik",
+   "url": "https://www.landal.nl/parken/de-weelderik/op-en-rond-het-park",
+   "bekeken": "2026-12-24"
+  }
+ ]
 }

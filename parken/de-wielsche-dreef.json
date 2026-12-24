@@ -1,9 +1,173 @@
 {
  "slug": "de-wielsche-dreef",
  "naam": "De Wielsche Dreef",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-wielsche-dreef"
+ "website": "https://www.landal.nl/parken/de-wielsche-dreef",
+ "plaats": "Eck en Wiel",
+ "ligging": "in het Betuwse rivierlandschap",
+ "status": "volledig",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Landal De Wielsche Dreef ligt in Eck en Wiel in de Betuwe, met vrijstaande woningen en weids uitzicht. Er is een indoorspeeltuin; een binnenzwembad opent volgens Landal pas in de toekomst.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "wellness": true,
+  "binnenspeeltuin": true,
+  "supermarkt": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Indoorspeeltuin aanwezig",
+   "uitleg": "Kinderen kunnen ook bij minder goed weer binnen spelen in de indoorspeeltuin.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in sommige huisjes",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Open, groene omgeving",
+   "uitleg": "Vrijstaande woningen met weidse uitzichten over het Betuwse landschap.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Zwemmen",
+   "oordeel": "Binnenbad komt later",
+   "uitleg": "Een binnenzwembad opent in de toekomst in een nieuw hoofdgebouw.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Een binnenzwembad opent in de toekomst in een nieuw centraal hoofdgebouw.",
+   "nee"
+  ],
+  [
+   "Binnen spelen",
+   "Compacte indoorspeeltuin; in het nieuwe hoofdgebouw komt een uitgebreidere indoorspeeltuin."
+  ],
+  [
+   "Buiten spelen",
+   "Speeltuin, airtrampoline en voetbalveld."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aan de lijn, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Broodjesservice via de parkshop (een dag van tevoren bestellen bij de receptie). Cafetaria in Eck en Wiel op loopafstand."
+  ],
+  [
+   "Boodschappen",
+   "Minishop op het park. In het dorp Eck en Wiel zit een Boons supermarkt, ook een Primera en een slijterij."
+  ],
+  [
+   "Wellness",
+   "Een groot deel van de accommodaties heeft een sauna of whirlpool."
+  ],
+  [
+   "Fietsen",
+   "Fietsverhuur op het park."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "4024 BT Eck en Wiel"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vrijstaande woningen",
+   "Grote ramen en veel lichtinval; weids uitzicht over het Betuwse landschap."
+  ],
+  [
+   "Culinaire villa",
+   "Voor 12 personen, met extra ruime keuken met kookeiland, wijnklimaatkast en dubbele kookplaat."
+  ],
+  [
+   "Accommodaties met wellness",
+   "Een groot deel heeft een sauna of whirlpool."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Dorp Eck en Wiel",
+   "op loopafstand"
+  ],
+  [
+   "Kasteel Amerongen",
+   "4 km"
+  ],
+  [
+   "Beldert Beach (recreatieplas met strand)",
+   "8 km"
+  ],
+  [
+   "Flipje & Streekmuseum Tiel",
+   "12 km"
+  ],
+  [
+   "Vestingstad Buren",
+   "15 km"
+  ],
+  [
+   "Ouwehands Dierenpark",
+   "19 km"
+  ]
+ ],
+ "lat": 51.97355,
+ "lon": 5.46178,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Volgens Landal opent in de toekomst een centraal hoofdgebouw op het park, met een binnenzwembad, een uitgebreide indoorspeeltuin, een restaurant en een snackbar.</p><p>Nu is er een compacte indoor- en outdoorspeeltuin. Buiten kunnen kinderen terecht op de airtrampoline en het voetbalveld.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanaf het park loop je naar Eck en Wiel, een klein dorp met een supermarkt en een cafetaria. Vlak bij het dorp vaart het pontje over de Nederrijn naar Amerongen en Nationaal Park Utrechtse Heuvelrug. Je wandelt of fietst direct de dijk op langs de Nederrijn.</p><p>In de omgeving liggen onder meer Kasteel Amerongen (4 km), Beldert Beach (8 km), vestingstad Buren (15 km) en Ouwehands Dierenpark (19 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Vakantiepark Betuwe | Landal De Wielsche Dreef",
+   "url": "https://www.landal.nl/parken/de-wielsche-dreef",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Omgeving van Landal De Wielsche Dreef",
+   "url": "https://www.landal.nl/parken/de-wielsche-dreef/omgeving",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Praktische informatie over Landal De Wielsche Dreef",
+   "url": "https://www.landal.nl/parken/de-wielsche-dreef/praktische-info",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Faciliteiten De Wielsche Dreef | Fietsverhuur, ParkShop",
+   "url": "https://www.landal.nl/parken/de-wielsche-dreef/op-en-rond-het-park",
+   "bekeken": "2026-12-24"
+  }
+ ]
 }

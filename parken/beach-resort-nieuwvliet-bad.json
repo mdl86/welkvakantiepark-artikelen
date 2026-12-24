@@ -4,11 +4,14 @@
  "provincie": "zeeland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad",
+ "lat": 51.38135,
+ "lon": 3.44575,
  "plaats": "Nieuwvliet-Bad",
- "ligging": "aan zee, bij de duinen",
+ "ligging": "bij duinen en strand in Zeeland",
  "status": "volledig",
- "nagekeken": "2026-12-20",
- "samenvatting": "Park aan zee in Nieuwvliet-Bad met een overdekt zwembad met drie glijbanen, een peuterbad, een indoor speelparadijs en hondenlodges met omheinde tuin.",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Beach Resort Nieuwvliet-Bad in Zeeland ligt bij de duinen en het zandstrand. Het park heeft een overdekt zwemparadijs met drie glijbanen, een indoorspeelparadijs en hondenlodges.",
  "voorzieningen": {
   "zwembad": "binnen",
   "peuterbad": true,
@@ -17,8 +20,8 @@
   "restaurant": true,
   "supermarkt": true,
   "tieners": true,
-  "hond": "deels",
-  "zee": true
+  "zee": true,
+  "hond": "deels"
  },
  "geschikt": [
   {
@@ -28,46 +31,56 @@
    "toon": "goed"
   },
   {
+   "voor": "Hond",
+   "oordeel": "Hondenlodges",
+   "uitleg": "Hondenlodges met omheinde tuin en hondenkussens.",
+   "toon": "goed"
+  },
+  {
    "voor": "Bij regen",
    "oordeel": "Veel overdekt",
-   "uitleg": "Overdekt zwembad en een indoor speelparadijs in de vorm van een zandkasteel.",
+   "uitleg": "Overdekt zwembad en een indoorspeelparadijs als zandkasteel.",
    "toon": "goed"
   },
   {
    "voor": "Tieners",
-   "oordeel": "Eigen plek",
-   "uitleg": "Tieners hebben de Hang-out boven het speelparadijs.",
+   "oordeel": "Eigen Hang-out",
+   "uitleg": "Hang-out boven het speelparadijs om rond te hangen.",
    "toon": "goed"
   }
  ],
  "feiten": [
   [
    "Zwembad",
-   "Overdekt zwembad van ruim 400 m² met drie waterglijbanen, een stroomversnelling en een borrelbank."
+   "Overdekt zwemparadijs van ruim 400 m² met drie waterglijbanen, een stroomversnelling, een borrelbank en een waterspeeltuin."
   ],
   [
    "Voor de kleinsten",
-   "Peuterbad met een kleine glijbaan en een spraypark. Ook is er een waterspeeltuin."
+   "Peuterbad met een kleine glijbaan en een spraypark. Ook is er een Kids Club met knutselen, tekenen en spelletjes."
   ],
   [
    "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Er zijn hondenlodges met omheinde tuin en hondenkussens."
   ],
   [
-   "Hondenlodges",
-   "Hondenlodges met een omheinde tuin en hondenkussens."
+   "Hond aan de lijn",
+   "Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
   ],
   [
    "Binnen spelen",
-   "Indoor speelparadijs in de vorm van een gigantisch zandkasteel. Ook is er een Kids Club met knutselen, tekenen en spelletjes."
+   "Indoorspeelparadijs in de vorm van een gigantisch zandkasteel."
   ],
   [
    "Eten",
-   "Restaurant met vis- en vleesklassiekers en (vegetarische) specials, een snackbar en een supermarkt op het park."
+   "Restaurant met vis- en vleesklassiekers en (vegetarische) specials. Ook zijn er een snackbar en een supermarkt op het park."
   ],
   [
-   "Sport en fiets",
-   "Minigolf, jeu-de-boules en beachvolleybal. Je huurt op het park een (elektrische) fiets."
+   "Sport en spel",
+   "Minigolf, jeu-de-boules en beachvolleybal."
+  ],
+  [
+   "Fietsen",
+   "Op het park kun je een (elektrische) fiets huren."
   ],
   [
    "Adres",
@@ -76,25 +89,29 @@
  ],
  "kosten": [
   [
-   "Kids eten gratis",
-   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het restaurant op het park (actievoorwaarden gelden)."
+   "Kinderen eten",
+   "In de zomervakantie dineren kinderen tot en met 10 jaar gratis."
   ],
   [
    "Wifi",
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Wat een huisje of een hond kost en wat fietshuur of activiteiten kosten, is niet bekend. Kijk dat na bij het boeken.",
+ "kosten_toelichting": "De gratis maaltijd voor kinderen geldt in de zomervakantie. Gratis wifi is er op het hele park.",
  "huisjes": [
   [
    "Hondenlodge",
-   "Met omheinde tuin en hondenkussens, speciaal afgestemd op honden."
+   "Met omheinde tuin en hondenkussens, afgestemd op de behoeften van honden."
   ]
  ],
  "afstanden": [
   [
-   "Vlaemsche Erfgoed",
+   "Het Vlaemsche Erfgoed",
    "6 km"
+  ],
+  [
+   "Brouwerslokaal Groede",
+   "7 km"
   ],
   [
    "Sluis",
@@ -102,10 +119,6 @@
   ],
   [
    "Natuurgebied Het Zwin",
-   "15 km"
-  ],
-  [
-   "Knokke",
    "15 km"
   ],
   [
@@ -117,41 +130,39 @@
    "27 km"
   ]
  ],
- "lat": 51.38135,
- "lon": 3.44575,
  "schema": 2,
  "secties": [
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het overdekte zwembad is ruim 400 m². In het recreatiebad zijn een stroomversnelling, een borrelbank en drie waterglijbanen: de Aqua Smash, de Tube-Tube en de Speed Slide. Je kunt ook ontspannen in de whirlpool.</p><p>Voor de kleintjes is er een peuterbad met een kleine glijbaan en een spraypark, en er is een waterspeeltuin. Op een ligbed of aan een tafel kijk je uit over het zwembad vanaf de vide.</p>"
+   "tekst": "<p>Het overdekte zwemparadijs is ruim 400 m². Er zijn drie waterglijbanen (Aqua Smash, Tube-Tube en Speed Slide), een stroomversnelling, een borrelbank en een waterspeeltuin. Ook is er een whirlpool. Je kunt neerstrijken op een ligbed of vanaf de vide over het zwembad uitkijken.</p><p>Voor de kleintjes is er een peuterbad met een kleine glijbaan en een spraypark.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Vanaf het park wandel je door de duinen naar het zandstrand. Naast het park ligt de Verdronken Zwarte Polder, een natuurgebied met strand, duin en struweel. Sluis ligt op 12 km, met het Belfort, winkels, terrassen en op vrijdag een markt.</p><p>Over de Belgische grens liggen Brugge (27 km), Knokke (15 km) en Sealife Blankenberge (26 km). Natuurgebied Het Zwin ligt op 15 km.</p>"
+   "tekst": "<p>Vanaf het park wandel je door de duinen naar het brede zandstrand. Naast het park ligt de Verdronken Zwarte Polder, een natuurgebied met strand, duin en struweel.</p><p>Op 12 km ligt Sluis, op 15 km natuurgebied Het Zwin en op 27 km Brugge. Gezinnen kunnen ook naar Sealife Blankenberge (26 km) of het Frietmuseum (27 km).</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek en boek Beach Resort Nieuwvliet-Bad",
    "url": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Ontdek de omgeving van Beach Resort Nieuwvliet-Bad",
    "url": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad/omgeving",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Beach Resort Nieuwvliet-Bad adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad/praktische-info",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Faciliteiten op Beach Resort Nieuwvliet-Bad",
    "url": "https://www.landal.nl/parken/beach-resort-nieuwvliet-bad/op-en-rond-het-park",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   }
  ]
 }

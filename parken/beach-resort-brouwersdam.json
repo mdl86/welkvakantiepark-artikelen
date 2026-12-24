@@ -4,46 +4,63 @@
  "provincie": "zeeland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/beach-resort-brouwersdam",
+ "lat": 51.7314,
+ "lon": 3.8413,
  "plaats": "Scharendijke",
- "ligging": "bij de Brouwersdam in Zeeland",
+ "ligging": "aan de Brouwersdam in Zeeland",
  "status": "volledig",
- "nagekeken": "2026-12-20",
- "samenvatting": "Beach Resort Brouwersdam is een park met lodges in Scharendijke, bij de Brouwersdam. Er is een speeltuin, maar geen eigen restaurant.",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Beach Resort Brouwersdam is een autovrij park bij Scharendijke met moderne lodges, waarvan sommige een privésauna of -hottub hebben. Gasten hebben gratis toegang tot het zwemparadijs in Kamperland, op 25 minuten rijden.",
  "voorzieningen": {
-  "restaurant": false,
   "hond": "deels",
-  "wellness": true
+  "zee": true,
+  "water": true,
+  "wellness": true,
+  "restaurant": false
  },
  "geschikt": [
   {
-   "voor": "Kinderen",
-   "oordeel": "Speeltuin op het park",
-   "uitleg": "Er is een speeltuin om te klimmen, klauteren en spelen.",
+   "voor": "Watersport",
+   "oordeel": "Veel mogelijkheden",
+   "uitleg": "Wind- en kitesurfen, kajakken en zeilen bij het Grevelingenmeer en de Brouwersdam.",
    "toon": "goed"
   },
   {
-   "voor": "Watersport",
-   "oordeel": "Veel mogelijkheden",
-   "uitleg": "Windsurfen, zeilen en lessen bij Brouwersdam Active Lakeside, 3 km.",
+   "voor": "Hond",
+   "oordeel": "In een aantal huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin en strand",
+   "uitleg": "Er is een speeltuin; op het strand kunnen kinderen zandkastelen bouwen.",
    "toon": "goed"
+  },
+  {
+   "voor": "Eten",
+   "oordeel": "Geen eigen restaurant",
+   "uitleg": "Paviljoens en restaurants in de omgeving, ook in Renesse op 5 km.",
+   "toon": "matig"
   }
  ],
  "feiten": [
   [
-   "Zwemparadijs Kamperland",
-   "Landal Beach Resort in Kamperland, 25 minuten rijden. Het heeft een golfslagbad, een 63 meter lange superglijbaan en een kinderbad met speeltoestellen."
+   "Zwembad",
+   "Zwemparadijs van Landal Beach Resort in Kamperland, 25 minuten rijden: golfslagbad, 63 meter lange superglijbaan en kinderbad met speeltoestellen."
   ],
   [
-   "Speeltuin",
-   "Er is een speeltuin op het park om te klimmen, klauteren en spelen."
+   "Voor kinderen",
+   "Speeltuin om te klimmen, klauteren en spelen; strand om zandkastelen te bouwen."
   ],
   [
    "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park hou je de hond aangelijnd, tenzij anders aangegeven."
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd, tenzij anders aangegeven."
   ],
   [
    "Eten",
-   "Het park heeft geen eigen restaurant. In de omgeving zijn (strand)paviljoens, en Renesse heeft terrassen, restaurants en cafés.",
+   "Geen eigen restaurant; wel (strand)paviljoens en restaurants in de omgeving en in Renesse.",
    "nee"
   ],
   [
@@ -51,43 +68,36 @@
    "4322 NB Scharendijke"
   ],
   [
-   "Autovrij park",
-   "Met de auto mag je alleen bij aankomst en vertrek het park op, om bagage in en uit te laden. Parkeren kan op de centrale parkeerplaats."
+   "Autovrij",
+   "Auto alleen toegestaan bij aankomst en vertrek om bagage in en uit te laden. Parkeren kan op de centrale parkeerplaats of in de parkeergarage (indien aanwezig)."
   ],
   [
-   "Laadstations",
-   "Op het park zijn laadstations voor elektrische auto's."
-  ],
-  [
-   "Fietsverhuur",
-   "Je kunt op het park een fiets huren."
+   "Digitale sleutel",
+   "De accommodatie open je met de digitale sleutel in de Landal-app."
   ]
  ],
  "kosten": [
   [
    "Zwemparadijs Kamperland",
-   "Gasten van Beach Resort Brouwersdam hebben gratis toegang."
+   "Gratis toegang voor gasten van het park."
   ],
   [
    "Wifi",
-   "Gratis wifi op het hele park."
+   "Gratis op het hele park."
   ]
  ],
+ "kosten_toelichting": "Prijzen van de huisjes en eventuele kosten voor een hond zijn niet bekend. Ook de huurprijs van een fiets is niet genoemd.",
  "huisjes": [
   [
-   "Lodge",
-   "Moderne, luxe lodge met grote ramen en woonkeuken. In bepaalde accommodaties is een privésauna of hottub."
+   "Lodges",
+   "Moderne, luxe lodges met grote ramen, woonkeuken en comfortabele bedden. In bepaalde accommodaties zit een privésauna of privéhottub."
+  ],
+  [
+   "Huisdieraccommodaties",
+   "In een aantal accommodaties mogen huisdieren verblijven."
   ]
  ],
  "afstanden": [
-  [
-   "Strand van Renesse",
-   "6 km"
-  ],
-  [
-   "Renesse",
-   "5 km"
-  ],
   [
    "Brouwersdam Active Lakeside",
    "3 km"
@@ -97,49 +107,55 @@
    "3 km"
   ],
   [
+   "Renesse",
+   "5 km"
+  ],
+  [
+   "Strand van Renesse",
+   "6 km"
+  ],
+  [
    "Museum Haven Zeeland (Zierikzee)",
    "11 km"
   ],
   [
-   "Kinderboerderij De Punt",
-   "10 km"
+   "Zwembad Zuiderdiep",
+   "16 km"
   ]
  ],
- "lat": 51.7314,
- "lon": 3.8413,
  "schema": 2,
  "secties": [
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Gasten hebben gratis toegang tot het zwemparadijs van Landal Beach Resort in Kamperland, 25 minuten rijden. Het heeft een golfslagbad, een 63 meter lange superglijbaan en een kinderbad met speeltoestellen.</p><p>Zwemmen in natuurwater kan ook: het Grevelingenmeer en de Noordzee liggen volgens Landal om de hoek.</p>"
+   "tekst": "<p>Als gast heb je gratis toegang tot het zwemparadijs van Landal Beach Resort in Kamperland, op 25 minuten rijden. Het heeft een golfslagbad, een 63 meter lange superglijbaan en een kinderbad met speeltoestellen.</p><p>Zwemmen in natuurwater kan ook, met het Grevelingenmeer en de Noordzee om de hoek. Zwemparadijs 't Zuiderdiep ligt 16 km van het park en heeft een overdekt zwembad met wedstrijdbad, recreatiebad, whirlpool en peuterbad, plus een grote glijbaan en een buitenbad met ligweide.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Bij Brouwersdam Active Lakeside, 3 km van het park, kun je windsurfen en zeilen. Er worden ook lessen gegeven. Het strand van Renesse is 6 km van het park en 17 kilometer lang. Het dorp Renesse is 5 km van het park, met terrassen, winkels en restaurants.</p><p>Wandelaars en fietsers kunnen terecht in Nationaal Park Oosterschelde en Boswachterij Westenschouwen. Zierikzee is een historisch havenstadje met 500 monumenten, leuke winkels en terrasjes. Rond de Brouwersdam kun je zeehonden spotten.</p>"
+   "tekst": "<p>De Brouwersdam verbindt Zeeland met Zuid-Holland en scheidt het Grevelingenmeer van de Noordzee. Je kunt er windsurfen, zeilen, blokarten, suppen en kajakken. Brouwersdam Active Lakeside en de Waterjump liggen 3 km van het park. Rond de dam kun je zeehonden spotten.</p><p>Renesse (5 km) heeft terrassen, winkels, restaurants en cafés. Het 17 kilometer lange zandstrand van Renesse ligt op 6 km. Verder zijn er Nationaal Park Oosterschelde en Boswachterij Westenschouwen voor wandel- en fietstochten, een bunkerroute van 1,5 kilometer in Ouddorp en het historische Zierikzee met 500 monumenten.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek en boek Beach Resort Brouwersdam",
    "url": "https://www.landal.nl/parken/beach-resort-brouwersdam",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Ontdek de omgeving van Beach Resort Brouwersdam",
    "url": "https://www.landal.nl/parken/beach-resort-brouwersdam/omgeving",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Beach Resort Brouwersdam adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/beach-resort-brouwersdam/praktische-info",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   },
   {
    "naam": "Faciliteiten op Beach Resort Brouwersdam",
    "url": "https://www.landal.nl/parken/beach-resort-brouwersdam/op-en-rond-het-park",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-24"
   }
  ]
 }

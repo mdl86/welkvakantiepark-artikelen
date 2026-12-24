@@ -1,9 +1,163 @@
 {
  "slug": "de-vlegge",
  "naam": "De Vlegge",
- "plaats": "",
  "provincie": "overijssel",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-vlegge"
+ "website": "https://www.landal.nl/parken/de-vlegge",
+ "plaats": "Sibculo",
+ "ligging": "bosrijk, bij een recreatieplas",
+ "status": "volledig",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Kleinschalig vakantiepark in Sibculo, in een bosrijke omgeving en bij een recreatieplas met recreatiestrand. Volgens Landal heeft het park weinig faciliteiten en is het er rustig.",
+ "voorzieningen": {
+  "bos": true,
+  "water": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Rustig park",
+   "uitleg": "Weinig faciliteiten, volgens Landal een ontspannen sfeer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Goed voor vogelaars",
+   "uitleg": "Bosrijk, met vogelvoederplaatsen en een insectenhotel.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin en water",
+   "uitleg": "Speeltuin, airtrampoline, skelters en een recreatieplas met strand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Water en strand",
+   "Recreatieplas met recreatiestrand bij het park, met zwemmogelijkheden in natuurwater. Aan de plas kun je vissen (visvergunning verplicht)."
+  ],
+  [
+   "Voor kinderen",
+   "Speeltuin, airtrampoline en skelters. Ook is er een insectenhotel en een vogelvoederplaats om naartoe te wandelen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Gourmetservice, high tea in je eigen bungalow, barbecueservice, stamppottenservice en broodjesservice."
+  ],
+  [
+   "Broodjes",
+   "Bestel een dag van tevoren bij de receptie. Je haalt ze op of laat ze bezorgen."
+  ],
+  [
+   "Restaurants",
+   "Verschillende restaurants in de buurt van het park. De receptie adviseert welke."
+  ],
+  [
+   "Sport en spel",
+   "Tennisbaan (rackets en ballen bij de receptie), jeu-de-boulesbaan, volleybalveld en tafeltennistafel buiten."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park huur je fietsen, kinderfietsen, mountainbikes, e-bikes en bolderwagens."
+  ],
+  [
+   "Faciliteiten",
+   "Volgens Landal heeft het park weinig faciliteiten.",
+   "nee"
+  ],
+  [
+   "Adres",
+   "7693 VG Sibculo"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Landal noemt hier geen bedragen voor huisjes, fietsverhuur, maaltijden of huisdieren. Vraag die prijzen na bij Landal.",
+ "afstanden": [
+  [
+   "Engbertsdijkvenen",
+   "3 km"
+  ],
+  [
+   "Veenmuseum",
+   "6 km"
+  ],
+  [
+   "Zwembad de Kolk",
+   "16 km"
+  ],
+  [
+   "Enterse Zomp (varen op de Regge)",
+   "21 km"
+  ],
+  [
+   "Attractiepark Slagharen",
+   "26 km"
+  ],
+  [
+   "Nationaal Park De Sallandse Heuvelrug",
+   "27 km"
+  ]
+ ],
+ "lat": 52.47518,
+ "lon": 6.63303,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwemmen",
+   "anker": "zwemmen",
+   "tekst": "<p>Aan het park ligt een recreatieplas met recreatiestrand. Er zijn zwemmogelijkheden in natuurwater, en kinderen kunnen er spelen in het water en in het zand.</p><p>Aan de plas kun je ook vissen. Daarvoor is een visvergunning verplicht.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in een bosrijke omgeving. Je fietst door de Twentse Hooilanden, naar Almelo of naar de Duitse grens. Graafschap Bentheim ligt volgens Landal dichtbij.</p><p>Op 3 km ligt Engbertsdijkvenen, volgens Landal het grootste 'levende' hoogveengebied van Europa. Het Veenmuseum ligt op 6 km, Zwembad de Kolk op 16 km (met kleuter- en peuterbad, sauna en Turks stoombad) en Attractiepark Slagharen op 26 km.</p>"
+  },
+  {
+   "titel": "Eten en drinken",
+   "anker": "eten",
+   "tekst": "<p>Op het park kun je broodjes bestellen en maaltijden in je eigen accommodatie laten verzorgen, bijvoorbeeld het gourmetarrangement, een stamppottenservice of een barbecueservice. Ook is er high tea in je eigen bungalow.</p><p>In de buurt van het park zitten verschillende restaurants. De receptie geeft advies.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark De Vlegge in Sibculo",
+   "url": "https://www.landal.nl/parken/de-vlegge",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Vlegge",
+   "url": "https://www.landal.nl/parken/de-vlegge/omgeving",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "De Vlegge adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-vlegge/praktische-info",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Vlegge",
+   "url": "https://www.landal.nl/parken/de-vlegge/op-en-rond-het-park",
+   "bekeken": "2026-12-24"
+  }
+ ]
 }

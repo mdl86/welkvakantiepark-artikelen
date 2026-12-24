@@ -1,9 +1,147 @@
 {
  "slug": "de-waufsberg",
  "naam": "De Waufsberg",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/de-waufsberg"
+ "website": "https://www.landal.nl/parken/de-waufsberg",
+ "plaats": "Noorbeek",
+ "ligging": "op de Belgische grens in Limburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-24",
+ "aangevuld": "2026-12-24",
+ "samenvatting": "Landal De Waufsberg ligt in Noorbeek op de grens van Nederland en België. Op het park zijn restaurant Gasterij Henry VIII, een speeltuin, een MiniShop en fietsverhuur.",
+ "voorzieningen": {
+  "hond": "deels",
+  "restaurant": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aangelijnd",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin op het park",
+   "uitleg": "Op het park is een speeltuin.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Fietsers",
+   "oordeel": "Heuvels en fietsverhuur",
+   "uitleg": "Fietsverhuur op het park; mountainbiken met hellingen tot 15%.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Stedentrip",
+   "oordeel": "Maastricht op 20 km",
+   "uitleg": "Maastricht ligt 20 km van het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Restaurant",
+   "Gasterij Henry VIII op het park, met Limburgse lekkernijen en lokale biertjes. Ook een bar en een terras."
+  ],
+  [
+   "Speeltuin",
+   "Op het park is een speeltuin voor kinderen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd zijn, tenzij anders aangegeven."
+  ],
+  [
+   "Broodjesservice",
+   "Bestel een dag van tevoren; de verse broodjes worden de volgende ochtend bezorgd. Niet op zon- en feestdagen."
+  ],
+  [
+   "MiniShop",
+   "Voor streekproducten, vergeten boodschappen, toeristische informatie, sauna-artikelen en wandel- en fietsroutes."
+  ],
+  [
+   "Fietsverhuur",
+   "Een fiets huur je via de app of op het park. Stallen kan in je eigen berging."
+  ],
+  [
+   "Adres",
+   "6255 NS Noorbeek"
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations om een elektrische auto op te laden."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Maastricht",
+   "20 km"
+  ],
+  [
+   "Subtropisch zwemparadijs Mosaqua",
+   "9 km"
+  ],
+  [
+   "Gulpener Bierbrouwerij",
+   "9 km"
+  ],
+  [
+   "Interactieve grot MergelRijk",
+   "12 km"
+  ],
+  [
+   "Kasteelruïne Valkenburg",
+   "13 km"
+  ],
+  [
+   "GaiaZOO",
+   "26 km"
+  ]
+ ],
+ "lat": 50.77621,
+ "lon": 5.83669,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Subtropisch zwemparadijs Mosaqua ligt 9 km van het park. Het heeft binnen- en buitenzwembaden, glijbanen en een wildwaterbaan, en een ligweide bij mooi weer.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt op de grens van Nederland en België. Vanaf het park zijn wandelroutes door het glooiende Limburgse landschap te bereiken, en in de directe omgeving liggen wijngaarden. Mountainbikers vinden heuvels met een hellingspercentage tot 15%; ook voor wielrenners zijn er heuvelroutes in Zuid-Limburg.</p><p>Maastricht ligt 20 km van het park, Valkenburg met MergelRijk en de kasteelruïne op 12 en 13 km. Volgens Landal ligt ook Aken dichtbij.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantievilla's De Waufsberg in Noorbeek",
+   "url": "https://www.landal.nl/parken/de-waufsberg",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de omgeving van De Waufsberg",
+   "url": "https://www.landal.nl/parken/de-waufsberg/omgeving",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "De Waufsberg adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/de-waufsberg/praktische-info",
+   "bekeken": "2026-12-24"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op De Waufsberg",
+   "url": "https://www.landal.nl/parken/de-waufsberg/op-en-rond-het-park",
+   "bekeken": "2026-12-24"
+  }
+ ]
 }
