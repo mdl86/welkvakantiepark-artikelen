@@ -15,7 +15,8 @@
   "peuterbad": true,
   "hond": "deels",
   "water": true,
-  "restaurant": true
+  "restaurant": true,
+  "zee": false
  },
  "geschikt": [
   {
@@ -73,13 +74,13 @@
   [
    "Receptie",
    "Paviljoenweg 2, 9698 XX Wedde, op Villapark Weddermeer."
-  ]
- ],
- "kosten": [
+  ],
   [
    "Wasserette",
    "Wasmachines en drogers op het park, tegen betaling."
-  ],
+  ]
+ ],
+ "kosten": [
   [
    "Wifi",
    "Gratis wifi op het hele park."
@@ -99,8 +100,8 @@
    "Elke slaapkamer heeft een eigen badkamer, vaak ensuite."
   ],
   [
-   "Accommodatie voor 20 personen",
-   "De sleutel van deze accommodatie haal je op bij de receptie."
+   "Groepsaccommodatie",
+   "Er is een accommodatie voor 20 personen; de sleutel haal je op bij de receptie."
   ],
   [
    "Huisdieraccommodaties",

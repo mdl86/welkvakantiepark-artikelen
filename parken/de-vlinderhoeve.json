@@ -14,7 +14,8 @@
   "zwembad": "binnen",
   "hond": "deels",
   "restaurant": false,
-  "zee": false
+  "zee": false,
+  "bos": true
  },
  "geschikt": [
   {
@@ -79,29 +80,20 @@
   [
    "Adres",
    "7216 PB Kring van Dorth"
-  ]
- ],
- "kosten": [
+  ],
   [
    "Fietsverhuur",
    "Op het park huur je fietsen, kinderfietsen, kinderzitjes en e-bikes."
-  ],
+  ]
+ ],
+ "kosten": [
   [
    "Wifi",
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Bedragen voor de fietsverhuur, de snackbar en het verblijf staan niet op de pagina's. Ook is niet te lezen of een hond extra kost.",
- "huisjes": [
-  [
-   "Bungalow",
-   "Volgens Landal kun je vanuit de bungalow de omgeving ontdekken."
-  ],
-  [
-   "Accommodatie voor huisdieren",
-   "Huisdieren mogen in een aantal accommodaties."
-  ]
- ],
+ "kosten_toelichting": "Prijzen voor het huisje, fietsverhuur en een eventuele hond zie je bij het boeken op de site van Landal.",
+ "huisjes": null,
  "afstanden": [
   [
    "Gorssel (dorp)",

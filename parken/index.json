@@ -21,7 +21,7 @@
 },
 {
 "slug": "beach-resort-brouwersdam",
-"versie": 3
+"versie": 4
 },
 {
 "slug": "beach-resort-kamperland",
@@ -29,7 +29,7 @@
 },
 {
 "slug": "beach-resort-nieuwvliet-bad",
-"versie": 4
+"versie": 5
 },
 {
 "slug": "beach-resort-ooghduyne",
@@ -189,15 +189,15 @@
 },
 {
 "slug": "de-vers",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "de-vlegge",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "de-vlinderhoeve",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "de-waufsberg",
@@ -205,11 +205,11 @@
 },
 {
 "slug": "de-wedderplassen",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "de-weelderik",
-"versie": 2
+"versie": 3
 },
 {
 "slug": "de-wielsche-dreef",
