@@ -1,9 +1,163 @@
 {
  "slug": "duinresort-dunimar",
  "naam": "Duinresort Dunimar",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/duinresort-dunimar"
+ "website": "https://www.landal.nl/parken/duinresort-dunimar",
+ "plaats": "Noordwijkerhout",
+ "ligging": "midden in de bollenstreek",
+ "status": "volledig",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Kleinschalig vakantiepark met geschakelde bungalows midden in de bollenstreek bij Noordwijkerhout. Op het park zijn een restaurant, een minimarkt, een speeltuin en een indoor speeltuin.",
+ "voorzieningen": {
+  "hond": "deels",
+  "zee": true,
+  "restaurant": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Indoor speeltuin",
+   "uitleg": "Is het buiten te nat om te spelen, dan is er de indoor speeltuin.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin met luchttrampoline",
+   "uitleg": "Speeltuin met luchttrampoline en een indoor speeltuin naast het restaurant.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, maar niet overal",
+   "uitleg": "Honden zijn welkom op het park en in een aantal accommodaties, aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Bollenstreek, Keukenhof op 3 km",
+   "uitleg": "Het park ligt midden in de bollenstreek; Leiden ligt op 15 km.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Binnen spelen",
+   "Indoor speeltuin, grenst aan het restaurant"
+  ],
+  [
+   "Buiten spelen",
+   "Speeltuin met luchttrampoline"
+  ],
+  [
+   "Restaurant",
+   "Restaurant op het park, maaltijden zijn ook af te halen"
+  ],
+  [
+   "Minimarkt",
+   "Minimarkt op het park, waar je 's ochtends verse broodjes haalt"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Autovrij park",
+   "Je auto mag alleen bij aankomst en vertrek op het park om bagage te laden. Parkeren kan op de centrale parkeerplaats."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's"
+  ],
+  [
+   "Sport en spel",
+   "Tafeltennis en vismogelijkheden"
+  ],
+  [
+   "Fietsverhuur",
+   "Je kunt fietsen en elektrische fietsen huren"
+  ],
+  [
+   "Adres",
+   "2211 ZG Noordwijkerhout"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties"
+  ]
+ ],
+ "kosten_toelichting": "Bedragen voor de verblijven, een hond, fietsverhuur en het restaurant zijn hier niet opgenomen.",
+ "huisjes": [
+  [
+   "Geschakelde bungalows",
+   "Geschakelde bungalows op een kleinschalig park in de bollenstreek."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Keukenhof",
+   "3 km"
+  ],
+  [
+   "Strand Noordwijkerhout",
+   "4,5 kilometer"
+  ],
+  [
+   "Space Expo",
+   "11 km"
+  ],
+  [
+   "Rondvaart Haarlem",
+   "13 km"
+  ],
+  [
+   "Leiden",
+   "15 km"
+  ],
+  [
+   "Attractiepark Duinrell",
+   "19 km"
+  ]
+ ],
+ "lat": 52.29084,
+ "lon": 4.52142,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Duinresort Dunimar ligt midden in de bollenstreek. Het strand van Noordwijkerhout ligt op 4,5 kilometer van het park en is 13 kilometer lang. De Keukenhof ligt op 3 km.</p><p>Leiden ligt op 15 km en de rondvaart in Haarlem op 13 km. Ook Space Expo (11 km) en Attractiepark Duinrell (19 km) liggen binnen bereik.</p>"
+  },
+  {
+   "titel": "Eten en spelen",
+   "anker": "eten-en-spelen",
+   "tekst": "<p>In het restaurant kun je terecht voor een kleine of een grote pauze. De menukaart heeft voor-, hoofd- en nagerechten. Maaltijden kun je ook afhalen.</p><p>Kinderen kunnen spelen in de speeltuin met luchttrampoline. De indoor speeltuin grenst aan het restaurant.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Duinresort Dunimar in Noordwijkerhout",
+   "url": "https://www.landal.nl/parken/duinresort-dunimar",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de omgeving van Duinresort Dunimar",
+   "url": "https://www.landal.nl/parken/duinresort-dunimar/omgeving",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Duinresort Dunimar adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/duinresort-dunimar/praktische-info",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Duinresort Dunimar",
+   "url": "https://www.landal.nl/parken/duinresort-dunimar/op-en-rond-het-park",
+   "bekeken": "2026-12-25"
+  }
+ ]
 }

@@ -1,9 +1,173 @@
 {
  "slug": "domein-de-schatberg",
  "naam": "Domein De Schatberg",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/domein-de-schatberg"
+ "website": "https://www.landal.nl/parken/domein-de-schatberg",
+ "plaats": "Sevenum",
+ "ligging": "in de Noord-Limburgse Peel",
+ "status": "volledig",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Landal Domein De Schatberg ligt bij Sevenum in Noord-Limburg en heeft een overdekt zwembad, een openluchtzwembad, een recreatieplas met strand en een indoor speelbos. Honden zijn welkom op het park.",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "water": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en waterspeelplaats",
+   "uitleg": "Peuterbad in het overdekte zwembad en een waterspeelplaats op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, met beperkingen",
+   "uitleg": "Hondenzwemplaats en trimbaan; niet in het hoofdgebouw, wel op het terras.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Overdekt zwembad, indoor speelbos, bowlingbanen en lasergamebaan.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Toverland op 3 km",
+   "uitleg": "Attractiepark Toverland ligt 3 km van het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Binnenzwembad",
+   "Overdekt zwembad met stroomversnelling, glijbaan en peuterbad."
+  ],
+  [
+   "Buitenzwembad",
+   "Openluchtzwembad met glijbaan en waterspeeltuin, geopend van 1 mei tot 1 september, afhankelijk van de weersomstandigheden."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad in het overdekte zwembad en een waterspeelplaats."
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speelbos met softplay klimtoestel voor kinderen tot en met 12 jaar, in het hoofdgebouw en bereikbaar via het zwembad."
+  ],
+  [
+   "Honden op het park",
+   "Honden zijn welkom, met een hondenzwemplaats, trimbaan en hondentoiletten. In het hoofdgebouw mogen ze niet, op het terras wel."
+  ],
+  [
+   "Honden in huisjes",
+   "Huisdieren zijn welkom in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "De Plaza, Serre-restaurant, Het Snackpunt, terras en supermarkt op het park. Het ABC-restaurant ligt net buiten het park."
+  ],
+  [
+   "Adres",
+   "Midden Peelweg 5, 5975 MZ Sevenum"
+  ],
+  [
+   "Elektrische auto",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het gehele park."
+  ],
+  [
+   "Tegen betaling",
+   "Adventure Golf, kabelwaterskibaan, paintball, poolbiljart, bowling en lasergame."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes staan niet op deze pagina. Ook bedragen voor de activiteiten tegen betaling, een hond of fietsverhuur noemen de bronnen niet.",
+ "huisjes": [
+  [
+   "Bungalows",
+   "Sommige bungalows liggen direct aan het water."
+  ],
+  [
+   "Lodges",
+   "Sommige lodges liggen direct aan het water."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Toverland",
+   "3 km"
+  ],
+  [
+   "Peelmuseum Amerika",
+   "7 km"
+  ],
+  [
+   "Kasteel de Keverberg",
+   "12 km"
+  ],
+  [
+   "Mind Mystery",
+   "14 km"
+  ],
+  [
+   "Nationaal Park De Groote Peel",
+   "22 km"
+  ],
+  [
+   "Designer Outlet Roermond",
+   "40 km"
+  ]
+ ],
+ "lat": 51.38507,
+ "lon": 5.96919,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad heeft een stroomversnelling, een glijbaan en een peuterbad. Volgens Landal is er een subtropisch zwemparadijs.</p><p>Het openluchtzwembad met glijbaan en waterspeeltuin is van 1 mei tot 1 september geopend, afhankelijk van de weersomstandigheden. Ook kun je zwemmen in het natuurwater van de recreatieplas, die een strand heeft.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt centraal in de Noord-Limburgse Peel. Toverland ligt 3 km van het park en Peelmuseum Amerika 7 km. Nationaal Park De Groote Peel ligt 22 km van het park en is een hoogveengebied om te wandelen.</p><p>Op het park huur je een fiets. Roermond en Venlo zijn volgens Landal goed bereikbaar voor een stadsbezoek of om te winkelen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Domein De Schatberg in Sevenum",
+   "url": "https://www.landal.nl/parken/domein-de-schatberg",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de omgeving van Domein De Schatberg",
+   "url": "https://www.landal.nl/parken/domein-de-schatberg/omgeving",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Domein De Schatberg adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/domein-de-schatberg/praktische-info",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Domein De Schatberg",
+   "url": "https://www.landal.nl/parken/domein-de-schatberg/op-en-rond-het-park",
+   "bekeken": "2026-12-25"
+  }
+ ]
 }

@@ -4,72 +4,76 @@
  "provincie": "zuid-holland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/beach-villas-hoek-van-holland",
+ "lat": 51.98575,
+ "lon": 4.10044,
  "plaats": "Hoek van Holland",
  "ligging": "pal aan het strand",
  "status": "volledig",
- "nagekeken": "2026-12-20",
- "samenvatting": "Strandvilla's met twee verdiepingen, pal aan het strand van Hoek van Holland met uitzicht op de Noordzee. Strandtenten liggen op loopafstand en de boulevard van Hoek van Holland heeft veel restaurants.",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Moderne strandvilla's pal aan het strand van Hoek van Holland, met uitzicht over de Noordzee. Met de metro ben je in het centrum van Rotterdam en met de auto ook in Den Haag.",
  "voorzieningen": {
+  "hond": "deels",
   "zee": true,
-  "hond": "deels"
+  "water": true
  },
  "geschikt": [
   {
    "voor": "Strand",
-   "oordeel": "Villa's pal aan het strand",
-   "uitleg": "Het strand ligt voor de deur en is 250 meter breed en 3,5 kilometer lang.",
+   "oordeel": "Direct aan zee",
+   "uitleg": "De villa's staan op het strand; het strand is 250 meter breed en 3,5 kilometer lang.",
    "toon": "goed"
   },
   {
    "voor": "Hond",
-   "oordeel": "Welkom in een aantal villa's",
-   "uitleg": "Maximaal 1 huisdier per accommodatie; op het park aan de lijn.",
-   "toon": "goed"
+   "oordeel": "Alleen in sommige villa's",
+   "uitleg": "Huisdieren mogen in een aantal accommodaties, maximaal 1 per accommodatie, aan de lijn.",
+   "toon": "matig"
   },
   {
-   "voor": "Slecht ter been",
+   "voor": "Minder mobiel",
    "oordeel": "Lastig te bereiken",
-   "uitleg": "De route naar de villa loopt deels door zacht zand vanaf de parkeerplaats.",
+   "uitleg": "De route naar de villa loopt deels door zacht zand.",
    "toon": "nee"
   }
  ],
  "feiten": [
   [
+   "Adres",
+   "3151 HW Hoek van Holland"
+  ],
+  [
    "Strand",
    "Het strand van Hoek van Holland is 250 meter breed en 3,5 kilometer lang."
   ],
   [
-   "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Maximaal 1 huisdier per accommodatie. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
-  ],
-  [
-   "Strandtenten",
-   "Strandtenten om te dineren liggen op loopafstand van de accommodatie."
-  ],
-  [
-   "Restaurants",
-   "Hoek van Holland heeft een lange boulevard met veel restaurants."
+   "Eten",
+   "Op loopafstand zijn strandtenten; de boulevard van Hoek van Holland heeft veel restaurants."
   ],
   [
    "Broodjes",
-   "Verse broodjes bestel je van tevoren. Ze liggen 's ochtends voor je klaar."
+   "Verse broodjes bestel je vooraf; ze liggen 's ochtends voor je klaar."
   ],
   [
-   "Adres",
-   "3151 HW Hoek Van Holland"
+   "Honden",
+   "Welkom op het park en in een aantal accommodaties, maximaal 1 huisdier per accommodatie. Op het park aangelijnd, tenzij anders aangegeven."
   ],
   [
    "Autovrij park",
-   "Alleen op de dag van aankomst en vertrek mag je kort parkeren achter de receptie om bagage te laden. Daarna zet je de auto op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+   "Auto's staan op de centrale parkeerplaats. Alleen om bagage te laden mag je op de dag van aankomst en vertrek kort parkeren achter de receptie."
   ],
   [
-   "Route naar villa",
-   "Het verharde pad vanaf de parkeerplaats in de duinen loopt deels door zacht zand. Dat kan lastig zijn voor gasten die slecht of minder ter been zijn.",
+   "Looproute",
+   "Vanaf de parkeerplaats loop je over een verhard pad door de duinen, deels door zacht zand. Voor wie slecht ter been is, is dat lastig.",
    "nee"
   ],
   [
    "Openbaar vervoer",
    "Met de Metro aan Zee reis je vanaf Rotterdam rechtstreeks naar het strand van Hoek van Holland."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
   ],
   [
    "Duurzaamheid",
@@ -82,15 +86,16 @@
    "Gratis wifi in alle accommodaties."
   ]
  ],
+ "kosten_toelichting": "Prijzen van de villa's en kosten voor een huisdier of de verse broodjes staan niet op deze pagina. Bekijk die op de website van Landal.",
  "huisjes": [
   [
    "Strandvilla",
-   "Twee verdiepingen met twee slaapkamers boven en een slaapbank beneden, ruime keuken, terras en balkon aan het strand. De villa's zijn in paren verbonden."
+   "Twee verdiepingen: twee slaapkamers boven, slaapbank beneden, ruime keuken, terras en balkon aan het strand. De villa's zijn in paren verbonden."
   ]
  ],
  "afstanden": [
   [
-   "De Surfschool",
+   "Surfschool",
    "1 km"
   ],
   [
@@ -110,41 +115,39 @@
    "27 km"
   ]
  ],
- "lat": 51.98575,
- "lon": 4.10044,
  "schema": 2,
  "secties": [
   {
-   "titel": "Strand en water",
+   "titel": "Strand en eten",
    "anker": "strand",
-   "tekst": "<p>De villa's liggen pal aan het strand van Hoek van Holland, met een terras en balkon aan het strand. Het strand is 250 meter breed en 3,5 kilometer lang. Je kunt er wandelen of hardlopen, of kiezen voor een wandel- of fietspad door de duinen.</p><p>Bij het strand bij de Rechtestraat zitten verschillende surf- en kitescholen. Bij de Surfschool (1 km van het park) zijn er lessen voor jong en oud. Boards en wetsuits huur je ter plekke.</p>"
+   "tekst": "<p>De villa's liggen op het strand van Hoek van Holland. Het strand is 250 meter breed en 3,5 kilometer lang. Er zijn wandel- en fietspaden door de duinen en surf- en kitescholen bij de Rechtestraat.</p><p>Je kunt in je villa eten of naar een van de strandtenten lopen. Verse broodjes bestel je vooraf.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Een metrolijn komt uit op de boulevard van Hoek van Holland en brengt je naar het centrum van Rotterdam (27 km). Den Haag ligt 17 km van het park. Bij regen zijn Rotterdam, Delft en Den Haag vlakbij voor een uitstapje. Familiepark Drievliet ligt 19 km van het park, Portlantis 7 km en De Uithof, een overdekt sportcentrum in Den Haag, 11 km.</p><p>Tussen mei en september vaart een fiets-voetveer (Hoeksveer, 2 km van het park) tussen Hoek van Holland en Maasvlakte II. De overtocht duurt 50 minuten.</p>"
+   "tekst": "<p>De metrolijn komt uit op de boulevard van Hoek van Holland en brengt je naar het centrum van Rotterdam. Den Haag ligt op 17 km, Rotterdam op 27 km en Familiepark Drievliet op 19 km. Portlantis ligt op 7 km en de Surfschool op 1 km.</p><p>Tussen mei en september vaart vanaf 2 km van het park een fiets-voetveerdienst naar Maasvlakte II.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek en boek Beach Villa’s Hoek van Holland",
    "url": "https://www.landal.nl/parken/beach-villas-hoek-van-holland",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Ontdek de omgeving van Beach Villa's Hoek van Holland",
    "url": "https://www.landal.nl/parken/beach-villas-hoek-van-holland/omgeving",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Beach Villa's Hoek van Holland adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/beach-villas-hoek-van-holland/praktische-info",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Faciliteiten op Beach Villa's Hoek van Holland",
    "url": "https://www.landal.nl/parken/beach-villas-hoek-van-holland/op-en-rond-het-park",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   }
  ]
 }

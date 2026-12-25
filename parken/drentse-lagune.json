@@ -1,9 +1,175 @@
 {
  "slug": "drentse-lagune",
  "naam": "Drentse Lagune",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/drentse-lagune"
+ "website": "https://www.landal.nl/parken/drentse-lagune",
+ "plaats": "Westerbork",
+ "ligging": "aan een lagune in Drenthe",
+ "status": "volledig",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Landal Drentse Lagune ligt in Westerbork, aan het water. Het park heeft een overdekt zwembad met apart speelbad, een indoorspeelruimte en een zwemstrand met speeltoestellen. De meeste verblijven hebben een eigen privéstrandje.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "water": true,
+  "hond": "deels",
+  "wellness": true,
+  "supermarkt": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Eigen speelbad",
+   "uitleg": "Apart speelbad voor jonge kinderen met speeltoestellen en een glijbaantje.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Overdekt zwembad en een indoorspeelruimte met glijbaan en gameroom.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Water",
+   "oordeel": "Strand aan het water",
+   "uitleg": "Zwemstrand op het park en bij de meeste verblijven een eigen privéstrandje.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels mogelijk",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een groot bad van 1,40 meter diep, met ruime omkleed- en doucheruimtes."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart speelbad voor jonge kinderen met speeltoestellen en een glijbaantje. In de indoorspeelruimte is een knutsel- en kleurtafel."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelruimte met glijbaan, airhockey, voetbaltafel en interactieve speelwand. Ook een gameroom en een airtrampoline."
+  ],
+  [
+   "Eten en drinken",
+   "Koffiepunt met terras aan het strand (koffie, schepijs, gebak, frisdrank, kleine snack), ParkShop in het hoofdgebouw, broodjesservice en gourmetservice."
+  ],
+  [
+   "Zwemstrand",
+   "Centraal zwemstrand met speeltoestellen, kabelbaan, tafeltennistafels, een schommel langs de waterlijn en een parcours naar het schiereiland."
+  ],
+  [
+   "Verhuur",
+   "Fietsverhuur bij de receptie. Verhuur van sup, kano en waterfiets."
+  ],
+  [
+   "Adres",
+   "9431 KV Westerbork"
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vrijstaande accommodatie",
+   "Uitzicht over de lagune; de meeste verblijven hebben een eigen privéstrandje."
+  ],
+  [
+   "Wellness-accommodatie",
+   "Eigen buiten-wellness met luxe bubbelbad en douche."
+  ],
+  [
+   "Luxe accommodatie",
+   "Afhankelijk van het type met houtkachel, inloopdouche, sunshower, sauna, terras of veranda."
+  ],
+  [
+   "Accommodatie met hottub",
+   "Met veranda en houtgestookte hottub."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Brinkdorp Westerbork",
+   "3 km"
+  ],
+  [
+   "Museumdorp Orvelte",
+   "5 km"
+  ],
+  [
+   "Herinneringscentrum Kamp Westerbork",
+   "15 km"
+  ],
+  [
+   "Hunebedcentrum Borger",
+   "16 km"
+  ],
+  [
+   "WILDLANDS Adventure Zoo",
+   "27 km"
+  ],
+  [
+   "Plopsa Indoor Coevorden",
+   "31 km"
+  ]
+ ],
+ "lat": 52.86685,
+ "lon": 6.61772,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad heeft een groot bad van 1,40 meter diep. Voor jonge kinderen is er een apart speelbad met speeltoestellen en een glijbaantje. De omkleed- en doucheruimtes zijn ruim.</p><p>Buiten ligt een centraal zwemstrand met speeltoestellen, een kabelbaan en tafeltennistafels. In de indoorspeelruimte naast en boven het koffiepunt zijn een glijbaan, airhockey, een voetbaltafel en een interactieve speelwand.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in Drenthe, in een landschap van duinen, heide en dorpen. Westerbork ligt op 3 km en Orvelte op 5 km. Westerbork is volgens Landal op 8 minuten fietsen, met cafeetjes en restaurants.</p><p>In de buurt liggen de nationale parken Dwingelderveld en Drents-Friese Wold, hunebedden en fiets- en wandelroutes. Fietsen huur je op het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Drentse Lagune in Westerbork",
+   "url": "https://www.landal.nl/parken/drentse-lagune",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de omgeving van Drentse Lagune",
+   "url": "https://www.landal.nl/parken/drentse-lagune/omgeving",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Drentse Lagune adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/drentse-lagune/praktische-info",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Drentse Lagune",
+   "url": "https://www.landal.nl/parken/drentse-lagune/op-en-rond-het-park",
+   "bekeken": "2026-12-25"
+  }
+ ]
 }

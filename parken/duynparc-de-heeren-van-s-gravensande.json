@@ -1,9 +1,160 @@
 {
  "slug": "duynparc-de-heeren-van-s-gravensande",
  "naam": "Duynparc De Heeren van 's-Gravensande",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/duynparc-de-heeren-van-s-gravensande"
+ "website": "https://www.landal.nl/parken/duynparc-de-heeren-van-s-gravensande",
+ "plaats": "'s-Gravenzande",
+ "ligging": "aan het strand, in de duinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Duynparc De Heeren van 's-Gravensande heeft villa's in Caribische stijl in 's-Gravenzande. Je wandelt vanaf het park zo het strand op. Op het park is geen restaurant, maar op loopafstand liggen paviljoens.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels",
+  "restaurant": false
+ },
+ "geschikt": [
+  {
+   "voor": "Strand",
+   "oordeel": "Zo het strand op",
+   "uitleg": "Je wandelt vanaf het park zo naar het strand van 's-Gravenzande.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Vele speeltuintjes",
+   "uitleg": "Op het park zijn vele speeltuintjes voor de kinderen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties, aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Eten",
+   "oordeel": "Geen restaurant",
+   "uitleg": "Paviljoens liggen op loopafstand; je kunt ook in de accommodatie eten.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Strand",
+   "Vanaf het park wandel je zo het strand op."
+  ],
+  [
+   "Restaurant",
+   "Op het park zit geen restaurant. Op loopafstand liggen verschillende paviljoens, zoals eetcafé Zout en paviljoen zomertijd.",
+   "nee"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Speeltuinen",
+   "Op het park zijn vele speeltuintjes voor kinderen."
+  ],
+  [
+   "Fietsverhuur",
+   "Je kunt gemakkelijk een fiets huren om de omgeving te ontdekken."
+  ],
+  [
+   "Fietsroute",
+   "Via het duinpad fiets je naar Scheveningen, via Kijkduin."
+  ],
+  [
+   "Extra auto's",
+   "Extra auto's parkeer je op de centrale parkeerplaats."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn geen centrale laadstations. Een aantal accommodaties heeft een eigen laadstation.",
+   "nee"
+  ],
+  [
+   "Adres",
+   "2691 KW 's-Gravenzande"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het gehele park."
+  ]
+ ],
+ "kosten_toelichting": "Wifi op het park is gratis. Extra's zoals bedlinnen of een ander pakket voeg je toe aan je reservering.",
+ "huisjes": [
+  [
+   "Villa in Caribische stijl",
+   "Ruim, met wasmachine, overdekt terras, twee ligbedden buiten en eigen parkeerplaats voor de deur."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "op loopafstand"
+  ],
+  [
+   "Surfschool Hoek van Holland",
+   "1 km"
+  ],
+  [
+   "De Uithof",
+   "8 km"
+  ],
+  [
+   "Portlantis",
+   "9 km"
+  ],
+  [
+   "Omniversum",
+   "14 km"
+  ],
+  [
+   "Sea Life Scheveningen",
+   "16 km"
+  ]
+ ],
+ "lat": 51.99647,
+ "lon": 4.13716,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Strand en eten",
+   "anker": "strand",
+   "tekst": "<p>Vanaf het park wandel je zo naar het strand van 's-Gravenzande. Je kunt er zwemmen in de zee, een zandkasteel bouwen of iets eten en drinken bij een van de paviljoens.</p><p>Op het park zit geen restaurant. Op loopafstand liggen verschillende paviljoens, zoals eetcafé Zout en paviljoen zomertijd. In de zomer zijn er meer paviljoens open. Je kunt ook eten in de accommodatie.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Via het duinpad fiets je naar Scheveningen, via Kijkduin. Een fiets huur je gemakkelijk. De Surfschool in Hoek van Holland ligt op 1 km van het park en geeft lessen voor jong en oud. Vlak bij het park ligt een golfbaan.</p><p>Steden als Den Haag, Delft en Rotterdam liggen in de buurt. Met kinderen kun je naar Madurodam, Omniversum (14 km) of Diergaarde Blijdorp. De Uithof in Den Haag ligt op 8 km en Sea Life Scheveningen op 16 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Duynparc De Heeren van 's-Gravensande in 's-Gravenzande | Landal",
+   "url": "https://www.landal.nl/parken/duynparc-de-heeren-van-s-gravensande",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Omgeving | Duynparc De Heeren van 's-Gravensande | Landal",
+   "url": "https://www.landal.nl/parken/duynparc-de-heeren-van-s-gravensande/omgeving",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Praktische informatie | Duynparc De Heeren van 's-Gravensande | Landal",
+   "url": "https://www.landal.nl/parken/duynparc-de-heeren-van-s-gravensande/praktische-info",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Faciliteiten | Duynparc De Heeren van 's-Gravensande | Landal",
+   "url": "https://www.landal.nl/parken/duynparc-de-heeren-van-s-gravensande/op-en-rond-het-park",
+   "bekeken": "2026-12-25"
+  }
+ ]
 }

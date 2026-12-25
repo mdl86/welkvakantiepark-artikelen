@@ -4,94 +4,108 @@
  "provincie": "noord-holland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/berger-duinen",
+ "lat": 52.69346,
+ "lon": 4.70998,
  "plaats": "Schoorl",
  "ligging": "in de Schoorlse Duinen",
  "status": "volledig",
- "nagekeken": "2026-12-20",
- "samenvatting": "Landal Berger Duinen ligt in de Schoorlse Duinen bij Schoorl, omringd door bossen, heide, duinen en strand. Het park heeft 72 vrijstaande accommodaties, met een sauna in alle luxe accommodaties.",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Landal Berger Duinen in Schoorl ligt tussen bossen, heide en duinen en heeft 72 vrijstaande accommodaties. In alle luxe accommodaties zit een sauna.",
  "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
   "bos": true,
-  "wellness": true,
-  "hond": "deels"
+  "wellness": true
  },
  "geschikt": [
   {
-   "voor": "Hond",
-   "oordeel": "Welkom, aan de lijn",
-   "uitleg": "Huisdieren mogen in een aantal accommodaties; op het park houd je de hond aangelijnd.",
+   "voor": "Natuur",
+   "oordeel": "Wandelen en fietsen",
+   "uitleg": "Park ligt in de Schoorlse Duinen met wandel-, fiets- en mountainbikeroutes.",
    "toon": "goed"
   },
   {
-   "voor": "Kinderen",
-   "oordeel": "Speeltuin en klimduin",
-   "uitleg": "Speeltuin op het park en de 51 meter hoge klimduin om vanaf te rollen.",
+   "voor": "Hond",
+   "oordeel": "In een aantal huisjes",
+   "uitleg": "Huisdieren mogen mee op het park en in een aantal accommodaties, aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Wellness",
+   "oordeel": "Sauna in luxe huisjes",
+   "uitleg": "Alle luxe accommodaties hebben een sauna; de wellnesswoning ook een hottub.",
    "toon": "goed"
   },
   {
    "voor": "Bij regen",
-   "oordeel": "Zwembad in Alkmaar",
+   "oordeel": "Zwembad buiten het park",
    "uitleg": "Het overdekte zwembad Hoornse Vaart ligt in Alkmaar, niet op het park.",
    "toon": "matig"
   }
  ],
  "feiten": [
   [
-   "Zwembad in de buurt",
-   "Overdekt zwembad Hoornse Vaart in Alkmaar, met glijbaan met lichteffecten, whirlpools en golfslagbad."
+   "Zwembad",
+   "Overdekt zwembad Hoornse Vaart in Alkmaar, met glijbaan met lichteffecten, golfslagbad en whirlpools"
   ],
   [
    "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
   ],
   [
    "Speeltuin",
-   "Er is een speeltuin op het park."
+   "Speeltuin op het park"
   ],
   [
-   "Fietsverhuur",
-   "Je kunt op het park een fiets huren."
+   "Fietsen huren",
+   "Je kunt op het park een fiets huren"
+  ],
+  [
+   "Sauna",
+   "Sauna, sunshower en inloopdouche in alle luxe accommodaties"
   ],
   [
    "Eten",
-   "Restaurants en terrassen in Schoorl en in het dorp Bergen."
+   "Restaurants en terrassen in het dorp Schoorl en in Bergen"
   ],
   [
    "Adres",
    "1871 AP Schoorl"
   ],
   [
-   "Accommodaties",
-   "In totaal 72 vrijstaande accommodaties."
+   "Aantal accommodaties",
+   "72 vrijstaande accommodaties"
   ],
   [
-   "Sauna",
-   "In alle luxe accommodaties zit een sauna, sunshower en inloopdouche."
-  ],
-  [
-   "Laadstations",
-   "Op het park zijn laadstations voor elektrische auto's; een aantal accommodaties heeft een eigen laadstation."
+   "Elektrisch laden",
+   "Laadstations op het park; een aantal accommodaties heeft een eigen laadstation"
   ]
  ],
  "kosten": [
   [
    "Wifi",
-   "Gratis wifi op het gehele park."
+   "Gratis wifi op het hele park"
+  ],
+  [
+   "Extra auto parkeren",
+   "Extra auto's parkeer je op de openbare parkeerplaats in Schoorl; dat is betaald parkeren"
   ]
  ],
- "kosten_toelichting": "De bedragen voor fietsverhuur en huisdieren zijn onbekend.",
+ "kosten_toelichting": "Prijzen van de accommodaties, fietshuur en huisdieren staan niet op de pagina.",
  "huisjes": [
   [
-   "Vrijstaande luxe accommodatie",
-   "Met sauna, sunshower en inloopdouche."
+   "Luxe vrijstaande accommodatie",
+   "Vrijstaand, met sauna, sunshower en inloopdouche."
   ],
   [
    "Wellnesswoning",
-   "Vrijstaande villa met buiten een houtgestookte hottub, sauna en buitendouche, plus een buitenhaard."
+   "Vrijstaande villa met buiten een wellnesslodge: houtgestookte hottub, sauna, buitendouche en buitenhaard."
   ]
  ],
  "afstanden": [
   [
-   "Bergen aan Zee",
+   "Strand (Bergen aan Zee)",
    "7 km"
   ],
   [
@@ -99,7 +113,7 @@
    "4 km"
   ],
   [
-   "Kaasmarkt Alkmaar",
+   "Alkmaar (kaasmarkt)",
    "10 km"
   ],
   [
@@ -115,41 +129,39 @@
    "3 km"
   ]
  ],
- "lat": 52.69346,
- "lon": 4.70998,
  "schema": 2,
  "secties": [
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Is het nog te koud om in de zee te zwemmen? Dan kun je naar het overdekte zwembad Hoornse Vaart in Alkmaar.</p><p>Daar kun je van de glijbaan met lichteffecten roetsjen, baantjes zwemmen, ontspannen in de whirlpools en duikelen in het golfslagbad.</p>"
+   "tekst": "<p>Voor zwemmen noemt Landal het overdekte zwembad 'Hoornse Vaart' in Alkmaar. Daar zijn een glijbaan met lichteffecten, baantjes zwemmen, whirlpools en een golfslagbad.</p><p>Wie liever in zee zwemt: het strand van Bergen aan Zee ligt op 7 km.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt in de Schoorlse Duinen, omringd door bossen, heide, duinen en strand. Je kunt er wandelen, fietsen en mountainbiken. De 51 meter hoge klimduin ligt op 2 km van het park.</p><p>Het kunstenaarsdorp Bergen ligt op 4 km, met een kunstmarkt, boetiekjes en restaurants. Bergen aan Zee ligt op 7 km. Alkmaar ligt op 10 km; daar is van maart tot en met september op vrijdagochtend de kaasmarkt.</p>"
+   "tekst": "<p>Het park ligt in de Schoorlse Duinen. Volgens Landal is dit het breedste duingebied van Nederland, met wandel-, fiets- en mountainbikeroutes. De 51 meter hoge klimduin ligt op 2 km.</p><p>Het kunstenaarsdorp Bergen ligt op 4 km, met een kunstmarkt, boetiekjes en restaurants. Alkmaar met de kaasmarkt ligt op 10 km. Die wordt van maart tot en met september op vrijdagochtend gehouden.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Ontdek Vakantievilla's Berger Duinen in Schoorl",
    "url": "https://www.landal.nl/parken/berger-duinen",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Ontdek de omgeving van Berger Duinen",
    "url": "https://www.landal.nl/parken/berger-duinen/omgeving",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Berger Duinen adres, route en plattegrond",
    "url": "https://www.landal.nl/parken/berger-duinen/praktische-info",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Ontdek de faciliteiten op Berger Duinen",
    "url": "https://www.landal.nl/parken/berger-duinen/op-en-rond-het-park",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   }
  ]
 }

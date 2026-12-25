@@ -1,9 +1,173 @@
 {
  "slug": "duynvallei",
  "naam": "Duynvallei",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/duynvallei"
+ "website": "https://www.landal.nl/parken/duynvallei",
+ "plaats": "Schoorl",
+ "ligging": "midden in de duinen bij Schoorl",
+ "status": "volledig",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Landal Duynvallei is een kleinschalig park midden in de duinen bij Schoorl. Het strand ligt op 1 km, volgens het park loop je er in 15 minuten naartoe. Op het park zelf is geen restaurant.",
+ "voorzieningen": {
+  "zee": true,
+  "restaurant": false,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Strand",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Volgens Landal wandel je in 15 minuten naar het strand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Huisdieren welkom",
+   "uitleg": "Welkom op het park en in een aantal accommodaties; aangelijnd.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Rustig in de duinen",
+   "uitleg": "Volgens Landal kom je hier helemaal tot rust, met het strand om de hoek.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Eten",
+   "oordeel": "Geen restaurant op park",
+   "uitleg": "Voor een diner ga je naar Restaurant De Bokkesprong in de buurt.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Restaurant",
+   "Op het park is geen restaurant. Restaurant De Bokkesprong in de buurt is er voor een diner en voor boodschappen voor het ontbijt.",
+   "nee"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Adres",
+   "1871 GL Schoorl"
+  ],
+  [
+   "Sauna",
+   "Sommige accommodaties hebben een sauna."
+  ],
+  [
+   "Vide",
+   "Sommige accommodaties hebben een vide met twee bedden."
+  ],
+  [
+   "Watersport",
+   "Bij het park kun je een sup, surfbord of kite huren; in Camperduin zijn surf- en kitelessen."
+  ],
+  [
+   "Speelschip",
+   "Camperduin, naast het park, heeft een lagune en een speelschip voor kinderen."
+  ],
+  [
+   "Barbecueën",
+   "Barbecueën is op het park niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Elektrisch laden",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Accommodaties met terras",
+   "Voor vier tot acht personen, modern ingericht en met een terras."
+  ],
+  [
+   "Accommodaties met sauna",
+   "Sommige accommodaties hebben een sauna."
+  ],
+  [
+   "Accommodaties met vide",
+   "Sommige accommodaties hebben een vide met twee bedden."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "1 km"
+  ],
+  [
+   "Dorp Groet",
+   "1 km"
+  ],
+  [
+   "Kunstenaarsdorp Bergen",
+   "11 km"
+  ],
+  [
+   "Alkmaar (Kaasmarkt)",
+   "15 km"
+  ],
+  [
+   "Amsterdam",
+   "58 km"
+  ],
+  [
+   "Schoorlse Duinen",
+   "3 km"
+  ]
+ ],
+ "lat": 52.72475,
+ "lon": 4.65303,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in de duinen. In de Schoorlse Duinen (3 km) wisselen duinen, bossen en heidevelden elkaar af, met veel fiets- en wandelroutes. De 51 meter hoge Klimduin in het centrum van Schoorl ligt op 4 km.</p><p>Alkmaar ligt op 15 km, Bergen op 11 km en Amsterdam op 58 km. In april en mei zijn er bollenvelden op 6 km van het park.</p>"
+  },
+  {
+   "titel": "Strand en watersport",
+   "anker": "strand",
+   "tekst": "<p>Het strand ligt op 1 km van het park. Volgens Landal wandel je er in 15 minuten naartoe. Naast het park ligt Camperduin met een lagune en een speelschip voor kinderen.</p><p>Je kunt in de buurt een sup, surfbord of kite huren. In Camperduin zijn surf- en kitelessen.</p>"
+  },
+  {
+   "titel": "Eten en praktisch",
+   "anker": "praktisch",
+   "tekst": "<p>Op het park is geen restaurant. Restaurant De Bokkesprong in de buurt is er voor een diner en voor boodschappen voor het ontbijt. Je fietst vanaf het park naar Schoorl of Bergen.</p><p>Je opent je accommodatie met de digitale sleutel in de Landal-app. Je parkeert bij of in de buurt van de accommodatie.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Duynvallei in Schoorl",
+   "url": "https://www.landal.nl/parken/duynvallei",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de omgeving van Duynvallei",
+   "url": "https://www.landal.nl/parken/duynvallei/omgeving",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Duynvallei adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/duynvallei/praktische-info",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Duynvallei",
+   "url": "https://www.landal.nl/parken/duynvallei/op-en-rond-het-park",
+   "bekeken": "2026-12-25"
+  }
+ ]
 }

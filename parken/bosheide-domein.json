@@ -4,104 +4,115 @@
  "provincie": "gelderland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/bosheide-domein",
+ "lat": 52.36934,
+ "lon": 6.00445,
  "plaats": "Epe",
- "ligging": "bosrijk, in Epe op de Veluwe",
+ "ligging": "in gemeente Epe op de Veluwe",
  "status": "volledig",
- "nagekeken": "2026-12-20",
- "samenvatting": "Kleinschalig, autovrij park met vrijstaande boslodges in Epe op de Veluwe. Wandel- en fietsroutes beginnen bij het park; er is een dagcafé, een minishop en een kleine indoorspeelruimte.",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Landal Bosheide Domein is een kleinschalig, autovrij park met vrijstaande boslodges in Epe op de Veluwe. Op het park zijn een dagcafé, een minishop en een kleine indoorspeelruimte.",
  "voorzieningen": {
   "hond": "deels",
   "binnenspeeltuin": true,
-  "zee": false,
-  "bos": true
+  "zee": false
  },
  "geschikt": [
   {
+   "voor": "Natuur",
+   "oordeel": "Routes vanaf de voordeur",
+   "uitleg": "Fiets- en wandelroutes beginnen bijna bij de lodges; fietsen huur je op het park.",
+   "toon": "goed"
+  },
+  {
    "voor": "Hond",
-   "oordeel": "Welkom, deels",
-   "uitleg": "Welkom op het park en in een aantal accommodaties; aangelijnd houden.",
+   "oordeel": "Welkom in sommige lodges",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties, aangelijnd.",
    "toon": "matig"
   },
   {
    "voor": "Bij regen",
    "oordeel": "Kleine indoorspeelruimte",
-   "uitleg": "Bij slecht weer kunnen kinderen binnen spelen in de indoorspeelruimte.",
+   "uitleg": "Bij slecht weer kunnen kinderen binnen spelen in de kleine indoorspeelruimte.",
    "toon": "matig"
   },
   {
-   "voor": "Wandelen",
-   "oordeel": "Routes bij het park",
-   "uitleg": "Fiets- en wandelroutes beginnen zo ongeveer voor de deur.",
-   "toon": "goed"
+   "voor": "Kleintjes",
+   "oordeel": "Speelplekken op het park",
+   "uitleg": "Diverse speelplaatsen buiten en een kleine indoorspeelruimte.",
+   "toon": "matig"
   }
  ],
  "feiten": [
   [
-   "Honden",
-   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven."
+   "Adres",
+   "8161 NE Epe"
   ],
   [
    "Binnen spelen",
-   "Kleine indoorspeelruimte; buiten zijn er diverse speelplaatsen en speeltoestellen."
+   "Kleine indoorspeelruimte, plus speeltoestellen buiten"
   ],
   [
    "Eten en drinken",
-   "Dagcafé in het receptiegebouw voor koffie en een broodje; broodjes reserveer je bij de receptie."
+   "Dagcafé in het receptiegebouw voor koffie en een broodje"
   ],
   [
-   "Boodschappen",
-   "Minishop in de receptie met een selectie van de meest essentiële boodschappen."
+   "Broodjesservice",
+   "Broodjes reserveren bij de receptie en de volgende ochtend ophalen"
   ],
   [
-   "Autovrij park",
-   "Auto's mogen alleen bij aankomst en vertrek op het park (voor het in- en uitladen); parkeren kan op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+   "Minishop",
+   "In de receptie, met een selectie van de meest essentiële boodschappen"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties; op het park houd je de hond aangelijnd, tenzij anders aangegeven"
   ],
   [
    "Fietsverhuur",
-   "Je kunt op het park een fiets huren."
+   "Fietsen huren kan op het park"
   ],
   [
-   "Sleutel",
-   "Je opent je accommodatie met de digitale sleutel in de Landal-app."
-  ],
-  [
-   "Adres",
-   "8161 NE Epe"
+   "Autovrij park",
+   "Auto alleen bij aankomst en vertrek op het park; parkeren op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's"
   ]
  ],
  "kosten": [
   [
    "Wifi",
-   "Gratis wifi op het hele park."
+   "Gratis op het hele park"
   ]
  ],
- "kosten_toelichting": "Prijzen van huisjes, kosten voor huisdieren en fietshuur en tijden van aankomst en vertrek zijn niet bekend.",
  "huisjes": [
   [
-   "Vrijstaande lodge",
-   "Luxe ingericht, met overdekt terras met Green Egg-buitenkeuken en vloerverwarming."
+   "Vrijstaande boslodge",
+   "Overdekt terras met Green Egg-buitenkeuken en vloerverwarming binnen"
   ],
   [
    "Lodge met plunge pool",
-   "Twee typen (4B4 en 4B5) hebben een verwarmde plunge pool."
+   "Een deel van de lodges heeft een verwarmde plunge pool"
   ],
   [
    "Lodge met hot tub",
-   "Het type 2-6B2 heeft een hot tub."
+   "Een deel van de lodges heeft een hot tub"
   ]
  ],
  "afstanden": [
   [
-   "Renderklippen",
-   "6 km"
+   "Heerderstrand",
+   "8 km"
   ],
   [
-   "Heerderstrand (recreatieplas)",
-   "8 km"
+   "Epe (dorp)",
+   "een paar minuten rijden"
   ],
   [
    "Zwolle",
    "22 km"
+  ],
+  [
+   "Renderklippen",
+   "6 km"
   ],
   [
    "Paleis het Loo",
@@ -110,47 +121,41 @@
   [
    "Apenheul",
    "26 km"
-  ],
-  [
-   "Walibi Holland",
-   "30 km"
   ]
  ],
- "lat": 52.36934,
- "lon": 6.00445,
  "schema": 2,
  "secties": [
   {
-   "titel": "Eigen bad en binnen spelen",
-   "anker": "eigen-bad",
-   "tekst": "<p>In een deel van de lodges heb je een eigen bad: de typen 4B4 en 4B5 hebben een verwarmde plunge pool en het type 2-6B2 een hot tub.</p><p>Bij slecht weer kunnen kinderen binnen spelen in de kleine indoorspeelruimte.</p>"
-  },
-  {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt in de bosrijke gemeente Epe. Wandel- en fietsroutes beginnen zo ongeveer voor de deur. Het Heerderstrand ligt op fietsafstand: een recreatieplas met strandjes, ligweides en een speeltuin, 8 km van het park. De Renderklippen, een heidelandschap, liggen 6 km van het park.</p><p>Epe ligt op een paar minuten rijden, met restaurants voor lunch en diner. Verder weg liggen onder meer Paleis het Loo en Zwolle (beide 22 km), de Apenheul (26 km) en Walibi Holland (30 km).</p>"
+   "tekst": "<p>Vanaf het park beginnen fiets- en wandelroutes bijna bij de voordeur. Recreatiegebied Heerderstrand ligt op 8 km, met strandjes, een recreatiemeer, een speeltuin en kano- en suptochten. De Renderklippen liggen op 6 km.</p><p>Op een paar minuten rijden ligt het stadje Epe met restaurants. Verder weg liggen onder meer Apeldoorn met Paleis het Loo (22 km) en de Apenheul (26 km), en Zwolle (22 km).</p>"
+  },
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>Landal Bosheide Domein is een kleinschalig park. In de receptie vind je een minishop en een dagcafé voor koffie en een broodje. Voor kinderen zijn er speelplaatsen buiten en een kleine indoorspeelruimte.</p><p>Fietsen huur je op het park. Het park is autovrij: je auto staat tussendoor op de centrale parkeerplaats.</p>"
   }
  ],
  "bronnen": [
   {
    "naam": "Landal Bosheide Domein in Epe | Vakantie op de Veluwe",
    "url": "https://www.landal.nl/parken/bosheide-domein",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Omgeving Landal Bosheide Domein | Veluwe & Epe",
    "url": "https://www.landal.nl/parken/bosheide-domein/omgeving",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Parkinformatie Landal Bosheide Domein | Epe",
    "url": "https://www.landal.nl/parken/bosheide-domein/praktische-info",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   },
   {
    "naam": "Faciliteiten Landal Bosheide Domein | Epe",
    "url": "https://www.landal.nl/parken/bosheide-domein/op-en-rond-het-park",
-   "bekeken": "2026-12-20"
+   "bekeken": "2026-12-25"
   }
  ]
 }

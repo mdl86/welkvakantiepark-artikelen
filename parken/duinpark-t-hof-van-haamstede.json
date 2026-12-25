@@ -1,9 +1,169 @@
 {
  "slug": "duinpark-t-hof-van-haamstede",
- "naam": "Duinpark 't Hof van Haamstede",
- "plaats": "",
+ "naam": "Landal Duinpark 't Hof van Haamstede",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/duinpark-t-hof-van-haamstede"
+ "website": "https://www.landal.nl/parken/duinpark-t-hof-van-haamstede",
+ "plaats": "Burgh-Haamstede",
+ "ligging": "bij de Zeepeduinen, Schouwen-Duiveland",
+ "status": "volledig",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Autovrij park in Burgh-Haamstede met vrijstaande accommodaties, 2,5 km van het strand en direct naast natuurgebied de Zeepeduinen. Het park heeft een openluchtzwembad met peuterbad; de indoorspeeltuin De Kraayehut ligt vlakbij.",
+ "voorzieningen": {
+  "zwembad": "buiten",
+  "peuterbad": true,
+  "hond": "deels",
+  "zee": true,
+  "restaurant": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en speeltuin",
+   "uitleg": "Openluchtzwembad met peuterbad van 1 mei tot 1 september, plus speeltuin en speelboot.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; honden aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Indoorspeeltuin De Kraayehut, bowlingbanen en indoortennisbanen bij Huis van Burgh.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Dichtbij strand en duinen",
+   "uitleg": "Strand op 2,5 km; de Zeepeduinen liggen direct naast het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Openluchtzwembad, van 1 mei tot 1 september; in mei t/m augustus op warme dagen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, speeltuin(en) en een speelboot."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeeltuin De Kraayehut (naast Landal Livingstone) met airhockeytafel en indoorspeelparcours; bowlingbanen en indoortennisbanen bij Huis van Burgh."
+  ],
+  [
+   "Eten",
+   "Restaurant Zeebinkie direct naast het park; snacks en kleine gerechten bij Huis van Burgh. Ook broodjesservice en arrangementen om thuis te eten."
+  ],
+  [
+   "Adres",
+   "4328 PG Burgh-Haamstede. De receptie zit in Huis van Burgh, Daleboutsweg 9, 4328 PN Burgh-Haamstede."
+  ],
+  [
+   "Autovrij",
+   "Auto alleen bij aankomst en vertrek toegestaan om bagage te laden; parkeren op de centrale parkeerplaats. Laadstations voor elektrische auto's aanwezig."
+  ],
+  [
+   "Fietsen",
+   "Fietsverhuur op het park, ook e-bikes, kinderfietsen, kinderzitjes en bolderwagens."
+  ],
+  [
+   "Boodschappen",
+   "Mini-Market op het naastgelegen park Landal Resort Haamstede, met verse broodjes om te bestellen en af te halen."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Kinderkermis",
+   "Indoorspeeltuin Kinderkermis 't Kraayenest is tegen betaling (medio april t/m medio september); dagtickets bij Huis van Burgh."
+  ],
+  [
+   "Sport en spel",
+   "Tegen betaling: tennis, padel, Adventure minigolf en bowlen bij Huis van Burgh, en de golfbaan naast het park."
+  ]
+ ],
+ "kosten_toelichting": "Op deze pagina staan geen huisjesprijzen en geen bedragen voor sport, fietshuur, de kinderkermis of een hond. Volgens Landal kan een borgsom gevraagd worden; het bedrag is niet bekend.",
+ "huisjes": [
+  [
+   "Vrijstaande accommodaties",
+   "Ruim, vrijstaand en luxe, midden in de natuur. Aantal personen niet genoemd."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "2,5 km"
+  ],
+  [
+   "Museum de Burghse Schoole",
+   "1 km"
+  ],
+  [
+   "Slot Haamstede",
+   "2 km"
+  ],
+  [
+   "Rondvaart Oosterschelde",
+   "2 km"
+  ],
+  [
+   "Zierikzee",
+   "20 km"
+  ],
+  [
+   "Goes",
+   "35 km"
+  ]
+ ],
+ "lat": 51.68608,
+ "lon": 3.72289,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een openluchtzwembad met een peuterbad. Het zwembad is open van 1 mei tot 1 september; volgens Landal spring je er van mei t/m augustus op warme dagen in.</p><p>Tijdens je verblijf gebruik je ook de meeste faciliteiten van Landal Resort Haamstede, Landal Livingstone en Landal Résidence Hof van Haamstede.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand ligt op 2,5 km, een fietstochtje van het park. Direct naast het park ligt natuurgebied de Zeepeduinen met een mountainbikeparcours. Klimbos Zeeuwse Helden heeft zes verschillende routes voor jong en oud. Boswachterij Westerschouwen ligt op 3 km.</p><p>Slot Haamstede en de rondvaart over de Oosterschelde zijn elk 2 km van het park. Zierikzee ligt op 20 km en Goes op 35 km; in Goes is er op dinsdag en zaterdag markt.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Duinpark 't Hof van Haamstede in Burgh-Haamstede",
+   "url": "https://www.landal.nl/parken/duinpark-t-hof-van-haamstede",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de omgeving van Duinpark 't Hof van Haamstede",
+   "url": "https://www.landal.nl/parken/duinpark-t-hof-van-haamstede/omgeving",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Duinpark 't Hof van Haamstede adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/duinpark-t-hof-van-haamstede/praktische-info",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Duinpark 't Hof van Haamstede",
+   "url": "https://www.landal.nl/parken/duinpark-t-hof-van-haamstede/op-en-rond-het-park",
+   "bekeken": "2026-12-25"
+  }
+ ]
 }

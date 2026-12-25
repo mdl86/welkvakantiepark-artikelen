@@ -1,9 +1,169 @@
 {
  "slug": "duc-de-brabant",
  "naam": "Duc de Brabant",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/duc-de-brabant"
+ "website": "https://www.landal.nl/parken/duc-de-brabant",
+ "plaats": "Diessen-Baarschot",
+ "ligging": "in de Brabantse Kempen",
+ "status": "volledig",
+ "nagekeken": "2026-12-25",
+ "aangevuld": "2026-12-25",
+ "samenvatting": "Duc de Brabant is een vakantiepark met 148 accommodaties in Diessen-Baarschot, in het zuiden van Noord-Brabant. Het park heeft een verwarmd openluchtzwembad met peuterbad (mei tot september), een restaurant en een supermarkt.",
+ "voorzieningen": {
+  "zwembad": "buiten",
+  "peuterbad": true,
+  "hond": "deels",
+  "restaurant": true,
+  "supermarkt": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad op het park",
+   "uitleg": "In het openluchtzwembad is een peuterbad, van mei tot september bij mooi weer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Geen binnenzwembad",
+   "uitleg": "Overdekt zwemmen kan in Hilvarenbeek (circa 4 km), het park zelf heeft een buitenbad.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Wandelen",
+   "oordeel": "Goed te wandelen en fietsen",
+   "uitleg": "Volgens Landal is de omgeving ideaal om te wandelen, fietsen en paard te rijden.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Verwarmd openluchtzwembad, open van mei tot september bij mooi weer, met een ligweide."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad bij het openluchtzwembad."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten",
+   "Specialiteitenrestaurant Auberge De Hilver op het park, met streekgerechten."
+  ],
+  [
+   "Boodschappen",
+   "Supermarkt op het park. Ook is er een broodjesservice die je kunt reserveren."
+  ],
+  [
+   "Adres",
+   "5087 TK Diessen-Baarschot"
+  ],
+  [
+   "Accommodaties",
+   "Het park heeft 148 accommodaties."
+  ],
+  [
+   "Activiteiten",
+   "Minigolfbaan, maxi-damspel, speeltuin, skelters en sportvelden. In de zomervakantie is er een Fun & Entertainment-team."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis, op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Bij of voor aankomst kan een borgsom worden gevraagd.",
+ "huisjes": [
+  [
+   "Accommodaties",
+   "Het park heeft 148 accommodaties."
+  ],
+  [
+   "Huisdieraccommodaties",
+   "In een aantal accommodaties zijn huisdieren welkom."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Laco sportcentrum Hilvarenbeek (overdekt zwembad)",
+   "circa 4 km"
+  ],
+  [
+   "Museumbrouwerij De Roos",
+   "8 km"
+  ],
+  [
+   "Safaripark Beekse Bergen",
+   "13 km"
+  ],
+  [
+   "Bierbrouwerij La Trappe",
+   "17 km"
+  ],
+  [
+   "Eindhoven",
+   "26 km"
+  ],
+  [
+   "Efteling",
+   "32 km"
+  ]
+ ],
+ "lat": 51.44905,
+ "lon": 5.19933,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een verwarmd openluchtzwembad. Het is van mei tot september open bij mooi weer. Er is een peuterbad en een ligweide om te zonnen.</p><p>Buiten de zomermaanden kun je zwemmen in overdekte zwembaden in de omgeving: Laco sportcentrum Hilvarenbeek (circa 4 km) en De Tongelreep in Eindhoven (circa 28 km).</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in de Brabantse Kempen, in het Land van de Hilver. Volgens Landal is de omgeving ideaal om te wandelen, fietsen of paard te rijden. Op het park huur je een fiets, bijvoorbeeld voor een tocht naar Landgoed De Utrecht met de uitkijktoren.</p><p>Voor een dagje uit kun je naar Safaripark Beekse Bergen (13 km) of de Efteling (32 km). Eindhoven ligt op 26 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Duc de Brabant in Diessen-Baarschot",
+   "url": "https://www.landal.nl/parken/duc-de-brabant",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Omgeving van vakantiepark Duc de Brabant",
+   "url": "https://www.landal.nl/parken/duc-de-brabant/omgeving",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Vakantiepark Duc de Brabant adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/duc-de-brabant/praktische-info",
+   "bekeken": "2026-12-25"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Duc de Brabant",
+   "url": "https://www.landal.nl/parken/duc-de-brabant/op-en-rond-het-park",
+   "bekeken": "2026-12-25"
+  }
+ ]
 }
