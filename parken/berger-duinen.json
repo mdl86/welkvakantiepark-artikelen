@@ -80,19 +80,19 @@
   [
    "Elektrisch laden",
    "Laadstations op het park; een aantal accommodaties heeft een eigen laadstation"
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis wifi op het hele park"
   ],
   [
    "Extra auto parkeren",
    "Extra auto's parkeer je op de openbare parkeerplaats in Schoorl; dat is betaald parkeren"
   ]
  ],
- "kosten_toelichting": "Prijzen van de accommodaties, fietshuur en huisdieren staan niet op de pagina.",
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park"
+  ]
+ ],
+ "kosten_toelichting": "De prijzen van de huisjes, de fietshuur en wat een huisdier kost, zie je bij het boeken op de site van Landal.",
  "huisjes": [
   [
    "Luxe vrijstaande accommodatie",

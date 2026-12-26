@@ -80,29 +80,19 @@
   [
    "Laadstations",
    "Op het park zijn laadstations voor elektrische auto's."
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis, op het hele park."
   ],
   [
    "Wasserette",
    "Wasmachines en drogers op het park, tegen betaling."
   ]
  ],
- "kosten_toelichting": "Bij of voor aankomst kan een borgsom worden gevraagd.",
- "huisjes": [
+ "kosten": [
   [
-   "Accommodaties",
-   "Het park heeft 148 accommodaties."
-  ],
-  [
-   "Huisdieraccommodaties",
-   "In een aantal accommodaties zijn huisdieren welkom."
+   "Wifi",
+   "Gratis, op het hele park."
   ]
  ],
+ "kosten_toelichting": "Bij of voor aankomst kan een borgsom worden gevraagd.",
  "afstanden": [
   [
    "Laco sportcentrum Hilvarenbeek (overdekt zwembad)",

@@ -1,6 +1,6 @@
 {
  "slug": "duinpark-t-hof-van-haamstede",
- "naam": "Landal Duinpark 't Hof van Haamstede",
+ "naam": "Duinpark 't Hof van Haamstede",
  "provincie": "zeeland",
  "keten": "Landal en Roompot",
  "website": "https://www.landal.nl/parken/duinpark-t-hof-van-haamstede",
@@ -80,12 +80,6 @@
   [
    "Boodschappen",
    "Mini-Market op het naastgelegen park Landal Resort Haamstede, met verse broodjes om te bestellen en af te halen."
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis wifi op het hele park."
   ],
   [
    "Kinderkermis",
@@ -96,11 +90,17 @@
    "Tegen betaling: tennis, padel, Adventure minigolf en bowlen bij Huis van Burgh, en de golfbaan naast het park."
   ]
  ],
- "kosten_toelichting": "Op deze pagina staan geen huisjesprijzen en geen bedragen voor sport, fietshuur, de kinderkermis of een hond. Volgens Landal kan een borgsom gevraagd worden; het bedrag is niet bekend.",
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "De prijzen van de huisjes zie je bij het boeken. Sport, fietshuur, de kinderkermis en een hond betaal je apart. Landal kan een borgsom vragen.",
  "huisjes": [
   [
    "Vrijstaande accommodaties",
-   "Ruim, vrijstaand en luxe, midden in de natuur. Aantal personen niet genoemd."
+   "Ruim, vrijstaand en luxe, midden in de natuur."
   ]
  ],
  "afstanden": [

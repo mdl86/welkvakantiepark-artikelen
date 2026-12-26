@@ -84,19 +84,19 @@
    "Elektrische auto",
    "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
    "nee"
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis wifi op het gehele park."
   ],
   [
    "Tegen betaling",
    "Adventure Golf, kabelwaterskibaan, paintball, poolbiljart, bowling en lasergame."
   ]
  ],
- "kosten_toelichting": "Prijzen van de huisjes staan niet op deze pagina. Ook bedragen voor de activiteiten tegen betaling, een hond of fietsverhuur noemen de bronnen niet.",
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het gehele park."
+  ]
+ ],
+ "kosten_toelichting": "De prijzen van de huisjes zie je bij het boeken. Voor activiteiten als bowling en lasergame, fietshuur en een hond betaal je apart; de bedragen hoor je op het park of bij het boeken.",
  "huisjes": [
   [
    "Bungalows",

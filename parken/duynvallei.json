@@ -24,9 +24,9 @@
   },
   {
    "voor": "Hond",
-   "oordeel": "Huisdieren welkom",
+   "oordeel": "In een aantal huisjes",
    "uitleg": "Welkom op het park en in een aantal accommodaties; aangelijnd.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Rust",
@@ -54,14 +54,6 @@
   [
    "Adres",
    "1871 GL Schoorl"
-  ],
-  [
-   "Sauna",
-   "Sommige accommodaties hebben een sauna."
-  ],
-  [
-   "Vide",
-   "Sommige accommodaties hebben een vide met twee bedden."
   ],
   [
    "Watersport",
