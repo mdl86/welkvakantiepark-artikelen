@@ -1,9 +1,141 @@
 {
  "slug": "havenresort-terherne",
  "naam": "Havenresort Terherne",
- "plaats": "",
  "provincie": "friesland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/havenresort-terherne"
+ "website": "https://www.landal.nl/parken/havenresort-terherne",
+ "plaats": "Terherne",
+ "ligging": "aan de haven, tussen Friese meren",
+ "status": "volledig",
+ "nagekeken": "2026-12-26",
+ "aangevuld": "2026-12-26",
+ "samenvatting": "Havenresort Terherne ligt aan de haven van Terherne, tussen het Sneekermeer en de Terhernster poelen. Je verblijft in een havenwoning met uitzicht op de haven en kunt boten huren, vissen en fietsen.",
+ "voorzieningen": {
+  "water": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties, aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Fietsen",
+   "oordeel": "Fietsverhuur op het park",
+   "uitleg": "Fiets langs weilanden en bruggetjes, of naar Nationaal Park De Alde Feanen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "8493 LR Terherne"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Waterrecreatie",
+   "Volgens Landal kun je een boot huren, skûtsjesilen, suppen en kanoën in de omgeving."
+  ],
+  [
+   "Vissen",
+   "Er zijn vismogelijkheden."
+  ],
+  [
+   "Fietsverhuur",
+   "Je kunt op het park een fiets huren."
+  ],
+  [
+   "Wasserette",
+   "Er is een wasserette op het park."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Receptie",
+   "Je meldt je bij aankomst bij de receptie en krijgt daar de sleutel."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Alleen gratis wifi op het hele park is als kostenpunt bekend.",
+ "huisjes": [
+  [
+   "Havenwoning",
+   "Sfeervol appartement met uitzicht op de haven en de klassieke schepen die daar aangemeerd liggen."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Kameleondorp",
+   "137m"
+  ],
+  [
+   "Swimfun (subtropisch zwembad)",
+   "9 km"
+  ],
+  [
+   "Museum Belvédère",
+   "15 km"
+  ],
+  [
+   "IJsstadion Thialf",
+   "16 km"
+  ],
+  [
+   "Koeknuffelen",
+   "17 km"
+  ],
+  [
+   "Fries Museum, Leeuwarden",
+   "18 km"
+  ]
+ ],
+ "lat": 53.04103,
+ "lon": 5.78329,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park zelf is een jachthaven met waterrecreatie. Een zwembad in de buurt is Swimfun, op 9 km van het park.</p><p>Swimfun is volgens Landal een subtropisch zwembad met een glijbaan met sterrenhemel, de 50 meter lange Magic Oval en een wildwaterbaan. Er zijn ook sauna's en Turkse kruiden- en stoombaden.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Terherne ligt tussen het Sneekermeer en de Terhernster poelen. Je kunt fietsen en wandelen, bijvoorbeeld naar Akkrum, Grou en Nationaal Park De Alde Feanen, of varen, suppen en kanoën.</p><p>Je vindt in de buurt het Kameleondorp (137m), Museum Belvédère (15 km), IJsstadion Thialf (16 km) en Koeknuffelen (17 km). Ook de steden Sneek, Heerenveen en Leeuwarden liggen in de buurt.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Havenresort Terherne in Terherne | Landal",
+   "url": "https://www.landal.nl/parken/havenresort-terherne",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Omgeving | Havenresort Terherne | Landal",
+   "url": "https://www.landal.nl/parken/havenresort-terherne/omgeving",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Praktische informatie | Havenresort Terherne | Landal",
+   "url": "https://www.landal.nl/parken/havenresort-terherne/praktische-info",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Faciliteiten | Havenresort Terherne | Landal",
+   "url": "https://www.landal.nl/parken/havenresort-terherne/op-en-rond-het-park",
+   "bekeken": "2026-12-26"
+  }
+ ]
 }

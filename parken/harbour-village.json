@@ -1,9 +1,156 @@
 {
  "slug": "harbour-village",
  "naam": "Harbour Village",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/harbour-village"
+ "website": "https://www.landal.nl/parken/harbour-village",
+ "plaats": "Arnemuiden",
+ "ligging": "aan het Veerse Meer",
+ "status": "volledig",
+ "nagekeken": "2026-12-26",
+ "aangevuld": "2026-12-26",
+ "samenvatting": "Harbour Village is een autovrij park aan het Veerse Meer bij Arnemuiden. Bij de watervilla's hoort een eigen steiger. Huisdieren zijn niet toegestaan.",
+ "voorzieningen": {
+  "water": true,
+  "hond": "nee"
+ },
+ "geschikt": [
+  {
+   "voor": "Watersport",
+   "oordeel": "Aan het Veerse Meer",
+   "uitleg": "Kanoën, zeilen, waterskiën, windsurfen en duiken; vissen kan vanaf je eigen steiger.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Huisdieren niet toegestaan",
+   "uitleg": "Dit is een huisdiervrij park.",
+   "toon": "nee"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt uitje op 6 km",
+   "uitleg": "GlowGolf is overdekt; Mini Mundi heeft binnen een speeltuin. Beide liggen op 6 km.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Cultuur",
+   "oordeel": "Steden dichtbij",
+   "uitleg": "Veere ligt op 3 km, Middelburg en het Zeeuws Museum op 6 km.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwemmen",
+   "Vanaf de watervilla vaar of zwem je het Veerse Meer in; er is een zwemsteiger met zwemtrap bij het terras."
+  ],
+  [
+   "Honden",
+   "Dit is een huisdiervrij park; huisdieren zijn niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Eten en drinken",
+   "Restaurants, cafés en terrassen vind je rondom het park, onder meer in het nabijgelegen Middelburg."
+  ],
+  [
+   "Watersport",
+   "Kanoën, zeilen, waterskiën, windsurfen en duiken. Vanaf je eigen steiger kun je vissen."
+  ],
+  [
+   "Autovrij park",
+   "Met de auto mag je alleen bij aankomst en vertrek het park op, om bagage te laden en te lossen. Parkeren kan op de centrale parkeerplaats of in de parkeergarage (indien aanwezig)."
+  ],
+  [
+   "Elektrisch laden",
+   "Er zijn laadstations voor elektrische auto's op het park."
+  ],
+  [
+   "Adres",
+   "4341 PL Arnemuiden"
+  ],
+  [
+   "Natuur",
+   "Het park wordt omringd door meer dan 500 hectare natuur, voor wandel- en fietstochten."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Borg",
+   "€ 1000,- borg, vooraf in rekening gebracht. Na het verblijf wordt de borg binnen 14 dagen teruggestort als je het verblijf volgens de voorwaarden achterlaat."
+  ]
+ ],
+ "kosten_toelichting": "De borg wordt vooraf gefactureerd door Dormio, met een betaallink na je boeking.",
+ "huisjes": [
+  [
+   "Watervilla",
+   "Met eigen aanlegsteiger aan het Veerse Meer en een zwemsteiger met zwemtrap bij het zonnige terras."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Banjaardstrand",
+   "8 km"
+  ],
+  [
+   "Veere",
+   "3 km"
+  ],
+  [
+   "Middelburg",
+   "6 km"
+  ],
+  [
+   "Mini Mundi",
+   "6 km"
+  ],
+  [
+   "GlowGolf",
+   "6 km"
+  ],
+  [
+   "Zeeuws Museum",
+   "6 km"
+  ]
+ ],
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Je zwemt in het Veerse Meer: vanaf je watervilla spring je direct het water in. Ook vanaf het terras kun je een duik nemen, dankzij de zwemsteiger met zwemtrap voor de deur.</p><p>Zin in een stranddag? Volgens Landal bereik je binnen 25 minuten de Zeeuwse kust.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Harbour Village wordt omringd door meer dan 500 hectare natuur. Veere ligt op 3 km, Middelburg op 6 km. In Middelburg vind je restaurants, cafés en terrassen.</p><p>Voor uitjes zijn er onder meer het Zeeuws Museum (6 km), Mini Mundi (6 km), de overdekte GlowGolf-baan (6 km) en Watersportcentrum Schotsman (6 km). Het Banjaardstrand ligt op 8 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Harbour Village in Arnemuiden | Landal",
+   "url": "https://www.landal.nl/parken/harbour-village",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Omgeving | Harbour Village | Landal",
+   "url": "https://www.landal.nl/parken/harbour-village/omgeving",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Praktische informatie | Harbour Village | Landal",
+   "url": "https://www.landal.nl/parken/harbour-village/praktische-info",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Faciliteiten | Harbour Village | Landal",
+   "url": "https://www.landal.nl/parken/harbour-village/op-en-rond-het-park",
+   "bekeken": "2026-12-26"
+  }
+ ]
 }

@@ -1,9 +1,179 @@
 {
  "slug": "esonstad",
- "naam": "Esonstad",
- "plaats": "",
+ "naam": "Landal Waterpark Esonstad",
  "provincie": "friesland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/esonstad"
+ "website": "https://www.landal.nl/parken/esonstad",
+ "plaats": "Eanjum",
+ "ligging": "aan het Lauwersmeer in Friesland",
+ "status": "volledig",
+ "nagekeken": "2026-12-26",
+ "aangevuld": "2026-12-26",
+ "samenvatting": "Landal Esonstad ligt in Eanjum aan het Lauwersmeer, in een stadje in Oudfriese stijl. Het park heeft een overdekt zwembad met peuterbad en glijbaan, een indoorspeelparadijs en een eigen aanlegsteiger.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "wellness": true,
+  "hond": "deels",
+  "restaurant": true,
+  "binnenspeeltuin": true,
+  "water": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Eigen peuterbad",
+   "uitleg": "Overdekt zwembad met apart peuterbad en een indoorspeelparadijs.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen op het park en in een aantal huisjes; houd de hond aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel overdekt",
+   "uitleg": "Overdekt zwembad, indoorspeelparadijs en arcadehal.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Watersport",
+   "oordeel": "Direct aan het water",
+   "uitleg": "Eigen aanlegsteiger en vaarverbinding naar het Lauwersmeer.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een glijbaan van 60 meter lang. Ook een whirlpool, Turks stoombad en Finse sauna."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart peuterbad bij het overdekte zwembad."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aan de lijn, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelparadijs, arcadehal en recreatieruimte."
+  ],
+  [
+   "Eten",
+   "Familierestaurant Waddengenot aan het Meer, Pizzeria Uccello, cafetaria Het Smulplein en een Parkshop."
+  ],
+  [
+   "Adres",
+   "9133 DV Eanjum"
+  ],
+  [
+   "Watersport",
+   "Eigen aanlegsteiger en vaarverbinding naar het Lauwersmeer en Schiermonnikoog. Windsurfen, zeilen, waterfietsen en kanoën."
+  ],
+  [
+   "Sport en spel",
+   "Pitch & Putt-golfbaan met 9 holes, footgolf, jeu de boules en tafeltennis."
+  ],
+  [
+   "Winter",
+   "Van november tot en met de kerstvakantie is er een kunststof schaatsbaan en een curlingbaan op het Stadsplein."
+  ],
+  [
+   "Camping",
+   "Op het park zijn ook campingplekken."
+  ]
+ ],
+ "kosten": [
+  [
+   "Kinderen eten",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het restaurant van het park."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Verhuur",
+   "Te huur op het park: fietsen, e-bikes, mountainbikes, schaatsen en boten."
+  ],
+  [
+   "Activiteiten",
+   "Volgens Landal kunnen activiteiten op het park geld kosten."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van huisjes en kosten voor een hond staan niet op de pagina's. Hoeveel de activiteiten en de verhuur kosten, staat er ook niet.",
+ "huisjes": [
+  [
+   "Campingplek",
+   "Kamperen kan op dit park; boeken via www.landalcamping.nl."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Recreatiestrand aan het Lauwersmeer",
+   "Direct aan het park"
+  ],
+  [
+   "Werelderfgoedcentrum Waddenzee",
+   "11 km"
+  ],
+  [
+   "Dokkum",
+   "14 km"
+  ],
+  [
+   "AquaZoo",
+   "30 km"
+  ],
+  [
+   "Leeuwarden",
+   "40 km"
+  ],
+  [
+   "Groningen",
+   "46 km"
+  ]
+ ],
+ "lat": 53.38066,
+ "lon": 6.1453,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad heeft een glijbaan van 60 meter lang met effecten en een trechter. Voor de kleinsten is er een apart peuterbad.</p><p>Na het zwemmen kun je naar de whirlpool, het Turks stoombad of de Finse sauna. In de zomer kun je ook zwemmen in het Lauwersmeer en liggen op het recreatiestrand achter de dijk.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan het Lauwersmeer. Vanaf het park vaar je naar het meer en naar Schiermonnikoog. Dokkum ligt op 14 km, het Werelderfgoedcentrum Waddenzee in Lauwersoog op 11 km en Leeuwarden op 40 km.</p><p>Wadlopen kan op 7 km van het park. Fietsers kunnen vanaf het park een route van 13 kilometer naar Dokkum nemen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Waterpark Esonstad in Eanjum",
+   "url": "https://www.landal.nl/parken/esonstad",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de omgeving van Esonstad",
+   "url": "https://www.landal.nl/parken/esonstad/omgeving",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Esonstad adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/esonstad/praktische-info",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Esonstad",
+   "url": "https://www.landal.nl/parken/esonstad/op-en-rond-het-park",
+   "bekeken": "2026-12-26"
+  }
+ ]
 }

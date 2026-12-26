@@ -1,9 +1,142 @@
 {
  "slug": "eco-grevelingenstrand",
  "naam": "ECO Grevelingenstrand",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/eco-grevelingenstrand"
+ "website": "https://www.landal.nl/parken/eco-grevelingenstrand",
+ "plaats": "Ouddorp",
+ "ligging": "in natuurgebied Kabbelaarsbank, aan het water",
+ "status": "volledig",
+ "nagekeken": "2026-12-26",
+ "aangevuld": "2026-12-26",
+ "samenvatting": "Autovrij park met tiny houses in natuurgebied Kabbelaarsbank bij Ouddorp. Volgens Landal wordt het park omringd door twee stranden: het Noordzeestrand en de strandjes aan het Grevelingenmeer.",
+ "voorzieningen": {
+  "hond": "deels",
+  "zee": true,
+  "water": true
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Buren op afstand",
+   "uitleg": "Het huisje van de buren staat ver genoeg weg, in natuurgebied Kabbelaarsbank.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren mogen in een aantal accommodaties; op het park aangelijnd.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "3253 MH Ouddorp"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Autovrij park",
+   "De auto mag alleen bij aankomst en vertrek op het park, om bagage in en uit te laden. Parkeren kan op de centrale parkeerplaats."
+  ],
+  [
+   "Elektrisch laden",
+   "Er zijn laadstations voor elektrische auto's, grotendeels gevoed met zonne-energie."
+  ],
+  [
+   "Digitale sleutel",
+   "Je opent je accommodatie met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Barbecue",
+   "Volgens Landal heeft elke lodge een Weber barbecue."
+  ],
+  [
+   "Eten en drinken",
+   "Aan de Noordzeekant van de Brouwersdam liggen verschillende beach clubs, het hele jaar geopend."
+  ],
+  [
+   "Strandjes",
+   "Bij de huisjes liggen kleine strandjes waar je in het water kunt spelen."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes, kosten voor een hond en eventuele bijkomende kosten staan niet op de pagina. Kijk daarvoor bij Landal.",
+ "huisjes": [
+  [
+   "Tiny house",
+   "Ecovriendelijk huisje, volledig zelfvoorzienend door zonnepanelen en warmtecollectoren op het dak. Met terras en hangmat."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Brouwersdam Active Lakeside",
+   "277m"
+  ],
+  [
+   "Waterjump Brouwersdam",
+   "277m"
+  ],
+  [
+   "Stoomtreintje",
+   "4 km"
+  ],
+  [
+   "Zwembad Zuiderdiep",
+   "14 km"
+  ],
+  [
+   "A Seal (zeehonden)",
+   "15 km"
+  ],
+  [
+   "Watersnoodmuseum",
+   "18 km"
+  ]
+ ],
+ "lat": 51.75385,
+ "lon": 3.85265,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Stranden en water",
+   "anker": "stranden",
+   "tekst": "<p>Volgens Landal wordt het park omringd door twee stranden. Aan de Brouwersdam ligt het Noordzeestrand met watersport en beach clubs. Aan het Grevelingenmeer liggen strandjes pal naast het park. Bij de huisjes zijn kleine strandjes waar je in het water kunt spelen.</p><p>Op het Noordzeestrand en in het Grevelingenmeer kun je kitesurfen, windsurfen, zwemmen en snorkelen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in natuurgebied Kabbelaarsbank. Je wandelt er door het bos en de duinen, over bloemenweides en langs kreken. Onderweg is er een vogelkijkhut. Op het park kun je fietsen huren voor de fiets- en wandelroutes.</p><p>De Waterjump Brouwersdam ligt op 277m van het park. Op 20 minuten rijden is een klimpark. Op Goeree-Overflakkee en Schouwen-Duivenland zijn dorpjes met terrassen en winkels voor boodschappen. Zwembad Zuiderdiep op 14 km heeft volgens Landal een overdekt zwembad met peuterbad.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek ECO Grevelingenstrand",
+   "url": "https://www.landal.nl/parken/eco-grevelingenstrand",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de omgeving van ECO Grevelingenstrand",
+   "url": "https://www.landal.nl/parken/eco-grevelingenstrand/omgeving",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "ECO Grevelingenstrand adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/eco-grevelingenstrand/praktische-info",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Faciliteiten op ECO Grevelingenstrand",
+   "url": "https://www.landal.nl/parken/eco-grevelingenstrand/op-en-rond-het-park",
+   "bekeken": "2026-12-26"
+  }
+ ]
 }

@@ -1,9 +1,174 @@
 {
  "slug": "het-vennenbos",
  "naam": "Het Vennenbos",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/het-vennenbos"
+ "website": "https://www.landal.nl/parken/het-vennenbos",
+ "plaats": "Hapert",
+ "ligging": "midden in de Brabantse bossen",
+ "status": "volledig",
+ "nagekeken": "2026-12-26",
+ "aangevuld": "2026-12-26",
+ "samenvatting": "Autovrij vakantiepark in de bossen van de Brabantse Kempen, met subtropisch zwemparadijs, indoor speelbos en bowlingbanen. Honden zijn welkom in een aantal accommodaties.",
+ "voorzieningen": {
+  "zwembad": "subtropisch",
+  "peuterbad": true,
+  "glijbaan": true,
+  "bos": true,
+  "water": true,
+  "zee": false,
+  "hond": "deels",
+  "wellness": true,
+  "restaurant": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Waterspeelplek voor de kleinsten",
+   "uitleg": "Kids Junglebad en Surfers Splash Bay, een waterplayground voor kleinere gasten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Indoor speelbos",
+   "uitleg": "Indoor speelbos met glijbanen en touwladders, ook bij slecht weer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Uitjes",
+   "oordeel": "Pretparken in de buurt",
+   "uitleg": "Beekse Bergen ligt op 30 km, de Efteling op 46 km.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Subtropisch zwemparadijs met golfslagbad, glijbanen, wildwaterbaan en bubbelbad. Ook een openluchtzwembad."
+  ],
+  [
+   "Voor de kleinsten",
+   "Kids Junglebad en Surfers Splash Bay, een interactieve waterplayground met glijbanen en watersproeiers."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speelbos met glijbanen en touwladders, en Gamecity met onder meer airhockey."
+  ],
+  [
+   "Bowlen",
+   "Bowlingbanen en een amusementshal met airhockey."
+  ],
+  [
+   "Eten en drinken",
+   "Grand Café Het Plein, Family Buffet Restaurant, Beach Snack en CHEF-E Foodie Factory."
+  ],
+  [
+   "Auto",
+   "Autovrij park: de auto mag alleen bij aankomst en vertrek op het park om bagage te laden of te lossen. Er zijn laadstations voor elektrische auto's.",
+   "nee"
+  ],
+  [
+   "Adres",
+   "5527 JH Hapert"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kinderen eten",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis op het park."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het gehele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers zijn tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van accommodaties, huisdieren, fietsverhuur en het zwemparadijs zijn niet bekend.",
+ "afstanden": [
+  [
+   "Kaasboerderij De Ruurhoeve",
+   "8 km"
+  ],
+  [
+   "Outdoorpark Reusel (klimpark)",
+   "10 km"
+  ],
+  [
+   "Safaripark Beekse Bergen",
+   "30 km"
+  ],
+  [
+   "Eindhoven Zoo",
+   "35 km"
+  ],
+  [
+   "Bobbejaanland",
+   "45 km"
+  ],
+  [
+   "Efteling",
+   "46 km"
+  ]
+ ],
+ "lat": 51.34634,
+ "lon": 5.25148,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Volgens Landal is het subtropisch zwemparadijs het kroonjuweel van het park. Er zijn een golfslagbad, verschillende glijbanen (waaronder de Wild Wave super slide), de wildwaterbaan Waikiki White Water Creek en bubbelbaden.</p><p>Voor de kleinere gasten zijn er het Kids Junglebad en Surfers Splash Bay, een waterplayground met glijbanen, watersproeiers en toestellen. Op warme dagen is er ook een openluchtzwembad.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in de bossen van de Brabantse Kempen. Je kunt wandelen en fietsen door de bossen en heidevelden; fietsen zijn op het park te huren.</p><p>Op 8 km ligt Kaasboerderij De Ruurhoeve, op 10 km Outdoorpark Reusel, op 30 km Safaripark Beekse Bergen en op 46 km de Efteling. In de omgeving liggen ook Bierbrouwerij La Trappe en het Kempisch Bakkerijmuseum in Luyksgestel (13 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Het Vennenbos in Hapert",
+   "url": "https://www.landal.nl/parken/het-vennenbos",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de omgeving van Het Vennenbos",
+   "url": "https://www.landal.nl/parken/het-vennenbos/omgeving",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Het Vennenbos adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/het-vennenbos/praktische-info",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Kids bij Het Vennenbos",
+   "url": "https://www.landal.nl/parken/het-vennenbos/op-en-rond-het-park/kids",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Zwemmen bij Het Vennenbos",
+   "url": "https://www.landal.nl/parken/het-vennenbos/op-en-rond-het-park/zwemmen",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Sport en spel bij Het Vennenbos",
+   "url": "https://www.landal.nl/parken/het-vennenbos/op-en-rond-het-park/sport-en-spel",
+   "bekeken": "2026-12-26"
+  }
+ ]
 }

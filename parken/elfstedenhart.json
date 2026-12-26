@@ -1,9 +1,153 @@
 {
  "slug": "elfstedenhart",
  "naam": "Elfstedenhart",
- "plaats": "",
  "provincie": "friesland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/elfstedenhart"
+ "website": "https://www.landal.nl/parken/elfstedenhart",
+ "plaats": "Witmarsum",
+ "ligging": "in het weidse Friese landschap",
+ "status": "volledig",
+ "nagekeken": "2026-12-26",
+ "aangevuld": "2026-12-26",
+ "samenvatting": "Kleinschalig park met 58 vrijstaande, houten vakantiewoningen in een waterrijke omgeving in Friesland. Op het park zijn een overdekte speelhoek voor kinderen en een vissteiger.",
+ "voorzieningen": {
+  "binnenspeeltuin": true,
+  "water": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekte speelhoek",
+   "uitleg": "Kinderen kunnen binnen klimmen, klauteren, bouwen en gamen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kleinschalig",
+   "oordeel": "58 vakantiewoningen",
+   "uitleg": "Een kleinschalig en knus park met 58 woningen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Vissen",
+   "oordeel": "Eigen vissteiger",
+   "uitleg": "Op het park ligt een vissteiger om je hengel uit te gooien.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Binnen spelen",
+   "Overdekte speelhoek om te klimmen, klauteren, bouwen en gamen."
+  ],
+  [
+   "Receptie",
+   "Op het park vind je de receptie. Je meldt je er bij aankomst en krijgt er de sleutel van je accommodatie."
+  ],
+  [
+   "Eten en koffie",
+   "Verse broodjes via de broodjesservice. Aan de overkant van het park drink je koffie met huisgemaakt gebak."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Adres",
+   "8748 EH Witmarsum"
+  ],
+  [
+   "Aantal woningen",
+   "58 duurzame, luxe vakantiewoningen."
+  ],
+  [
+   "Vissteiger",
+   "Op het park ligt een vissteiger om te hengelen."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vrijstaande houten vakantiewoning",
+   "Duurzaam en goed geïsoleerd, met lucht/water-warmtepomp. Terras met heater en BBQ."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Makkum (winkelen, strand)",
+   "11 km"
+  ],
+  [
+   "Museumdorp Allingawier",
+   "11 km"
+  ],
+  [
+   "Harlingen",
+   "15 km"
+  ],
+  [
+   "Planetarium Franeker",
+   "16 km"
+  ],
+  [
+   "Leeuwarden",
+   "29 km"
+  ],
+  [
+   "Swimfun (subtropisch zwembad)",
+   "30 km"
+  ]
+ ],
+ "lat": 53.09911,
+ "lon": 5.47687,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Voor verkoeling noemt Landal een duik in het IJsselmeer of een bezoek aan openluchtzwembad Mounewetter, met glijbaan, speeltoestellen en een grasveld om te zonnen.</p><p>Swimfun is een subtropisch zwembad op 30 km van het park.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Volgens Landal ligt het park midden in het weidse Friese landschap. Je kunt een fiets huren voor een tocht langs boerderijen, Friese meren en terpdorpen, of per boot het water op.</p><p>Makkum en Museumdorp Allingawier liggen op 11 km, Harlingen op 15 km en het Planetarium Franeker op 16 km. Leeuwarden ligt op 29 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Waterpark Elfstedenhart in Witmarsum",
+   "url": "https://www.landal.nl/parken/elfstedenhart",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de omgeving van Elfstedenhart",
+   "url": "https://www.landal.nl/parken/elfstedenhart/omgeving",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Elfstedenhart adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/elfstedenhart/praktische-info",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Elfstedenhart",
+   "url": "https://www.landal.nl/parken/elfstedenhart/op-en-rond-het-park",
+   "bekeken": "2026-12-26"
+  }
+ ]
 }

@@ -1,9 +1,156 @@
 {
  "slug": "glamping-lauwersmeer",
  "naam": "Glamping Lauwersmeer",
- "plaats": "",
  "provincie": "groningen",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/glamping-lauwersmeer"
+ "website": "https://www.landal.nl/parken/glamping-lauwersmeer",
+ "plaats": "Vierhuizen",
+ "ligging": "bij Nationaal Park Lauwersmeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-26",
+ "aangevuld": "2026-12-26",
+ "samenvatting": "Glamping Lauwersmeer is een autovrij park bij Vierhuizen met opgezette safaritenten, elk met keuken en badkamer. Het strand ligt op loopafstand en Nationaal Park Lauwersmeer is 5 km van het park.",
+ "voorzieningen": {
+  "hond": "deels",
+  "zee": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Gezinnen",
+   "oordeel": "Autovrij met speeltuinen",
+   "uitleg": "Het park is autovrij en er zijn meerdere speeltuintjes tussen de tenten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Strand",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Bij Lauwersoog liggen strandjes aan de Waddenkust en bij meertjes.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Speeltuin",
+   "Speeltuin met verschillende speeltoestellen, zoals een uitkijktoren en touwschommels."
+  ],
+  [
+   "Speeltuintjes",
+   "Er zijn meerdere speeltuintjes tussen de tenten."
+  ],
+  [
+   "Eten en boodschappen",
+   "Minimarkt voor dagelijkse boodschappen en een broodjesservice voor verse broodjes bij het ontbijt."
+  ],
+  [
+   "Autovrij",
+   "Je auto mag alleen bij aankomst en vertrek op het park, om bagage in en uit te laden. Parkeren kan op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Aankomst",
+   "Je meldt je bij aankomst bij de receptie. Daar krijg je de sleutel van je accommodatie."
+  ],
+  [
+   "Strand",
+   "Het strand ligt op loopafstand."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park kun je fietsen huren."
+  ],
+  [
+   "Adres",
+   "9975 VR Vierhuizen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Safaritent",
+   "Luxe tent die al is opgezet, met bedden, keuken, badkamer en veranda."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Nationaal Park Lauwersmeer",
+   "5 km"
+  ],
+  [
+   "De Theefabriek",
+   "4 km"
+  ],
+  [
+   "DoeZoo",
+   "6 km"
+  ],
+  [
+   "Zeehonden spotten",
+   "8 km"
+  ],
+  [
+   "Boot naar Schiermonnikoog",
+   "16 km"
+  ],
+  [
+   "Groningen",
+   "24 km"
+  ]
+ ],
+ "lat": 53.36053,
+ "lon": 6.29144,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Verblijf in een safaritent",
+   "anker": "verblijf",
+   "tekst": "<p>Je verblijft in een safaritent die al is opgezet. De tent heeft bedden, een keuken en een badkamer. Op de veranda zit je buiten.</p>"
+  },
+  {
+   "titel": "Op het park voor kinderen",
+   "anker": "park",
+   "tekst": "<p>Het park is autovrij. Tussen de tenten staan meerdere speeltuintjes (volgens Landal). Daarnaast is er een speeltuin met speeltoestellen, zoals een uitkijktoren en touwschommels.</p><p>Op het park is een minimarkt en een broodjesservice. Fietsen kun je er huren.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Nationaal Park Lauwersmeer ligt 5 km van het park. Je kunt er wandelen en fietsen. Het is ook een Dark Sky Park, waar je sterren kunt kijken. Bij Lauwersoog liggen strandjes aan de Waddenkust en bij meertjes. Het strand ligt op loopafstand van het park.</p><p>Zeehonden spotten kan op 8 km van het park. De boot naar Schiermonnikoog ligt op 16 km en Groningen op 24 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Glamping Lauwersmeer",
+   "url": "https://www.landal.nl/parken/glamping-lauwersmeer",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de omgeving van Glamping Lauwersmeer",
+   "url": "https://www.landal.nl/parken/glamping-lauwersmeer/omgeving",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Glamping Lauwersmeer adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/glamping-lauwersmeer/praktische-info",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Faciliteiten op Glamping Lauwersmeer",
+   "url": "https://www.landal.nl/parken/glamping-lauwersmeer/op-en-rond-het-park",
+   "bekeken": "2026-12-26"
+  }
+ ]
 }

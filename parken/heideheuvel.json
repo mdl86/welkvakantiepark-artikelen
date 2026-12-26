@@ -1,9 +1,161 @@
 {
  "slug": "heideheuvel",
  "naam": "Heideheuvel",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/heideheuvel"
+ "website": "https://www.landal.nl/parken/heideheuvel",
+ "plaats": "Beekbergen",
+ "ligging": "op de Veluwe, bij Beekbergen",
+ "status": "volledig",
+ "nagekeken": "2026-12-26",
+ "aangevuld": "2026-12-26",
+ "samenvatting": "Landal Heideheuvel ligt op de Veluwe bij Beekbergen. Het park heeft een overdekt zwembad met peuterbad en kinderglijbaan, een Brasserie met Avonturenhof en speciale hondenbungalows.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "restaurant": true,
+  "hond": "ja",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Los peuterbad",
+   "uitleg": "Het overdekte zwembad heeft een los peuterbad voor de kleintjes.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Hond welkom",
+   "uitleg": "Speciale hondenbungalows, wandelroutes, hondendouche en plek in de brasserie.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwemmen en bowlen",
+   "uitleg": "Overdekt zwembad en bowlingbanen op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Centraal voor uitstapjes",
+   "uitleg": "Apeldoorn ligt op 11 km en Apenheul op 13 km van het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een groot bad met kinderglijbaan en een bad om baantjes te trekken."
+  ],
+  [
+   "Voor de kleinsten",
+   "Los peuterbad voor de kleintjes. Ook is er een Avonturenhof en een Atelier tijdens de schoolvakanties."
+  ],
+  [
+   "Honden",
+   "Honden zijn welkom: speciale hondenbungalows, wandelroutes, een hondendouche en toegang tot het voorste gedeelte van de brasserie."
+  ],
+  [
+   "Eten en drinken",
+   "Brasserie met terras, snackbar en parkshop."
+  ],
+  [
+   "Fietsen",
+   "Fietsverhuur met onder andere e-bikes, kinderfietsen, mountainbikes en bolderwagens; reserveren kan via de Landal-app."
+  ],
+  [
+   "Sport en spel",
+   "Adventure Golf, tennisbaan, tafeltennistafel buiten en speel- en sportvelden."
+  ],
+  [
+   "Adres",
+   "7361 GS Beekbergen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis op dit park."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Huisjesprijzen en bedragen voor fietshuur, bowlen en Adventure Golf zijn hier niet vermeld. Actuele prijzen vind je bij Landal.",
+ "huisjes": [
+  [
+   "Hondenbungalow",
+   "Speciale bungalows voor gasten met hond."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Kasteel ter Horst",
+   "4 km"
+  ],
+  [
+   "Apeldoorn",
+   "11 km"
+  ],
+  [
+   "Apenheul",
+   "13 km"
+  ],
+  [
+   "Julianatoren",
+   "16 km"
+  ],
+  [
+   "Burgers' Zoo",
+   "20 km"
+  ],
+  [
+   "Kröller-Müller Museum",
+   "25 km"
+  ]
+ ],
+ "lat": 52.13954,
+ "lon": 6.00595,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad heeft een groot bad met kinderglijbaan en een bad waar je baantjes kunt trekken. Voor de kleintjes is er een los peuterbad.</p><p>Bij slecht weer kun je op het park ook gaan bowlen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt op de Veluwe. Rondom het park liggen fiets- en wandelroutes, bijvoorbeeld in het bos- en heidegebied Loenermark. Kasteel ter Horst ligt op 4 km, Apeldoorn op 11 km en Apenheul op 13 km.</p><p>Verder weg liggen onder meer Burgers' Zoo (20 km), het Nederlands Openluchtmuseum (19 km) en het Kröller-Müller Museum (25 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Heideheuvel in Beekbergen",
+   "url": "https://www.landal.nl/parken/heideheuvel",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de omgeving van Heideheuvel",
+   "url": "https://www.landal.nl/parken/heideheuvel/omgeving",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Heideheuvel adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/heideheuvel/praktische-info",
+   "bekeken": "2026-12-26"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Heideheuvel",
+   "url": "https://www.landal.nl/parken/heideheuvel/op-en-rond-het-park",
+   "bekeken": "2026-12-26"
+  }
+ ]
 }
