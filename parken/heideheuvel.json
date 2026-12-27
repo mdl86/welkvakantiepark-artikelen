@@ -16,7 +16,8 @@
   "glijbaan": true,
   "restaurant": true,
   "hond": "ja",
-  "zee": false
+  "zee": false,
+  "bos": true
  },
  "geschikt": [
   {
@@ -67,11 +68,15 @@
   ],
   [
    "Sport en spel",
-   "Adventure Golf, tennisbaan, tafeltennistafel buiten en speel- en sportvelden."
+   "Bowlingbanen, Adventure Golf, tennisbaan, tafeltennistafel buiten en speel- en sportvelden."
   ],
   [
    "Adres",
    "7361 GS Beekbergen"
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
   ]
  ],
  "kosten": [
@@ -82,13 +87,9 @@
   [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers tegen betaling."
   ]
  ],
- "kosten_toelichting": "Huisjesprijzen en bedragen voor fietshuur, bowlen en Adventure Golf zijn hier niet vermeld. Actuele prijzen vind je bij Landal.",
+ "kosten_toelichting": "De prijzen van de huisjes, de fietshuur, bowlen en Adventure Golf zie je bij het boeken op de site van Landal.",
  "huisjes": [
   [
    "Hondenbungalow",

@@ -18,7 +18,6 @@
   "water": true,
   "zee": false,
   "hond": "deels",
-  "wellness": true,
   "restaurant": true,
   "binnenspeeltuin": true
  },
@@ -67,7 +66,7 @@
   ],
   [
    "Bowlen",
-   "Bowlingbanen en een amusementshal met airhockey."
+   "Er zijn bowlingbanen op het park."
   ],
   [
    "Eten en drinken",
@@ -75,12 +74,15 @@
   ],
   [
    "Auto",
-   "Autovrij park: de auto mag alleen bij aankomst en vertrek op het park om bagage te laden of te lossen. Er zijn laadstations voor elektrische auto's.",
-   "nee"
+   "Autovrij park: de auto mag alleen bij aankomst en vertrek op het park om bagage te laden of te lossen. Er zijn laadstations voor elektrische auto's."
   ],
   [
    "Adres",
    "5527 JH Hapert"
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers zijn tegen betaling."
   ]
  ],
  "kosten": [
@@ -91,13 +93,9 @@
   [
    "Wifi",
    "Gratis wifi op het gehele park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers zijn tegen betaling."
   ]
  ],
- "kosten_toelichting": "Prijzen van accommodaties, huisdieren, fietsverhuur en het zwemparadijs zijn niet bekend.",
+ "kosten_toelichting": "De prijzen van de huisjes, een hond, de fietsverhuur en eventuele toegang tot het zwemparadijs zie je bij het boeken op de site van Landal.",
  "afstanden": [
   [
    "Kaasboerderij De Ruurhoeve",

@@ -12,7 +12,8 @@
  "samenvatting": "Havenresort Terherne ligt aan de haven van Terherne, tussen het Sneekermeer en de Terhernster poelen. Je verblijft in een havenwoning met uitzicht op de haven en kunt boten huren, vissen en fietsen.",
  "voorzieningen": {
   "water": true,
-  "hond": "deels"
+  "hond": "deels",
+  "zee": false
  },
  "geschikt": [
   {
@@ -39,11 +40,11 @@
   ],
   [
    "Waterrecreatie",
-   "Volgens Landal kun je een boot huren, skûtsjesilen, suppen en kanoën in de omgeving."
+   "In de omgeving kun je een boot huren, skûtsjesilen, suppen en kanoën."
   ],
   [
    "Vissen",
-   "Er zijn vismogelijkheden."
+   "Je kunt er vissen."
   ],
   [
    "Fietsverhuur",
@@ -68,7 +69,7 @@
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Alleen gratis wifi op het hele park is als kostenpunt bekend.",
+ "kosten_toelichting": "De prijzen van de havenwoningen, de fietshuur, de wasserette en wat een hond kost, zie je bij het boeken op de site van Landal.",
  "huisjes": [
   [
    "Havenwoning",
@@ -78,7 +79,7 @@
  "afstanden": [
   [
    "Kameleondorp",
-   "137m"
+   "137 m"
   ],
   [
    "Swimfun (subtropisch zwembad)",
@@ -108,12 +109,12 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Op het park zelf is een jachthaven met waterrecreatie. Een zwembad in de buurt is Swimfun, op 9 km van het park.</p><p>Swimfun is volgens Landal een subtropisch zwembad met een glijbaan met sterrenhemel, de 50 meter lange Magic Oval en een wildwaterbaan. Er zijn ook sauna's en Turkse kruiden- en stoombaden.</p>"
+   "tekst": "<p>Op het park is een jachthaven. Het dichtstbijzijnde subtropische zwembad is Swimfun, op 9 km van het park.</p><p>Swimfun heeft een glijbaan met sterrenhemel, de 50 meter lange Magic Oval en een wildwaterbaan. Er zijn ook sauna's en Turkse kruiden- en stoombaden.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Terherne ligt tussen het Sneekermeer en de Terhernster poelen. Je kunt fietsen en wandelen, bijvoorbeeld naar Akkrum, Grou en Nationaal Park De Alde Feanen, of varen, suppen en kanoën.</p><p>Je vindt in de buurt het Kameleondorp (137m), Museum Belvédère (15 km), IJsstadion Thialf (16 km) en Koeknuffelen (17 km). Ook de steden Sneek, Heerenveen en Leeuwarden liggen in de buurt.</p>"
+   "tekst": "<p>Terherne ligt tussen het Sneekermeer en de Terhernster poelen. Je kunt fietsen en wandelen, bijvoorbeeld naar Akkrum, Grou en Nationaal Park De Alde Feanen, of varen, suppen en kanoën.</p><p>Je vindt in de buurt het Kameleondorp (137 m), Museum Belvédère (15 km), IJsstadion Thialf (16 km) en Koeknuffelen (17 km). Ook de steden Sneek, Heerenveen en Leeuwarden liggen in de buurt.</p>"
   }
  ],
  "bronnen": [

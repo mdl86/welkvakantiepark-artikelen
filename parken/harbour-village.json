@@ -12,7 +12,8 @@
  "samenvatting": "Harbour Village is een autovrij park aan het Veerse Meer bij Arnemuiden. Bij de watervilla's hoort een eigen steiger. Huisdieren zijn niet toegestaan.",
  "voorzieningen": {
   "water": true,
-  "hond": "nee"
+  "hond": "nee",
+  "zee": false
  },
  "geschikt": [
   {
@@ -60,7 +61,7 @@
   ],
   [
    "Autovrij park",
-   "Met de auto mag je alleen bij aankomst en vertrek het park op, om bagage te laden en te lossen. Parkeren kan op de centrale parkeerplaats of in de parkeergarage (indien aanwezig)."
+   "Met de auto mag je alleen bij aankomst en vertrek het park op, om bagage te laden en te lossen. Parkeren kan op de centrale parkeerplaats."
   ],
   [
    "Elektrisch laden",
@@ -82,7 +83,7 @@
   ],
   [
    "Borg",
-   "€ 1000,- borg, vooraf in rekening gebracht. Na het verblijf wordt de borg binnen 14 dagen teruggestort als je het verblijf volgens de voorwaarden achterlaat."
+   "€ 1.000 borg, vooraf in rekening gebracht. Na het verblijf wordt de borg binnen 14 dagen teruggestort als je het verblijf volgens de voorwaarden achterlaat."
   ]
  ],
  "kosten_toelichting": "De borg wordt vooraf gefactureerd door Dormio, met een betaallink na je boeking.",
@@ -123,7 +124,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Je zwemt in het Veerse Meer: vanaf je watervilla spring je direct het water in. Ook vanaf het terras kun je een duik nemen, dankzij de zwemsteiger met zwemtrap voor de deur.</p><p>Zin in een stranddag? Volgens Landal bereik je binnen 25 minuten de Zeeuwse kust.</p>"
+   "tekst": "<p>Je zwemt in het Veerse Meer: vanaf je watervilla spring je direct het water in. Ook vanaf het terras kun je een duik nemen, dankzij de zwemsteiger met zwemtrap voor de deur.</p><p>Zin in een stranddag? De Zeeuwse kust bereik je binnen 25 minuten; het Banjaardstrand ligt op 8 km.</p>"
   },
   {
    "titel": "Omgeving",

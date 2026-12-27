@@ -85,7 +85,11 @@
   ],
   [
    "Camping",
-   "Op het park zijn ook campingplekken."
+   "Op het park zijn ook campingplekken; die boek je via Landal Camping."
+  ],
+  [
+   "Verhuur",
+   "Te huur op het park: fietsen, e-bikes, mountainbikes, schaatsen en boten."
   ]
  ],
  "kosten": [
@@ -96,23 +100,9 @@
   [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Verhuur",
-   "Te huur op het park: fietsen, e-bikes, mountainbikes, schaatsen en boten."
-  ],
-  [
-   "Activiteiten",
-   "Volgens Landal kunnen activiteiten op het park geld kosten."
   ]
  ],
- "kosten_toelichting": "Prijzen van huisjes en kosten voor een hond staan niet op de pagina's. Hoeveel de activiteiten en de verhuur kosten, staat er ook niet.",
- "huisjes": [
-  [
-   "Campingplek",
-   "Kamperen kan op dit park; boeken via www.landalcamping.nl."
-  ]
- ],
+ "kosten_toelichting": "Sommige activiteiten op het park kosten geld. De prijzen van de huisjes, een hond, de activiteiten en de verhuur zie je bij het boeken op de site van Landal.",
  "afstanden": [
   [
    "Recreatiestrand aan het Lauwersmeer",

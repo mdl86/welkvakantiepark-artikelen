@@ -120,12 +120,12 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Voor verkoeling noemt Landal een duik in het IJsselmeer of een bezoek aan openluchtzwembad Mounewetter, met glijbaan, speeltoestellen en een grasveld om te zonnen.</p><p>Swimfun is een subtropisch zwembad op 30 km van het park.</p>"
+   "tekst": "<p>Voor verkoeling kun je een duik nemen in het IJsselmeer of naar openluchtzwembad Mounewetter gaan, met glijbaan, speeltoestellen en een grasveld om te zonnen.</p><p>Het subtropische zwembad Swimfun ligt op 30 km van het park.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Volgens Landal ligt het park midden in het weidse Friese landschap. Je kunt een fiets huren voor een tocht langs boerderijen, Friese meren en terpdorpen, of per boot het water op.</p><p>Makkum en Museumdorp Allingawier liggen op 11 km, Harlingen op 15 km en het Planetarium Franeker op 16 km. Leeuwarden ligt op 29 km.</p>"
+   "tekst": "<p>Het park ligt midden in het weidse Friese landschap. Je kunt een fiets huren voor een tocht langs boerderijen, Friese meren en terpdorpen, of per boot het water op.</p><p>Makkum en Museumdorp Allingawier liggen op 11 km, Harlingen op 15 km en het Planetarium Franeker op 16 km. Leeuwarden ligt op 29 km.</p>"
   }
  ],
  "bronnen": [
@@ -149,5 +149,6 @@
    "url": "https://www.landal.nl/parken/elfstedenhart/op-en-rond-het-park",
    "bekeken": "2026-12-26"
   }
- ]
+ ],
+ "kosten_toelichting": "De prijzen van de huisjes en wat een hond kost, zie je bij het boeken op de site van Landal."
 }

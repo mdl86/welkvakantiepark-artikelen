@@ -9,7 +9,7 @@
  "status": "volledig",
  "nagekeken": "2026-12-26",
  "aangevuld": "2026-12-26",
- "samenvatting": "Autovrij park met tiny houses in natuurgebied Kabbelaarsbank bij Ouddorp. Volgens Landal wordt het park omringd door twee stranden: het Noordzeestrand en de strandjes aan het Grevelingenmeer.",
+ "samenvatting": "Autovrij park met tiny houses in natuurgebied Kabbelaarsbank bij Ouddorp. Het park ligt tussen het Noordzeestrand bij de Brouwersdam en de strandjes aan het Grevelingenmeer.",
  "voorzieningen": {
   "hond": "deels",
   "zee": true,
@@ -52,7 +52,7 @@
   ],
   [
    "Barbecue",
-   "Volgens Landal heeft elke lodge een Weber barbecue."
+   "Elke lodge heeft een Weber-barbecue."
   ],
   [
    "Eten en drinken",
@@ -69,7 +69,7 @@
    "Gratis wifi in alle accommodaties."
   ]
  ],
- "kosten_toelichting": "Prijzen van de huisjes, kosten voor een hond en eventuele bijkomende kosten staan niet op de pagina. Kijk daarvoor bij Landal.",
+ "kosten_toelichting": "De prijzen van de tiny houses en wat een hond kost, zie je bij het boeken op de site van Landal.",
  "huisjes": [
   [
    "Tiny house",
@@ -79,11 +79,11 @@
  "afstanden": [
   [
    "Brouwersdam Active Lakeside",
-   "277m"
+   "277 m"
   ],
   [
    "Waterjump Brouwersdam",
-   "277m"
+   "277 m"
   ],
   [
    "Stoomtreintje",
@@ -109,12 +109,12 @@
   {
    "titel": "Stranden en water",
    "anker": "stranden",
-   "tekst": "<p>Volgens Landal wordt het park omringd door twee stranden. Aan de Brouwersdam ligt het Noordzeestrand met watersport en beach clubs. Aan het Grevelingenmeer liggen strandjes pal naast het park. Bij de huisjes zijn kleine strandjes waar je in het water kunt spelen.</p><p>Op het Noordzeestrand en in het Grevelingenmeer kun je kitesurfen, windsurfen, zwemmen en snorkelen.</p>"
+   "tekst": "<p>Het park ligt tussen twee stranden. Aan de Brouwersdam ligt het Noordzeestrand met watersport en beach clubs. Aan het Grevelingenmeer liggen strandjes pal naast het park. Bij de huisjes zijn kleine strandjes waar je in het water kunt spelen.</p><p>Op het Noordzeestrand en in het Grevelingenmeer kun je kitesurfen, windsurfen, zwemmen en snorkelen.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt in natuurgebied Kabbelaarsbank. Je wandelt er door het bos en de duinen, over bloemenweides en langs kreken. Onderweg is er een vogelkijkhut. Op het park kun je fietsen huren voor de fiets- en wandelroutes.</p><p>De Waterjump Brouwersdam ligt op 277m van het park. Op 20 minuten rijden is een klimpark. Op Goeree-Overflakkee en Schouwen-Duivenland zijn dorpjes met terrassen en winkels voor boodschappen. Zwembad Zuiderdiep op 14 km heeft volgens Landal een overdekt zwembad met peuterbad.</p>"
+   "tekst": "<p>Het park ligt in natuurgebied Kabbelaarsbank. Je wandelt er door het bos en de duinen, over bloemenweides en langs kreken. Onderweg is er een vogelkijkhut. Op het park kun je fietsen huren voor de fiets- en wandelroutes.</p><p>De Waterjump Brouwersdam ligt op 277 m van het park. Op 20 minuten rijden is een klimpark. Op Goeree-Overflakkee en Schouwen-Duivenland zijn dorpjes met terrassen en winkels voor boodschappen. Zwembad Zuiderdiep op 14 km heeft een overdekt zwembad met peuterbad.</p>"
   }
  ],
  "bronnen": [

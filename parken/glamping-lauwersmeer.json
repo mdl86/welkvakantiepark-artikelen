@@ -12,7 +12,6 @@
  "samenvatting": "Glamping Lauwersmeer is een autovrij park bij Vierhuizen met opgezette safaritenten, elk met keuken en badkamer. Het strand ligt op loopafstand en Nationaal Park Lauwersmeer is 5 km van het park.",
  "voorzieningen": {
   "hond": "deels",
-  "zee": true,
   "supermarkt": true
  },
  "geschikt": [
@@ -31,7 +30,7 @@
   {
    "voor": "Strand",
    "oordeel": "Strand op loopafstand",
-   "uitleg": "Bij Lauwersoog liggen strandjes aan de Waddenkust en bij meertjes.",
+   "uitleg": "Er ligt een strand op loopafstand. Bij Lauwersoog zijn meer strandjes, aan de Waddenkust en bij meertjes.",
    "toon": "goed"
   }
  ],
@@ -42,11 +41,7 @@
   ],
   [
    "Speeltuin",
-   "Speeltuin met verschillende speeltoestellen, zoals een uitkijktoren en touwschommels."
-  ],
-  [
-   "Speeltuintjes",
-   "Er zijn meerdere speeltuintjes tussen de tenten."
+   "Speeltuin met onder meer een uitkijktoren en touwschommels, en meerdere kleine speeltuintjes tussen de tenten."
   ],
   [
    "Eten en boodschappen",
@@ -123,7 +118,7 @@
   {
    "titel": "Op het park voor kinderen",
    "anker": "park",
-   "tekst": "<p>Het park is autovrij. Tussen de tenten staan meerdere speeltuintjes (volgens Landal). Daarnaast is er een speeltuin met speeltoestellen, zoals een uitkijktoren en touwschommels.</p><p>Op het park is een minimarkt en een broodjesservice. Fietsen kun je er huren.</p>"
+   "tekst": "<p>Het park is autovrij. Tussen de tenten staan meerdere speeltuintjes. Daarnaast is er een speeltuin met speeltoestellen, zoals een uitkijktoren en touwschommels.</p><p>Op het park is een minimarkt en een broodjesservice. Fietsen kun je er huren.</p>"
   },
   {
    "titel": "Omgeving",
@@ -152,5 +147,6 @@
    "url": "https://www.landal.nl/parken/glamping-lauwersmeer/op-en-rond-het-park",
    "bekeken": "2026-12-26"
   }
- ]
+ ],
+ "kosten_toelichting": "De prijzen van de safaritenten, de fietshuur en wat een hond kost, zie je bij het boeken op de site van Landal."
 }
