@@ -1,6 +1,6 @@
 # STATUS welkvakantiepark.nl
 
-Laatst bijgewerkt: 27 december 2026 (ochtendcontrole; thema 1.2.4 en plugin 1.0.2 live, 266 parken in het bestand).
+Laatst bijgewerkt: 27 december 2026 (netwerken nagekeken in Chrome; ochtendcontrole; thema 1.2.4 en plugin 1.0.2 live, 266 parken in het bestand).
 
 Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-artikelen`: daar staan de robot, de server, de weekmail en de vaste afspraken met de eigenaar.
 
@@ -115,3 +115,9 @@ Lees ook de STATUS van `mdl86/proudkids-artikelen` en `mdl86/energieverstand-art
 ## Onbekend
 
 - Hoeveel parken er in totaal komen (schatting enkele honderden).
+- 27 december 2026 (hoofdgesprek, Chrome): alle vier netwerken nagekeken. Nog nergens een campagne aangevraagd; dat gebeurt pas na het ja van de eigenaar.
+  - Daisycon: media Welkvakantiepark (461869) is Actief. Beschikbaar: Lake Resort & Safari Resort Beekse Bergen 6%, Safaripark Beekse Bergen 6%, Dierenbos Vakantiepark - Libema 6%, Bungalow.Net 10%, Ouwehands Dierenpark 7,5%. Niet gevonden: Efteling, Dormio, Molecaten, Hof van Saksen.
+  - TradeTracker: account goedgekeurd, site #526983 Welkvakantiepark.nl Geaccepteerd. Campagnes (nog niet aangemeld): Landal.nl #20132 5,75%, Europarcs.nl #32702 6%, Molecaten.nl 8%, TopParken.nl 6%, Dormio.nl #37140 4%, Efteling.com #25801 6%, Roompot.nl #283 5%; ook Beeksebergen.nl en Dierenbos.nl (3%, lager dan Daisycon), Summio 4%, RCN 4,5%, Bungalow.Net 6% en zo'n 80 losse parken. Zoeken kan met `/affiliateCampaign/list?...&q=<woord>`; ophalen met fetch werkt niet (geeft de accountkeuze), dus navigeren. To-do van de eigenaar daar: uitbetalingsgegevens en herstelgegevens.
+  - TradeDoubler: site 3515222 wacht nog op validatie door Network Quality; DAC7 nog invullen door de eigenaar. Center Parcs kan dus nog niet.
+  - Awin: account werkt (927 adverteerders zichtbaar; de '23' van 17 december was een zoekresultaat). TopParken zit er niet (wel bij TradeTracker). Reizen + Nederland: 46, bruikbaar alleen Duinrell NL, Parc Maasresidence Thorn NL, Holidu Benelux. Geen reden om hier nu iets aan te vragen.
+  - `affiliate-parken.json` bijgewerkt: TopParken, Molecaten, Dormio en Efteling naar TradeTracker, Dierenbos naar Daisycon, Hof van Saksen nergens gevonden. Sjablonen blijven leeg tot een campagne is goedgekeurd. Dekking als alles wordt goedgekeurd: 255 van de 266 parken (Landal 171, EuroParcs 41, Molecaten 16, TopParken 13, Dormio 10, Efteling 2 via TradeTracker; Beekse Bergen 2 en Dierenbos 1 via Daisycon). Center Parcs (9) wacht op TradeDoubler; Hof van Saksen (1) heeft geen programma gevonden.
