@@ -1,9 +1,169 @@
 {
  "slug": "klein-oisterwijk",
  "naam": "Klein Oisterwijk",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/klein-oisterwijk"
+ "website": "https://www.landal.nl/parken/klein-oisterwijk",
+ "plaats": "Oisterwijk",
+ "ligging": "naast bossen en vennen bij Oisterwijk",
+ "status": "volledig",
+ "nagekeken": "2026-12-27",
+ "aangevuld": "2026-12-27",
+ "samenvatting": "Landal Klein Oisterwijk ligt in een bosrijke omgeving, pal naast natuurgebied de Oisterwijkse Bossen en Vennen. Je zwemt in de zwemvijver, eet bij Restaurant Lago en kinderen spelen op het avonturen eiland.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "bos": true,
+  "water": true,
+  "restaurant": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Avonturen eiland",
+   "uitleg": "Kleintjes klimmen en klauteren aan het water op houten speeltoestellen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Welkom op het park en in een aantal accommodaties; aangelijnd, tenzij anders aangegeven.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Wandelen",
+   "oordeel": "Direct aan natuurgebied",
+   "uitleg": "Je wandelt en fietst zo naar de Oisterwijkse Bossen en Vennen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Fietsen",
+   "oordeel": "Verhuur op het park",
+   "uitleg": "Je huurt er fietsen en trapkarren om de omgeving te verkennen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwemmen",
+   "Zwemvijver met ligweide, waar je kunt plonzen in natuurwater."
+  ],
+  [
+   "Restaurant",
+   "Restaurant Lago voor lunch, borrel en een driegangen- of sharing diner, met uitzicht over het water."
+  ],
+  [
+   "Beachbar",
+   "Cocktails, fingerfood en (soft)ijs. Vanaf 29 september gesloten vanwege het winterseizoen."
+  ],
+  [
+   "Avonturen eiland",
+   "Houten speeltoestellen aan het water voor de kleintjes, zichtbaar vanaf het terras van het restaurant."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Escaperoom",
+   "Twee escaperooms, elk voor 3 tot 8 personen. Je moet binnen een uur ontsnappen."
+  ],
+  [
+   "Adventure golf",
+   "Minigolfparcours met 18 banen."
+  ],
+  [
+   "Adres",
+   "5062 TE Oisterwijk"
+  ],
+  [
+   "Autoluw",
+   "Je mag maximaal één auto bij je accommodatie parkeren. Overige voertuigen staan op de centrale parkeerplaats bij de ingang."
+  ],
+  [
+   "Aanbouw",
+   "Het park is nog (deels) in aanbouw, dus op sommige plekken kunnen werkzaamheden zijn.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Ontbijtservice",
+   "Verse broodjes bestel je via de QR-code in het keukenkastje en betaal je meteen online, of bij de kassa van het restaurant."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen en trapkarren huur je op het park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van verblijf, kosten voor huisdieren en andere bijkomende kosten zijn niet bekend. Vraag die na voordat je boekt.",
+ "huisjes": [
+  [
+   "Lodge",
+   "Met Nespresso-apparaat; koffiecups zijn verkrijgbaar via de receptie en Restaurant Lago."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Oisterwijk",
+   "4 km"
+  ],
+  [
+   "Tilburg",
+   "13 km"
+  ],
+  [
+   "Safaripark Beekse Bergen",
+   "14 km"
+  ],
+  [
+   "De Efteling",
+   "24 km"
+  ],
+  [
+   "Loonse en Drunense Duinen",
+   "11 km"
+  ],
+  [
+   "Attractiepark DippieDoe",
+   "20 km"
+  ]
+ ],
+ "lat": 51.55396,
+ "lon": 5.2261,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt pal naast natuurgebied de Oisterwijkse Bossen en Vennen, met meer dan 80 vennen. Je wandelt of fietst er zo naartoe. Het dorp Oisterwijk ligt 4 km van het park.</p><p>Verder weg zijn onder andere Safaripark Beekse Bergen (14 km), De Efteling (24 km), Attractiepark DippieDoe (20 km) en Tilburg (13 km). Op het park organiseert Oisterwijk Adventures activiteiten, van boogschieten tot vlotten bouwen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Klein Oisterwijk in Oisterwijk",
+   "url": "https://www.landal.nl/parken/klein-oisterwijk",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de omgeving van Klein Oisterwijk",
+   "url": "https://www.landal.nl/parken/klein-oisterwijk/omgeving",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Klein Oisterwijk adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/klein-oisterwijk/praktische-info",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Klein Oisterwijk",
+   "url": "https://www.landal.nl/parken/klein-oisterwijk/op-en-rond-het-park",
+   "bekeken": "2026-12-27"
+  }
+ ]
 }

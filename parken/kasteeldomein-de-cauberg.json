@@ -1,9 +1,172 @@
 {
  "slug": "kasteeldomein-de-cauberg",
  "naam": "Kasteeldomein De Cauberg",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/kasteeldomein-de-cauberg"
+ "website": "https://www.landal.nl/parken/kasteeldomein-de-cauberg",
+ "plaats": "Valkenburg a/d Geul",
+ "ligging": "op de Cauberg in Zuid-Limburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-27",
+ "aangevuld": "2026-12-27",
+ "samenvatting": "Landal Kasteeldomein De Cauberg ligt boven op de Cauberg in het Limburgse heuvelland, binnen vijf minuten van het centrum van Valkenburg. Op het park zijn een restaurant, een speeltuin en een bikepark. Wellnesscentrum Thermae 2000 ligt direct naast het park.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "zee": false,
+  "wellness": true,
+  "restaurant": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Honden welkom",
+   "uitleg": "Op het park hou je de hond aangelijnd, tenzij anders wordt aangegeven.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Fietsers",
+   "oordeel": "Bikepark en route",
+   "uitleg": "Bikepark en bewegwijzerde mountainbikeroute van 30,5 kilometer vanaf het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Dichtbij Valkenburg",
+   "uitleg": "Binnen vijf minuten sta je in het historische centrum van Valkenburg.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Zwemmen",
+   "oordeel": "Zwemmen elders",
+   "uitleg": "Gratis zwemmen in Maastricht in de schoolvakanties, 10 minuten rijden.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwemmen",
+   "Zwembad Geusseltbad in Maastricht ligt 10 minuten rijden van het park. Entreekaarten zijn verkrijgbaar bij de receptie van het park."
+  ],
+  [
+   "Voor kinderen",
+   "Speeltuin, glijbaan en een speel-/sportveld op het park. Ook is er een digitale speurtocht met de Landal Adventure app."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park hou je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant De Zoete Zoen, een bar en een zonneterras op het park. Ook is er een ontbijtservice, broodjesservice, barbecueservice en vlaaienservice."
+  ],
+  [
+   "Boodschappen",
+   "Minishop op het park en een boodschappenservice."
+  ],
+  [
+   "Bikepark",
+   "Bikepark met scherpe bochten, houten vlonders, hoge jumps en een skills-parcours, direct aan de bewegwijzerde mountainbikeroute van 30,5 km."
+  ],
+  [
+   "Adres",
+   "6301 BT Valkenburg a/d Geul"
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Geusseltbad",
+   "Gratis tijdens de Nederlandse schoolvakanties, met beperkte beschikbaarheid."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Thermae 2000",
+   "Als gast van het park krijg je korting op de entree."
+  ]
+ ],
+ "kosten_toelichting": "Fiets- en activiteitenreserveringen verlopen via externe partijen, niet rechtstreeks via het park.",
+ "huisjes": [
+  [
+   "Familievilla",
+   "Ruime familievilla."
+  ],
+  [
+   "Gamevilla",
+   "Villa waar kinderen zich vermaken met tafelvoetbal en een spelcomputer."
+  ],
+  [
+   "Extra luxe accommodatie",
+   "Met een sauna of jacuzzi om in te ontspannen."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Centrum Valkenburg",
+   "binnen vijf minuten"
+  ],
+  [
+   "Kasteelruïne Valkenburg",
+   "1 km"
+  ],
+  [
+   "Maastricht",
+   "11 km"
+  ],
+  [
+   "Zwemparadijs Mosaqua",
+   "11 km"
+  ],
+  [
+   "Geusseltbad Maastricht",
+   "10 minuten rijden"
+  ],
+  [
+   "GaiaZOO",
+   "25 km"
+  ]
+ ],
+ "lat": 50.85819,
+ "lon": 5.82443,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Tijdens de Nederlandse schoolvakanties kunnen gasten gratis zwemmen bij zwembad Geusseltbad in Maastricht, 10 minuten rijden van het park. Entreekaarten zijn verkrijgbaar bij de receptie. De beschikbaarheid is beperkt.</p><p>Subtropisch zwemparadijs Mosaqua ligt 11 km van het park. Volgens Landal heeft het binnen- en buitenzwembaden, glijbanen en een wildwaterbaan.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanaf het park wandel of fiets je de heuvels in. Het historische centrum van Valkenburg ligt binnen vijf minuten, de mergelgrotten liggen op loopafstand. De Kasteelruïne en Attractiepark Kabelbaan Valkenburg liggen op 1 km van het park.</p><p>Maastricht ligt 11 km van het park, Aken 26 km en het Drielandenpunt 31 km. Wellnesscentrum Thermae 2000 ligt direct naast het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Kasteeldomein De Cauberg in Valkenburg a/d Geul",
+   "url": "https://www.landal.nl/parken/kasteeldomein-de-cauberg",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de omgeving van Kasteeldomein De Cauberg",
+   "url": "https://www.landal.nl/parken/kasteeldomein-de-cauberg/omgeving",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Kasteeldomein De Cauberg adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/kasteeldomein-de-cauberg/praktische-info",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Kasteeldomein De Cauberg",
+   "url": "https://www.landal.nl/parken/kasteeldomein-de-cauberg/op-en-rond-het-park",
+   "bekeken": "2026-12-27"
+  }
+ ]
 }

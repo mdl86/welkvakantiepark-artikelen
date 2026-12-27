@@ -1,9 +1,174 @@
 {
  "slug": "hof-domburg",
  "naam": "Hof Domburg",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/hof-domburg"
+ "website": "https://www.landal.nl/parken/hof-domburg",
+ "plaats": "Domburg",
+ "ligging": "aan het strand van Domburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-27",
+ "aangevuld": "2026-12-27",
+ "samenvatting": "Hof Domburg ligt in Domburg, met strand Noordduine op 408m en het centrum van Domburg op 804m. Het zwembad op het park is door een brand in 2025 gesloten.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "wellness": false,
+  "hond": "deels",
+  "zee": true,
+  "binnenspeeltuin": true,
+  "restaurant": true
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Kids Club, indoorspeeltuin en lasergamen op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Strand Noordduine ligt op 408m, het centrum van Domburg op 804m.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren mogen mee, maar niet in alle accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Zwemmen",
+   "oordeel": "Zwembad gesloten",
+   "uitleg": "Zwembad De Parel is dicht; zwemmen kan bij Beach Resort Kamperland.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Zwembad De Parel is door een brand in 2025 tot nader order gesloten. Ook de wellness en de bowling zijn dicht.",
+   "nee"
+  ],
+  [
+   "Buiten spelen",
+   "Buitenspeeltuin op het centrumplein om te klimmen en klauteren. Op warme dagen is er de Playfountain, een waterspeelplek met fonteinen, vanaf 10.00 uur tot het sluiten van de restaurants."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Kids Club, indoorspeeltuin en lasergamen."
+  ],
+  [
+   "Eten",
+   "Snackbar, pizzeria en Brasserie 't Speelkwartier."
+  ],
+  [
+   "Snackbar",
+   "Bestellen gaat via de orderkiosk. Betalen kan alleen met pinpas of mobiel."
+  ],
+  [
+   "Sport en spel",
+   "Biljarttafel, verschillende sportvelden, tennis en minigolf. Vlakbij het park ligt een golfbaan, waar je vanaf het park heen wandelt."
+  ],
+  [
+   "Adres",
+   "4357 RD Domburg"
+  ]
+ ],
+ "kosten": [
+  [
+   "Zwembad Kamperland",
+   "Gasten van Hof Domburg zwemmen gratis in het zwembad van Beach Resort Kamperland, in de buurt."
+  ],
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in de restaurants op dit Landal-park."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Fiets en minigolf",
+   "Je kunt op het park een fiets huren, en een stick en een bal voor minigolf."
+  ],
+  [
+   "Eindschoonmaak",
+   "Je maakt de accommodatie zelf schoon of boekt een eindschoonmaak bij."
+  ]
+ ],
+ "kosten_toelichting": "Bedragen voor huisjes, fietshuur, minigolf en eindschoonmaak zijn niet bekend.",
+ "huisjes": [
+  [
+   "Campingplaats",
+   "Op het park zijn ook campingplekken. Die boek je via www.landalcamping.nl."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand Noordduine",
+   "408m"
+  ],
+  [
+   "Domburg",
+   "804m"
+  ],
+  [
+   "Polderhuis Westkapelle",
+   "5 km"
+  ],
+  [
+   "Middelburg",
+   "11 km"
+  ],
+  [
+   "Watersportcentrum Schotsman",
+   "11 km"
+  ],
+  [
+   "Mini Mundi",
+   "13 km"
+  ]
+ ],
+ "lat": 51.55904,
+ "lon": 3.48993,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Door een brand in 2025 zijn zwembad De Parel, de wellness en de bowling tot nader order gesloten.</p><p>Gasten kunnen gratis zwemmen in het zwembad van Beach Resort Kamperland in de buurt. Zwemlessen die voorheen in De Parel waren, zijn naar dat zwembad verplaatst.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand Noordduine ligt op 408m van het park en het centrum van Domburg op 804m. Domburg bereik je te voet. Op het park huur je een fiets om door de duinen te fietsen.</p><p>Middelburg ligt op 11 km. Daar vind je het Zeeuws Museum. Verder ligt Mini Mundi op 13 km, Watersportcentrum Schotsman op 11 km en het Polderhuis Westkapelle, een dijk- en oorlogsmuseum, op 5 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Hof Domburg",
+   "url": "https://www.landal.nl/parken/hof-domburg",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de omgeving van Hof Domburg",
+   "url": "https://www.landal.nl/parken/hof-domburg/omgeving",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Hof Domburg adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/hof-domburg/praktische-info",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Faciliteiten op Hof Domburg",
+   "url": "https://www.landal.nl/parken/hof-domburg/op-en-rond-het-park",
+   "bekeken": "2026-12-27"
+  }
+ ]
 }

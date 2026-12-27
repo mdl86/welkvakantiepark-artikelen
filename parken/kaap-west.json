@@ -1,10 +1,153 @@
 {
  "slug": "kaap-west",
  "naam": "Kaap West",
- "plaats": "West-Terschelling",
  "provincie": "friesland",
- "status": "basis",
  "eiland": true,
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/kaap-west"
+ "website": "https://www.landal.nl/parken/kaap-west",
+ "plaats": "West-Terschelling",
+ "ligging": "aan de Noordsvaarder op Terschelling",
+ "status": "volledig",
+ "nagekeken": "2026-12-27",
+ "aangevuld": "2026-12-27",
+ "samenvatting": "Landal Kaap West is een appartementencomplex aan natuurgebied de Noordsvaarder op Terschelling. Het dorp West-Terschelling bereik je te voet. Huisdieren zijn niet toegestaan.",
+ "voorzieningen": {
+  "hond": "nee",
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Niet welkom",
+   "uitleg": "Het is een huisdiervrij park; huisdieren zijn niet toegestaan.",
+   "toon": "nee"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad in de buurt",
+   "uitleg": "Zwembad De Dôbe ligt in de buurt van het park, met glijbaan en bubbelbad.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel te doen",
+   "uitleg": "Kabouterpad, zelfpluktuin en baby- en peuterbad in zwembad De Dôbe.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Duinen en heide",
+   "uitleg": "Het park ligt aan de Noordsvaarder met duinen, heide en wandelroutes.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "8881 AG West-Terschelling"
+  ],
+  [
+   "Zwembad in de buurt",
+   "Zwembad De Dôbe ligt in de buurt van het park, met een glijbaan en een bubbelbad."
+  ],
+  [
+   "Voor de kleinsten",
+   "Zwembad De Dôbe heeft een apart baby- en peuterbad. Op het eiland zijn een Kabouterpad en een zelfpluktuin."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn niet toegestaan; dit is een huisdiervrij park.",
+   "nee"
+  ],
+  [
+   "Overtocht",
+   "Met de boot van Harlingen naar West-Terschelling; reserveren kan bij Rederij Doeksen."
+  ],
+  [
+   "Aankomst",
+   "Meld je bij aankomst bij de receptie; daar krijg je de sleutel van je accommodatie."
+  ],
+  [
+   "Parkeren",
+   "Bij het appartementencomplex is een beperkt aantal parkeerplaatsen, voor wie een bootticket met auto heeft."
+  ],
+  [
+   "Elektrisch laden",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Parkeren Harlingen",
+   "Parkeren in een parkeergarage in Harlingen op het vasteland kost geld."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Natuurgebied de Noordsvaarder",
+   "2,5 km"
+  ],
+  [
+   "Bunker Museum Terschelling",
+   "2,5 km"
+  ],
+  [
+   "Eco Safari",
+   "6 km"
+  ],
+  [
+   "Midsland",
+   "6,5 km"
+  ],
+  [
+   "Wrakkenmuseum Formerum",
+   "8,5 km"
+  ],
+  [
+   "Kaapsduin",
+   "13 km"
+  ]
+ ],
+ "lat": 53.35823,
+ "lon": 5.21301,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Bij slecht weer kun je met de fiets naar zwembad De Dôbe, in de buurt van het park. Daar zijn een glijbaan en een bubbelbad voor de ouders.</p><p>De allerkleinsten kunnen in een apart baby- en peuterbad terecht.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan de Noordsvaarder, een natuurgebied met duinen, heide en grote zandvlaktes. Het dorp West-Terschelling met de haven, cafeetjes, restaurants en winkeltjes bereik je te voet.</p><p>Op het eiland kun je wandelen, fietsen, wadlopen en zeehonden spotten op een zeehondentocht. Musea in de buurt zijn onder meer het Bunker Museum (2,5 km), het Wrakkenmuseum in Formerum (8,5 km) en Museum 't Behouden Huys.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Strandappartementen Kaap West in West-Terschelling",
+   "url": "https://www.landal.nl/parken/kaap-west",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de omgeving van Kaap West",
+   "url": "https://www.landal.nl/parken/kaap-west/omgeving",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Kaap West adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/kaap-west/praktische-info",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Kaap West",
+   "url": "https://www.landal.nl/parken/kaap-west/op-en-rond-het-park",
+   "bekeken": "2026-12-27"
+  }
+ ]
 }

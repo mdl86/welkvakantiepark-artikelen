@@ -1,9 +1,180 @@
 {
  "slug": "hoog-vaals",
  "naam": "Hoog Vaals",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/hoog-vaals"
+ "website": "https://www.landal.nl/parken/hoog-vaals",
+ "plaats": "Vaals",
+ "ligging": "in het heuvelland van Zuid-Limburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-27",
+ "aangevuld": "2026-12-27",
+ "samenvatting": "Landal Hoog Vaals is een gezinspark in de heuvels van Zuid-Limburg, aan de voet van de Vaalserberg. Het heeft een overdekt zwembad met 50 meter lange glijbaan, een peuterbad, een indoorspeelparadijs en een activiteitenhal voor kinderen vanaf 10 jaar.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "tieners": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en ballenbak",
+   "uitleg": "Er is een peuterbad, en het indoorspeelparadijs heeft een ballenbak voor de kleintjes.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Tieners",
+   "oordeel": "Eigen activiteitenhal",
+   "uitleg": "De NXT LVL-hal is voor kinderen van 10 jaar en ouder, met lasergamen en Freedom Gaming.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Overdekt zwembad, activiteitenhal, bowlingbanen en indoorspeelparadijs.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels mogelijk",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een 50 meter lange glijbaan, bubbelbad, stroomversnelling en ligweide."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, en een indoorspeelparadijs met ballenbak, airtrampoline en mega LEGO-blokken."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Brasserie met terras, een snackbar met snacks en afhaalmaaltijden, en pizza om af te halen in het restaurant."
+  ],
+  [
+   "Boodschappen",
+   "Boodschappen haal je bij de ParkShop op het park."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park huur je onder meer kinderfietsen, e-bikes, mountainbikes en fietsen met kinderzitje."
+  ],
+  [
+   "Adres",
+   "6291 DC Vaals"
+  ],
+  [
+   "Autovrij park",
+   "De auto mag alleen bij aankomst en vertrek op het park voor het laden en lossen. Parkeren kan op de centrale parkeerplaats."
+  ],
+  [
+   "Heuvelachtig",
+   "Veel parkpaden worden onderbroken door trappen en steilere stukken.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het restaurant."
+  ],
+  [
+   "Openbaar vervoer",
+   "In de zomer en het najaar van 2026 reis je gratis met de bussen en treinen van Arriva door Zuid-Limburg."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
+  ],
+  [
+   "Visvijver",
+   "Vissen in de visvijver is tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Voor de wasserette en de visvijver betaal je extra. Bedragen zijn hier niet genoemd.",
+ "huisjes": [
+  [
+   "Vakantiehuis",
+   "Huisjes tussen de heuvels met uitzicht over het groene landschap."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Drielandenpunt",
+   "4 km"
+  ],
+  [
+   "Aken",
+   "7 km"
+  ],
+  [
+   "GaiaZOO",
+   "11 km"
+  ],
+  [
+   "Snowworld Landgraaf",
+   "11 km"
+  ],
+  [
+   "Steenkolenmijn Valkenburg",
+   "16 km"
+  ],
+  [
+   "Kasteelruïne Valkenburg",
+   "20 km"
+  ]
+ ],
+ "lat": 50.77367,
+ "lon": 6.0033,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het zwembad is overdekt en heeft een 50 meter lange glijbaan, een stroomversnelling, een bubbelbad en een ligweide. De kleintjes kunnen in het peuterbad terecht.</p><p>Er is ook een indoorspeelparadijs met ballenbak en airtrampoline.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in het heuvellandschap van Zuid-Limburg, aan de voet van de Vaalserberg. Het Drielandenpunt is 4 km van het park, Aken 7 km en GaiaZOO 11 km. Het 90 km lange Krijtlandpad loopt over het park, en fietsen huur je op het park.</p><p>Volgens Landal ligt de outdoor kartbaan van Vaals op loopafstand.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Hoog Vaals in Vaals",
+   "url": "https://www.landal.nl/parken/hoog-vaals",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de omgeving van Hoog Vaals",
+   "url": "https://www.landal.nl/parken/hoog-vaals/omgeving",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Hoog Vaals adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/hoog-vaals/praktische-info",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Hoog Vaals",
+   "url": "https://www.landal.nl/parken/hoog-vaals/op-en-rond-het-park",
+   "bekeken": "2026-12-27"
+  }
+ ]
 }

@@ -1,9 +1,177 @@
 {
  "slug": "kustpark-egmond-aan-zee",
  "naam": "Kustpark Egmond aan Zee",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/kustpark-egmond-aan-zee"
+ "website": "https://www.landal.nl/parken/kustpark-egmond-aan-zee",
+ "plaats": "Egmond aan Zee",
+ "ligging": "midden in de duinen, bij zee",
+ "status": "volledig",
+ "nagekeken": "2026-12-27",
+ "aangevuld": "2026-12-27",
+ "samenvatting": "Chaletpark midden in de duinen van Egmond aan Zee, met een openluchtzwembad, een spraypark, een restaurant en het strand op 2 km.",
+ "voorzieningen": {
+  "zwembad": "buiten",
+  "hond": "deels",
+  "bos": false,
+  "zee": true,
+  "restaurant": true
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel speelplekken",
+   "uitleg": "Speeltuinen, sportveld en kinderactiviteiten in mei-, herfst- en zomervakantie.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aangelijnd",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; hond aanlijnen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Strand",
+   "oordeel": "Strand op 2 km",
+   "uitleg": "Het strand van Egmond aan Zee ligt 2 km van het park; je wandelt er naartoe.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Waterpret",
+   "oordeel": "Buiten zwemmen",
+   "uitleg": "Verwarmd openluchtzwembad en een spraypark met interactieve waterstralen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Openluchtzwembad, geopend van april t/m medio september."
+  ],
+  [
+   "Spraypark",
+   "Spraypark met interactieve waterstralen waar kinderen kunnen spetteren en spelen."
+  ],
+  [
+   "Speelplekken",
+   "Meerdere speeltuinen en een sportveld voor voetbal, hockey, basketbal of volleybal."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant met terras (3-gangenmenu, koffie met iets lekkers), snackbar in het centrumgebouw en afhaalopties om in de chalet te eten."
+  ],
+  [
+   "Adres",
+   "1931 AV Egmond aan Zee"
+  ],
+  [
+   "Aankomst",
+   "Op campingplaatsen ben je vanaf 13.00 uur welkom. Je opent je accommodatie met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Auto en parkeren",
+   "Het park is gedeeltelijk autovrij. Bagage breng je met een bagagekar vanaf de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen met versnellingen en e-bikes zijn op het park te huur."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
+  ],
+  [
+   "Eindschoonmaak",
+   "Zelf schoonmaken of een eindschoonmaak bijboeken in de Mijn Boekingen-omgeving."
+  ]
+ ],
+ "kosten_toelichting": "Bedragen voor het verblijf, fietshuur, wasserette, eindschoonmaak en een hond zijn niet bekend. Kijk voor actuele prijzen bij het boeken op de website van Landal.",
+ "huisjes": [
+  [
+   "Chalet",
+   "Met vaatwasser, eigen badkamer, buitenruimte en openslaande deuren."
+  ],
+  [
+   "Campingplaats",
+   "Boeken kan via de Landal Camping-parkpagina van dit park."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand Egmond aan Zee",
+   "2 km"
+  ],
+  [
+   "Kaasmarkt Alkmaar",
+   "10 km"
+  ],
+  [
+   "Kunstenaarsdorp Bergen",
+   "12 km"
+  ],
+  [
+   "Schoorlse Duinen",
+   "24 km"
+  ],
+  [
+   "Zaanse Schans",
+   "26 km"
+  ],
+  [
+   "Amsterdam",
+   "45 km"
+  ]
+ ],
+ "lat": 52.62184,
+ "lon": 4.63747,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park ligt een verwarmd openluchtzwembad. Volgens Landal is het geopend van april t/m medio september, dus je kunt er al vroeg in het seizoen baantjes trekken.</p><p>Kinderen kunnen ook naar het spraypark, waar ze met interactieve waterstralen spetteren en spelen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in de duinen, die je te voet en per fiets in kunt. Het strand van Egmond aan Zee ligt op 2 km. Volgens Landal is het breed en schoon, en wandel je er met een bolderkar vol spelletjes naartoe.</p><p>Voor een uitje liggen de Kaasmarkt in Alkmaar (10 km), het kunstenaarsdorp Bergen (12 km), de Schoorlse Duinen (24 km), de Zaanse Schans (26 km) en Amsterdam (45 km) binnen bereik.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Kustpark Egmond aan Zee",
+   "url": "https://www.landal.nl/parken/kustpark-egmond-aan-zee",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de omgeving van Kustpark Egmond aan Zee",
+   "url": "https://www.landal.nl/parken/kustpark-egmond-aan-zee/omgeving",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Kustpark Egmond aan Zee adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/kustpark-egmond-aan-zee/praktische-info",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Faciliteiten op Kustpark Egmond aan Zee",
+   "url": "https://www.landal.nl/parken/kustpark-egmond-aan-zee/op-en-rond-het-park",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Kustpark Egmond aan Zee: prijzen en beschikbaarheid",
+   "url": "https://www.landal.nl/parken/kustpark-egmond-aan-zee/prijzen-en-beschikbaarheid",
+   "bekeken": "2026-12-27"
+  }
+ ]
 }

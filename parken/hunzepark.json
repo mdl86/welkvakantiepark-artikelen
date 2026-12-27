@@ -1,9 +1,180 @@
 {
  "slug": "hunzepark",
  "naam": "Hunzepark",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/hunzepark"
+ "website": "https://www.landal.nl/parken/hunzepark",
+ "plaats": "Gasselternijveen",
+ "ligging": "midden op de Drentse Hondsrug",
+ "status": "volledig",
+ "nagekeken": "2026-12-27",
+ "aangevuld": "2026-12-27",
+ "samenvatting": "Hunzepark ligt midden op de Drentse Hondsrug bij Gasselternijveen, met een verwarmd openluchtzwembad en een recreatieplas om te kanoën en te vissen. Je verblijft in een chalet, glampingtent of vrijstaande villa aan het water.",
+ "voorzieningen": {
+  "zwembad": "buiten",
+  "glijbaan": true,
+  "hond": "deels",
+  "water": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Zwemmen",
+   "oordeel": "Ook in de winter",
+   "uitleg": "Buitenbad is in de winter dicht; het overdekte bad op Hunzedal is gratis",
+   "toon": "matig"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren zijn welkom, maar niet in de accommodaties op het villapark",
+   "toon": "matig"
+  },
+  {
+   "voor": "Actief",
+   "oordeel": "Veel buitenpret",
+   "uitleg": "Gratis kano, supboard en waterfiets; ook tennis, beachvolleybal en vissen",
+   "toon": "goed"
+  },
+  {
+   "voor": "Fietsen",
+   "oordeel": "Routes vanaf het park",
+   "uitleg": "Direct routes door de Hondsrug langs vennetjes, grafheuvels en hunebedden",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Buitenzwembad",
+   "Verwarmd openluchtzwembad met duikplank, familieglijbaan en ligweide."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park; je houdt je hond aangelijnd, tenzij anders aangegeven. Op het villapark zijn huisdieren in de accommodaties niet toegestaan."
+  ],
+  [
+   "Eten en drinken",
+   "Voor een snack of drankje kun je terecht bij het HunzeCafé."
+  ],
+  [
+   "Spelen",
+   "Speeltuin en speeltoestellen voor kinderen."
+  ],
+  [
+   "Sport en spel",
+   "Beachvolleybal, tafeltennis en vissen. Een tennisbaan reserveer je bij de receptie; neem je eigen racket en ballen mee."
+  ],
+  [
+   "Recreatieplas",
+   "Op het park ligt een recreatieplas om te vissen of te kanoën."
+  ],
+  [
+   "Autovrij",
+   "Je auto is op het park alleen toegestaan bij aankomst en vertrek om bagage in of uit te laden. Tussendoor parkeer je op de centrale parkeerplaats; op het villapark mag je bij de villa parkeren."
+  ],
+  [
+   "Laadstations",
+   "Op het park staan laadstations voor elektrische auto's; een aantal accommodaties heeft een eigen laadstation."
+  ],
+  [
+   "Adres",
+   "9514 BW Gasselternijveen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kano, supboard, waterfiets",
+   "Gratis te huur."
+  ],
+  [
+   "Overdekt zwembad Hunzedal",
+   "Als gast van het park zwem je gratis in het overdekte zwemparadijs op Vakantiepark Hunzedal."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Eindschoonmaak kun je bijboeken en fietsen huur je op het park. Bedragen daarvoor en de prijzen van de verblijven zijn niet vermeld.",
+ "huisjes": [
+  [
+   "Chalet",
+   "Ruime chalet voor wie de natuur in wil."
+  ],
+  [
+   "Glampingtent",
+   "Unieke glampingtent."
+  ],
+  [
+   "Vrijstaande villa aan het water",
+   "Luxere optie: een vrijstaande villa aan het water."
+  ],
+  [
+   "Groepsverblijf",
+   "Voor een groter gezelschap zijn er groepsverblijven."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Drouwenerzand",
+   "4 km"
+  ],
+  [
+   "Hunebedcentrum Borger",
+   "6 km"
+  ],
+  [
+   "Boomkroonpad",
+   "7 km"
+  ],
+  [
+   "WILDLANDS Adventure Zoo Emmen",
+   "22 km"
+  ],
+  [
+   "Groningen",
+   "32 km"
+  ],
+  [
+   "Plopsaland Indoor Coevorden",
+   "34 km"
+  ]
+ ],
+ "lat": 52.98233,
+ "lon": 6.83469,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park ligt een verwarmd openluchtzwembad. Je kunt van de duikplank springen, baantjes trekken, van de familieglijbaan glijden of zonnen op de ligweide.</p><p>In de winter is het openluchtzwembad gesloten. Als gast van het park zwem je dan gratis in het overdekte zwemparadijs op Vakantiepark Hunzedal.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Hunzepark ligt midden op de Drentse Hondsrug, volgens Landal het enige geopark van Nederland. Vanaf het park heb je direct toegang tot wandel- en fietsroutes langs vennetjes, grafheuvels en hunebedden. Het Boomkroonpad (7 km) is 125 meter lang en loopt tot 22,5 meter hoogte.</p><p>Voor een dagje uit zijn er onder meer Drouwenerzand (4 km), het Hunebedcentrum in Borger (6 km), WILDLANDS Adventure Zoo Emmen (22 km) en de stad Groningen (32 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Hunzepark",
+   "url": "https://www.landal.nl/parken/hunzepark",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Ontdek de omgeving van Hunzepark",
+   "url": "https://www.landal.nl/parken/hunzepark/omgeving",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Hunzepark adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/hunzepark/praktische-info",
+   "bekeken": "2026-12-27"
+  },
+  {
+   "naam": "Faciliteiten op Hunzepark",
+   "url": "https://www.landal.nl/parken/hunzepark/op-en-rond-het-park",
+   "bekeken": "2026-12-27"
+  }
+ ]
 }
