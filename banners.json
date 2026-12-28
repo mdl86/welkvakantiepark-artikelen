@@ -1,0 +1,40 @@
+[
+ {
+  "programma_id": 11126,
+  "advertentie_id": 1877794,
+  "vorm": "blok",
+  "link": "https://lt45.net/c/?si=11126&li=1877794&wi=461869&ws=homepage",
+  "beeld": "https://static-dscn.net/11126/1877794/?wi=461869&ws=homepage",
+  "breedte": 300,
+  "hoogte": 250,
+  "bijgewerkt": "2025-07-17 13:33:29",
+  "programma": "Bungalow.Net",
+  "artikelen": {
+   "bijkomende-kosten-vakantiepark": 8,
+   "subtropisch-zwembad-met-peuter": 8,
+   "toeristenbelasting-vakantiepark": 10,
+   "vakantiepark-annuleren": 9,
+   "voorjaarsvakantie-vakantiepark": 10
+  },
+  "gewicht": 1
+ },
+ {
+  "programma_id": 11126,
+  "advertentie_id": 1877799,
+  "vorm": "breed",
+  "link": "https://lt45.net/c/?si=11126&li=1877799&wi=461869&ws=homepage",
+  "beeld": "https://static-dscn.net/11126/1877799/?wi=461869&ws=homepage",
+  "breedte": 970,
+  "hoogte": 90,
+  "bijgewerkt": "2025-07-17 13:33:29",
+  "programma": "Bungalow.Net",
+  "artikelen": {
+   "bijkomende-kosten-vakantiepark": 8,
+   "subtropisch-zwembad-met-peuter": 8,
+   "toeristenbelasting-vakantiepark": 10,
+   "vakantiepark-annuleren": 9,
+   "voorjaarsvakantie-vakantiepark": 10
+  },
+  "gewicht": 1
+ }
+]
