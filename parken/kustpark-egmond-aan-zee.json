@@ -26,9 +26,9 @@
   },
   {
    "voor": "Hond",
-   "oordeel": "Welkom, aangelijnd",
+   "oordeel": "Welkom, niet overal",
    "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; hond aanlijnen.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Strand",
@@ -79,12 +79,6 @@
   [
    "Fietsverhuur",
    "Fietsen met versnellingen en e-bikes zijn op het park te huur."
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis op het hele park."
   ],
   [
    "Wasserette",
@@ -95,7 +89,13 @@
    "Zelf schoonmaken of een eindschoonmaak bijboeken in de Mijn Boekingen-omgeving."
   ]
  ],
- "kosten_toelichting": "Bedragen voor het verblijf, fietshuur, wasserette, eindschoonmaak en een hond zijn niet bekend. Kijk voor actuele prijzen bij het boeken op de website van Landal.",
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "De wasserette, fietshuur en een eindschoonmaak betaal je apart.",
  "huisjes": [
   [
    "Chalet",
@@ -103,7 +103,7 @@
   ],
   [
    "Campingplaats",
-   "Boeken kan via de Landal Camping-parkpagina van dit park."
+   "Er zijn ook kampeerplekken."
   ]
  ],
  "afstanden": [
@@ -139,7 +139,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Op het park ligt een verwarmd openluchtzwembad. Volgens Landal is het geopend van april t/m medio september, dus je kunt er al vroeg in het seizoen baantjes trekken.</p><p>Kinderen kunnen ook naar het spraypark, waar ze met interactieve waterstralen spetteren en spelen.</p>"
+   "tekst": "<p>Op het park ligt een verwarmd openluchtzwembad. Het is open van april t/m medio september, dus je kunt er al vroeg in het seizoen baantjes trekken.</p><p>Kinderen kunnen ook naar het spraypark, waar ze met interactieve waterstralen spetteren en spelen.</p>"
   },
   {
    "titel": "Omgeving",

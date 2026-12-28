@@ -55,7 +55,7 @@
   ],
   [
    "Beachbar",
-   "Cocktails, fingerfood en (soft)ijs. Vanaf 29 september gesloten vanwege het winterseizoen."
+   "Cocktails, fingerfood en (soft)ijs. In het winterseizoen gesloten."
   ],
   [
    "Avonturen eiland",
@@ -85,12 +85,6 @@
    "Aanbouw",
    "Het park is nog (deels) in aanbouw, dus op sommige plekken kunnen werkzaamheden zijn.",
    "nee"
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis wifi in alle accommodaties."
   ],
   [
    "Ontbijtservice",
@@ -101,11 +95,17 @@
    "Fietsen en trapkarren huur je op het park."
   ]
  ],
- "kosten_toelichting": "Prijzen van verblijf, kosten voor huisdieren en andere bijkomende kosten zijn niet bekend. Vraag die na voordat je boekt.",
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Ontbijtbroodjes en fietshuur betaal je apart.",
  "huisjes": [
   [
    "Lodge",
-   "Met Nespresso-apparaat; koffiecups zijn verkrijgbaar via de receptie en Restaurant Lago."
+   "Lodge met onder meer een Nespresso-apparaat."
   ]
  ],
  "afstanden": [

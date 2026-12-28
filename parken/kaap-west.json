@@ -10,7 +10,7 @@
  "status": "volledig",
  "nagekeken": "2026-12-27",
  "aangevuld": "2026-12-27",
- "samenvatting": "Landal Kaap West is een appartementencomplex aan natuurgebied de Noordsvaarder op Terschelling. Het dorp West-Terschelling bereik je te voet. Huisdieren zijn niet toegestaan.",
+ "samenvatting": "Landal Kaap West is een appartementencomplex vlak bij natuurgebied de Noordsvaarder op Terschelling. Het dorp West-Terschelling bereik je te voet. Huisdieren zijn niet toegestaan.",
  "voorzieningen": {
   "hond": "nee",
   "zee": true
@@ -37,7 +37,7 @@
   {
    "voor": "Natuur",
    "oordeel": "Duinen en heide",
-   "uitleg": "Het park ligt aan de Noordsvaarder met duinen, heide en wandelroutes.",
+   "uitleg": "Het park ligt vlak bij de Noordsvaarder met duinen, heide en wandelroutes.",
    "toon": "goed"
   }
  ],
@@ -75,16 +75,16 @@
    "Elektrisch laden",
    "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
    "nee"
+  ],
+  [
+   "Parkeren Harlingen",
+   "Parkeren in een parkeergarage in Harlingen op het vasteland kost geld."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Parkeren Harlingen",
-   "Parkeren in een parkeergarage in Harlingen op het vasteland kost geld."
   ]
  ],
  "afstanden": [
@@ -125,7 +125,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt aan de Noordsvaarder, een natuurgebied met duinen, heide en grote zandvlaktes. Het dorp West-Terschelling met de haven, cafeetjes, restaurants en winkeltjes bereik je te voet.</p><p>Op het eiland kun je wandelen, fietsen, wadlopen en zeehonden spotten op een zeehondentocht. Musea in de buurt zijn onder meer het Bunker Museum (2,5 km), het Wrakkenmuseum in Formerum (8,5 km) en Museum 't Behouden Huys.</p>"
+   "tekst": "<p>Het park ligt vlak bij de Noordsvaarder, een natuurgebied met duinen, heide en grote zandvlaktes. Het dorp West-Terschelling met de haven, cafeetjes, restaurants en winkeltjes bereik je te voet.</p><p>Op het eiland kun je wandelen, fietsen, wadlopen en zeehonden spotten op een zeehondentocht. Musea in de buurt zijn onder meer het Bunker Museum (2,5 km), het Wrakkenmuseum in Formerum (8,5 km) en Museum 't Behouden Huys.</p>"
   }
  ],
  "bronnen": [

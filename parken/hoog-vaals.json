@@ -83,20 +83,6 @@
    "Heuvelachtig",
    "Veel parkpaden worden onderbroken door trappen en steilere stukken.",
    "nee"
-  ]
- ],
- "kosten": [
-  [
-   "Kids eten gratis",
-   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het restaurant."
-  ],
-  [
-   "Openbaar vervoer",
-   "In de zomer en het najaar van 2026 reis je gratis met de bussen en treinen van Arriva door Zuid-Limburg."
-  ],
-  [
-   "Wifi",
-   "Gratis wifi op het hele park."
   ],
   [
    "Wasserette",
@@ -107,13 +93,18 @@
    "Vissen in de visvijver is tegen betaling."
   ]
  ],
- "kosten_toelichting": "Voor de wasserette en de visvijver betaal je extra. Bedragen zijn hier niet genoemd.",
- "huisjes": [
+ "kosten": [
   [
-   "Vakantiehuis",
-   "Huisjes tussen de heuvels met uitzicht over het groene landschap."
+   "Kids eten gratis",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het restaurant."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
   ]
  ],
+ "kosten_toelichting": "De wasserette en het vissen in de visvijver betaal je apart.",
+ "huisjes": null,
  "afstanden": [
   [
    "Drielandenpunt",
@@ -152,7 +143,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt in het heuvellandschap van Zuid-Limburg, aan de voet van de Vaalserberg. Het Drielandenpunt is 4 km van het park, Aken 7 km en GaiaZOO 11 km. Het 90 km lange Krijtlandpad loopt over het park, en fietsen huur je op het park.</p><p>Volgens Landal ligt de outdoor kartbaan van Vaals op loopafstand.</p>"
+   "tekst": "<p>Het park ligt in het heuvellandschap van Zuid-Limburg, aan de voet van de Vaalserberg. Het Drielandenpunt is 4 km van het park, Aken 7 km en GaiaZOO 11 km. Het 90 km lange Krijtlandpad loopt over het park, en fietsen huur je op het park.</p><p>De outdoor kartbaan van Vaals ligt op loopafstand.</p>"
   }
  ],
  "bronnen": [

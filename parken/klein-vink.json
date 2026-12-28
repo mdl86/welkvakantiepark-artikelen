@@ -74,6 +74,10 @@
   [
    "Adres",
    "5944 EX Arcen"
+  ],
+  [
+   "Thermaalbad Arcen",
+   "Ligt op het park. Op Résidence Klein Vink ben je elke dag 2,5 uur gratis welkom, in Parkhotel Bad Arcen elke dag gratis. Op het gewone vakantiepark boek je toegang bij."
   ]
  ],
  "kosten": [
@@ -84,10 +88,6 @@
   [
    "Kinderen eten gratis",
    "Tijdens de zomervakantie dineren kinderen tot en met 10 jaar gratis op het park."
-  ],
-  [
-   "Thermaalbad Arcen",
-   "Gasten van Parkhotel Bad Arcen hebben dagelijks gratis toegang. Op Résidence Klein Vink ben je elke dag 2,5 uur gratis welkom. Gasten van vakantiepark Klein Vink kunnen toegang bijboeken."
   ]
  ],
  "huisjes": [
@@ -101,7 +101,7 @@
   ],
   [
    "Campingplaats",
-   "Boeken via de aparte Camping-pagina van het park."
+   "Er zijn ook kampeerplekken."
   ]
  ],
  "afstanden": [
@@ -167,5 +167,6 @@
    "url": "https://www.landal.nl/parken/klein-vink/prijzen-en-beschikbaarheid",
    "bekeken": "2026-12-27"
   }
- ]
+ ],
+ "kosten_toelichting": "Toegang tot Thermaalbad Arcen betaal je apart als je op het gewone vakantiepark verblijft."
 }

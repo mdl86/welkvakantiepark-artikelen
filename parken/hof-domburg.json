@@ -77,6 +77,14 @@
   [
    "Adres",
    "4357 RD Domburg"
+  ],
+  [
+   "Fiets en minigolf",
+   "Je kunt op het park een fiets huren, en een stick en een bal voor minigolf."
+  ],
+  [
+   "Eindschoonmaak",
+   "Je maakt de accommodatie zelf schoon of boekt een eindschoonmaak bij."
   ]
  ],
  "kosten": [
@@ -91,21 +99,13 @@
   [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Fiets en minigolf",
-   "Je kunt op het park een fiets huren, en een stick en een bal voor minigolf."
-  ],
-  [
-   "Eindschoonmaak",
-   "Je maakt de accommodatie zelf schoon of boekt een eindschoonmaak bij."
   ]
  ],
- "kosten_toelichting": "Bedragen voor huisjes, fietshuur, minigolf en eindschoonmaak zijn niet bekend.",
+ "kosten_toelichting": "Fietshuur, minigolf en een eindschoonmaak betaal je apart.",
  "huisjes": [
   [
    "Campingplaats",
-   "Op het park zijn ook campingplekken. Die boek je via www.landalcamping.nl."
+   "Op het park zijn ook kampeerplekken."
   ]
  ],
  "afstanden": [
