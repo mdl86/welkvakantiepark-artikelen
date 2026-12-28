@@ -1,9 +1,178 @@
 {
  "slug": "marinapark-volendam",
  "naam": "Marinapark Volendam",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/marinapark-volendam"
+ "website": "https://www.landal.nl/parken/marinapark-volendam",
+ "plaats": "Volendam",
+ "ligging": "aan jachthaven en Markermeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Marinapark Volendam ligt direct aan de jachthaven en het Markermeer, naast het dorp Volendam. Het park heeft bungalows en een hotel, een overdekt zwembad met peuterbad en meerdere restaurants.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "wellness": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "water": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "De kleintjes kunnen terecht in het peuterbad van het overdekte zwembad.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Honden zijn welkom op het park en in een aantal accommodaties; aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Het overdekte zwembad is het hele jaar open; ook zijn er meerdere restaurants.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Lopend naar Volendam",
+   "uitleg": "Je loopt in 10-15 minuten naar de Dijk en het centrum van Volendam.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad, het hele jaar open, met een whirlpool."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad bij het zwembad en verschillende speeltuintjes op het park."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Meerdere restaurants: Restaurant Pieterman, Paviljoen Smit-Bokkum (traditionele Volendamse maaltijd) en A-Fusion (sushi). Ook is er een kleine supermarkt op het park."
+  ],
+  [
+   "Strand en water",
+   "Direct naast het park ligt een zandstrandje aan het Markermeer. Zeilen, zwemmen en suppen kan hier."
+  ],
+  [
+   "Beauty",
+   "Behandelingen bij Beautique Elegance in het centrumgebouw, zoals massage of schoonheidsverzorging."
+  ],
+  [
+   "Parkeren",
+   "Het park is gedeeltelijk autovrij. In het autovrije gedeelte parkeer je op de centrale parkeerplaats; op het park is één laadpaal."
+  ],
+  [
+   "Adres",
+   "1131 PW Volendam"
+  ],
+  [
+   "Aankomst",
+   "Hotelkamer: inchecken vanaf 15:00 uur."
+  ],
+  [
+   "Vertrek",
+   "Hotelkamer: uitchecken tot 11:00 uur."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Fietsverhuur",
+   "(Kinder)fietsen en elektrische fietsen zijn te huur op het park."
+  ],
+  [
+   "Eindschoonmaak",
+   "Je maakt de accommodatie zelf schoon of boekt een eindschoonmaak bij."
+  ]
+ ],
+ "kosten_toelichting": "Bedragen voor huisjes, eindschoonmaak, fietsverhuur en huisdieren staan niet op de pagina. Ook staat er niet of de toegang tot het zwembad is inbegrepen.",
+ "huisjes": [
+  [
+   "Bungalow",
+   "Geschakelde vakantiewoning in Volendamse stijl met modern interieur. Vanuit sommige bungalows zie je de jachthaven en het Markermeer."
+  ],
+  [
+   "Hotelkamer",
+   "Het park heeft ook een hotel."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand (zandstrandje)",
+   "direct naast het park"
+  ],
+  [
+   "Centrum Volendam",
+   "979m"
+  ],
+  [
+   "Centrum Amsterdam",
+   "binnen 20 minuten met de bus"
+  ],
+  [
+   "Zwembad De Waterdam",
+   "2 km"
+  ],
+  [
+   "De Simonehoeve",
+   "2 km"
+  ],
+  [
+   "De Zaanse Schans",
+   "16 km"
+  ]
+ ],
+ "lat": 52.48982,
+ "lon": 5.06323,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Marinapark Volendam heeft een overdekt zwembad dat het hele jaar open is. Je kunt er baantjes trekken, en de kleintjes kunnen terecht in het peuterbad. In de whirlpool kun je even bijkomen.</p><p>In de zomer kun je ook zwemmen in het Markermeer. Direct naast het park ligt een zandstrandje.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt direct aan de Jachthaven Marina Volendam en naast het dorp. Over de Dijk loop je in 10-15 minuten naar het centrum van Volendam, met terrasjes en souvenirwinkels. Vanaf Volendam vaart een veerboot naar het voormalige eilandje Marken. Je kunt er ook een foto in klederdracht laten maken.</p><p>In de omgeving liggen onder meer De Zaanse Schans (16 km), het Fort bij Edam (3 km) en De Simonehoeve (2 km), een kaasboerderij en klompenmakerij. Met de bus ben je binnen 20 minuten in het centrum van Amsterdam.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Marinapark Volendam",
+   "url": "https://www.landal.nl/parken/marinapark-volendam",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de omgeving van Marinapark Volendam",
+   "url": "https://www.landal.nl/parken/marinapark-volendam/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Marinapark Volendam adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/marinapark-volendam/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Faciliteiten op Marinapark Volendam",
+   "url": "https://www.landal.nl/parken/marinapark-volendam/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }

@@ -1,9 +1,163 @@
 {
  "slug": "marber-veluwe",
  "naam": "Marber Veluwe",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/marber-veluwe"
+ "website": "https://www.landal.nl/parken/marber-veluwe",
+ "plaats": "Hoenderloo",
+ "ligging": "in het groen op de Veluwe",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Marber Veluwe is een autovrij, adults-only privéretreat in Hoenderloo, verscholen in het groen van de Veluwe. Het park draait om rust en welzijn, met luxe villa's met privésauna en hottub en yoga en massage in de Marber Balance Studio.",
+ "voorzieningen": {
+  "hond": "nee",
+  "bos": true,
+  "wellness": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Geen drukke attracties",
+   "uitleg": "Volgens Marber Veluwe hoor je hier de geluiden van de natuur in plaats van attracties.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wandelen",
+   "oordeel": "Veel natuur om de hoek",
+   "uitleg": "Wandel zo de Veluwe in; op het park huur je een e-(mountain)bike.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Alleen volwassenen",
+   "uitleg": "Het park is een adults-only privéretreat.",
+   "toon": "nee"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Niet toegestaan",
+   "uitleg": "Dit is een huisdiervrij park; huisdieren zijn niet toegestaan.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Soort park",
+   "Adults-only privéretreat, zonder overvloed aan entertainment."
+  ],
+  [
+   "Villa's",
+   "Luxe 18+ villa's met hoge plafonds en grote ramen."
+  ],
+  [
+   "Sauna en hottub",
+   "In je luxe villa heb je een privésauna en een hottub op het terras."
+  ],
+  [
+   "Honden",
+   "Huisdiervrij park; huisdieren zijn niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Eten",
+   "Horeca in de directe omgeving; via de Marber-app bestel je sushi die in je accommodatie wordt bezorgd."
+  ],
+  [
+   "Marber Balance Studio",
+   "Yogalessen (Hatha en Pilates), massages en koudwatertherapie."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park huur je een e-(mountain)bike."
+  ],
+  [
+   "Bereikbaarheid",
+   "Autovrij park. Parkeren op de centrale parkeerplaats; bolderkarren en laadstations voor elektrische auto's aanwezig."
+  ],
+  [
+   "Inchecken",
+   "Met de Marber-app open je je accommodatie, dus je hoeft niet los in te checken."
+  ],
+  [
+   "Adres",
+   "7351 TM Hoenderloo"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Luxe villa (18+)",
+   "Hoge plafonds, grote ramen, privésauna en hottub op het terras."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Hoenderloo (dorp)",
+   "2 km"
+  ],
+  [
+   "Nationaal Park Hoge Veluwe",
+   "2 km"
+  ],
+  [
+   "Loenense waterval",
+   "6 km"
+  ],
+  [
+   "Kröller-Müller Museum",
+   "7 km"
+  ],
+  [
+   "Apeldoorn",
+   "11 km"
+  ],
+  [
+   "Kootwijkerzand",
+   "11 km"
+  ]
+ ],
+ "lat": 52.1201,
+ "lon": 5.92407,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanuit het park wandel je de Veluwe in. Nationaal Park De Hoge Veluwe (5.400 hectare bos, heide en vennen) ligt 2 km van het park. Hoenderloo, op 2 km, is volgens Landal een gezellig Veluws dorp met een dorpsplein, restaurants en terrassen.</p><p>Voor een dagje uit liggen het Kröller-Müller Museum (7 km), de Loenense waterval (6 km), het Kootwijkerzand (11 km) en Apeldoorn (11 km) in de buurt.</p>"
+  },
+  {
+   "titel": "Rust en welzijn",
+   "anker": "welzijn",
+   "tekst": "<p>Marber Veluwe is een adults-only privéretreat. In je luxe villa ontspan je in de privésauna of in de hottub op het terras.</p><p>In de Marber Balance Studio volg je yogalessen zoals Hatha en Pilates of kies je een massage of koudwatertherapie. Op het park huur je een e-(mountain)bike.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Marber Veluwe in Hoenderloo",
+   "url": "https://www.landal.nl/parken/marber-veluwe",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de omgeving van Marber Veluwe",
+   "url": "https://www.landal.nl/parken/marber-veluwe/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Marber Veluwe adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/marber-veluwe/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Marber Veluwe",
+   "url": "https://www.landal.nl/parken/marber-veluwe/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }

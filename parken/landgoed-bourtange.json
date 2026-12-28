@@ -1,9 +1,183 @@
 {
  "slug": "landgoed-bourtange",
  "naam": "Landgoed Bourtange",
- "plaats": "",
  "provincie": "groningen",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/landgoed-bourtange"
+ "website": "https://www.landal.nl/parken/landgoed-bourtange",
+ "plaats": "Sellingen",
+ "ligging": "in het dal van de Ruiten Aa",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Landal Landgoed Bourtange ligt in Sellingen, in het dal van de Ruiten Aa, aan of vlakbij het water. Op het park is een zwemvijver; het overdekte zwembad De Barlage ligt op ongeveer 15 minuten rijden en is gratis voor gasten.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "restaurant": true,
+  "hond": "deels",
+  "water": true,
+  "zee": false,
+  "wellness": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in sommige huizen",
+   "uitleg": "Honden mogen in een aantal accommodaties; vlakbij is een natuurgebied waar ze vrij kunnen rennen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad op 15 minuten",
+   "uitleg": "Het verwarmde peuterbad zit in zwembad De Barlage, ongeveer 15 minuten rijden.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad iets verder",
+   "uitleg": "Zwembad De Barlage is overdekt en ligt op ongeveer 15 minuten rijden van het park.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Wandelen, fietsen",
+   "oordeel": "Goed",
+   "uitleg": "Natuurgebieden naast het park; fietsen te huur op het park en fietsafstand naar Bourtange.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwemvijver",
+   "Natuurlijke zwemvijver op het park, om bij mooi weer in te zwemmen."
+  ],
+  [
+   "Buitenzwembad",
+   "Gemeentelijk buitenzwembad naast het park."
+  ],
+  [
+   "Overdekt zwembad",
+   "Zwembad De Barlage, ongeveer 15 minuten rijden, met recreatiebad met waterglijbaan, instructiebad en whirlpool."
+  ],
+  [
+   "Voor de kleinsten",
+   "Verwarmd peuterbad in zwembad De Barlage. Op het park is een avontuurlijke speeltuin."
+  ],
+  [
+   "Honden",
+   "Welkom in een aantal accommodaties. Vlakbij is een uitgestrekt natuurgebied waar honden vrij kunnen rennen."
+  ],
+  [
+   "Eten",
+   "Restaurant De Bourderij voor koffie, lunch, borrel en diner."
+  ],
+  [
+   "Boodschappen",
+   "MiniShop voor kleine boodschappen en een broodjesservice voor het ontbijt."
+  ],
+  [
+   "Sauna",
+   "Eigen privésauna in bepaalde accommodaties."
+  ],
+  [
+   "Fiets en sup",
+   "Fietsen, e-choppers en suppborden zijn te huur op het park."
+  ],
+  [
+   "Adres",
+   "9551 VE Sellingen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Zwembad De Barlage",
+   "Gratis toegang voor gasten van het park."
+  ],
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers zijn gratis."
+  ]
+ ],
+ "kosten_toelichting": "Gasten van het park hebben gratis toegang tot zwembad De Barlage. Wifi en de wasserette op het park zijn gratis.",
+ "huisjes": [
+  [
+   "Vakantiehuis",
+   "Met één tot vier slaapkamers, open keuken, open haard en terras met uitzicht op het water."
+  ],
+  [
+   "Huis met privésauna",
+   "Eigen sauna, in bepaalde accommodaties aanwezig."
+  ],
+  [
+   "Huisdiervriendelijk huis",
+   "Accommodaties waar een of meer huisdieren mogen verblijven."
+  ]
+ ],
+ "afstanden": [
+  [
+   "De Sellingerbeetse (recreatiegebied)",
+   "3 km"
+  ],
+  [
+   "Klooster Ter Apel",
+   "10 km"
+  ],
+  [
+   "Vestingstadje Bourtange",
+   "11 km"
+  ],
+  [
+   "Wonderwereld",
+   "11 km"
+  ],
+  [
+   "WILDLANDS Adventure Zoo Emmen",
+   "31 km"
+  ],
+  [
+   "Nationaal Park Nedersaksische Waddenzee",
+   "44 km"
+  ]
+ ],
+ "lat": 52.94635,
+ "lon": 7.12855,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park zelf is een natuurlijke zwemvijver. Naast het park ligt een gemeentelijk buitenzwembad.</p><p>Gasten hebben gratis toegang tot het overdekte zwembad De Barlage, op ongeveer 15 minuten rijden. Daar is een recreatiebad met waterglijbaan, een instructiebad, een whirlpool en een verwarmd peuterbad.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in het stroomgebied van de Ruiten Aa, naast de natuurgebieden Liefstinghsbroek en Metbroekbos. Er zijn wandel- en fietsroutes; in het gebied grazen Lakenvelders. Vestingstadje Bourtange ligt op 11 km en is bereikbaar op de fiets.</p><p>Recreatiegebied De Sellingerbeetse ligt op 3 km, met plassen om te zwemmen, te kanoën en te wandelen. Verder weg liggen onder meer Klooster Ter Apel (10 km) en WILDLANDS Adventure Zoo Emmen (31 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Landgoed Bourtange in Sellingen",
+   "url": "https://www.landal.nl/parken/landgoed-bourtange",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de omgeving van Landgoed Bourtange",
+   "url": "https://www.landal.nl/parken/landgoed-bourtange/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Landgoed Bourtange adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/landgoed-bourtange/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Landgoed Bourtange",
+   "url": "https://www.landal.nl/parken/landgoed-bourtange/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }

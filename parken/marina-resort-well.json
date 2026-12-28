@@ -1,9 +1,158 @@
 {
  "slug": "marina-resort-well",
  "naam": "Marina Resort Well",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/marina-resort-well"
+ "website": "https://www.landal.nl/parken/marina-resort-well",
+ "plaats": "Well",
+ "ligging": "aan het Leukermeer in Limburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Marina Resort Well ligt aan het Leukermeer in Well, Noord-Limburg. Het park heeft een binnenzwembad, watersport, een indoorspeelparadijs en restaurants. Honden zijn welkom op het park en in een aantal accommodaties.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "hond": "deels",
+  "water": true,
+  "wellness": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "binnenspeeltuin": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Water voor de kleinsten",
+   "uitleg": "Kinderbad in het binnenzwembad en in de zomer een spraypark voor de kleintjes.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in een deel",
+   "uitleg": "Honden mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Binnenzwembad (het hele jaar), indoorspeelparadijs en amusementshal zijn er bij regen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Watersport",
+   "oordeel": "Veel op het meer",
+   "uitleg": "Huur een kano, kajak of waterfiets, of ga wakeboarden op het Leukermeer.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad het hele jaar, met massagebad, jetstreams en waterval. In de zomer ook een openluchtzwembad."
+  ],
+  [
+   "Peuterbad",
+   "Er is een peuterbad."
+  ],
+  [
+   "Kinderbad en spraypark",
+   "Kinderbad in het binnenzwembad; in de zomer een spraypark bij de infinity pool."
+  ],
+  [
+   "Honden",
+   "Welkom op het park en in een aantal accommodaties. Op het park moet de hond aan de lijn, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelparadijs en amusementshal met airhockey en speelautomaten."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant Mio Mucho het hele jaar; Beachclub Leukermeer vanaf begin april. Ook een snackbar en een supermarkt op het park."
+  ],
+  [
+   "Wellness",
+   "Sauna, zonnebank en massagebad bij het binnenzwembad."
+  ],
+  [
+   "Adres",
+   "5855 EH Well"
+  ],
+  [
+   "Aankomst",
+   "Receptieloze aankomst; vanaf 16.00 uur direct in de accommodatie."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van accommodaties, verhuur en activiteiten staan niet op de pagina's. Ook is niet te lezen of de toegang tot het zwembad in de prijs zit.",
+ "afstanden": [
+  [
+   "Well (dorp)",
+   "4 km"
+  ],
+  [
+   "Venlo",
+   "29 km"
+  ],
+  [
+   "Thermaalbad Arcen",
+   "15 km"
+  ],
+  [
+   "Brouwerij Hertog Jan",
+   "15 km"
+  ],
+  [
+   "ZooParc Overloon",
+   "27 km"
+  ],
+  [
+   "Toverland",
+   "34 km"
+  ]
+ ],
+ "lat": 51.57285,
+ "lon": 6.06999,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het binnenzwembad is het hele jaar open. Volgens Landal heeft het onder meer een massagebad, massagestralen, kinderbad, waterval en fontein. Boven het binnenzwembad zit de fitnessclub. Daarnaast is er een peuterbad.</p><p>In de zomer kun je zwemmen in het meer en in het openluchtzwembad. Ook is er een nieuwe infinity pool met een spraypark voor de kleintjes.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanaf het park loop of fiets je zo Nationaal Park De Maasduinen in, met stuifduinen, bossen en heidevelden. Fietsen, e-bikes en mountainbikes huur je op het park.</p><p>Well ligt 4 km van het park. Voor een uitje kun je naar Brouwerij Hertog Jan (15 km), Thermaalbad Arcen (15 km), ZooParc Overloon (27 km), Venlo (29 km) of Toverland (34 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Marina Resort Well in Well",
+   "url": "https://www.landal.nl/parken/marina-resort-well",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de omgeving van Marina Resort Well",
+   "url": "https://www.landal.nl/parken/marina-resort-well/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Marina Resort Well adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/marina-resort-well/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Marina Resort Well",
+   "url": "https://www.landal.nl/parken/marina-resort-well/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }

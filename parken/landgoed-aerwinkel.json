@@ -1,9 +1,142 @@
 {
  "slug": "landgoed-aerwinkel",
  "naam": "Landgoed Aerwinkel",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/landgoed-aerwinkel"
+ "website": "https://www.landal.nl/parken/landgoed-aerwinkel",
+ "plaats": "Posterholt",
+ "ligging": "midden in de natuur, Limburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Landgoed Aerwinkel ligt in Posterholt, midden in de natuur. Het park heeft een overdekt zwembad met peuterbad, Grand Café Pimpernel, een bowlingbaan en een airtrampoline.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "restaurant": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "De allerkleinsten kunnen spetteren in het peuterbad van het overdekte zwembad.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen mee op het park en in een aantal accommodaties, aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Natuur, uitjes dichtbij",
+   "uitleg": "Park midden in de natuur; Nationaal Park De Meinweg ligt 12 km van het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, waar de allerkleinsten kunnen spetteren."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Spelen en sport",
+   "Bowlingbaan, poolbiljart, airhockey, jeu-de-boulesbaan en een tafeltennistafel (buiten)."
+  ],
+  [
+   "Voor kinderen",
+   "Speeltuin, airtrampoline en kinderspeelhoek. Bollo is in de schoolvakanties op maandag en vrijdag op het park."
+  ],
+  [
+   "Eten",
+   "Grand Café Pimpernel voor lunch en diner (niet alle dagen open), een afhaal- en snackshop en een broodjesservice."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "6061 EZ Posterholt"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Landgoed Kasteel Aerwinkel",
+   "3 km"
+  ],
+  [
+   "Speeldorp Pee Wee",
+   "5 km"
+  ],
+  [
+   "Roermond",
+   "11 km"
+  ],
+  [
+   "Nationaal Park De Meinweg",
+   "12 km"
+  ],
+  [
+   "De Maasplassen",
+   "14 km"
+  ],
+  [
+   "Designer Outlet Roermond",
+   "16 km"
+  ]
+ ],
+ "lat": 51.11994,
+ "lon": 6.01049,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad en spelen",
+   "anker": "zwembad",
+   "tekst": "<p>Landgoed Aerwinkel heeft een overdekt zwembad. De allerkleinsten kunnen spetteren in het peuterbad.</p><p>Voor de kinderen zijn er een speeltuin en een airtrampoline. Verder zijn er een bowlingbaan, poolbiljart, airhockey en een jeu-de-boulesbaan.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Volgens Landal ligt het park midden in de natuur. Binnen 10 minuten ben je in Duitsland. Landgoed Kasteel Aerwinkel ligt 3 km van het park, Speeldorp Pee Wee 5 km en Roermond 11 km. Nationaal Park De Meinweg ligt op 12 km, met fiets- en wandelroutes.</p><p>Wie wil winkelen, kan naar Designer Outlet Roermond (16 km). De Maasplassen liggen op 14 km; daar kun je volgens Landal zwemmen, watersporten of ontspannen langs het water.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek de omgeving van Landgoed Aerwinkel",
+   "url": "https://www.landal.nl/parken/landgoed-aerwinkel/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Landgoed Aerwinkel adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/landgoed-aerwinkel/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Landgoed Aerwinkel",
+   "url": "https://www.landal.nl/parken/landgoed-aerwinkel/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }

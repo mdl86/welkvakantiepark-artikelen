@@ -1,9 +1,149 @@
 {
  "slug": "marina-port-zelande",
  "naam": "Marina Port Zelande",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/marina-port-zelande"
+ "website": "https://www.landal.nl/parken/marina-port-zelande",
+ "plaats": "Ouddorp",
+ "ligging": "aan de jachthaven bij Grevelingenmeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Appartementen met uitzicht op het Grevelingenmeer en de jachthaven in Ouddorp. Het strand aan de Noordzee ligt een kwartiertje lopen. Het park is autovrij en huisdieren zijn niet toegestaan.",
+ "voorzieningen": {
+  "hond": "nee",
+  "water": true,
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Watersport",
+   "oordeel": "Goed voor watersport",
+   "uitleg": "Grevelingenmeer en Noordzee dichtbij; verhuur van spullen naast het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Strand",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Een kwartiertje lopen naar het strand bij Ouddorp aan de Noordzee.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Geen huisdieren",
+   "uitleg": "Huisdieren zijn op dit park niet toegestaan.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Honden",
+   "Dit is een huisdiervrij park; huisdieren zijn niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Autovrij",
+   "Je auto mag alleen bij aankomst en vertrek op het park om bagage in en uit te laden. Tussendoor parkeer je op de centrale parkeerplaats of in de parkeergarage (indien aanwezig)."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Receptie",
+   "Bij aankomst meld je je bij de receptie voor de sleutel van je accommodatie."
+  ],
+  [
+   "Strand",
+   "Een kwartiertje lopen naar het Strand bij Ouddorp aan de Noordzee."
+  ],
+  [
+   "Eten",
+   "Restaurants en bistro's voor ontbijt, lunch en diner vind je in Renesse en Ouddorp, beide op een kwartier rijden."
+  ],
+  [
+   "Fietsverhuur",
+   "Bij Wave & Wheels naast het park huur je (elektrische) fietsen en watersportspullen."
+  ],
+  [
+   "Adres",
+   "3253 ME Ouddorp"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de appartementen staan niet op de pagina. Ook de kosten voor het huren van fietsen en watersportspullen worden niet genoemd.",
+ "huisjes": [
+  [
+   "Luxe appartementen",
+   "Appartementen met uitzicht op het Grevelingenmeer en de jachthaven."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand bij Ouddorp",
+   "een kwartiertje lopen"
+  ],
+  [
+   "Ouddorp",
+   "een kwartier rijden"
+  ],
+  [
+   "Renesse",
+   "een kwartier rijden"
+  ],
+  [
+   "Waterjump Brouwersdam",
+   "724m"
+  ],
+  [
+   "Deltapark Neeltje Jans",
+   "20 minuten rijden"
+  ],
+  [
+   "Diergaarde Blijdorp",
+   "45 km"
+  ]
+ ],
+ "lat": 51.7594,
+ "lon": 3.85578,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwemmen en water",
+   "anker": "zwemmen",
+   "tekst": "<p>Wel zwem je in het Grevelingenmeer of in de Noordzee. Volgens Landal is het Grevelingenmeer het grootste zoutwatermeer van Europa. De stranden van Ouddorp en Renesse hebben een Blauwe Vlag. Je kunt hier ook duiken, suppen, zeilen, kajakken, windsurfen, kitesurfen en waterskiën. Spullen huur je bij Wave & Wheels naast het park.</p><p>Zin in een overdekt zwembad? Zwemparadijs 't Zuiderdiep ligt 13 km van het park. Het heeft een recreatiebad, whirlpool, peuterbad, grote glijbaan en een buitenbad met ligweide.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Ouddorp en Renesse liggen op een kwartier rijden, met horeca voor ontbijt, lunch en diner. Op 724m van het park vind je de Waterjump Brouwersdam: een schans van acht meter hoog en 25 meter lang waar je op het water springt of glijdt.</p><p>Voor kinderen zijn er Klimbos Westerschouwen (een kwartier rijden), zeehondenopvang A Seal in Stellendam (15 minuten rijden) en Deltapark Neeltje Jans (20 minuten rijden). Verder zijn er fietsroutes en musea, zoals het Watersnoodmuseum op 18 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Marina Port Zélande in Ouddorp | Landal",
+   "url": "https://www.landal.nl/parken/marina-port-zelande",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Omgeving | Marina Port Zélande | Landal",
+   "url": "https://www.landal.nl/parken/marina-port-zelande/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Praktische informatie | Marina Port Zélande | Landal",
+   "url": "https://www.landal.nl/parken/marina-port-zelande/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Faciliteiten | Marina Port Zélande | Landal",
+   "url": "https://www.landal.nl/parken/marina-port-zelande/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }

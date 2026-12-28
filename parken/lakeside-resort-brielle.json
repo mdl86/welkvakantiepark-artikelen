@@ -1,9 +1,172 @@
 {
  "slug": "lakeside-resort-brielle",
  "naam": "Lakeside Resort Brielle",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/lakeside-resort-brielle"
+ "website": "https://www.landal.nl/parken/lakeside-resort-brielle",
+ "plaats": "Zwartewaal",
+ "ligging": "direct aan het Brielse Meer",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Lakeside Resort Brielle ligt net buiten het historische stadje Brielle, direct aan het Brielse Meer. Het park heeft gasloze houten lodges voor 4 tot 8 personen, een restaurant, een minimarkt en een speeltuin.",
+ "voorzieningen": {
+  "water": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "tieners": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Honden zijn welkom op het park en in een aantal accommodaties; aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin en kinderlodges",
+   "uitleg": "Speeltuin en Meadow Kids-accommodaties, sommige met trampoline of Koos-thema.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Watersport",
+   "oordeel": "Direct aan het water",
+   "uitleg": "Park aan het Brielse Meer; kano of sup huren op ongeveer een kwartier rijden.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Fietsen",
+   "oordeel": "Brielle op de fiets",
+   "uitleg": "Met een kwartiertje fietsen ben je in de vesting Brielle; fietsverhuur op het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "3238 LZ Zwartewaal"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Eetcafé/restaurant met onder andere pizza en schnitzel, ook als take away. Gesloten van 2 november 2026 tot en met 1 april 2027."
+  ],
+  [
+   "Boodschappen",
+   "Minimarkt voor de belangrijkste boodschappen. Gesloten van 2 november 2026 tot en met 1 april 2027."
+  ],
+  [
+   "Spelen",
+   "Speeltuin, speeltoestellen en tafeltennis."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen huren kan op het park. Gesloten van 2 november 2026 tot en met 1 april 2027."
+  ],
+  [
+   "Aankomst",
+   "Melden bij de receptie, waar je de sleutel krijgt."
+  ],
+  [
+   "Autovrij park",
+   "Je auto mag alleen bij aankomst en vertrek op het park, om bagage in of uit te laden. Parkeren kan op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Duurzaam",
+   "Alle lodges zijn gasloos, bekleed met hout en hebben een groen dak."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Wifi is in alle accommodaties gratis.",
+ "huisjes": [
+  [
+   "Duurzame lodge",
+   "Voor 4 tot 8 personen. Gasloos, met houten gevel, groen dak en grote ramen."
+  ],
+  [
+   "Meadow Kids",
+   "Speciaal ingericht voor kinderen. Sommige hebben een trampoline of zijn ingericht in Koos-thema."
+  ],
+  [
+   "Meadow Teens",
+   "Speciaal ingericht voor tieners."
+  ],
+  [
+   "Accommodatie met huisdier",
+   "In een aantal accommodaties mogen huisdieren mee."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Brielle (historische vesting)",
+   "Een kwartiertje fietsen"
+  ],
+  [
+   "Badstrand Rockanje",
+   "11 km"
+  ],
+  [
+   "Historyland",
+   "6 km"
+  ],
+  [
+   "Rotterdam",
+   "19 km"
+  ],
+  [
+   "Familiepark Drievliet",
+   "20 km"
+  ],
+  [
+   "Diergaarde Blijdorp",
+   "17 km"
+  ]
+ ],
+ "lat": 51.89205,
+ "lon": 4.2117,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>Op het park zit een eetcafé/restaurant met onder andere pizza en schnitzel. Je kunt het eten ook meenemen naar je accommodatie (take away). Voor de belangrijkste boodschappen is er een minimarkt.</p><p>Kinderen kunnen in de speeltuin spelen. Het restaurant, de minimarkt en de fietsverhuur zijn gesloten van 2 november 2026 tot en met 1 april 2027.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt direct aan het Brielse Meer, waar je kunt windsurfen en vissen. Een kano of sup huur je op ongeveer een kwartier rijden. Met een kwartiertje fietsen ben je in de historische vesting Brielle.</p><p>Het Noordzeestrand van Rockanje ligt volgens Landal op ongeveer 20 minuten rijden, op 11 km van het park. In het Voornes Duin wandel je door bos, duinen en langs duinmeertjes.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Lakeside Resort Brielle",
+   "url": "https://www.landal.nl/parken/lakeside-resort-brielle",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de omgeving van Lakeside Resort Brielle",
+   "url": "https://www.landal.nl/parken/lakeside-resort-brielle/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Lakeside Resort Brielle adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/lakeside-resort-brielle/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Faciliteiten op Lakeside Resort Brielle",
+   "url": "https://www.landal.nl/parken/lakeside-resort-brielle/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }

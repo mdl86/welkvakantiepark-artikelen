@@ -1,9 +1,168 @@
 {
  "slug": "landgoed-de-elsgraven",
  "naam": "Landgoed De Elsgraven",
- "plaats": "",
  "provincie": "overijssel",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/landgoed-de-elsgraven"
+ "website": "https://www.landal.nl/parken/landgoed-de-elsgraven",
+ "plaats": "Enter",
+ "ligging": "naast rivier de Elsgraven",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Landgoed De Elsgraven ligt in Enter naast rivier de Elsgraven. Het park heeft een overdekt zwembad met peuterbad, een restaurant-café, een indoorspeeltuin en verhuur van kano's en SUP-boards. Honden zijn welkom op het park en in een aantal accommodaties.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "hond": "deels",
+  "water": true,
+  "restaurant": true,
+  "binnenspeeltuin": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Er is een peuterbad voor de kleintjes, plus een dierenweide en een speeltuin.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Overdekt zwembad, indoorspeeltuin, airhockey en indoor jeu de boules-velden.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Waterplezier",
+   "oordeel": "Kanoën en suppen",
+   "uitleg": "Het park ligt naast een rivier; kano's en SUP-boards zijn te huur.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad, met volgens het park onder meer een vlot om te veroveren."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, speeltuin, airtrampoline en een dierenweide met geiten, varkens, konijnen en kippen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Nieuwe indoorspeeltuin, airhockey en indoor jeu de boules-velden. Ook is er een fitnessruimte."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant-café De Elsgraven met terras en open haard. Verder snackbar, afhaalservice, broodjesservice en ontbijtarrangement."
+  ],
+  [
+   "Adres",
+   "7468 PV Enter. Bij aankomst meld je je bij de receptie."
+  ],
+  [
+   "Fietsen huren",
+   "Dames-, heren-, kinder- en E-fietsen te huur; reserveren kan telefonisch, per mail of bij de receptie."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ],
+  [
+   "Kano en SUP",
+   "Verhuur van kano's en SUP-boards tegen betaling."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
+  ],
+  [
+   "Fitness en jeu de boules",
+   "Fitnessruimte en indoor jeu de boules zijn tegen betaling."
+  ],
+  [
+   "Poolbiljart",
+   "Tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de verblijven en bedragen voor huisdieren, fietsverhuur en zwembadtoegang worden niet genoemd. Check die bij het boeken.",
+ "afstanden": [
+  [
+   "MTB-route Rijssen",
+   "4 km"
+  ],
+  [
+   "Indoorspeelparadijs Ballorig",
+   "7 km"
+  ],
+  [
+   "Natuurdiorama Holterberg",
+   "10 km"
+  ],
+  [
+   "Sterrenwacht Hellendoorn",
+   "13 km"
+  ],
+  [
+   "Deventer",
+   "28 km"
+  ],
+  [
+   "Ootmarsum",
+   "32 km"
+  ]
+ ],
+ "lat": 52.31172,
+ "lon": 6.5631,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park is een overdekt zwembad met een peuterbad voor de kleintjes. Volgens Landal is er waterpret voor jong en oud.</p><p>Bij minder weer is er ook een nieuwe indoorspeeltuin. Buiten zijn een speeltuin, een airtrampoline en sportvelden.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt naast rivier de Elsgraven. Je kunt er een kano of SUP-board huren. Op de fiets of mountainbike verken je het Twentse landschap; de MTB-route Rijssen ligt 4 km van het park.</p><p>Voor een dagje uit zijn er onder meer het Indoorspeelparadijs Ballorig (7 km), het Natuurdiorama Holterberg (10 km) en de Sterrenwacht Hellendoorn (13 km). Verder weg liggen Deventer (28 km) en Ootmarsum (32 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Landgoed De Elsgraven in Enter",
+   "url": "https://www.landal.nl/parken/landgoed-de-elsgraven",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de omgeving van Landgoed De Elsgraven",
+   "url": "https://www.landal.nl/parken/landgoed-de-elsgraven/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Landgoed De Elsgraven adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/landgoed-de-elsgraven/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Landgoed De Elsgraven",
+   "url": "https://www.landal.nl/parken/landgoed-de-elsgraven/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }

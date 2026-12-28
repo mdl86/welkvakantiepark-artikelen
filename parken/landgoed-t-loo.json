@@ -1,9 +1,172 @@
 {
  "slug": "landgoed-t-loo",
  "naam": "Landgoed 't Loo",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/landgoed-t-loo"
+ "website": "https://www.landal.nl/parken/landgoed-t-loo",
+ "plaats": "'t Loo-Oldebroek",
+ "ligging": "in de bossen van de Veluwe",
+ "status": "volledig",
+ "nagekeken": "2026-12-28",
+ "aangevuld": "2026-12-28",
+ "samenvatting": "Autovrij familiepark in de bossen van de Veluwe met een overdekt zwembad, een peuterbad en een recreatieplas met zandstrand. In de zomermaanden is er een aquapark.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "bos": true,
+  "water": true,
+  "hond": "deels",
+  "restaurant": true,
+  "binnenspeeltuin": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad met glijbaan",
+   "uitleg": "Peuterbad met glijbaan en waterspeeltuin; knutselen voor de allerkleinsten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Overdekt zwembad, indoorspeelplaats, bowlingbanen en amusementshal.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties; aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Autovrij park in het bos",
+   "uitleg": "Auto alleen bij aankomst en vertrek op het park; daarna op de centrale parkeerplaats.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Binnenzwembad",
+   "Overdekt zwembad met 55 meter lange glijbaan, waterval en stroomversnelling."
+  ],
+  [
+   "Buitenwater",
+   "Recreatieplas met zandstrand en ligweide; in de zomermaanden een aquapark, onder voorbehoud van weer en watertemperatuur."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad met glijbaan en waterspeeltuin, plus een kinderglijbaan."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelplaats, amusementshal, bowlingbanen en Atelier om te knutselen."
+  ],
+  [
+   "Eten",
+   "De Brasserie, Pizza Limone, een snackbar, een sportbar met terras en de Parkshop."
+  ],
+  [
+   "Autovrij",
+   "Auto's mogen alleen bij aankomst en vertrek op het park; parkeren kan op de centrale parkeerplaats."
+  ],
+  [
+   "Adres",
+   "8095 PS 't Loo-Oldebroek"
+  ],
+  [
+   "Fietsen huren",
+   "E-bikes, kinderfietsen, bakfietsen, tandems en skelters te huur op het park."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ],
+  [
+   "Kinderen eten",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis op dit park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers, tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes en bedragen voor huisdieren, fietsverhuur of activiteiten staan niet op de pagina.",
+ "huisjes": [
+  [
+   "Bungalow",
+   "Het park noemt bungalows, ook met een centrale ligging; in een aantal accommodaties zijn huisdieren welkom."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Fruittuin Verbeek",
+   "3 km"
+  ],
+  [
+   "Kinderboerderij De Koperen Ezel",
+   "12 km"
+  ],
+  [
+   "Dinoland Zwolle",
+   "15 km"
+  ],
+  [
+   "Walibi Holland",
+   "18 km"
+  ],
+  [
+   "Paleis Het Loo",
+   "23 km"
+  ],
+  [
+   "Apenheul",
+   "36 km"
+  ]
+ ],
+ "lat": 52.43905,
+ "lon": 5.95193,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad is vergroot en vernieuwd. Er zijn een 55 meter lange glijbaan, een waterval en een stroomversnelling. Voor de kleinsten is er een peuterbad met glijbaan en waterspeeltuin, en een kinderglijbaan.</p><p>Buiten is er een recreatieplas met zandstrand en ligweide. In de zomermaanden is er een aquapark, onder voorbehoud van weersomstandigheden en watertemperatuur.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanaf het park wandel je de bossen in en fiets je naar de heide of naar Zwolle. Dichtbij liggen Fruittuin Verbeek (3 km), Dinoland Zwolle (15 km) en Walibi Holland (18 km).</p><p>Verder weg liggen Paleis Het Loo (23 km) en Apenheul (36 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Landgoed 't Loo in 't Loo-Oldebroek",
+   "url": "https://www.landal.nl/parken/landgoed-t-loo",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de omgeving van Landgoed 't Loo",
+   "url": "https://www.landal.nl/parken/landgoed-t-loo/omgeving",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Landgoed 't Loo adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/landgoed-t-loo/praktische-info",
+   "bekeken": "2026-12-28"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Landgoed 't Loo",
+   "url": "https://www.landal.nl/parken/landgoed-t-loo/op-en-rond-het-park",
+   "bekeken": "2026-12-28"
+  }
+ ]
 }
