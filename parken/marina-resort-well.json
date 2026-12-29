@@ -53,12 +53,8 @@
    "Overdekt zwembad het hele jaar, met massagebad, jetstreams en waterval. In de zomer ook een openluchtzwembad."
   ],
   [
-   "Peuterbad",
-   "Er is een peuterbad."
-  ],
-  [
-   "Kinderbad en spraypark",
-   "Kinderbad in het binnenzwembad; in de zomer een spraypark bij de infinity pool."
+   "Voor de kleinsten",
+   "Peuterbad en kinderbad bij het binnenzwembad; in de zomer een spraypark bij de infinity pool."
   ],
   [
    "Honden",
@@ -91,7 +87,7 @@
    "Gratis wifi in alle accommodaties."
   ]
  ],
- "kosten_toelichting": "Prijzen van accommodaties, verhuur en activiteiten staan niet op de pagina's. Ook is niet te lezen of de toegang tot het zwembad in de prijs zit.",
+ "kosten_toelichting": null,
  "afstanden": [
   [
    "Well (dorp)",
@@ -125,7 +121,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het binnenzwembad is het hele jaar open. Volgens Landal heeft het onder meer een massagebad, massagestralen, kinderbad, waterval en fontein. Boven het binnenzwembad zit de fitnessclub. Daarnaast is er een peuterbad.</p><p>In de zomer kun je zwemmen in het meer en in het openluchtzwembad. Ook is er een nieuwe infinity pool met een spraypark voor de kleintjes.</p>"
+   "tekst": "<p>Het binnenzwembad is het hele jaar open. Het heeft onder meer een massagebad, massagestralen, kinderbad, waterval en fontein. Boven het binnenzwembad zit de fitnessclub. Daarnaast is er een peuterbad.</p><p>In de zomer kun je zwemmen in het meer en in het openluchtzwembad. Ook is er een nieuwe infinity pool met een spraypark voor de kleintjes.</p>"
   },
   {
    "titel": "Omgeving",

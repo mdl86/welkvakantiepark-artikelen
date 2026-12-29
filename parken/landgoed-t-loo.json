@@ -83,6 +83,10 @@
   [
    "Fietsen huren",
    "E-bikes, kinderfietsen, bakfietsen, tandems en skelters te huur op het park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers, tegen betaling."
   ]
  ],
  "kosten": [
@@ -93,19 +97,10 @@
   [
    "Kinderen eten",
    "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis op dit park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers, tegen betaling."
   ]
  ],
- "kosten_toelichting": "Prijzen van de huisjes en bedragen voor huisdieren, fietsverhuur of activiteiten staan niet op de pagina.",
- "huisjes": [
-  [
-   "Bungalow",
-   "Het park noemt bungalows, ook met een centrale ligging; in een aantal accommodaties zijn huisdieren welkom."
-  ]
- ],
+ "kosten_toelichting": null,
+ "huisjes": null,
  "afstanden": [
   [
    "Fruittuin Verbeek",

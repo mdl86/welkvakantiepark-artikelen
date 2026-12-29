@@ -69,16 +69,16 @@
   [
    "Adres",
    "6061 EZ Posterholt"
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis op het hele park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers tegen betaling."
   ]
  ],
  "afstanden": [
@@ -119,7 +119,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Volgens Landal ligt het park midden in de natuur. Binnen 10 minuten ben je in Duitsland. Landgoed Kasteel Aerwinkel ligt 3 km van het park, Speeldorp Pee Wee 5 km en Roermond 11 km. Nationaal Park De Meinweg ligt op 12 km, met fiets- en wandelroutes.</p><p>Wie wil winkelen, kan naar Designer Outlet Roermond (16 km). De Maasplassen liggen op 14 km; daar kun je volgens Landal zwemmen, watersporten of ontspannen langs het water.</p>"
+   "tekst": "<p>Het park ligt midden in de natuur. Binnen 10 minuten ben je in Duitsland. Landgoed Kasteel Aerwinkel ligt 3 km van het park, Speeldorp Pee Wee 5 km en Roermond 11 km. Nationaal Park De Meinweg ligt op 12 km, met fiets- en wandelroutes.</p><p>Wie wil winkelen, kan naar Designer Outlet Roermond (16 km). De Maasplassen liggen op 14 km; daar kun je zwemmen, watersporten of ontspannen langs het water.</p>"
   }
  ],
  "bronnen": [

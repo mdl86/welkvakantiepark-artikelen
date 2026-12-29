@@ -48,7 +48,7 @@
  "feiten": [
   [
    "Zwembad",
-   "Overdekt zwembad, met volgens het park onder meer een vlot om te veroveren."
+   "Overdekt zwembad, met onder meer een vlot om te veroveren."
   ],
   [
    "Voor de kleinsten",
@@ -77,12 +77,6 @@
   [
    "Elektrisch laden",
    "Op het park zijn laadstations voor elektrische auto's."
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis op het hele park."
   ],
   [
    "Kano en SUP",
@@ -101,7 +95,13 @@
    "Tegen betaling."
   ]
  ],
- "kosten_toelichting": "Prijzen van de verblijven en bedragen voor huisdieren, fietsverhuur en zwembadtoegang worden niet genoemd. Check die bij het boeken.",
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "kosten_toelichting": null,
  "afstanden": [
   [
    "MTB-route Rijssen",
@@ -135,7 +135,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Op het park is een overdekt zwembad met een peuterbad voor de kleintjes. Volgens Landal is er waterpret voor jong en oud.</p><p>Bij minder weer is er ook een nieuwe indoorspeeltuin. Buiten zijn een speeltuin, een airtrampoline en sportvelden.</p>"
+   "tekst": "<p>Op het park is een overdekt zwembad met een peuterbad voor de kleintjes.</p><p>Bij minder weer is er ook een nieuwe indoorspeeltuin. Buiten zijn een speeltuin, een airtrampoline en sportvelden.</p>"
   },
   {
    "titel": "Omgeving",

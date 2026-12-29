@@ -31,7 +31,7 @@
    "voor": "Hond",
    "oordeel": "Welkom, aangelijnd",
    "uitleg": "Huisdieren zijn welkom; losloopgebied van 155 hectare op 1 km van het park.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Bij regen",
@@ -82,6 +82,10 @@
   [
    "Adres",
    "7448 RV Haarle"
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
   ]
  ],
  "kosten": [
@@ -92,19 +96,10 @@
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers op het park, tegen betaling."
   ]
  ],
- "kosten_toelichting": "Prijzen van huisjes, een eventuele toeslag voor huisdieren en kosten voor fietsverhuur of activiteiten staan hier niet. Kijk daarvoor bij Landal.",
- "huisjes": [
-  [
-   "Accommodaties",
-   "Volgens Landal 200 accommodaties op het park; huisdieren mogen in een aantal ervan."
-  ]
- ],
+ "kosten_toelichting": null,
+ "huisjes": null,
  "afstanden": [
   [
    "Mountainbikeroute",

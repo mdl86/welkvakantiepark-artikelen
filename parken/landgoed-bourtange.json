@@ -9,11 +9,11 @@
  "status": "volledig",
  "nagekeken": "2026-12-28",
  "aangevuld": "2026-12-28",
- "samenvatting": "Landal Landgoed Bourtange ligt in Sellingen, in het dal van de Ruiten Aa, aan of vlakbij het water. Op het park is een zwemvijver; het overdekte zwembad De Barlage ligt op ongeveer 15 minuten rijden en is gratis voor gasten.",
+ "samenvatting": "Landgoed Bourtange ligt in Sellingen, aan het water in het dal van de Ruiten Aa. Op het park is een zwemvijver; het overdekte zwembad De Barlage ligt op ongeveer 15 minuten rijden en is gratis voor gasten.",
  "voorzieningen": {
-  "zwembad": "binnen",
-  "peuterbad": true,
-  "glijbaan": true,
+  "zwembad": "buiten",
+  "peuterbad": false,
+  "glijbaan": false,
   "restaurant": true,
   "hond": "deels",
   "water": true,
@@ -25,7 +25,7 @@
    "voor": "Hond",
    "oordeel": "Welkom in sommige huizen",
    "uitleg": "Honden mogen in een aantal accommodaties; vlakbij is een natuurgebied waar ze vrij kunnen rennen.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Peuters",
@@ -102,7 +102,7 @@
    "Wasmachines en drogers zijn gratis."
   ]
  ],
- "kosten_toelichting": "Gasten van het park hebben gratis toegang tot zwembad De Barlage. Wifi en de wasserette op het park zijn gratis.",
+ "kosten_toelichting": null,
  "huisjes": [
   [
    "Vakantiehuis",
@@ -137,10 +137,6 @@
   [
    "WILDLANDS Adventure Zoo Emmen",
    "31 km"
-  ],
-  [
-   "Nationaal Park Nedersaksische Waddenzee",
-   "44 km"
   ]
  ],
  "lat": 52.94635,

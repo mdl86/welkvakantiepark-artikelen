@@ -87,7 +87,7 @@
    "Gratis wifi in alle accommodaties."
   ]
  ],
- "kosten_toelichting": "Wifi is in alle accommodaties gratis.",
+ "kosten_toelichting": null,
  "huisjes": [
   [
    "Duurzame lodge",
@@ -144,7 +144,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt direct aan het Brielse Meer, waar je kunt windsurfen en vissen. Een kano of sup huur je op ongeveer een kwartier rijden. Met een kwartiertje fietsen ben je in de historische vesting Brielle.</p><p>Het Noordzeestrand van Rockanje ligt volgens Landal op ongeveer 20 minuten rijden, op 11 km van het park. In het Voornes Duin wandel je door bos, duinen en langs duinmeertjes.</p>"
+   "tekst": "<p>Het park ligt direct aan het Brielse Meer, waar je kunt windsurfen en vissen. Een kano of sup huur je op ongeveer een kwartier rijden. Met een kwartiertje fietsen ben je in de historische vesting Brielle.</p><p>Het Noordzeestrand van Rockanje ligt op ongeveer 20 minuten rijden, op 11 km van het park. In het Voornes Duin wandel je door bos, duinen en langs duinmeertjes.</p>"
   }
  ],
  "bronnen": [

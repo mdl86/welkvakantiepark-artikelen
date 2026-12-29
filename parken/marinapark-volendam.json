@@ -13,7 +13,7 @@
  "voorzieningen": {
   "zwembad": "binnen",
   "peuterbad": true,
-  "wellness": true,
+  "wellness": false,
   "restaurant": true,
   "supermarkt": true,
   "water": true,
@@ -85,12 +85,6 @@
   [
    "Vertrek",
    "Hotelkamer: uitchecken tot 11:00 uur."
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis wifi in alle accommodaties."
   ],
   [
    "Fietsverhuur",
@@ -101,7 +95,13 @@
    "Je maakt de accommodatie zelf schoon of boekt een eindschoonmaak bij."
   ]
  ],
- "kosten_toelichting": "Bedragen voor huisjes, eindschoonmaak, fietsverhuur en huisdieren staan niet op de pagina. Ook staat er niet of de toegang tot het zwembad is inbegrepen.",
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": null,
  "huisjes": [
   [
    "Bungalow",
@@ -119,7 +119,7 @@
   ],
   [
    "Centrum Volendam",
-   "979m"
+   "1 km"
   ],
   [
    "Centrum Amsterdam",

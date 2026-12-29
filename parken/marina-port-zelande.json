@@ -13,7 +13,8 @@
  "voorzieningen": {
   "hond": "nee",
   "water": true,
-  "zee": true
+  "zee": true,
+  "zwembad": "geen"
  },
  "geschikt": [
   {
@@ -76,7 +77,7 @@
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Prijzen van de appartementen staan niet op de pagina. Ook de kosten voor het huren van fietsen en watersportspullen worden niet genoemd.",
+ "kosten_toelichting": null,
  "huisjes": [
   [
    "Luxe appartementen",
@@ -98,7 +99,7 @@
   ],
   [
    "Waterjump Brouwersdam",
-   "724m"
+   "700 m"
   ],
   [
    "Deltapark Neeltje Jans",
@@ -116,12 +117,12 @@
   {
    "titel": "Zwemmen en water",
    "anker": "zwemmen",
-   "tekst": "<p>Wel zwem je in het Grevelingenmeer of in de Noordzee. Volgens Landal is het Grevelingenmeer het grootste zoutwatermeer van Europa. De stranden van Ouddorp en Renesse hebben een Blauwe Vlag. Je kunt hier ook duiken, suppen, zeilen, kajakken, windsurfen, kitesurfen en waterskiën. Spullen huur je bij Wave & Wheels naast het park.</p><p>Zin in een overdekt zwembad? Zwemparadijs 't Zuiderdiep ligt 13 km van het park. Het heeft een recreatiebad, whirlpool, peuterbad, grote glijbaan en een buitenbad met ligweide.</p>"
+   "tekst": "<p>Een zwembad heeft het park niet. Wel zwem je in het Grevelingenmeer of in de Noordzee. Volgens Landal is het Grevelingenmeer het grootste zoutwatermeer van Europa. De stranden van Ouddorp en Renesse hebben een Blauwe Vlag. Je kunt hier ook duiken, suppen, zeilen, kajakken, windsurfen, kitesurfen en waterskiën. Spullen huur je bij Wave & Wheels naast het park.</p><p>Zin in een overdekt zwembad? Zwemparadijs 't Zuiderdiep ligt 13 km van het park. Het heeft een recreatiebad, whirlpool, peuterbad, grote glijbaan en een buitenbad met ligweide.</p>"
   },
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Ouddorp en Renesse liggen op een kwartier rijden, met horeca voor ontbijt, lunch en diner. Op 724m van het park vind je de Waterjump Brouwersdam: een schans van acht meter hoog en 25 meter lang waar je op het water springt of glijdt.</p><p>Voor kinderen zijn er Klimbos Westerschouwen (een kwartier rijden), zeehondenopvang A Seal in Stellendam (15 minuten rijden) en Deltapark Neeltje Jans (20 minuten rijden). Verder zijn er fietsroutes en musea, zoals het Watersnoodmuseum op 18 km.</p>"
+   "tekst": "<p>Ouddorp en Renesse liggen op een kwartier rijden, met horeca voor ontbijt, lunch en diner. Op ongeveer 700 meter van het park vind je de Waterjump Brouwersdam: een schans van acht meter hoog en 25 meter lang waar je op het water springt of glijdt.</p><p>Voor kinderen zijn er Klimbos Westerschouwen (een kwartier rijden), zeehondenopvang A Seal in Stellendam (15 minuten rijden) en Deltapark Neeltje Jans (20 minuten rijden). Verder zijn er fietsroutes en musea, zoals het Watersnoodmuseum op 18 km.</p>"
   }
  ],
  "bronnen": [
