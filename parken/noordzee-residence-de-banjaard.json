@@ -1,9 +1,150 @@
 {
  "slug": "noordzee-residence-de-banjaard",
  "naam": "Noordzee Residence De Banjaard",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/noordzee-residence-de-banjaard"
+ "website": "https://www.landal.nl/parken/noordzee-residence-de-banjaard",
+ "plaats": "Kamperland",
+ "ligging": "vijf minuten lopen van het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Familiepark in Kamperland, volgens Landal op vijf minuten wandelen van het strand. Het park heeft een overdekt zwembad met peuterbad, een restaurant, een supermarkt en speeltuinen.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "zee": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "De jongste kinderen kunnen spetteren in het peuterbad.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Er is een overdekt zwembad om te zwemmen als het weer tegenvalt.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties, aangelijnd.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad waar je baantjes kunt trekken."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad voor de jongste kinderen en speeltuinen op het park."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant met à la carte-diner en kindergerechten, snackbar, ijshoek en een supermarkt op het park."
+  ],
+  [
+   "Sport en spel",
+   "Tennisbaan, minigolf, boogschietbaan en sport- en speelvelden."
+  ],
+  [
+   "Verhuur",
+   "Je kunt fietsen, elektrische fietsen, skelters en bolderwagens huren."
+  ],
+  [
+   "Adres",
+   "4493 RZ Kamperland"
+  ],
+  [
+   "Laadstations",
+   "Op het park staan laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Villa met tuin",
+   "Eigen villa met tuin, volgens Landal op vijf minuten wandelen van het strand."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Banjaardstrand",
+   "395m"
+  ],
+  [
+   "Middelburg",
+   "12 km"
+  ],
+  [
+   "Watersportcentrum Schotsman",
+   "3 km"
+  ],
+  [
+   "Oosterschelde Rondvaart",
+   "3 km"
+  ],
+  [
+   "Mini Mundi",
+   "13 km"
+  ],
+  [
+   "Zeeuws Museum",
+   "11 km"
+  ]
+ ],
+ "lat": 51.59165,
+ "lon": 3.67296,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een overdekt zwembad. Sportieve zwemmers kunnen er baantjes trekken en de jongste kinderen spelen in het peuterbad.</p><p>In de zomer kun je ook zwemmen in de golven bij het Banjaardstrand, of in de Oosterschelde of het Veerse Meer.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het Banjaardstrand ligt op 395m van het park. Middelburg is 12 km van het park. Watersportcentrum Schotsman is 3 km weg; daar kun je waterskiën, wakeboarden of naar het aquapark.</p><p>Bij Deltapark Neeltje Jans leer je meer over de Deltawerken. Mini Mundi ligt op 13 km van het park en heeft onder andere een kinderachtbaan.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Noordzee Résidence De Banjaard",
+   "url": "https://www.landal.nl/parken/noordzee-residence-de-banjaard",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de omgeving van Noordzee Résidence De Banjaard",
+   "url": "https://www.landal.nl/parken/noordzee-residence-de-banjaard/omgeving",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Noordzee Résidence De Banjaard adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/noordzee-residence-de-banjaard/praktische-info",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Faciliteiten op Noordzee Résidence De Banjaard",
+   "url": "https://www.landal.nl/parken/noordzee-residence-de-banjaard/op-en-rond-het-park",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }

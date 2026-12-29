@@ -1,9 +1,162 @@
 {
  "slug": "natuurdorp-suyderoogh",
  "naam": "Natuurdorp Suyderoogh",
- "plaats": "",
  "provincie": "groningen",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/natuurdorp-suyderoogh"
+ "website": "https://www.landal.nl/parken/natuurdorp-suyderoogh",
+ "plaats": "Lauwersoog",
+ "ligging": "midden in Nationaal Park Lauwersmeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Natuurdorp Suyderoogh ligt in Lauwersoog, midden in Nationaal Park Lauwersmeer. Het park heeft een overdekt zwembad met peuterbad, bowlingbanen en een restaurant.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "hond": "deels",
+  "water": true,
+  "restaurant": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Peuterbad en een waterspeeltuin bij het recreatiestrand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "In een aantal huisjes; op het park aan de lijn, tenzij anders aangegeven.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnen genoeg te doen",
+   "uitleg": "Overdekt zwembad en bowlingbanen op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Rustige ligging",
+   "uitleg": "Volgens Landal een rustige ligging aan het Lauwersmeer, met veel vogels.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad. Volgens Landal is het compact."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, waterspeelelement en een waterspeeltuin bij het recreatiestrand. Ook een speeltuin, airtrampoline en tokkelbaan."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park aan de lijn, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Bowlingbanen en een overdekt zwembad."
+  ],
+  [
+   "Sport en spel",
+   "Tennisbanen, minigolfbaan, beachvolleybalveld, voetbalveld en jeu-de-boulesbaan."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "9976 VT Lauwersoog"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Discovery Track",
+   "De routeflyer met vragen en opdrachten haal je gratis op bij de receptie."
+  ],
+  [
+   "Kano en fiets",
+   "Kano's en fietsen (ook e-bikes en kinderfietsen) huur je op het park."
+  ],
+  [
+   "Telescoop",
+   "Telescopen zijn te huur."
+  ]
+ ],
+ "kosten_toelichting": "Actuele prijzen van het verblijf en van het huren van kano's, fietsen en telescopen vind je bij Landal.",
+ "afstanden": [
+  [
+   "Sleepnetvissen (schip ZK9)",
+   "3 km"
+  ],
+  [
+   "Werelderfgoedcentrum Waddenzee",
+   "6 km"
+  ],
+  [
+   "Vertrekpunt boot Schiermonnikoog",
+   "7 km"
+  ],
+  [
+   "Dokkum",
+   "25 km"
+  ],
+  [
+   "Sanjes Safari",
+   "33 km"
+  ],
+  [
+   "Groningen",
+   "39 km"
+  ]
+ ],
+ "lat": 53.387,
+ "lon": 6.21506,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in Nationaal Park Lauwersmeer, dat is uitgeroepen tot officieel Dark Sky Park. Je kunt er kanoën, fietsen en vogels spotten.</p><p>Het Werelderfgoedcentrum Waddenzee ligt 6 km van het park en de boot naar Schiermonnikoog vertrekt 7 km van het park. Dokkum ligt op 25 km en Groningen op 39 km. DoeZoo ligt vlak bij het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Natuurdorp Suyderoogh in Lauwersoog",
+   "url": "https://www.landal.nl/parken/natuurdorp-suyderoogh",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de omgeving van Natuurdorp Suyderoogh",
+   "url": "https://www.landal.nl/parken/natuurdorp-suyderoogh/omgeving",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Natuurdorp Suyderoogh adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/natuurdorp-suyderoogh/praktische-info",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Natuurdorp Suyderoogh",
+   "url": "https://www.landal.nl/parken/natuurdorp-suyderoogh/op-en-rond-het-park",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Volop zwemplezier op onze vakantieparken",
+   "url": "https://www.landal.nl/thema/zwembad",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }

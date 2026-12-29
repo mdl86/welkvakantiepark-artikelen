@@ -1,9 +1,136 @@
 {
  "slug": "marker-wadden",
  "naam": "Marker Wadden",
- "plaats": "",
  "provincie": "flevoland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/marker-wadden"
+ "website": "https://www.landal.nl/parken/marker-wadden",
+ "plaats": "Lelystad",
+ "ligging": "op het Haveneiland in het Markermeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Landal Marker Wadden heeft vier eilandhuisjes op het Haveneiland, een van de vijf eilanden van Marker Wadden in het Markermeer. Je komt er per boot vanuit Lelystad; huisdieren zijn niet toegestaan en er zijn geen winkels.",
+ "voorzieningen": {
+  "water": true,
+  "hond": "nee",
+  "supermarkt": false,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Niet mogelijk",
+   "uitleg": "Huisdieren zijn op dit park niet toegestaan.",
+   "toon": "nee"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Ver weg op een eiland",
+   "uitleg": "Volgens Landal heb je het gevoel alleen op een eiland te zijn, ver van het dagelijkse leven.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Wandelen en vogels spotten",
+   "uitleg": "Wandel langs het strand, spot vogels en neem een duik in het Markermeer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Boodschappen",
+   "oordeel": "Neem zelf mee",
+   "uitleg": "Geen winkels of supermarkten; het havenkantoor verkoopt basisboodschappen.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "8242 NM Lelystad"
+  ],
+  [
+   "Aankomst",
+   "Boot vanaf de Bataviahaven in Lelystad om 16.00 uur (1 april t/m 31 oktober). Wees een half uur eerder in de haven met je bagage."
+  ],
+  [
+   "Vertrek",
+   "Boot vertrekt om 11.00 uur vanaf Marker Wadden. Andere tijden en dagen zijn niet mogelijk."
+  ],
+  [
+   "Bootreis",
+   "Ongeveer 45 minuten, verzorgd door Natuurmonumenten. Bij slecht weer kan de boot uitvallen; je hoort dat uiterlijk 24 uur van tevoren."
+  ],
+  [
+   "Honden",
+   "Huisdiervrij park; huisdieren zijn niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Winkels",
+   "Geen winkels of supermarkten op het eiland. Basisboodschappen zoals koffie en thee koop je bij het havenkantoor.",
+   "nee"
+  ],
+  [
+   "Stroom",
+   "Het eiland wekt eigen zonne-energie op en is niet aangesloten op het centrale elektriciteitsnet. Bij te weinig stroom werkt de keukenapparatuur mogelijk niet; mobiele gaskooktoestellen zijn te vragen bij de eilandwachters."
+  ],
+  [
+   "Barbecueën",
+   "Barbecueën is op het park niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Elektrische auto",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Overtocht",
+   "Op je aankomst- en vertrekdag inbegrepen bij de huurprijs van je eilandhuisje."
+  ],
+  [
+   "Wifi",
+   "Gratis op het hele eiland."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Eilandhuisje",
+   "Vier huisjes op het Haveneiland; duurzaam gebouwd en ingericht door Ikea, energieneutraal."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Bataviahaven Lelystad (per boot)",
+   "ongeveer 45 minuten"
+  ]
+ ],
+ "lat": 52.58332,
+ "lon": 5.36606,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Marker Wadden is een nieuw natuurgebied in het Markermeer, een project van Natuurmonumenten. Op de vijf eilanden leven volgens Landal veel verschillende planten, vogels en vissen. Je kunt er wandelen, vogels spotten, een duik nemen in het Markermeer en het strand bezoeken.</p><p>De volledige huuropbrengst gaat via Natuurmonumenten terug naar de natuur.</p>"
+  },
+  {
+   "titel": "Aankomst met de boot",
+   "anker": "aankomst",
+   "tekst": "<p>Je reist op je aankomstdag met de boot vanaf de Bataviahaven in Lelystad. De overtocht duurt ongeveer 45 minuten. Je reserveringsbevestiging is meteen je bootticket.</p><p>Bij de Bataviahaven zijn verschillende parkeermogelijkheden. Je kunt eerst je bagage uitladen en daarna de auto parkeren.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Eilandhuisjes Marker Wadden in Lelystad",
+   "url": "https://www.landal.nl/parken/marker-wadden",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Marker Wadden adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/marker-wadden/praktische-info",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }

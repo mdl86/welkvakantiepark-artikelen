@@ -1,9 +1,165 @@
 {
  "slug": "orveltermarke",
  "naam": "Orveltermarke",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/orveltermarke"
+ "website": "https://www.landal.nl/parken/orveltermarke",
+ "plaats": "Witteveen",
+ "ligging": "in de Drentse natuur",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Familiepark in Witteveen (Drenthe) met overdekt zwembad, natuurbad, peuterbad, indoorspeelboerderij en de speelnatuur OERRR. Museumdorp Orvelte ligt 2 km van het park.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Peuterbad en speciale kinderglijbaan; buiten een waterspeelplaats.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Overdekt zwembad en indoorspeelboerderij, ook bij slecht weer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Honden mogen in een aantal accommodaties; op het park aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Buiten spelen",
+   "uitleg": "Speelnatuur OERRR met bootjes bouwen, boomstammen sjouwen en waterspeelplaats.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met familieglijbaan, stroomversnelling en bruisbank. In de zomer ook een natuurbad met ligweide midden op het park."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad en kinderglijbaan in het zwembad; buiten een waterspeelplaats."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelboerderij De Boerderij met speeltoren, klimwand, levend ganzenbord, FunBowl bowlingbaan en pannakooi; ook een indoorspeelplaats en ballenbak."
+  ],
+  [
+   "Eten",
+   "Vernieuwd restaurant, snackbar en pizza. Op het park kun je boodschappen doen of laten bezorgen in de bungalow."
+  ],
+  [
+   "Adres",
+   "9439 TD Witteveen"
+  ],
+  [
+   "Fietsen",
+   "Op het park huur je verschillende fietsen, zoals kinderfietsen, stadsfietsen, mountainbikes en e-bikes."
+  ],
+  [
+   "Technical Trail",
+   "Aaneengesloten circuit van circa 1 km voor crossfietsen, mountainbikes en bij droog weer stuntstepjes."
+  ],
+  [
+   "Golf",
+   "18-holes Pitch & Putt golfbaan naast het park."
+  ]
+ ],
+ "kosten": [
+  [
+   "Kids eten gratis",
+   "Tijdens de zomervakantie dineren kinderen tot en met 10 jaar gratis op het park."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van huisjes, fietshuur en kosten voor een hond staan niet op de pagina's. Ook de toegang tot het natuurbad en de prijs van de wasserette worden niet genoemd.",
+ "afstanden": [
+  [
+   "Museumdorp Orvelte",
+   "2 km"
+  ],
+  [
+   "Brinkdorp Westerbork",
+   "6 km"
+  ],
+  [
+   "Hunebedcentrum Borger",
+   "11 km"
+  ],
+  [
+   "Klimpark Outdoor Grolloo",
+   "17 km"
+  ],
+  [
+   "WILDLANDS Adventure Zoo",
+   "19 km"
+  ],
+  [
+   "Assen",
+   "24 km"
+  ]
+ ],
+ "lat": 52.83284,
+ "lon": 6.66153,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad heeft een familieglijbaan, een stroomversnelling en een bruisbank. Voor de kleinsten zijn er een peuterbad en een speciale kinderglijbaan.</p><p>Midden op het park ligt een natuurbad met ligweide en buitendouche. Volgens Landal kun je er van april tot het einde van de zomer zwemmen, zolang de waterkwaliteit dit toelaat. Het bad kan daardoor later opengaan of eerder sluiten.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanaf het park kun je wandelen naar museumdorp Orvelte (2 km), met oude boerderijen en bijzondere winkeltjes. Daar zit ook Zoobizar, volgens Landal de kleinste zoo van Nederland. Verder weg liggen onder meer Hunebedcentrum Borger (11 km), WILDLANDS Adventure Zoo (19 km) en Assen (24 km).</p><p>Het park ligt dichtbij de boswachterijen Sleenerzand, Schoonloo en Gees en bij Nationaal Park Drentse Aa. Op het park huur je fietsen om door de natuur te fietsen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Orveltermarke in Witteveen",
+   "url": "https://www.landal.nl/parken/orveltermarke",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de omgeving van Orveltermarke",
+   "url": "https://www.landal.nl/parken/orveltermarke/omgeving",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Orveltermarke adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/orveltermarke/praktische-info",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Orveltermarke",
+   "url": "https://www.landal.nl/parken/orveltermarke/op-en-rond-het-park",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }

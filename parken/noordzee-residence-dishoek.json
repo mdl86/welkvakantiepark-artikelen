@@ -1,9 +1,146 @@
 {
  "slug": "noordzee-residence-dishoek",
  "naam": "Noordzee Résidence Dishoek",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/noordzee-residence-dishoek"
+ "website": "https://www.landal.nl/parken/noordzee-residence-dishoek",
+ "plaats": "Dishoek",
+ "ligging": "in de duinen, vlak bij het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Kleinschalig park met appartementen en villa's in de duinen van Dishoek. Het strand van Dishoek ligt op 530 m. Het park heeft volgens Landal geen eigen faciliteiten, dus ook geen zwembad of restaurant.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "peuterbad": false,
+  "zee": true,
+  "restaurant": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in een aantal huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties, aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Weinig op het park zelf",
+   "uitleg": "Het park heeft geen eigen faciliteiten, dus ook geen zwembad om binnen te spelen.",
+   "toon": "nee"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Kleinschalig en rustig strand",
+   "uitleg": "Een kleinschalig dorp in de duinen, bij een rustig zandstrand.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Geen eigen zwembad: het park heeft geen eigen faciliteiten. Het strand ligt wel dichtbij.",
+   "nee"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Geen restaurant op het park. Brasserie het Strandhuys ligt op een steenworp afstand; ook zijn er paviljoens direct aan het strand."
+  ],
+  [
+   "Strandcabine",
+   "Te reserveren tijdens het boeken, met strandstoelen, parasol en windscherm."
+  ],
+  [
+   "Parkeren",
+   "Bij of in de buurt van de accommodatie, afhankelijk van het type. Extra auto's op de centrale parkeerplaats."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "4371 NP Dishoek"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes, een eventuele toeslag voor huisdieren en de kosten van een strandcabine staan niet op de pagina's.",
+ "huisjes": [
+  [
+   "Accommodatie met privésauna of -bad",
+   "Sommige accommodaties hebben een privésauna of -bad."
+  ],
+  [
+   "Accommodatie met overdekt terras",
+   "Overdekt terras met terrasverwarming."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand van Dishoek",
+   "530m"
+  ],
+  [
+   "Vuurtorens van Kaapduinen",
+   "554m"
+  ],
+  [
+   "Zeeuws Maritiem MuZEEum",
+   "5 km"
+  ],
+  [
+   "Middelburg",
+   "7 km"
+  ],
+  [
+   "Mini Mundi",
+   "8 km"
+  ],
+  [
+   "GlowGolf",
+   "8 km"
+  ]
+ ],
+ "lat": 51.47364,
+ "lon": 3.52226,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand van Dishoek ligt op 530 m van het park. Landal noemt het een breed, schoon zandstrand met paviljoens en goed zwemwater. Op 554 m staan de vuurtorens van Kaapduinen.</p><p>Je kunt te voet of met de fiets naar Vlissingen en Domburg. Middelburg ligt op 7 km en Veere is ook te bezoeken. Voor kinderen zijn er Mini Mundi (8 km) en het Zeeuws Maritiem MuZEEum (5 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Noordzee Résidence Dishoek",
+   "url": "https://www.landal.nl/parken/noordzee-residence-dishoek",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de omgeving van Noordzee Résidence Dishoek",
+   "url": "https://www.landal.nl/parken/noordzee-residence-dishoek/omgeving",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Noordzee Résidence Dishoek adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/noordzee-residence-dishoek/praktische-info",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Faciliteiten op Noordzee Résidence Dishoek",
+   "url": "https://www.landal.nl/parken/noordzee-residence-dishoek/op-en-rond-het-park",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }

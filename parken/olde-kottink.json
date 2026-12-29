@@ -1,9 +1,172 @@
 {
  "slug": "olde-kottink",
  "naam": "Olde Kottink",
- "plaats": "",
  "provincie": "overijssel",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/olde-kottink"
+ "website": "https://www.landal.nl/parken/olde-kottink",
+ "plaats": "Beuningen",
+ "ligging": "in het Dinkeldal in Twente",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Landal Olde Kottink is een kleinschalig park in Beuningen, in het Twentse Dinkeldal in Overijssel. Er is een wellnesscentrum en een compacte indoorspeeltuin, en huisdieren zijn welkom op het park en in een aantal huisjes.",
+ "voorzieningen": {
+  "wellness": true,
+  "binnenspeeltuin": true,
+  "hond": "deels",
+  "bos": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Compact, maar aanwezig",
+   "uitleg": "Compacte indoorspeeltuin voor kinderen en een wellnesscentrum op het park.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Welkom op het park en in een aantal huisjes; aan de lijn houden.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Kleinschalig park",
+   "uitleg": "Kleinschalig park in een bosrijk deel van Overijssel om tot rust te komen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Fietsen",
+   "oordeel": "Fietsverhuur op het park",
+   "uitleg": "Fietsen huur je op het park, voor tochten over slingerende landweggetjes.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Wellness",
+   "Finse sauna, Turks stoombad en een verwarmd wellnessbad (plungepool). Het wellnesscentrum ligt midden in het bos en op het park zelf."
+  ],
+  [
+   "Wellness met kinderen",
+   "Badkleding is verplicht en er zijn tijdsloten. Kinderen mogen onder toezicht van een volwassene in speciaal aangegeven tijdsloten mee. Reserveren bij de receptie."
+  ],
+  [
+   "Binnen spelen",
+   "Compacte indoorspeeltuin voor kinderen, ook bij slecht weer."
+  ],
+  [
+   "Buiten spelen",
+   "Voor kinderen is er buiten een outdoor avontuur in de natuur."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Warme broodjes bestel je een dag van tevoren bij de receptie. Streekrestaurant 't Sterrebos in Beuningen ligt op een kwartiertje lopen."
+  ],
+  [
+   "Elektrisch laden",
+   "Alle accommodaties hebben een eigen laadstation voor je elektrische auto. Op het park zijn ook laadstations."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen huur je op het park."
+  ],
+  [
+   "Adres",
+   "7588 RK Beuningen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wellnesscentrum",
+   "Inbegrepen in je verblijf."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes, kosten voor huisdieren en voor fietsverhuur staan niet op de pagina's. Ook eventuele extra kosten worden niet genoemd.",
+ "huisjes": [
+  [
+   "Vakantiehuis 4 tot 6 personen",
+   "Twee slaapkamers en een bedbank, vooral bedoeld voor twee kinderen. Met warmtepomp en eigen laadstation."
+  ],
+  [
+   "Huis met buitenkeuken",
+   "Een aantal vakantiehuizen heeft een buitenkeuken met elektrische grill."
+  ],
+  [
+   "Huis met huisdierextra's",
+   "Een aantal vakantiehuizen heeft speciale extra's voor huisdieren."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Dorp Beuningen",
+   "een kwartiertje lopen"
+  ],
+  [
+   "Landgoed Singraven",
+   "5 km"
+  ],
+  [
+   "Cosmos Sterrenwacht",
+   "11 km"
+  ],
+  [
+   "Ootmarsum",
+   "13 km"
+  ],
+  [
+   "Nordhorn (Duitse stad)",
+   "17 km"
+  ],
+  [
+   "Dierentuin Nordhorn",
+   "18 km"
+  ]
+ ],
+ "lat": 52.35455,
+ "lon": 7.01265,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Wellness en spelen",
+   "anker": "wellness",
+   "tekst": "<p>Op het park ligt een wellnesscentrum met een Finse sauna, een Turks stoombad en een verwarmd wellnessbad. Het is inbegrepen in je verblijf. Badkleding is verplicht en er zijn tijdsloten. Kinderen mogen onder toezicht van een volwassene in de aangegeven tijdsloten mee. Reserveren doe je bij de receptie.</p><p>Voor kinderen is er een compacte indoorspeeltuin en buiten een outdoor avontuur in de natuur.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in het Twentse coulisselandschap, pal aan het Natura 2000-gebied van de Dinkel. Je wandelt en fietst hier langs bossen, heide, akkers en houtwallen. Fietsen huur je op het park. Binnen een kwartiertje fietsen ben je bij Denekamp of Landgoed Singraven.</p><p>Ootmarsum, het kunststadje van Twente, ligt volgens Landal 13 km van het park. Verder in de buurt liggen Cosmos Sterrenwacht (11 km), Bad Bentheim (17 km) en Dierentuin Nordhorn (18 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Olde Kottink in Beuningen",
+   "url": "https://www.landal.nl/parken/olde-kottink",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de omgeving van Olde Kottink",
+   "url": "https://www.landal.nl/parken/olde-kottink/omgeving",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Olde Kottink adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/olde-kottink/praktische-info",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Olde Kottink",
+   "url": "https://www.landal.nl/parken/olde-kottink/op-en-rond-het-park",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }

@@ -1,9 +1,171 @@
 {
  "slug": "parc-aquadelta",
  "naam": "Parc Aquadelta",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/parc-aquadelta"
+ "website": "https://www.landal.nl/parken/parc-aquadelta",
+ "plaats": "Bruinisse",
+ "ligging": "direct aan het Grevelingenmeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Kindvriendelijk park in Bruinisse, direct aan het Grevelingenmeer. Er zijn een binnenzwembad met peuterbad, een indoor speelparadijs en een animatieteam. Huisdieren zijn niet toegestaan.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "water": true,
+  "hond": "nee"
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en waterspeeltuin",
+   "uitleg": "Voor de kleintjes is er een apart peuterbad om veilig te spetteren.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Huisdieren niet toegestaan",
+   "uitleg": "Dit is een huisdiervrij park.",
+   "toon": "nee"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnen genoeg te doen",
+   "uitleg": "Er zijn een binnenzwembad en een indoor speelparadijs.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Watersport",
+   "oordeel": "Direct aan het meer",
+   "uitleg": "Aan het Grevelingenmeer kun je o.a. zeilen, kanoën, duiken en suppen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Binnenzwembad met waterspeeltuin en glijbaan. Beginnende zwemmers kunnen lessen volgen bij de zwemschool."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart peuterbad om veilig te spetteren en te spelen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn op dit park niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speelparadijs en een animatieteam dat het hele jaar activiteiten organiseert."
+  ],
+  [
+   "Eten en drinken",
+   "Brasserie met à-la-carte-menu, Grand Café met buitenterras, snackbar en supermarkt."
+  ],
+  [
+   "Sport en spel",
+   "Bowling, minigolf, tennis, squash en een visvijver."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "4311 NS Bruinisse"
+  ]
+ ],
+ "kosten": [
+  [
+   "Mini-jeep",
+   "Kinderen kunnen tegen betaling een ritje maken in een mini-jeep."
+  ],
+  [
+   "Fiets of E-chopper",
+   "Fiets of E-chopper huur je op het park."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Appartement",
+   "Appartementen."
+  ],
+  [
+   "Vrijstaande villa",
+   "Vrijstaande villa's."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Centrum Bruinisse",
+   "15 minuten lopen"
+  ],
+  [
+   "Aquavitesse (kano en supboard huren)",
+   "792 m"
+  ],
+  [
+   "Watersnoodmuseum",
+   "9 km"
+  ],
+  [
+   "Brouwersdam Active Lakeside",
+   "19 km"
+  ],
+  [
+   "Klimbos Westerschouwen",
+   "26 km"
+  ],
+  [
+   "Deltapark Neeltje Jans",
+   "27 km"
+  ]
+ ],
+ "lat": 51.66788,
+ "lon": 4.08337,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een binnenzwembad met een waterspeeltuin en een glijbaan. Voor de kleinsten is er een apart peuterbad. Beginnende zwemmers kunnen lessen volgen bij de zwemschool.</p><p>Na het zwemmen kun je op een ligbedje liggen of bij mooi weer op het zonneterras zitten met uitzicht op het water.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt direct aan het Grevelingenmeer. Volgens Landal is dit het grootste zoutwatermeer van West-Europa. Je kunt er windsurfen, kanoën, duiken, zeilen en suppen. Bij Aquavitesse, 792 m van het park, huur je een kano of supboard.</p><p>Het centrum van Bruinisse ligt op 15 minuten lopen. Ook Zierikzee en Renesse zijn goed bereikbaar. Het Watersnoodmuseum ligt 9 km van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Parc Aquadelta in Bruinisse | Landal",
+   "url": "https://www.landal.nl/parken/parc-aquadelta",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Omgeving | Parc Aquadelta | Landal",
+   "url": "https://www.landal.nl/parken/parc-aquadelta/omgeving",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Praktische informatie | Parc Aquadelta | Landal",
+   "url": "https://www.landal.nl/parken/parc-aquadelta/praktische-info",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Faciliteiten | Parc Aquadelta | Landal",
+   "url": "https://www.landal.nl/parken/parc-aquadelta/op-en-rond-het-park",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }

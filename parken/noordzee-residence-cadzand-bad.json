@@ -1,9 +1,154 @@
 {
  "slug": "noordzee-residence-cadzand-bad",
  "naam": "Noordzee Résidence Cadzand-Bad",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/noordzee-residence-cadzand-bad"
+ "website": "https://www.landal.nl/parken/noordzee-residence-cadzand-bad",
+ "plaats": "Cadzand-Bad",
+ "ligging": "kwartier lopen van het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Park in Cadzand-Bad in Zeeland, ongeveer een kwartier lopen door de duinen naar het strand. Er is een overdekt zwembad met peuterbadje, een restaurant, een Adventure Zone en een Kids Club.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "hond": "deels",
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbadje",
+   "uitleg": "Apart klein peuterbadje in het zwembad en een Kids Club met knutselen en spelletjes.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen",
+   "uitleg": "Overdekt zwembad, squashbanen en indoor tennisbanen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Kwartier naar strand",
+   "uitleg": "Ongeveer een kwartier lopen door de duinen naar het strand van Cadzand-Bad.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad om rustig baantjes te trekken of te drijven."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart, klein peuterbadje voor de allerkleinsten. Ook is er een Kids Club met knutselen en spelletjes, en zijn er speeltuinen."
+  ],
+  [
+   "Honden",
+   "Welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Sport en spel",
+   "Adventure Zone met lasergame en Arrowplay, bowlingbanen en boogschieten. Bij de naastgelegen sporthal zijn squashbanen en indoor tennisbanen."
+  ],
+  [
+   "Minigolf en padel",
+   "Minigolfbaan met het thema duinen. Padel speel je in de kooi bij de naastgelegen sporthal."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant RestoBar @ZAND voor lunch, diner en borrel. Ook zijn er een broodjesservice en een supermarkt. Gerechten bestellen kan via de orderkiosk en afhalen in het restaurant."
+  ],
+  [
+   "Betalen",
+   "Bij het restaurant alleen betalen met pinpas of mobiel; contant kan niet meer."
+  ],
+  [
+   "Adres",
+   "4506 GD Cadzand-Bad"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Grote voertuigen",
+   "Voertuigen of aanhangers groter dan 6 meter kunnen buiten het park tegen kosten worden geparkeerd."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vakantievilla",
+   "Ruime vakantievilla; vanaf de villa loop je in ongeveer een kwartier door de duinen naar het strand."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand Cadzand-Bad",
+   "ongeveer een kwartier lopen"
+  ],
+  [
+   "Het Vlaemsche Erfgoed",
+   "6 km"
+  ],
+  [
+   "Sluis",
+   "8 km"
+  ],
+  [
+   "Zwin Natuur Park",
+   "15 km"
+  ],
+  [
+   "Knokke",
+   "15 km"
+  ],
+  [
+   "Brugge",
+   "27 km"
+  ]
+ ],
+ "lat": 51.37522,
+ "lon": 3.39109,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een overdekt zwembad. Volgens Landal kun je er in een rustige sfeer baantjes trekken of gewoon in het water drijven, bijvoorbeeld na een dag op het strand of aan het begin van de ochtend.</p><p>Voor de allerkleinsten is er een apart, klein peuterbadje.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand van Cadzand-Bad ligt op ongeveer een kwartier lopen door de duinen. Volgens Landal is het benoemd tot schoonste strand van Nederland. Naast het park ligt de Verdronken Zwarte Polder, een natuurgebied met strand, duin en struweel.</p><p>Verder weg liggen Het Vlaemsche Erfgoed (6 km), Sluis (8 km), het Zwin Natuur Park en Knokke (allebei 15 km) en Brugge (27 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Noordzee Résidence Cadzand-Bad",
+   "url": "https://www.landal.nl/parken/noordzee-residence-cadzand-bad",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Ontdek de omgeving van Noordzee Résidence Cadzand-Bad",
+   "url": "https://www.landal.nl/parken/noordzee-residence-cadzand-bad/omgeving",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Noordzee Résidence Cadzand-Bad adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/noordzee-residence-cadzand-bad/praktische-info",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Faciliteiten op Noordzee Résidence Cadzand-Bad",
+   "url": "https://www.landal.nl/parken/noordzee-residence-cadzand-bad/op-en-rond-het-park",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }

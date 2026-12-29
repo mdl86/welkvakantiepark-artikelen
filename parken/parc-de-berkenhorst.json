@@ -1,9 +1,166 @@
 {
  "slug": "parc-de-berkenhorst",
  "naam": "Parc De Berkenhorst",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/parc-de-berkenhorst"
+ "website": "https://www.landal.nl/parken/parc-de-berkenhorst",
+ "plaats": "Kootwijk",
+ "ligging": "midden in de Veluwse bossen",
+ "status": "volledig",
+ "nagekeken": "2026-12-29",
+ "aangevuld": "2026-12-29",
+ "samenvatting": "Parc De Berkenhorst is een autovrij vakantiepark in de Veluwse bossen bij Apeldoorn, naast natuurreservaat Kootwijkerzand. Er zijn bungalows voor 2 t/m 10 personen, een speeltuin, een sport- en speelveld en een minigolfbaan.",
+ "voorzieningen": {
+  "bos": true,
+  "hond": "deels",
+  "supermarkt": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel speelruimte",
+   "uitleg": "Speeltuin, sport- en speelveld en minigolfbaan op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen in een aantal accommodaties; aangelijnd op het park.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Wandelen fietsen",
+   "oordeel": "Direct de natuur in",
+   "uitleg": "Vanaf het park wandel of fiets je zo de bossen en heide in.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Autovrij",
+   "oordeel": "Veilig buitenspelen",
+   "uitleg": "Auto's alleen bij aankomst en vertrek voor het laden en lossen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Autovrij",
+   "Auto's zijn alleen toegestaan bij aankomst en vertrek om bagage te laden en te lossen. Daarna parkeer je op de centrale parkeerplaats."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Buiten spelen",
+   "Speeltuintjes, een sport- en speelveld, een minigolfbaan en een tafeltennistafel."
+  ],
+  [
+   "Broodjes",
+   "Bestel broodjes een dag van tevoren bij de receptie. Om 9:00 's ochtends liggen ze klaar."
+  ],
+  [
+   "Boodschappen",
+   "Dagelijkse boodschappen haal je bij de minimarkt op het park."
+  ],
+  [
+   "Restaurants",
+   "Er zijn een aantal restaurants in de buurt van het park."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations om een elektrische auto op te laden."
+  ],
+  [
+   "Adres",
+   "3775 KN Kootwijk"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Fiets huren",
+   "Fietsen zijn te huur bij de receptie. Een bedrag noemt Landal niet."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de bungalows en bedragen voor broodjes, fietshuur en huisdieren staan niet op de pagina's van Landal. Kijk daarvoor op de prijzenpagina van het park.",
+ "huisjes": [
+  [
+   "Bungalows",
+   "Voor 2 t/m 10 personen, omgeven door de Veluwse bossen."
+  ],
+  [
+   "Woning met privé sauna",
+   "Een woning met eigen sauna om te ontspannen."
+  ],
+  [
+   "Groepsaccommodatie",
+   "Voor een groot gezelschap dat samen wil verblijven."
+  ],
+  [
+   "Huisdieraccommodaties",
+   "Huisdieren mogen in een aantal accommodaties verblijven."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Kootwijkerzand",
+   "naast het park"
+  ],
+  [
+   "Golfbaan",
+   "vlakbij"
+  ],
+  [
+   "Paleis het Loo, Apeldoorn",
+   "vlakbij"
+  ],
+  [
+   "Kröller-Müller Museum, Otterlo",
+   "vlakbij"
+  ],
+  [
+   "Dolfinarium, Harderwijk",
+   "vlakbij"
+  ],
+  [
+   "Apenheul",
+   "in de omgeving"
+  ]
+ ],
+ "lat": 52.18841,
+ "lon": 5.79556,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>Parc De Berkenhorst is autovrij, behalve bij het laden en lossen op de aankomst- en vertrekdag. Kinderen kunnen terecht in de speeltuintjes en op het sport- en speelveld. Er is ook een minigolfbaan en een tafeltennistafel.</p><p>Voor de boodschappen is er een minimarkt op het park. Broodjes bestel je een dag van tevoren bij de receptie. Restaurants vind je in de buurt.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt naast natuurreservaat Kootwijkerzand. Dat is volgens Landal het grootste stuifzandgebied van West-Europa. Vanaf het park wandel of fiets je direct de bossen en heidevelden in. Bij de receptie huur je een fiets.</p><p>In de omgeving liggen Klimbos Garderen, Julianatoren en de Apenheul. Volgens Landal ligt het park ook vlakbij Paleis het Loo in Apeldoorn, het Kröller-Müller Museum in Otterlo en het Dolfinarium in Harderwijk.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Parc De Berkenhorst in Kootwijk | Landal",
+   "url": "https://www.landal.nl/parken/parc-de-berkenhorst",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Praktische informatie | Parc De Berkenhorst | Landal",
+   "url": "https://www.landal.nl/parken/parc-de-berkenhorst/praktische-info",
+   "bekeken": "2026-12-29"
+  },
+  {
+   "naam": "Faciliteiten | Parc De Berkenhorst | Landal",
+   "url": "https://www.landal.nl/parken/parc-de-berkenhorst/op-en-rond-het-park",
+   "bekeken": "2026-12-29"
+  }
+ ]
 }
