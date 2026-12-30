@@ -71,20 +71,14 @@
   [
    "Adres",
    "9976 VT Lauwersoog"
-  ]
- ],
- "kosten": [
+  ],
   [
    "Wasserette",
    "Wasmachines en drogers op het park, tegen betaling."
   ],
   [
-   "Wifi",
-   "Gratis wifi op het hele park."
-  ],
-  [
    "Discovery Track",
-   "De routeflyer met vragen en opdrachten haal je gratis op bij de receptie."
+   "Routeflyer met vragen en opdrachten, gratis op te halen bij de receptie."
   ],
   [
    "Kano en fiets",
@@ -93,6 +87,12 @@
   [
    "Telescoop",
    "Telescopen zijn te huur."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
   ]
  ],
  "kosten_toelichting": "Actuele prijzen van het verblijf en van het huren van kano's, fietsen en telescopen vind je bij Landal.",

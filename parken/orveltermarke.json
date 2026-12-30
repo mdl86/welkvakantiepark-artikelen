@@ -82,6 +82,10 @@
   [
    "Golf",
    "18-holes Pitch & Putt golfbaan naast het park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
   ]
  ],
  "kosten": [
@@ -92,13 +96,9 @@
   [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers op het park, tegen betaling."
   ]
  ],
- "kosten_toelichting": "Prijzen van huisjes, fietshuur en kosten voor een hond staan niet op de pagina's. Ook de toegang tot het natuurbad en de prijs van de wasserette worden niet genoemd.",
+ "kosten_toelichting": null,
  "afstanden": [
   [
    "Museumdorp Orvelte",

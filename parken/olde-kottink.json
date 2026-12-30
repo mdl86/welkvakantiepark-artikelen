@@ -28,7 +28,7 @@
    "voor": "Hond",
    "oordeel": "Welkom, niet overal",
    "uitleg": "Welkom op het park en in een aantal huisjes; aan de lijn houden.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Rust",
@@ -91,7 +91,7 @@
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Prijzen van de huisjes, kosten voor huisdieren en voor fietsverhuur staan niet op de pagina's. Ook eventuele extra kosten worden niet genoemd.",
+ "kosten_toelichting": null,
  "huisjes": [
   [
    "Vakantiehuis 4 tot 6 personen",
@@ -144,7 +144,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt in het Twentse coulisselandschap, pal aan het Natura 2000-gebied van de Dinkel. Je wandelt en fietst hier langs bossen, heide, akkers en houtwallen. Fietsen huur je op het park. Binnen een kwartiertje fietsen ben je bij Denekamp of Landgoed Singraven.</p><p>Ootmarsum, het kunststadje van Twente, ligt volgens Landal 13 km van het park. Verder in de buurt liggen Cosmos Sterrenwacht (11 km), Bad Bentheim (17 km) en Dierentuin Nordhorn (18 km).</p>"
+   "tekst": "<p>Het park ligt in het Twentse coulisselandschap, pal aan het Natura 2000-gebied van de Dinkel. Je wandelt en fietst hier langs bossen, heide, akkers en houtwallen. Fietsen huur je op het park. Binnen een kwartiertje fietsen ben je bij Denekamp of Landgoed Singraven.</p><p>Ootmarsum, het kunststadje van Twente, ligt 13 km van het park. Verder in de buurt liggen Cosmos Sterrenwacht (11 km), Nordhorn (17 km) en Dierentuin Nordhorn (18 km).</p>"
   }
  ],
  "bronnen": [

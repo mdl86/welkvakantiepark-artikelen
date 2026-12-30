@@ -74,19 +74,19 @@
   [
    "Adres",
    "3775 KN Kootwijk"
+  ],
+  [
+   "Fiets huren",
+   "Fietsen zijn te huur bij de receptie."
   ]
  ],
  "kosten": [
   [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Fiets huren",
-   "Fietsen zijn te huur bij de receptie. Een bedrag noemt Landal niet."
   ]
  ],
- "kosten_toelichting": "Prijzen van de bungalows en bedragen voor broodjes, fietshuur en huisdieren staan niet op de pagina's van Landal. Kijk daarvoor op de prijzenpagina van het park.",
+ "kosten_toelichting": null,
  "huisjes": [
   [
    "Bungalows",
@@ -99,36 +99,12 @@
   [
    "Groepsaccommodatie",
    "Voor een groot gezelschap dat samen wil verblijven."
-  ],
-  [
-   "Huisdieraccommodaties",
-   "Huisdieren mogen in een aantal accommodaties verblijven."
   ]
  ],
  "afstanden": [
   [
    "Kootwijkerzand",
    "naast het park"
-  ],
-  [
-   "Golfbaan",
-   "vlakbij"
-  ],
-  [
-   "Paleis het Loo, Apeldoorn",
-   "vlakbij"
-  ],
-  [
-   "Kröller-Müller Museum, Otterlo",
-   "vlakbij"
-  ],
-  [
-   "Dolfinarium, Harderwijk",
-   "vlakbij"
-  ],
-  [
-   "Apenheul",
-   "in de omgeving"
   ]
  ],
  "lat": 52.18841,
@@ -143,7 +119,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Het park ligt naast natuurreservaat Kootwijkerzand. Dat is volgens Landal het grootste stuifzandgebied van West-Europa. Vanaf het park wandel of fiets je direct de bossen en heidevelden in. Bij de receptie huur je een fiets.</p><p>In de omgeving liggen Klimbos Garderen, Julianatoren en de Apenheul. Volgens Landal ligt het park ook vlakbij Paleis het Loo in Apeldoorn, het Kröller-Müller Museum in Otterlo en het Dolfinarium in Harderwijk.</p>"
+   "tekst": "<p>Het park ligt naast natuurreservaat Kootwijkerzand. Dat is volgens Landal het grootste stuifzandgebied van West-Europa. Vanaf het park wandel of fiets je direct de bossen en heidevelden in. Bij de receptie huur je een fiets.</p><p>In de omgeving liggen Klimbos Garderen, Julianatoren en de Apenheul. Met de auto zijn ook Paleis het Loo in Apeldoorn, het Kröller-Müller Museum in Otterlo en het Dolfinarium in Harderwijk goed te bereiken.</p>"
   }
  ],
  "bronnen": [

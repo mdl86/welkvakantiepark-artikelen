@@ -79,9 +79,7 @@
   [
    "Adres",
    "4311 NS Bruinisse"
-  ]
- ],
- "kosten": [
+  ],
   [
    "Mini-jeep",
    "Kinderen kunnen tegen betaling een ritje maken in een mini-jeep."
@@ -89,22 +87,15 @@
   [
    "Fiets of E-chopper",
    "Fiets of E-chopper huur je op het park."
-  ],
+  ]
+ ],
+ "kosten": [
   [
    "Wifi",
    "Gratis wifi op het hele park."
   ]
  ],
- "huisjes": [
-  [
-   "Appartement",
-   "Appartementen."
-  ],
-  [
-   "Vrijstaande villa",
-   "Vrijstaande villa's."
-  ]
- ],
+ "huisjes": null,
  "afstanden": [
   [
    "Centrum Bruinisse",
