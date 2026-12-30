@@ -1,9 +1,157 @@
 {
  "slug": "park-bloemendaal-aan-zee",
  "naam": "Park Bloemendaal aan Zee",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/park-bloemendaal-aan-zee"
+ "website": "https://www.landal.nl/parken/park-bloemendaal-aan-zee",
+ "plaats": "Overveen",
+ "ligging": "midden in de duinen, bij het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "Bloemendaal aan Zee ligt midden in de duinen, met het strand op loopafstand. Je verblijft in een lodge met eigen terras. Het park heeft een indoor spelruimte, een speeltuin en fietsverhuur.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels",
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom",
+   "uitleg": "Welkom op het park en in een aantal accommodaties. Op het park aangelijnd, tenzij anders aangegeven.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Indoor spelruimte",
+   "uitleg": "De Adventurers' Outpost is een indoor spelruimte voor kinderen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Vanaf de accommodatie loop je volgens Landal in 10 minuten naar het strand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Fietsers",
+   "oordeel": "Fietsen door de duinen",
+   "uitleg": "Je fietst door Nationaal Park Zuid-Kennemerland en door naar Zandvoort.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Binnen spelen",
+   "De Adventurers' Outpost is een indoor spelruimte waar kinderen kunnen puzzelen, bouwen en testen aan houten speeltafels en interactieve elementen."
+  ],
+  [
+   "Speeltuin",
+   "Het park heeft een speeltuin."
+  ],
+  [
+   "Activiteiten",
+   "Het hele jaar door zijn er do-it-yourself-activiteiten. Het actuele aanbod staat in de Landal-app."
+  ],
+  [
+   "Honden",
+   "Honden zijn welkom op het park en in een aantal accommodaties. Op het park aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten buiten het park",
+   "Eetgelegenheden en beachclubs liggen vlak bij het park. Bij de meeste beachclubs kun je terecht van het ontbijt tot de laatste cocktail."
+  ],
+  [
+   "Minishop",
+   "Op het park is een minishop."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park kun je fietsen huren."
+  ],
+  [
+   "Parkeren",
+   "Eén auto per accommodatie op de centrale parkeerplaats. Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "2051 EB Overveen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Extra auto parkeren",
+   "Extra auto's parkeer je langs de openbare weg in Zandvoort of op openbare parkeerplaatsen in de buurt. Daar is het betaald parkeren."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van verblijven, hondenkosten, fietsverhuur en activiteiten zijn niet bekend.",
+ "huisjes": [
+  [
+   "Lodge",
+   "Woonkamer met open keuken, een eigen slaapkamer voor iedereen, grote glazen pui en terras met loungeset. De keuken is volledig uitgerust."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "10 minuten lopen"
+  ],
+  [
+   "Circuit Zandvoort",
+   "1 km"
+  ],
+  [
+   "Golfbaan The Dunes",
+   "2 km"
+  ],
+  [
+   "Haarlem",
+   "7 km"
+  ],
+  [
+   "Linnaeushof",
+   "9 km"
+  ],
+  [
+   "Amsterdam",
+   "25 km"
+  ]
+ ],
+ "lat": 52.40059,
+ "lon": 4.5504,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Strand, spelen en eten",
+   "anker": "strand-spelen-eten",
+   "tekst": "<p>Vanaf de accommodatie loop je volgens Landal in 10 minuten naar het strand. Op het park is een speeltuin en de indoor spelruimte Adventurers' Outpost voor kinderen.</p><p>Vlak bij het park liggen eetgelegenheden en beachclubs. Op het park zelf is een minishop.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Bloemendaal aan Zee",
+   "url": "https://www.landal.nl/parken/park-bloemendaal-aan-zee",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de omgeving van Bloemendaal aan Zee",
+   "url": "https://www.landal.nl/parken/park-bloemendaal-aan-zee/omgeving",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Vakantiepark Bloemendaal aan Zee adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/park-bloemendaal-aan-zee/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Faciliteiten op Vakantiepark Bloemendaal aan Zee",
+   "url": "https://www.landal.nl/parken/park-bloemendaal-aan-zee/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }

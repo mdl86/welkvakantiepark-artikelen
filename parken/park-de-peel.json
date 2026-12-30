@@ -1,9 +1,170 @@
 {
  "slug": "park-de-peel",
  "naam": "Park De Peel",
- "plaats": "",
  "provincie": "noord-brabant",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/park-de-peel"
+ "website": "https://www.landal.nl/parken/park-de-peel",
+ "plaats": "Vlierden",
+ "ligging": "autovrij park in het bos",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "Park De Peel is een autovrij park in het bos bij Vlierden, met restaurant, minimarkt, minigolf en speeltuinen. Voor zwemmen ga je naar Bospark 't Wolfsven, op 25 minuten rijden.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "bos": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Rustig, autovrij park",
+   "uitleg": "Volgens Landal is het park rustig en autovrij, tussen de bomen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuinen en minigolf",
+   "uitleg": "Op het park zijn speeltuinen, tafeltennis en minigolf.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Zwemmen",
+   "oordeel": "Geen zwembad op het park",
+   "uitleg": "Natuurbad 't Wolfsven ligt op 25 minuten rijden en is gratis voor gasten.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Honden zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Geen zwembad op het park. Bospark 't Wolfsven met natuurbad en binnenzwembad ligt op 25 minuten rijden.",
+   "nee"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant, take away en minimarkt op het park. Het restaurant heeft een lounge met openhaard en een terras."
+  ],
+  [
+   "Spelen",
+   "Speeltuinen, speeltoestellen, sport-/speelveld, minigolf, tafeltennis en jeu de boules."
+  ],
+  [
+   "Fietsverhuur",
+   "Je kunt op het park een fiets huren."
+  ],
+  [
+   "Autovrij",
+   "Je parkeert op de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Digitale sleutel",
+   "Je opent je accommodatie met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Adres",
+   "5756 PK Vlierden"
+  ]
+ ],
+ "kosten": [
+  [
+   "Natuurbad 't Wolfsven",
+   "Gratis voor gasten van Park De Peel op vertoon van de reserveringsbevestiging. Met mooi weer geopend van mei tot oktober."
+  ],
+  [
+   "Binnenzwembad 't Wolfsven",
+   "Buiten de vakantieperiodes tegen betaling te gebruiken."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes vind je bij Landal.",
+ "huisjes": [
+  [
+   "Bungalows",
+   "Staan tussen de bomen. Accommodaties op het park zijn voor 4 tot 8 personen, met eigen terras in het bos."
+  ],
+  [
+   "Chalets",
+   "Staan tussen de bomen. Accommodaties op het park zijn voor 4 tot 8 personen, met eigen terras in het bos."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Bospark 't Wolfsven (zwemmen)",
+   "25 minuten rijden"
+  ],
+  [
+   "Berkendonk (meer)",
+   "5 minuten rijden"
+  ],
+  [
+   "Kasteel Geldrop",
+   "14 km"
+  ],
+  [
+   "Nationaal Park De Groote Peel",
+   "15 km"
+  ],
+  [
+   "Attractiepark Toverland",
+   "17 km"
+  ],
+  [
+   "Eindhoven",
+   "20 km"
+  ]
+ ],
+ "lat": 51.45539,
+ "lon": 5.75174,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Voor zwempret ga je naar Bospark 't Wolfsven, op 25 minuten rijden van het park. Als gast van Park De Peel gebruik je op vertoon van je reserveringsbevestiging gratis het natuurbad. Dat is met mooi weer van mei tot oktober geopend en heeft een strandje.</p><p>Buiten de vakantieperiodes kun je tegen betaling ook het binnenzwembad gebruiken. Op vijf minuten rijden ligt Berkendonk, een meer en recreatiegebied.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Park De Peel ligt in het oosten van Brabant. Op 15 km ligt Nationaal Park De Groote Peel met wandel- en fietsroutes. Je kunt ook de Brabantse Kastelenroute doen. Kasteel Geldrop ligt op 14 km.</p><p>Attractiepark Toverland ligt op 17 km en Eindhoven op 20 km. Volgens Landal kun je ook steden als Eindhoven, Venlo en Helmond bezoeken.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Park De Peel",
+   "url": "https://www.landal.nl/parken/park-de-peel",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de omgeving van Park De Peel",
+   "url": "https://www.landal.nl/parken/park-de-peel/omgeving",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Park De Peel adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/park-de-peel/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Faciliteiten op Park De Peel",
+   "url": "https://www.landal.nl/parken/park-de-peel/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }

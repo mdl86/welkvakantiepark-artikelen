@@ -1,9 +1,164 @@
 {
  "slug": "park-callantsoog",
  "naam": "Park Callantsoog",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/park-callantsoog"
+ "website": "https://www.landal.nl/parken/park-callantsoog",
+ "plaats": "Callantsoog",
+ "ligging": "in de duinen, bij het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "Vakantiepark Callantsoog ligt volgens Landal midden in de duinen, op loopafstand van het strand. Het is een autovrij park met kleurrijke themalodges en een speeltuin voor kinderen.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "peuterbad": false,
+  "zee": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel speelplezier",
+   "uitleg": "Speeltuin, springkussen, kabelbaan en klimparcours op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Weg van de drukte",
+   "uitleg": "De vakantiewoning ligt midden in de duinen, weg van de drukte.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Strand",
+   "oordeel": "Op loopafstand",
+   "uitleg": "Het strand ligt vlak naast het park en is te voet te bereiken.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Geen zwembad op het park; op loopafstand ligt de Noordzee, volgens Landal 'het grootste zwembad van het land'.",
+   "nee"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Bij Play & Fun in de receptie kunnen kinderen knutselen en kleuren. Ook zijn er het hele jaar do-it-yourselfactiviteiten."
+  ],
+  [
+   "Buiten spelen",
+   "Speeltuin, springkussen, kabelbaan en klimparcours op het park."
+  ],
+  [
+   "Eten",
+   "Restaurant op het nabijgelegen Vakantiepark Callassande en een broodjesservice. In het dorp en op het strand zijn restaurants en strandtenten."
+  ],
+  [
+   "Autovrij",
+   "Autovrij park met een centrale parkeerplaats. Bolderkarren staan klaar voor je bagage; er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Sleutel",
+   "Bij aankomst meld je je bij de receptie voor de sleutel van je accommodatie."
+  ],
+  [
+   "Adres",
+   "1759 NW Callantsoog"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park huur je (elektrische) fietsen met versnellingen, kinderfietsen en een kinderzitje."
+  ],
+  [
+   "Gratis lenen",
+   "Gratis lenen bij Play & Fun in de receptie: spelletjes, strandspeelgoed en vliegers. Ook een natuurbox is gratis te lenen."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van accommodaties en fietshuur staan niet in de bronnen. Ook een eventuele toeslag voor een huisdier wordt niet genoemd.",
+ "huisjes": [
+  [
+   "Themalodge",
+   "Kleurrijk met rode, gele of blauwe details. Interieur in het thema water, tulpen of Hollands. Sommige hebben een hangmat."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strandtent",
+   "10 minuten lopen"
+  ],
+  [
+   "Natuurgebied Het Zwanenwater",
+   "2 km"
+  ],
+  [
+   "Surfschool High5",
+   "6 km"
+  ],
+  [
+   "Fort Kijkduin",
+   "12 km"
+  ],
+  [
+   "Speelpark De Swaan",
+   "17 km"
+  ],
+  [
+   "Alkmaar",
+   "24 km"
+  ]
+ ],
+ "lat": 52.8512,
+ "lon": 4.70313,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Volgens Landal ligt op loopafstand 'het grootste zwembad van het land': de Noordzee. In de zomer kun je een duik nemen, in de winter wandel je over het strand.</p><p>Een zwembad op het park zelf staat niet bij de faciliteiten.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand van Callantsoog is volgens Landal breed en kilometers lang. Op 2 km ligt natuurgebied Het Zwanenwater met twee grote duinmeren; in de vroege zomer bloeien hier orchideeën. In het voorjaar zijn er tulpenvelden in de buurt.</p><p>Verder weg liggen Surfschool High5 (6 km), Fort Kijkduin (12 km), Speelpark De Swaan (17 km) en Alkmaar met de kaasmarkt (24 km). Fietsen huur je op het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Callantsoog",
+   "url": "https://www.landal.nl/parken/park-callantsoog",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de omgeving van Callantsoog",
+   "url": "https://www.landal.nl/parken/park-callantsoog/omgeving",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Vakantiepark Callantsoog adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/park-callantsoog/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Faciliteiten op Vakantiepark Callantsoog",
+   "url": "https://www.landal.nl/parken/park-callantsoog/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }

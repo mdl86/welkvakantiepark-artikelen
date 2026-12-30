@@ -1,9 +1,168 @@
 {
  "slug": "rabbit-hill",
  "naam": "Rabbit Hill",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/rabbit-hill"
+ "website": "https://www.landal.nl/parken/rabbit-hill",
+ "plaats": "Nieuw Milligen",
+ "ligging": "midden in de bossen op de Veluwe",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "Landal Rabbit Hill ligt midden in de bossen van de Veluwe in Nieuw Milligen. Het park heeft een overdekt zwembad met peuterbad, een Indoor Speelparadijs en een brasserie. Honden zijn welkom.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "bos": true,
+  "hond": "ja",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en speelparadijs",
+   "uitleg": "Peuterbad en peuterglijbaan in het zwembad; Indoor Speelparadijs met ballenbak.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Honden welkom",
+   "uitleg": "Hondenbungalows, hondendouche en hondentoilet; niet in Indoor Speelparadijs en Parkshop.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel om binnen te doen",
+   "uitleg": "Overdekt zwembad, Indoor Speelparadijs en bowlingbanen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "In het bos",
+   "uitleg": "Het park is omringd door wandel- en fietspaden; fietsen huur je op het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met kinderglijbaan, stroomversnelling en whirlpool. Het buitenzwembad is open van juni tot eind augustus."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad en peuterglijbaan in het overdekte zwembad, Bollo en het Bollo-huisje, en Knutsel Club voor de allerkleinsten (met begeleiding)."
+  ],
+  [
+   "Geen honden",
+   "Honden zijn niet toegestaan in het Indoor Speelparadijs, de Knutsel Club en de Parkshop.",
+   "nee"
+  ],
+  [
+   "Binnen spelen",
+   "Indoor Speelparadijs met klimtoren, glijbaan en ballenbak. Verder bowlingbanen en een airtrampoline."
+  ],
+  [
+   "Eten",
+   "Brasserie met Bollo-buffet voor kinderen en overdekt terras, een snackbar en de Parkshop voor boodschappen."
+  ],
+  [
+   "Adres",
+   "3888 NR Nieuw Milligen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Kinderen eten",
+   "Tijdens de zomervakantie eten kinderen tot en met 10 jaar gratis in het restaurant op het park."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers zijn er tegen betaling."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen, e-bikes, kinderfietsen en bolderwagens huur je op het park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Hondenbungalow",
+   "Speciale bungalow voor verblijf met hond, met bench, mand en omheining."
+  ],
+  [
+   "Campingplek",
+   "Kampeerplaatsen op het park, te boeken via www.landalcamping.nl."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Kootwijkerzand",
+   "8 km"
+  ],
+  [
+   "Losloopgebied Speulderbos",
+   "binnen 10 km"
+  ],
+  [
+   "Julianatoren",
+   "11 km"
+  ],
+  [
+   "Apenheul",
+   "12 km"
+  ],
+  [
+   "Klimbos Veluwe",
+   "12 km"
+  ],
+  [
+   "Deventer",
+   "38 km"
+  ]
+ ],
+ "lat": 52.22194,
+ "lon": 5.78354,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park is een overdekt zwembad met een kinderglijbaan, stroomversnelling, whirlpool en waterattracties. Voor de kleinsten zijn er een peuterbad en een peuterglijbaan.</p><p>Bij mooi weer is het buitenzwembad open, van juni tot eind augustus. Daar zijn een ligweide, een peuterbad en waterattracties.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden op de Veluwe, tussen bossen en heide. Je wandelt en fietst zo het bos in. Het Kootwijkerzand ligt op 8 km, het losloopgebied Speulderbos binnen 10 km.</p><p>Voor een dagje uit zijn er onder meer de Julianatoren (11 km), Apenheul (12 km) en Klimbos Veluwe (12 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Rabbit Hill in Nieuw Milligen",
+   "url": "https://www.landal.nl/parken/rabbit-hill",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de omgeving van Rabbit Hill",
+   "url": "https://www.landal.nl/parken/rabbit-hill/omgeving",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Rabbit Hill adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/rabbit-hill/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Rabbit Hill",
+   "url": "https://www.landal.nl/parken/rabbit-hill/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }

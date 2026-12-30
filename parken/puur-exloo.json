@@ -1,9 +1,185 @@
 {
  "slug": "puur-exloo",
  "naam": "PUUR Exloo",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/puur-exloo"
+ "website": "https://www.landal.nl/parken/puur-exloo",
+ "plaats": "Exloo",
+ "ligging": "tussen heide en bos in Drenthe",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "PUUR Exloo is een luxe villapark in Exloo, tussen heidevelden en bossen in Drenthe. Gasten gebruiken gratis het overdekte zwembad en de wellness van het naastgelegen hotel en laten eten aan de villa bezorgen.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "wellness": true,
+  "hond": "deels",
+  "bos": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbadje en speeltuin",
+   "uitleg": "Er is een peuterbadje en een Ukkepukspeeltuin voor de jongste kinderen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad en wellness binnen",
+   "uitleg": "Overdekt zwembad, sauna en fitnessruimte zitten in het naastgelegen hotel.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Openbaar vervoer",
+   "oordeel": "Niet goed bereikbaar",
+   "uitleg": "Het park is niet goed bereikbaar met het openbaar vervoer.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad bij het naastgelegen Fletcher hotel De Hunzebergen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbadje, de Ukkepukspeeltuin voor de jongste kinderen en een speelvijver."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "In elke villa ligt de Gamebox met sport- en spelmogelijkheden. Het zwembad, de sauna en de fitnessruimte zitten in het naastgelegen hotel."
+  ],
+  [
+   "Buiten spelen",
+   "Oerspeeltuin, airtrampoline, minigolfbaan, pumptrack, tennisbaan naast het park, beachvolleybal en tafeltennis."
+  ],
+  [
+   "Privé-wellness",
+   "Villa's met privé-wellness hebben in de badkamer een bubbelbad, sauna en sunshower."
+  ],
+  [
+   "Bereikbaarheid",
+   "Het park is gedeeltelijk autovrij. Bagage kan met een bagagekar vanaf de centrale parkeerplaats. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Aankomst",
+   "Receptieloze aankomst: vanaf 16.00 uur kun je direct in je accommodatie terecht."
+  ],
+  [
+   "Adres",
+   "7875 TB Exloo"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Zwemmen en wellness",
+   "Gratis gebruik van het zwembad, de wellness en de fitnessruimte van het naastgelegen hotel (Blue Wellness)."
+  ],
+  [
+   "Tennisbaan",
+   "Gratis gebruik van de tennisbaan naast het park."
+  ],
+  [
+   "Golfbaan",
+   "10% korting op de greenfee bij Golfpark Exloo."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de villa's, huurfietsen en bezorgd eten staan niet op de pagina's. Kosten voor een hond worden niet genoemd.",
+ "huisjes": [
+  [
+   "Vrijstaande villa",
+   "Ruime, moderne villa met leefruimte en een zonnig terras."
+  ],
+  [
+   "Villa met privé-wellness",
+   "Badkamer met bubbelbad, sauna en sunshower."
+  ],
+  [
+   "Villa met buitenkeuken",
+   "Villa met culinaire mogelijkheden, onder meer een buitenkeuken op een verwarmd terras."
+  ],
+  [
+   "Villa met hond",
+   "Luxe villa waar je hond mee mag."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Eko-Tours",
+   "2,6 km"
+  ],
+  [
+   "Kabouterland",
+   "3 km"
+  ],
+  [
+   "Schaapskudde Exloo",
+   "3 km"
+  ],
+  [
+   "Hunebedcentrum Borger",
+   "11 km"
+  ],
+  [
+   "WILDLANDS Adventure Zoo Emmen",
+   "14 km"
+  ],
+  [
+   "Joytime Klim- en belevingspark",
+   "19 km"
+  ]
+ ],
+ "lat": 52.86357,
+ "lon": 6.88084,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Gasten kunnen gratis het overdekte zwembad van het naastgelegen Fletcher hotel De Hunzebergen gebruiken, met een peuterbadje. Ook de fitnessruimte en de wellness van Blue Wellness in dat hotel zijn gratis: sauna, Turks stoombad, whirlpool, Finse sauna en een relaxruimte.</p><p>Wie een villa met privé-wellness kiest, heeft in de badkamer een eigen bubbelbad, sauna en sunshower.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt grenzend aan bossen, in het gebied van De Hondsrug UNESCO Global Geopark. Je kunt er wandelen en fietsen langs hunebedden en door Drentse dorpen. In Exloo staat de schaapskooi, 3 km van het park.</p><p>Voor een dagje uit zijn er onder meer Kabouterland (3 km), Eko-Tours (2,6 km), Hunebedcentrum Borger (11 km), WILDLANDS Adventure Zoo Emmen (14 km) en Joytime Klim- en belevingspark (19 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Vakantievilla’s PUUR Exloo: luxe vakantiepark in Drenthe",
+   "url": "https://www.landal.nl/parken/puur-exloo",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de omgeving van PUUR Exloo",
+   "url": "https://www.landal.nl/parken/puur-exloo/omgeving",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "PUUR Exloo adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/puur-exloo/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op PUUR Exloo",
+   "url": "https://www.landal.nl/parken/puur-exloo/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }

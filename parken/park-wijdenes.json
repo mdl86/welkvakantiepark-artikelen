@@ -1,9 +1,150 @@
 {
  "slug": "park-wijdenes",
  "naam": "Park Wijdenes",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/park-wijdenes"
+ "website": "https://www.landal.nl/parken/park-wijdenes",
+ "plaats": "Wijdenes",
+ "ligging": "achter de dijk bij het Markermeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "Klein, autovrij park in Wijdenes, gescheiden van het Markermeer door de Westfriese Omringdijk. Er zijn lodges voor 4 tot 6 personen, een speeltuin, een voetbalkooi, een Grab & Go en fietsverhuur.",
+ "voorzieningen": {
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Kleinschalig en autovrij",
+   "uitleg": "Volgens Landal kom je op dit kleinschalige, autovrije park helemaal tot rust.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin en voetbalkooi",
+   "uitleg": "Op het park zijn een speeltuin en een voetbalkooi.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Watersport",
+   "oordeel": "Kitesurfen en zeilen",
+   "uitleg": "Het park noemt kitesurfen, een zeiltocht en een duik in het meer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in een aantal huisjes",
+   "uitleg": "Huisdieren mogen in een aantal accommodaties; op het park aangelijnd.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "1608 EV Wijdenes"
+  ],
+  [
+   "Autovrij park",
+   "Parkeren kan op de centrale parkeerplaats. Er zijn bolderkarren voor je bagage en laadstations voor elektrische auto's."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Speeltuin",
+   "Op het park zijn een speeltuin en een voetbalkooi."
+  ],
+  [
+   "Grab & Go",
+   "Voor belegde broodjes en koffie to go. Op het park is ook een minimarkt."
+  ],
+  [
+   "Gourmet of bbq",
+   "Je kunt een compleet gourmet- of bbq-pakket bestellen, met gourmetstel of barbecue en alles voor erop."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park huur je een fiets of elektrische fiets."
+  ],
+  [
+   "Duurzaam",
+   "De accommodaties zijn gasloos en hebben zonnepanelen op het dak."
+  ],
+  [
+   "Golf",
+   "Vlak bij het park ligt een 18-holes golfbaan met een driving range."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Lodges",
+   "Voor 4 tot 6 personen, met zonnig terras. Gasloos en met zonnepanelen op het dak."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Wandelroutes Wijdenes",
+   "1 km"
+  ],
+  [
+   "Watertaxi Hoorn",
+   "6 km"
+  ],
+  [
+   "Stadsstrand Hoorn",
+   "8 km"
+  ],
+  [
+   "Enkhuizen",
+   "12 km"
+  ],
+  [
+   "Edams museum",
+   "14 km"
+  ],
+  [
+   "Kasteel Radboud",
+   "17 km"
+  ]
+ ],
+ "lat": 52.62611,
+ "lon": 5.15625,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>Het park is autovrij: je parkeert op de centrale parkeerplaats en brengt je spullen met een bolderkar naar de accommodatie. Kinderen kunnen terecht in de speeltuin en de voetbalkooi.</p><p>Voor een broodje of koffie to go is er de Grab & Go. Fietsen en elektrische fietsen huur je op het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Park Wijdenes",
+   "url": "https://www.landal.nl/parken/park-wijdenes",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de omgeving van Park Wijdenes",
+   "url": "https://www.landal.nl/parken/park-wijdenes/omgeving",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Park Wijdenes adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/park-wijdenes/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Faciliteiten op Park Wijdenes",
+   "url": "https://www.landal.nl/parken/park-wijdenes/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }

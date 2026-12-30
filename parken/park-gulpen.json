@@ -1,9 +1,169 @@
 {
  "slug": "park-gulpen",
  "naam": "Park Gulpen",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/park-gulpen"
+ "website": "https://www.landal.nl/parken/park-gulpen",
+ "plaats": "Gulpen",
+ "ligging": "in groen heuvelland bij Gulpen",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "Vakantiepark Gulpen ligt in een groen heuvellandschap met uitzicht op de vallei. Er zijn een restaurant, een Kids Club in de schoolvakanties en fietsverhuur. Honden zijn welkom in een aantal accommodaties.",
+ "voorzieningen": {
+  "restaurant": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Kids Club en speeltuinen",
+   "uitleg": "Activiteiten voor kinderen in de schoolvakanties en speeltuinen buiten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Honden mogen mee op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Fietsers",
+   "oordeel": "Fietsverhuur op het park",
+   "uitleg": "In 40 minuten fiets je naar Valkenburg; wandelroutes in de omgeving.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Uitzicht",
+   "oordeel": "Zicht op de vallei",
+   "uitleg": "Veel woningen staan tegen een heuvel met uitzicht op de vallei.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Honden",
+   "Honden zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aan de lijn, tenzij anders aangegeven."
+  ],
+  [
+   "Restaurant",
+   "Restaurant The Dill heeft een panoramaterras met uitzicht over bossen en velden. Het menu verandert mee met het seizoen."
+  ],
+  [
+   "Afhaal en minishop",
+   "Er is een afhaalservice. In de minishop koop je onder meer koffie, thee, fris en broodjes."
+  ],
+  [
+   "Kids Club",
+   "Tijdens de schoolvakanties zijn er activiteiten voor kinderen, zoals knutselen, tekenen en spelen."
+  ],
+  [
+   "Speeltuinen",
+   "Buiten zijn verschillende speeltuinen."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen huur je op het park. Naar Valkenburg fiets je in 40 minuten."
+  ],
+  [
+   "Autovrij park",
+   "Met de auto mag je alleen op het park om bagage in en uit te laden. Parkeren kan op de centrale parkeerplaats; er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Aankomst",
+   "Meld je bij aankomst eerst bij de receptie voor je keycard en informatie."
+  ],
+  [
+   "Adres",
+   "6271 PK Gulpen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers zijn tegen betaling."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Hillside lodge",
+   "Gebouwd tegen een heuvel met uitzicht op de vallei en privacy op het terras."
+  ],
+  [
+   "Hilltop lodge",
+   "Heeft een spectaculair uitzicht."
+  ],
+  [
+   "Overige accommodaties",
+   "Liggen verscholen tussen de bomen."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Gulpener Bierbrouwerij",
+   "3 km"
+  ],
+  [
+   "Zwemparadijs Mosaqua",
+   "3 km"
+  ],
+  [
+   "Kasteelruïne Valkenburg",
+   "11 km"
+  ],
+  [
+   "Drielandenpunt",
+   "16 km"
+  ],
+  [
+   "Maastricht",
+   "17 km"
+  ],
+  [
+   "Aken",
+   "18 km"
+  ]
+ ],
+ "lat": 50.80351,
+ "lon": 5.86564,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad in de buurt",
+   "anker": "zwembad",
+   "tekst": "<p>Subtropisch zwemparadijs Mosaqua ligt 3 km van het park. Het heeft binnen- en buitenzwembaden, glijbanen en een wildwaterbaan. Bij mooi weer kun je op de ligweide zitten.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in een groen heuvellandschap. Je kunt er wandelen en fietsen; fietsen huur je op het park. Valkenburg met de kasteelruïne ligt 11 km van het park, Maastricht 17 km en Aken 18 km.</p><p>Verder in de buurt: de Gulpener Bierbrouwerij (3 km), Brand Bierbrouwerij (4 km), MergelRijk (9 km), het Drielandenpunt (16 km) en GaiaZOO (20 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Gulpen",
+   "url": "https://www.landal.nl/parken/park-gulpen",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de omgeving van Gulpen",
+   "url": "https://www.landal.nl/parken/park-gulpen/omgeving",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Vakantiepark Gulpen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/park-gulpen/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Faciliteiten op Vakantiepark Gulpen",
+   "url": "https://www.landal.nl/parken/park-gulpen/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }

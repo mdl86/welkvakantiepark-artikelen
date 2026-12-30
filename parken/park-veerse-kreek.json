@@ -1,9 +1,170 @@
 {
  "slug": "park-veerse-kreek",
  "naam": "Park Veerse Kreek",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/park-veerse-kreek"
+ "website": "https://www.landal.nl/parken/park-veerse-kreek",
+ "plaats": "Wolphaartsdijk",
+ "ligging": "aan het Veerse Meer in Zeeland",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "Park met vrijstaande villa's voor 4 tot 16 personen aan de zuidkant van het Veerse Meer, bij Wolphaartsdijk. Er is een compact binnenzwembad met peuterbad, een eetcafé en een supermarkt.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "hond": "deels",
+  "water": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad op het park",
+   "uitleg": "Het binnenzwembad heeft een peuterbad voor de kleintjes.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park hou je de hond aangelijnd, tenzij anders wordt aangegeven.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnenzwembad en speelparadijs",
+   "uitleg": "Er zijn een binnenzwembad en een indoor speeltuin met Family Lounge.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Veerse Meer op 180 m",
+   "uitleg": "Het Veerse Meer ligt 180m van het park, een paradijs voor watersportliefhebbers.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Compact binnenzwembad waar je baantjes kunt trekken."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad bij het zwembad; speeltuinen en een speelboot in de drooggevallen sluis."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park hou je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speeltuin met een Family Lounge met zitplekken voor ouders."
+  ],
+  [
+   "Eten en drinken",
+   "Eetcafé in het centrumgebouw met terras en take away. Ook is er een supermarkt op het park."
+  ],
+  [
+   "Kidsclub",
+   "Tijdens de meeste schoolvakanties is er een kidsclub met animatie."
+  ],
+  [
+   "Fiets en water",
+   "Je kunt op het park fietsen, elektrische fietsen, waterfietsen en skelters huren."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "4471 NC Wolphaartsdijk"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de villa's, voor huisdieren en voor verhuur zijn niet bekend.",
+ "huisjes": [
+  [
+   "Vrijstaande vakantievilla",
+   "Nieuwe villa's voor 4 tot 16 personen aan het Veerse Meer."
+  ],
+  [
+   "Villa aan het water",
+   "Sommige villa's hebben uitzicht op het water of liggen direct aan het water."
+  ],
+  [
+   "Villa met privésauna",
+   "Er zijn accommodaties met een privésauna."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Veerse Meer",
+   "180m"
+  ],
+  [
+   "Wolphaartsdijk",
+   "2 km"
+  ],
+  [
+   "Goes",
+   "7 km"
+  ],
+  [
+   "Middelburg",
+   "15 km"
+  ],
+  [
+   "Mini Mundi",
+   "15 km"
+  ],
+  [
+   "Berkenhof Tropical Zoo",
+   "13 km"
+  ]
+ ],
+ "lat": 51.54307,
+ "lon": 3.81571,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het binnenzwembad van Park Veerse Kreek is compact, maar biedt volop plezier. Je kunt er baantjes trekken en de kleintjes kunnen terecht in het peuterbad.</p><p>Liever zwemmen in natuurwater? Dat kan in het Veerse Meer. Volgens Landal rijd je binnen 30 minuten naar de lange zandstranden aan de Zeeuwse kust.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan de zuidkant van het Veerse Meer, langs de dijk bij Wolphaartsdijk. Op het meer kun je zeilen, surfen, kanoën, waterskiën of duiken, of een boot huren. Het Veerse Meer ligt 180m van het park.</p><p>Goes ligt op 7 km en Middelburg op 15 km. Verder zijn er Mini Mundi (15 km) en Berkenhof Tropical Zoo (13 km). Voor verse mosselen en oesters ga je naar Yerseke.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Park Veerse Kreek",
+   "url": "https://www.landal.nl/parken/park-veerse-kreek",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Ontdek de omgeving van Park Veerse Kreek",
+   "url": "https://www.landal.nl/parken/park-veerse-kreek/omgeving",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Park Veerse Kreek adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/park-veerse-kreek/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Faciliteiten op Park Veerse Kreek",
+   "url": "https://www.landal.nl/parken/park-veerse-kreek/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }

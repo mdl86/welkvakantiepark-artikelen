@@ -1,9 +1,159 @@
 {
  "slug": "park-scorleduyn",
  "naam": "Park Scorleduyn",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/park-scorleduyn"
+ "website": "https://www.landal.nl/parken/park-scorleduyn",
+ "plaats": "Schoorl",
+ "ligging": "naast de Schoorlse Duinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-30",
+ "aangevuld": "2026-12-30",
+ "samenvatting": "Park Scorleduyn ligt direct naast een groot duingebied bij Schoorl. Het strand is 15 minuten fietsen en het dorpscentrum van Schoorl ligt op loopafstand. Huisdieren zijn niet toegestaan.",
+ "voorzieningen": {
+  "hond": "nee",
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Huisdieren niet toegestaan",
+   "uitleg": "Dit is een huisdiervrij park.",
+   "toon": "nee"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Duinen, strand en dorp",
+   "uitleg": "Duingebied naast het park, strand op 15 minuten fietsen, dorp op loopafstand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel buiten spelen",
+   "uitleg": "Strand en kabouter- en dierenvriendjespad vlakbij het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Uitjes in de buurt",
+   "uitleg": "Speelpark de Goudvis en het Zee Aquarium liggen in de buurt.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Honden",
+   "Huisdieren zijn op dit park niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Adres",
+   "1871 HA Schoorl"
+  ],
+  [
+   "Dorp",
+   "Het dorpscentrum van Schoorl met winkels en restaurants ligt op loopafstand."
+  ],
+  [
+   "Eten en drinken",
+   "IJgenwijs, een horecaconcept, ligt op loopafstand van het park."
+  ],
+  [
+   "Binnen spelen",
+   "Speelpark de Goudvis en het Zee Aquarium liggen in de buurt."
+  ],
+  [
+   "Waterspeeltuin",
+   "De Holle Bolle Plons, de tropische waterspeeltuin van waterpretpark De Holle Bolle Boom, is voor kinderen van 0 tot 11 jaar. Het park ligt op zo'n 15 minuten met de auto."
+  ],
+  [
+   "Receptie",
+   "Bij aankomst meld je je bij de receptie en ontvang je de sleutel van je accommodatie."
+  ],
+  [
+   "Parkeren",
+   "Parkeren kan bij of in de buurt van de accommodatie, afhankelijk van het type. Extra auto's staan op de centrale parkeerplaats."
+  ],
+  [
+   "Elektrische auto",
+   "Het park heeft geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Huurprijzen en andere bijkomende kosten staan niet in de bronnen. Kijk daarvoor bij Landal.",
+ "huisjes": [
+  [
+   "Ruime vrijstaande bungalow",
+   "Vanuit de bungalow stap je direct het duingebied in."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand Hargen aan Zee",
+   "15 minuten fietsen"
+  ],
+  [
+   "Dorp Schoorl",
+   "op loopafstand"
+  ],
+  [
+   "Centrum Alkmaar",
+   "binnen 20 minuten rijden"
+  ],
+  [
+   "Den Helder",
+   "35 minuten afstand"
+  ],
+  [
+   "De Jongens uit Schoorl (surfles)",
+   "10 minuten rijden"
+  ],
+  [
+   "De Holle Bolle Boom",
+   "15 minuten met de auto"
+  ]
+ ],
+ "lat": 52.7085,
+ "lon": 4.68695,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Park Scorleduyn ligt direct naast een groot duingebied. In de Schoorlse Duinen kun je wandelen, fietsen en mountainbiken. Volgens Landal is er een netwerk van verharde fietspaden van wel 20 kilometer en een wandelnetwerk van 65 kilometer.</p><p>Het strand van Hargen aan Zee ligt op 15 minuten fietsen. De stranden van Hargen aan Zee en Camperduin hebben een Blauwe Vlag. Bij 'De Jongens uit Schoorl', op 10 minuten rijden, kun je onder begeleiding watersporten, zoals (kite)surfen.</p>"
+  },
+  {
+   "titel": "Eten en drinken",
+   "anker": "eten-en-drinken",
+   "tekst": "<p>Op loopafstand ligt het dorpscentrum van Schoorl met winkels en restaurants, en terrassen onderaan de klimduin. IJgenwijs, een horecaconcept, ligt ook op loopafstand van het park.</p><p>In de omgeving kun je uiteten bij de strandpaviljoens of bij sterrenrestaurant Merlet.</p>"
+  },
+  {
+   "titel": "Met kinderen",
+   "anker": "met-kinderen",
+   "tekst": "<p>Kinderen kunnen zich uitleven op het strand en op het kabouter- en dierenvriendjespad bij Buitencentrum Schoorlse Duinen. Voor een uitje bij slecht weer liggen Speelpark de Goudvis en het Zee Aquarium in de buurt.</p><p>Op zo'n 15 minuten met de auto ligt waterpretpark De Holle Bolle Boom. De Holle Bolle Plons, de tropische waterspeeltuin, is voor kinderen van 0 tot 11 jaar. Voor de grotere kinderen zijn er glijbanen in het Waterpark.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Park Scorleduyn in Schoorl | Landal",
+   "url": "https://www.landal.nl/parken/park-scorleduyn",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Praktische informatie | Park Scorleduyn | Landal",
+   "url": "https://www.landal.nl/parken/park-scorleduyn/praktische-info",
+   "bekeken": "2026-12-30"
+  },
+  {
+   "naam": "Faciliteiten | Park Scorleduyn | Landal",
+   "url": "https://www.landal.nl/parken/park-scorleduyn/op-en-rond-het-park",
+   "bekeken": "2026-12-30"
+  }
+ ]
 }
