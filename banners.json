@@ -14,8 +14,42 @@
    "subtropisch-zwembad-met-peuter": 8,
    "toeristenbelasting-vakantiepark": 10,
    "vakantiepark-annuleren": 9,
+   "vakantiepark-met-baby": 11,
    "voorjaarsvakantie-vakantiepark": 10
   },
+  "gewicht": 1
+ },
+ {
+  "programma_id": 6815,
+  "advertentie_id": 1319967,
+  "vorm": "blok",
+  "link": "https://ds1.nl/c/?si=6815&li=1319967&wi=461869&ws=homepage",
+  "beeld": "https://animated.dt71.net/6815/1319967/?wi=461869&ws=homepage",
+  "breedte": 300,
+  "hoogte": 250,
+  "bijgewerkt": "2018-02-01 16:59:02",
+  "programma": "Dierenbos Vakantiepark - Libema",
+  "artikelen": {
+   "bijkomende-kosten-vakantiepark": 8,
+   "subtropisch-zwembad-met-peuter": 12,
+   "toeristenbelasting-vakantiepark": 10,
+   "vakantiepark-annuleren": 9,
+   "vakantiepark-met-baby": 11,
+   "voorjaarsvakantie-vakantiepark": 10
+  },
+  "gewicht": 1
+ },
+ {
+  "programma_id": 6813,
+  "advertentie_id": 1681682,
+  "vorm": "blok",
+  "link": "https://ds1.nl/c/?si=6813&li=1681682&wi=461869&ws=homepage",
+  "beeld": "https://static-dscn.net/6813/1681682/?wi=461869&ws=homepage",
+  "breedte": 303,
+  "hoogte": 202,
+  "bijgewerkt": "2020-12-21 15:49:19",
+  "programma": "Lake Resort & Safari Resort Beekse Bergen",
+  "artikelen": {},
   "gewicht": 1
  },
  {
@@ -33,8 +67,42 @@
    "subtropisch-zwembad-met-peuter": 8,
    "toeristenbelasting-vakantiepark": 10,
    "vakantiepark-annuleren": 9,
+   "vakantiepark-met-baby": 11,
    "voorjaarsvakantie-vakantiepark": 10
   },
+  "gewicht": 1
+ },
+ {
+  "programma_id": 6815,
+  "advertentie_id": 1319979,
+  "vorm": "breed",
+  "link": "https://ds1.nl/c/?si=6815&li=1319979&wi=461869&ws=homepage",
+  "beeld": "https://animated.dt71.net/6815/1319979/?wi=461869&ws=homepage",
+  "breedte": 728,
+  "hoogte": 90,
+  "bijgewerkt": "2018-02-01 16:57:53",
+  "programma": "Dierenbos Vakantiepark - Libema",
+  "artikelen": {
+   "bijkomende-kosten-vakantiepark": 8,
+   "subtropisch-zwembad-met-peuter": 12,
+   "toeristenbelasting-vakantiepark": 10,
+   "vakantiepark-annuleren": 9,
+   "vakantiepark-met-baby": 11,
+   "voorjaarsvakantie-vakantiepark": 10
+  },
+  "gewicht": 1
+ },
+ {
+  "programma_id": 6813,
+  "advertentie_id": 1681685,
+  "vorm": "breed",
+  "link": "https://ds1.nl/c/?si=6813&li=1681685&wi=461869&ws=homepage",
+  "beeld": "https://static-dscn.net/6813/1681685/?wi=461869&ws=homepage",
+  "breedte": 728,
+  "hoogte": 90,
+  "bijgewerkt": "2020-12-21 15:49:20",
+  "programma": "Lake Resort & Safari Resort Beekse Bergen",
+  "artikelen": {},
   "gewicht": 1
  }
 ]
