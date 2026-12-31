@@ -9,7 +9,7 @@
  "status": "volledig",
  "nagekeken": "2026-12-30",
  "aangevuld": "2026-12-30",
- "samenvatting": "Vakantiepark Callantsoog ligt volgens Landal midden in de duinen, op loopafstand van het strand. Het is een autovrij park met kleurrijke themalodges en een speeltuin voor kinderen.",
+ "samenvatting": "Vakantiepark Callantsoog ligt midden in de duinen, op loopafstand van het strand. Het is een autovrij park met kleurrijke themalodges en een speeltuin voor kinderen.",
  "voorzieningen": {
   "zwembad": "geen",
   "peuterbad": false,
@@ -73,6 +73,10 @@
    "Bij aankomst meld je je bij de receptie voor de sleutel van je accommodatie."
   ],
   [
+   "Fietsverhuur",
+   "Op het park huur je (elektrische) fietsen met versnellingen, kinderfietsen en een kinderzitje."
+  ],
+  [
    "Adres",
    "1759 NW Callantsoog"
   ]
@@ -81,10 +85,6 @@
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Fietsverhuur",
-   "Op het park huur je (elektrische) fietsen met versnellingen, kinderfietsen en een kinderzitje."
   ],
   [
    "Gratis lenen",
@@ -131,7 +131,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Volgens Landal ligt op loopafstand 'het grootste zwembad van het land': de Noordzee. In de zomer kun je een duik nemen, in de winter wandel je over het strand.</p><p>Een zwembad op het park zelf staat niet bij de faciliteiten.</p>"
+   "tekst": "<p>Volgens Landal ligt op loopafstand 'het grootste zwembad van het land': de Noordzee. In de zomer kun je een duik nemen, in de winter wandel je over het strand.</p><p>Op het park zelf is geen zwembad.</p>"
   },
   {
    "titel": "Omgeving",

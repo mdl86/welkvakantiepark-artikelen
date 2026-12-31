@@ -86,7 +86,7 @@
    "Gratis wifi op het hele park."
   ]
  ],
- "kosten_toelichting": "Huurprijzen en andere bijkomende kosten staan niet in de bronnen. Kijk daarvoor bij Landal.",
+ "kosten_toelichting": "Huurprijzen en bijkomende kosten zie je bij het boeken op landal.nl.",
  "huisjes": [
   [
    "Ruime vrijstaande bungalow",
@@ -99,16 +99,12 @@
    "15 minuten fietsen"
   ],
   [
-   "Dorp Schoorl",
-   "op loopafstand"
-  ],
-  [
    "Centrum Alkmaar",
    "binnen 20 minuten rijden"
   ],
   [
    "Den Helder",
-   "35 minuten afstand"
+   "35 minuten rijden"
   ],
   [
    "De Jongens uit Schoorl (surfles)",
@@ -126,7 +122,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Park Scorleduyn ligt direct naast een groot duingebied. In de Schoorlse Duinen kun je wandelen, fietsen en mountainbiken. Volgens Landal is er een netwerk van verharde fietspaden van wel 20 kilometer en een wandelnetwerk van 65 kilometer.</p><p>Het strand van Hargen aan Zee ligt op 15 minuten fietsen. De stranden van Hargen aan Zee en Camperduin hebben een Blauwe Vlag. Bij 'De Jongens uit Schoorl', op 10 minuten rijden, kun je onder begeleiding watersporten, zoals (kite)surfen.</p>"
+   "tekst": "<p>Park Scorleduyn ligt direct naast een groot duingebied. In de Schoorlse Duinen kun je wandelen, fietsen en mountainbiken. Er is een netwerk van zo'n 20 kilometer verharde fietspaden en een wandelnetwerk van 65 kilometer.</p><p>Het strand van Hargen aan Zee ligt op 15 minuten fietsen. De stranden van Hargen aan Zee en Camperduin hebben een Blauwe Vlag. Bij 'De Jongens uit Schoorl', op 10 minuten rijden, kun je onder begeleiding watersporten, zoals (kite)surfen.</p>"
   },
   {
    "titel": "Eten en drinken",

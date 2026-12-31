@@ -18,9 +18,9 @@
  "geschikt": [
   {
    "voor": "Hond",
-   "oordeel": "Welkom",
-   "uitleg": "Welkom op het park en in een aantal accommodaties. Op het park aangelijnd, tenzij anders aangegeven.",
-   "toon": "goed"
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Welkom op het park en in een aantal huisjes. Op het park aangelijnd, tenzij anders aangegeven.",
+   "toon": "matig"
   },
   {
    "voor": "Bij regen",
@@ -31,7 +31,7 @@
   {
    "voor": "Ligging",
    "oordeel": "Strand op loopafstand",
-   "uitleg": "Vanaf de accommodatie loop je volgens Landal in 10 minuten naar het strand.",
+   "uitleg": "Vanaf de accommodatie loop je in 10 minuten naar het strand.",
    "toon": "goed"
   },
   {
@@ -75,6 +75,10 @@
    "Eén auto per accommodatie op de centrale parkeerplaats. Op het park zijn laadstations voor elektrische auto's."
   ],
   [
+   "Extra auto parkeren",
+   "Extra auto's parkeer je langs de openbare weg in Zandvoort of op openbare parkeerplaatsen in de buurt. Daar is het betaald parkeren."
+  ],
+  [
    "Adres",
    "2051 EB Overveen"
   ]
@@ -83,10 +87,6 @@
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
-  ],
-  [
-   "Extra auto parkeren",
-   "Extra auto's parkeer je langs de openbare weg in Zandvoort of op openbare parkeerplaatsen in de buurt. Daar is het betaald parkeren."
   ]
  ],
  "kosten_toelichting": "Prijzen van verblijven, hondenkosten, fietsverhuur en activiteiten zijn niet bekend.",
@@ -129,7 +129,7 @@
   {
    "titel": "Strand, spelen en eten",
    "anker": "strand-spelen-eten",
-   "tekst": "<p>Vanaf de accommodatie loop je volgens Landal in 10 minuten naar het strand. Op het park is een speeltuin en de indoor spelruimte Adventurers' Outpost voor kinderen.</p><p>Vlak bij het park liggen eetgelegenheden en beachclubs. Op het park zelf is een minishop.</p>"
+   "tekst": "<p>Vanaf de accommodatie loop je in 10 minuten naar het strand. Op het park is een speeltuin en de indoor spelruimte Adventurers' Outpost voor kinderen.</p><p>Vlak bij het park liggen eetgelegenheden en beachclubs. Op het park zelf is een minishop.</p>"
   }
  ],
  "bronnen": [

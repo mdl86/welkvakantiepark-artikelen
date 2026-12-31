@@ -75,6 +75,10 @@
    "Je opent je accommodatie met de digitale sleutel in de Landal-app."
   ],
   [
+   "Binnenzwembad 't Wolfsven",
+   "Buiten de vakantieperiodes tegen betaling te gebruiken."
+  ],
+  [
    "Adres",
    "5756 PK Vlierden"
   ]
@@ -85,10 +89,6 @@
    "Gratis voor gasten van Park De Peel op vertoon van de reserveringsbevestiging. Met mooi weer geopend van mei tot oktober."
   ],
   [
-   "Binnenzwembad 't Wolfsven",
-   "Buiten de vakantieperiodes tegen betaling te gebruiken."
-  ],
-  [
    "Wifi",
    "Gratis wifi in alle accommodaties."
   ]
@@ -96,12 +96,8 @@
  "kosten_toelichting": "Prijzen van de huisjes vind je bij Landal.",
  "huisjes": [
   [
-   "Bungalows",
-   "Staan tussen de bomen. Accommodaties op het park zijn voor 4 tot 8 personen, met eigen terras in het bos."
-  ],
-  [
-   "Chalets",
-   "Staan tussen de bomen. Accommodaties op het park zijn voor 4 tot 8 personen, met eigen terras in het bos."
+   "Bungalows en chalets",
+   "Voor 4 tot 8 personen, tussen de bomen, met een eigen terras in het bos."
   ]
  ],
  "afstanden": [
@@ -142,7 +138,7 @@
   {
    "titel": "Omgeving",
    "anker": "omgeving",
-   "tekst": "<p>Park De Peel ligt in het oosten van Brabant. Op 15 km ligt Nationaal Park De Groote Peel met wandel- en fietsroutes. Je kunt ook de Brabantse Kastelenroute doen. Kasteel Geldrop ligt op 14 km.</p><p>Attractiepark Toverland ligt op 17 km en Eindhoven op 20 km. Volgens Landal kun je ook steden als Eindhoven, Venlo en Helmond bezoeken.</p>"
+   "tekst": "<p>Park De Peel ligt in het oosten van Brabant. Op 15 km ligt Nationaal Park De Groote Peel met wandel- en fietsroutes. Je kunt ook de Brabantse Kastelenroute doen. Kasteel Geldrop ligt op 14 km.</p><p>Attractiepark Toverland ligt op 17 km en Eindhoven op 20 km. Voor een dagje stad liggen ook Helmond en Venlo binnen bereik.</p>"
   }
  ],
  "bronnen": [
