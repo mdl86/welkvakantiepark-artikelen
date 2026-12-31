@@ -6,11 +6,11 @@
   "roompot.nl": {"netwerk": "TradeTracker", "campagne": "Roompot.nl (#283)", "sjabloon": ""},
   "europarcs.com": {"netwerk": "TradeTracker", "campagne": "Europarcs.nl (#32702)", "sjabloon": ""},
   "topparken.nl": {"netwerk": "TradeTracker", "campagne": "TopParken.nl", "sjabloon": ""},
-  "beeksebergen.nl": {"netwerk": "Daisycon", "campagne": "Lake Resort & Safari Resort Beekse Bergen", "sjabloon": ""},
+  "beeksebergen.nl": {"netwerk": "Daisycon", "campagne": "Lake Resort & Safari Resort Beekse Bergen (goedgekeurd 31 dec)", "sjabloon": "https://ds1.nl/c/?si=6813&li=1319895&wi=461869&ws=park-knop&dl={url}"},
   "molecaten.nl": {"netwerk": "TradeTracker", "campagne": "Molecaten.nl", "sjabloon": ""},
   "dormio.nl": {"netwerk": "TradeTracker", "campagne": "Dormio.nl (#37140)", "sjabloon": ""},
   "efteling.com": {"netwerk": "TradeTracker", "campagne": "Efteling.com (#25801)", "sjabloon": ""},
   "hofvansaksen.nl": {"netwerk": "", "campagne": "niet gevonden bij Daisycon, TradeTracker of Awin (27 dec)", "sjabloon": ""},
-  "dierenbos.nl": {"netwerk": "Daisycon", "campagne": "Dierenbos Vakantiepark - Libema", "sjabloon": ""}
+  "dierenbos.nl": {"netwerk": "Daisycon", "campagne": "Dierenbos Vakantiepark - Libema (goedgekeurd 31 dec)", "sjabloon": "https://ds1.nl/c/?si=6815&li=1319951&wi=461869&ws=park-knop&dl={url}"}
  }
 }
