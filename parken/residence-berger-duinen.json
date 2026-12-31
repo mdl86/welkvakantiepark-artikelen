@@ -1,9 +1,185 @@
 {
  "slug": "residence-berger-duinen",
  "naam": "Residence Berger Duinen",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/residence-berger-duinen"
+ "website": "https://www.landal.nl/parken/residence-berger-duinen",
+ "plaats": "Schoorl",
+ "ligging": "bij de Schoorlse Duinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Kleinschalig park met 15 vrijstaande accommodaties in Schoorl. Vanaf het park wandel je zo de Schoorlse Duinen in en het strand ligt binnen 15 minuten fietsen.",
+ "voorzieningen": {
+  "hond": "deels",
+  "zee": true,
+  "wellness": true
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Kleinschalig park",
+   "uitleg": "Maar 15 accommodaties; rust staat voorop.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wandelaars",
+   "oordeel": "Veel paden naast het park",
+   "uitleg": "Volgens Landal liggen er 60 km fiets- en wandelpaden naast het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "1871 ED Schoorl"
+  ],
+  [
+   "Kleinschalig",
+   "15 accommodaties, allemaal vrijstaand met terras"
+  ],
+  [
+   "Zwembad",
+   "Overdekt zwembad 'Hoornse Vaart' in Alkmaar, met glijbaan met lichteffecten, whirlpools en golfslagbad"
+  ],
+  [
+   "Honden",
+   "Welkom op het park en in een aantal accommodaties; op het park aangelijnd, tenzij anders aangegeven"
+  ],
+  [
+   "Eten",
+   "Verschillende restaurants en terrasjes op loopafstand in Schoorl"
+  ],
+  [
+   "Buiten spelen",
+   "Speelbos, kabouterpad en blotevoetenpad bij het bezoekerscentrum van Staatsbosbeheer"
+  ],
+  [
+   "Inchecken",
+   "Zelf inchecken via de Landal-app; de digitale sleutel opent het huisje en de slagboom"
+  ],
+  [
+   "Receptie",
+   "Bij Landal Berger Duinen, op ongeveer 3 km van het park"
+  ],
+  [
+   "Jongeren",
+   "Niet geschikt voor groepen jongeren tot en met 25 jaar",
+   "nee"
+  ],
+  [
+   "Laadstation",
+   "Geen centrale laadstations; een aantal accommodaties heeft een eigen laadstation"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park"
+  ],
+  [
+   "Borgsom",
+   "Bij aankomst kan een borgsom van € 500 gevraagd worden"
+  ],
+  [
+   "Extra auto's",
+   "Betaalde openbare parkeerplaats in Schoorl, of gratis op het Molenveld als er plaats is"
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vrijstaand 80 m², 3 badkamers",
+   "Circa 80 m², vrijstaand, drie slaapkamers en drie badkamers."
+  ],
+  [
+   "Vrijstaand 80 m² met veranda",
+   "Circa 80 m², vrijstaand, drie slaapkamers, twee badkamers, keramische barbecue en veranda met houtkachel en loungeset."
+  ],
+  [
+   "Vrijstaand 80 m² met sauna",
+   "Circa 80 m², vrijstaand, drie slaapkamers, twee badkamers, sauna en sunshower."
+  ],
+  [
+   "Vrijstaand 118 m² met veranda",
+   "Circa 118 m², vrijstaand, vier slaapkamers, vier badkamers, keramische barbecue en veranda met houtkachel en loungeset."
+  ],
+  [
+   "Vrijstaand 118 m² met sauna",
+   "Circa 118 m², vrijstaand, vier slaapkamers, vier badkamers, sauna en sunshower."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "binnen 15 minuten fietsen"
+  ],
+  [
+   "Klimduin Schoorl",
+   "2 km"
+  ],
+  [
+   "Kunstenaarsdorp Bergen",
+   "4 km"
+  ],
+  [
+   "Dorpje Groet",
+   "5 km"
+  ],
+  [
+   "Zee Aquarium Bergen aan Zee",
+   "9 km"
+  ],
+  [
+   "Kaasmarkt Alkmaar",
+   "10 km"
+  ]
+ ],
+ "lat": 52.70887,
+ "lon": 4.68922,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Voor zwemmen noemt Landal het overdekte zwembad 'Hoornse Vaart' in Alkmaar. Daar kun je van de glijbaan met lichteffecten roetsjen, baantjes zwemmen, ontspannen in de whirlpools en duikelen in het golfslagbad.</p><p>Het strand ligt binnen 15 minuten fietsen vanaf het park.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanaf het park wandel je de Schoorlse Duinen in, naar het bezoekerscentrum van Staatsbosbeheer. Daar vind je het blotevoetenpad, het kabouterpad en een speelbos. Volgens Landal liggen er 60 km aan fiets- en wandelpaden naast het park. Een fiets huur je via de Landal-app.</p><p>Op loopafstand zijn verschillende restaurants en terrasjes in Schoorl. Het kunstenaarsdorp Bergen ligt op 4 km, Kaasmarkt Alkmaar op 10 km en het Zee Aquarium Bergen aan Zee op 9 km. De Kaasmarkt wordt van maart tot en met september op vrijdagochtend gehouden.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Residence Berger Duinen in Schoorl",
+   "url": "https://www.landal.nl/parken/residence-berger-duinen",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de omgeving van Residence Berger Duinen",
+   "url": "https://www.landal.nl/parken/residence-berger-duinen/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Accommodaties van Landal Residence Berger Duinen",
+   "url": "https://www.landal.nl/parken/residence-berger-duinen/accommodaties",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Residence Berger Duinen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/residence-berger-duinen/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Residence Berger Duinen",
+   "url": "https://www.landal.nl/parken/residence-berger-duinen/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

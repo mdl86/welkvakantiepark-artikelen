@@ -1,9 +1,172 @@
 {
  "slug": "residence-t-hof-van-haamstede",
  "naam": "Résidence 't Hof van Haamstede",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/residence-t-hof-van-haamstede"
+ "website": "https://www.landal.nl/parken/residence-t-hof-van-haamstede",
+ "plaats": "Burgh-Haamstede",
+ "ligging": "bij strand en Zeepeduinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Autovrij Landal-park met 24 hoevewoningen en 8 appartementen in het Heerenhuis, tegenover natuurgebied de Zeepeduinen. Het strand ligt op 2,5 km. Er is een gratis relaxruimte met sauna.",
+ "voorzieningen": {
+  "hond": "deels",
+  "wellness": true,
+  "zee": true,
+  "binnenspeeltuin": true,
+  "restaurant": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Welkom in een aantal accommodaties; aangelijnd, tenzij anders aangegeven.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen te doen",
+   "uitleg": "Indoorspeeltuin, bowlingbanen, indoortennis en indoorpadel.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ontspanning",
+   "oordeel": "Gratis sauna",
+   "uitleg": "Relaxruimte met opgietsauna, infraroodsauna en douche.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Strand",
+   "oordeel": "Strand op 2,5 km",
+   "uitleg": "Het strand is 2,5 km fietsen vanaf het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Honden",
+   "Welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeeltuin De Kraayehut met airhockeytafel en indoorspeelparcours. Ook bowlingbanen, indoortennis en indoorpadel bij Huis van Burgh."
+  ],
+  [
+   "Eten",
+   "Restaurant Zeebinkie direct naast het park. Snacks en kleine gerechten bij Huis van Burgh."
+  ],
+  [
+   "Sauna",
+   "Opgietsauna, infraroodsauna en douche op de 2e verdieping van het Heerenhuis."
+  ],
+  [
+   "Adres",
+   "4328 PB Burgh-Haamstede. De receptie zit in Huis van Burgh, Daleboutsweg 9, 4328 PN Burgh-Haamstede."
+  ],
+  [
+   "Autovrij",
+   "Auto alleen toegestaan bij aankomst en vertrek om bagage in en uit te laden. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Fietsverhuur",
+   "Fietsen, e-bikes, kinderfietsen, bolderwagens, skelters en kinderzitjes te huur."
+  ],
+  [
+   "Faciliteiten",
+   "Gasten gebruiken ook de meeste faciliteiten van Landal Duinpark 't Hof van Haamstede en Landal Resort Haamstede."
+  ]
+ ],
+ "kosten": [
+  [
+   "Sport en spel",
+   "Tennis, padel en de Adventure minigolfbaan bij Huis van Burgh zijn tegen betaling. Golfen op de golfbaan naast het park ook."
+  ],
+  [
+   "Kinderkermis",
+   "Indoorspeeltuin Kinderkermis 't Kraayenest is tegen betaling, medio april tot en met medio september. Dagtickets bij Huis van Burgh."
+  ],
+  [
+   "Relaxruimte",
+   "Gratis voor alle gasten van de Résidence."
+  ],
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen voor huisjes, honden en fietsverhuur zijn niet bekend. Bij aankomst kan een borgsom worden gevraagd; het bedrag is niet bekend.",
+ "huisjes": [
+  [
+   "Hoevewoning",
+   "24 hoevewoningen, dicht bij het strand en tegenover natuurgebied de Zeepeduinen."
+  ],
+  [
+   "Appartement in het Heerenhuis",
+   "8 appartementen in het statige Heerenhuis."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "2,5 km"
+  ],
+  [
+   "Slot Haamstede",
+   "2 km"
+  ],
+  [
+   "Deltawerken",
+   "6 km"
+  ],
+  [
+   "Zierikzee",
+   "20 km"
+  ],
+  [
+   "Ouddorp",
+   "25 km"
+  ],
+  [
+   "Goes",
+   "35 km"
+  ]
+ ],
+ "lat": 51.68241,
+ "lon": 3.72135,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Op het park",
+   "anker": "op-het-park",
+   "tekst": "<p>Op de Résidence staat een eigen sportcentrum. Bij Huis van Burgh, direct naast het park, kun je tegen betaling tennissen, padellen of Adventure minigolf spelen. Er zijn ook vier bowlingbanen. Voor kinderen is er indoorspeeltuin De Kraayehut.</p><p>Alle gasten kunnen gratis naar de relaxruimte met opgietsauna, infraroodsauna en douche op de 2e verdieping van het Heerenhuis.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand ligt op 2,5 km fietsen, door natuurgebied de Zeepeduinen. Slot Haamstede ligt op 2 km en Boswachterij Westerschouwen op 3 km. Verder weg liggen onder meer Zierikzee (20 km), Ouddorp (25 km) en Goes (35 km).</p><p>Naast het park ligt Golfboerderij Molenberg met een 18-holes par-3-baan. Daar is ook een lunchroom.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Résidence 't Hof van Haamstede in Burgh-Haamstede",
+   "url": "https://www.landal.nl/parken/residence-t-hof-van-haamstede",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de omgeving van Résidence 't Hof van Haamstede",
+   "url": "https://www.landal.nl/parken/residence-t-hof-van-haamstede/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Résidence 't Hof van Haamstede adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/residence-t-hof-van-haamstede/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Résidence 't Hof van Haamstede",
+   "url": "https://www.landal.nl/parken/residence-t-hof-van-haamstede/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

@@ -1,9 +1,170 @@
 {
  "slug": "residence-wijngaerde",
  "naam": "Résidence Wijngaerde",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/residence-wijngaerde"
+ "website": "https://www.landal.nl/parken/residence-wijngaerde",
+ "plaats": "Domburg",
+ "ligging": "midden in Domburg, vlak bij zee",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Autovrij appartementenpark midden in Domburg, met het strand op loopafstand. Het zwembad en de bowlingbaan van Hof Domburg liggen op tien minuten lopen.",
+ "voorzieningen": {
+  "hond": "deels",
+  "wellness": true,
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Strand",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "De zee ligt een paar honderd meter verder; je wandelt zo naar het strand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Honden deels welkom",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad en bowling nabij",
+   "uitleg": "Hof Domburg met zwembad en bowlingbaan ligt op tien minuten lopen.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Wellness",
+   "oordeel": "Sauna in sommige appartementen",
+   "uitleg": "Ook bij Hof Domburg kun je terecht voor een wellness- en schoonheidsbehandeling.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Het zwembad van Hof Domburg ligt op tien minuten lopen van het park."
+  ],
+  [
+   "Binnen spelen",
+   "Hof Domburg heeft ook een bowlingbaan, op tien minuten lopen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Eten",
+   "Restaurants en terrasjes liggen om de hoek in Domburg. Elk appartement heeft ook een keuken."
+  ],
+  [
+   "Sauna",
+   "Een deel van de appartementen heeft een eigen sauna."
+  ],
+  [
+   "Wasmachine en droger",
+   "Er zijn appartementen met wasmachine en droger."
+  ],
+  [
+   "Adres",
+   "4357 AR Domburg"
+  ],
+  [
+   "Autovrij",
+   "Auto alleen bij aankomst en vertrek op het park voor het laden en lossen. Parkeren kan op de centrale parkeerplaats of in de ondergrondse parkeergarage onder het complex."
+  ],
+  [
+   "Elektrisch laden",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ],
+  [
+   "Sleutel",
+   "Je opent je accommodatie met de digitale sleutel in de Landal-app."
+  ]
+ ],
+ "kosten": [
+  [
+   "Hof Domburg",
+   "Gratis gebruik van de faciliteiten van Hof Domburg."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "De prijs van een appartement hangt af van je boeking; die bekijk je bij Landal. Voor het huren van fietsen en watersportspullen zijn geen bedragen bekend.",
+ "huisjes": [
+  [
+   "Ruim appartement",
+   "Ruime woonkamer en slaapkamers, complete keuken, terras en uitzicht over het dorpsplein van Domburg."
+  ],
+  [
+   "Appartement met sauna",
+   "Een deel van de appartementen heeft een sauna."
+  ],
+  [
+   "Appartement met wasmachine",
+   "Er zijn appartementen met wasmachine en droger."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Domburg",
+   "186 m"
+  ],
+  [
+   "Strand Noordduine",
+   "641 m"
+  ],
+  [
+   "Polderhuis Westkapelle",
+   "6 km"
+  ],
+  [
+   "Middelburg",
+   "11 km"
+  ],
+  [
+   "Reptielenzoo IGUANA",
+   "15 km"
+  ],
+  [
+   "Oosterschelde Rondvaart",
+   "15 km"
+  ]
+ ],
+ "lat": 51.56452,
+ "lon": 3.49811,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in Domburg, bij het dorpsplein, met restaurants, winkels en terrassen om de hoek. Het strand ligt op loopafstand en de zee ligt een paar honderd meter verder. Strand Noordduine ligt op 641 m.</p><p>In Domburg zijn het Marie Tak van Poortvliet Museum (139 m) en de vuurtoren te bezoeken. Middelburg ligt op 11 km, het Polderhuis Westkapelle op 6 km. Je kunt er fietsen en watersporten, zoals suppen, surfen en kitesurfen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Résidence Wijngaerde",
+   "url": "https://www.landal.nl/parken/residence-wijngaerde",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de omgeving van Résidence Wijngaerde",
+   "url": "https://www.landal.nl/parken/residence-wijngaerde/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Résidence Wijngaerde adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/residence-wijngaerde/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Faciliteiten op Résidence Wijngaerde",
+   "url": "https://www.landal.nl/parken/residence-wijngaerde/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

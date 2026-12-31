@@ -1,9 +1,156 @@
 {
  "slug": "roodewoud",
  "naam": "Roodewoud",
- "plaats": "",
  "provincie": "drenthe",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/roodewoud"
+ "website": "https://www.landal.nl/parken/roodewoud",
+ "plaats": "Rolde",
+ "ligging": "in het bos bij Rolde",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Kleinschalig park met luxe villa's tussen de bomen bij Rolde. Alle villa's hebben een privéjacuzzi of sauna op het eigen terras.",
+ "voorzieningen": {
+  "bos": true,
+  "wellness": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Honden welkom",
+   "uitleg": "Welkom op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Waterspeeltuin op het park",
+   "uitleg": "Ruime (water)speeltuin in de bosrijke omgeving.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Wellness",
+   "oordeel": "Privéjacuzzi of sauna",
+   "uitleg": "Elke villa heeft een jacuzzi of sauna op het eigen terras.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Direct de natuur in",
+   "uitleg": "Wandel of fiets vanaf het park direct de natuur in.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Wellness",
+   "Alle villa's hebben een privéjacuzzi (verwarmd bij aankomst) of sauna op het eigen terras, gelegen op het zuiden."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "In het Clubhuis (self-service) kun je altijd terecht voor croissants, maaltijden of een fles wijn."
+  ],
+  [
+   "Sport en spel",
+   "Padelbaan en multicourt voor onder meer basketbal, tennis en volleybal. In het Clubhuis leen je ook spellen, een hockeystick, yogamatje of voetbal."
+  ],
+  [
+   "Aankomst",
+   "Inchecken kan vanaf 16:00 uur tot 20:00 uur."
+  ],
+  [
+   "Receptie",
+   "Geen fysieke receptie. De parkmanager is dagelijks tussen 9.00 en 21.00 telefonisch bereikbaar."
+  ],
+  [
+   "Adres",
+   "9451 AB Rolde"
+  ]
+ ],
+ "kosten": [
+  [
+   "Vroege check-in",
+   "Vanaf 13:00 uur voor €75, toe te voegen tijdens het boeken."
+  ],
+  [
+   "Late check-out",
+   "Tot 13:00 uur voor €75, toe te voegen tijdens het boeken."
+  ],
+  [
+   "Wifi",
+   "Gratis in alle accommodaties."
+  ],
+  [
+   "Padelbaan",
+   "Gratis te gebruiken voor gasten."
+  ],
+  [
+   "Comfortpakket",
+   "Opgemaakte bedden, badjassen, keukenlinnen en badhanddoeken zijn inbegrepen met het comfortpakket."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de villa's en van het comfortpakket staan niet op de pagina. Kosten voor een hond worden niet genoemd.",
+ "huisjes": [
+  [
+   "Premium luxe villa",
+   "Voor 2 tot 6 personen. Een badkamer per slaapkamer, keyless entry, wijnklimaatkast, Bastard barbecue, zonnepanelen op het dak en een privéjacuzzi of sauna."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Jacobuskerk Rolde",
+   "1 km"
+  ],
+  [
+   "Assen",
+   "6 km"
+  ],
+  [
+   "Drents Museum",
+   "6 km"
+  ],
+  [
+   "Klimpark Outdoor Grolloo",
+   "8 km"
+  ],
+  [
+   "Drouwenerzand",
+   "15 km"
+  ],
+  [
+   "Hunebedcentrum Borger",
+   "15 km"
+  ]
+ ],
+ "lat": 52.9875,
+ "lon": 6.63113,
+ "schema": 2,
+ "secties": [],
+ "bronnen": [
+  {
+   "naam": "Vakantie bij resort Landal Roodewoud",
+   "url": "https://www.landal.nl/parken/roodewoud",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de omgeving van Landal Roodewoud",
+   "url": "https://www.landal.nl/parken/roodewoud/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Landal Roodewoud, route en plattegrond",
+   "url": "https://www.landal.nl/parken/roodewoud/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Landal Roodewoud",
+   "url": "https://www.landal.nl/parken/roodewoud/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

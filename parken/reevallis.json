@@ -1,9 +1,156 @@
 {
  "slug": "reevallis",
  "naam": "Reevallis",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/reevallis"
+ "website": "https://www.landal.nl/parken/reevallis",
+ "plaats": "Vijlen",
+ "ligging": "in de heuvels van Zuid-Limburg",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Vakantiepark Reevallis ligt in Vijlen in het heuvelachtige Zuid-Limburg, dicht bij het Drielandenpunt. Gasten mogen het overdekte zwembad van Landal Hoog Vaals gebruiken, op 15 minuten fietsen.",
+ "voorzieningen": {
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad op fietsafstand",
+   "uitleg": "Overdekt zwembad van Landal Hoog Vaals, 15 minuten fietsen.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Fietsen",
+   "oordeel": "Direct de natuur in",
+   "uitleg": "Vanuit je accommodatie fiets of wandel je direct het heuvellandschap in.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Uitjes",
+   "oordeel": "Veel uitjes in de buurt",
+   "uitleg": "Aken 11 km, GaiaZOO 15 km, Valkenburg 18 km.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Gasten mogen het overdekte zwembad van Landal Hoog Vaals gebruiken, met stormbaan en bubbelbad. Dat park ligt 15 minuten fietsen van Reevallis."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Sport en spel",
+   "Op het park kun je voetballen en tafeltennissen. Gasten mogen ook de golfbaan van Landal Hoog Vaals gebruiken."
+  ],
+  [
+   "Eten",
+   "Op het park is een broodjesservice en een gebakservice. Op loopafstand zijn diverse restaurants."
+  ],
+  [
+   "Fietsen huren",
+   "Op het park kun je verschillende fietsen huren."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "6294 AM Vijlen"
+  ],
+  [
+   "Aanbieder",
+   "Het park wordt aangeboden door Summio Parcs, dat het park op 31 mei 2023 van Landal overnam."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers zijn er tegen betaling."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vrijstaande bungalow",
+   "Vrijstaand verblijf (bungalow) met terras en uitzicht."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Glasblazerij in Vaals",
+   "6 km"
+  ],
+  [
+   "Aken",
+   "11 km"
+  ],
+  [
+   "Snowworld Landgraaf",
+   "14 km"
+  ],
+  [
+   "GaiaZOO",
+   "15 km"
+  ],
+  [
+   "Landal Hoog Vaals",
+   "15 minuten fietsen"
+  ],
+  [
+   "Kasteelruïne Valkenburg",
+   "18 km"
+  ]
+ ],
+ "lat": 50.78808,
+ "lon": 5.96948,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Gasten van Reevallis mogen de faciliteiten van Landal Hoog Vaals gebruiken, onder meer het overdekte zwembad met stormbaan en bubbelbad.</p><p>Landal Hoog Vaals ligt op 15 minuten fietsen van Reevallis en is ook met de auto te bereiken.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Reevallis ligt in het heuvelachtige zuiden van Limburg. Vlakbij liggen de Vijlenerbossen voor een wandeling, en het Drielandenpunt is dichtbij. Aken ligt op 11 km, GaiaZOO op 15 km en de Kasteelruïne en de Steenkolenmijn van Valkenburg liggen op 18 km.</p><p>De outdoor kartbaan van Vaals is op loopafstand. Ook zijn er op loopafstand diverse restaurants.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Reevallis in Vijlen",
+   "url": "https://www.landal.nl/parken/reevallis",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Omgeving van vakantiepark Reevallis",
+   "url": "https://www.landal.nl/parken/reevallis/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Vakantiepark Reevallis adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/reevallis/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Reevallis",
+   "url": "https://www.landal.nl/parken/reevallis/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

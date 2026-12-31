@@ -1,9 +1,142 @@
 {
  "slug": "recreatiepark-de-tolplas",
  "naam": "Recreatiepark De Tolplas",
- "plaats": "",
  "provincie": "overijssel",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/recreatiepark-de-tolplas"
+ "website": "https://www.landal.nl/parken/recreatiepark-de-tolplas",
+ "plaats": "Hoge Hexel",
+ "ligging": "aan een recreatieplas in Twente",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Recreatiepark De Tolplas in Hoge Hexel ligt rond een groot recreatiemeer met strandje, in de buurt van Nationaal Park De Sallandse Heuvelrug. Er is een restaurant met terras, een speeltuin en een tennisbaan. Huisdieren zijn welkom, maar niet in de recreatieplas.",
+ "voorzieningen": {
+  "water": true,
+  "restaurant": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel te doen",
+   "uitleg": "Speeltuin, trampoline, pannakooi en skelterverhuur op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, met beperking",
+   "uitleg": "Huisdieren mogen niet in de recreatieplas; per huisje verschilt of ze welkom zijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Uitjes",
+   "oordeel": "Pretpark op 8 km",
+   "uitleg": "Avonturenpark Hellendoorn ligt volgens Landal 8 km van het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwemmen",
+   "Zwemmen in het recreatiemeer, met strandje en steiger."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park, maar mogen de recreatieplas niet in. Per accommodatie staat of een huisdier welkom is."
+  ],
+  [
+   "Eten",
+   "Restaurant De Tolplas met lunch en diner, terras aan het water en afhaalmaaltijden."
+  ],
+  [
+   "Voor kinderen",
+   "Speeltuin met speeltoestellen, airtrampoline en pannakooi."
+  ],
+  [
+   "Sport en spel",
+   "Tennisbaan, tafeltennis, jeu-de-boulesbaan en voetbalveld."
+  ],
+  [
+   "Verhuur",
+   "Fietsen, elektrische fietsen, mountainbikes en skelters te huur."
+  ],
+  [
+   "Elektrisch laden",
+   "Laadstations voor elektrische auto's op het park."
+  ],
+  [
+   "Adres",
+   "7645 AM Hoge Hexel"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Avonturenpark Hellendoorn",
+   "8 km"
+  ],
+  [
+   "Natuurmuseum Holterberg",
+   "16 km"
+  ],
+  [
+   "Attractiepark Slagharen",
+   "23 km"
+  ],
+  [
+   "Sauna Swoll",
+   "27 km"
+  ],
+  [
+   "Rijksmuseum Twenthe",
+   "31 km"
+  ],
+  [
+   "Zwembad De Scheg (Deventer)",
+   "32 km"
+  ]
+ ],
+ "lat": 52.41272,
+ "lon": 6.55997,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het recreatiemeer is volgens Landal het middelpunt van het park. Vanaf het strandje of de steiger ga je zo het water in. Het meer is groot genoeg om een flink stuk te zwemmen of op een luchtbed te dobberen.</p><p>Ook suppen, vissen en windsurfen kan op het meer. Huisdieren mogen de recreatieplas niet in.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Nationaal Park De Sallandse Heuvelrug en het Wierdense Veld liggen in de buurt. Er zijn routes om te wandelen en te fietsen, en je kunt een mountainbike huren op het park.</p><p>Avonturenpark Hellendoorn ligt volgens Landal 8 km van het park, Natuurmuseum Holterberg 16 km en Attractiepark Slagharen 23 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Recreatiepark De Tolplas in Hoge Hexel",
+   "url": "https://www.landal.nl/parken/recreatiepark-de-tolplas",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Omgeving van Recreatiepark De Tolplas",
+   "url": "https://www.landal.nl/parken/recreatiepark-de-tolplas/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Recreatiepark De Tolplas adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/recreatiepark-de-tolplas/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Recreatiepark De Tolplas",
+   "url": "https://www.landal.nl/parken/recreatiepark-de-tolplas/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

@@ -1,9 +1,165 @@
 {
  "slug": "residence-klein-vink",
  "naam": "Résidence Klein Vink",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/residence-klein-vink"
+ "website": "https://www.landal.nl/parken/residence-klein-vink",
+ "plaats": "Arcen",
+ "ligging": "in het bos aan een recreatiemeer",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Résidence Klein Vink is het luxere deel van vakantiepark Klein Vink in Arcen, in de Limburgse bossen aan een recreatiemeer. Het park heeft een overdekt zwembad, een peuterbad en gasten mogen dagelijks 2,5 uur naar Thermaalbad Arcen.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "hond": "deels",
+  "bos": true,
+  "water": true,
+  "wellness": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "binnenspeeltuin": true,
+  "tieners": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en indoor speeltuin",
+   "uitleg": "Peuterbadje met glijbaan en een Indoor Fun & Café met nesthuisjes.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, maar niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Bos, meer en natuurpark",
+   "uitleg": "Midden in de bossen aan een recreatiemeer, naast Nationaal Park de Maasduinen.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad op het park. Ook zwemlessen via Zwemschool Klein Vink."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbadje met glijbaan, Indoor Fun & Café met nesthuisjes en een Kids Club."
+  ],
+  [
+   "Wellness",
+   "Thermaalbad Arcen met binnen- en buitenbaden van 35-36 °C, zes Finse sauna's en stoomcabines."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd."
+  ],
+  [
+   "Eten",
+   "Restaurant De Kloosterhoeve, snackbar, Brasserie en restaurant De Bron. Ook een supermarkt op het park."
+  ],
+  [
+   "Sport",
+   "Tennisbaan, minigolf, basketbalveld, beachvolleybalveld en tafeltennis."
+  ],
+  [
+   "Adres",
+   "5944 EX Arcen"
+  ],
+  [
+   "Late aankomst",
+   "Buiten de openingstijden van het Service point ben je tot 22.00 uur welkom bij de entree van het Thermaalbad."
+  ],
+  [
+   "Laadstations",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Thermaalbad Arcen",
+   "Gasten zijn elke dag van hun verblijf 2,5 uur gratis welkom."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes staan niet op deze pagina's. Ook kosten voor huisdieren, zwemlessen en activiteiten worden niet genoemd.",
+ "huisjes": [
+  [
+   "Luxe villa",
+   "Ruim opgezet met veel privacy, vloerverwarming, meerdere badkamers en boxspringbedden. In sommige verblijven zit een sauna."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Thermaalbad Arcen",
+   "740m"
+  ],
+  [
+   "Arcen (dorp)",
+   "2 km"
+  ],
+  [
+   "Hertog Jan Brouwerij",
+   "2 km"
+  ],
+  [
+   "Limburgs Museum",
+   "15 km"
+  ],
+  [
+   "Speelpark Klein Zwitserland",
+   "18 km"
+  ],
+  [
+   "Attractiepark Toverland",
+   "19 km"
+  ]
+ ],
+ "lat": 51.49737,
+ "lon": 6.18935,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een overdekt zwembad. Voor de jongste gasten is er een peuterbadje met glijbaan. Zwemschool Klein Vink geeft zwemlessen, van ABC-zwemmen tot snorkellessen.</p><p>Thermaalbad Arcen ligt bij het park. De baden binnen en buiten hebben thermaalmineraalwater van 35-36 °C en er zijn zes Finse sauna's. Gasten van Résidence Klein Vink mogen er elke dag 2,5 uur gratis naartoe.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt midden in de Limburgse bossen aan een recreatiemeer, direct naast Nationaal Park de Maasduinen. Je kunt er wandelen, fietsen, mountainbiken en kanoën.</p><p>In Arcen, 2 km van het park, vind je Kasteel Arcen met de kasteeltuin en de Hertog Jan Brouwerij. Attractiepark Toverland ligt 19 km van het park en Speelpark Klein Zwitserland 18 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Résidence Klein Vink in Arcen",
+   "url": "https://www.landal.nl/parken/residence-klein-vink",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de omgeving van Résidence Klein Vink",
+   "url": "https://www.landal.nl/parken/residence-klein-vink/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Landal | Résidence Klein Vink | Praktische informatie",
+   "url": "https://www.landal.nl/parken/residence-klein-vink/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Résidence Klein Vink",
+   "url": "https://www.landal.nl/parken/residence-klein-vink/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

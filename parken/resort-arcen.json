@@ -1,9 +1,174 @@
 {
  "slug": "resort-arcen",
  "naam": "Resort Arcen",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/resort-arcen"
+ "website": "https://www.landal.nl/parken/resort-arcen",
+ "plaats": "Arcen",
+ "ligging": "in Nationaal Park De Maasduinen",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Resort Arcen is een Landal-park in Arcen, in Noord-Limburg. Het heeft een overdekt zwembad met peuterbad, een zwemmeer, een indoorspeeltuin en drie eetgelegenheden.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "hond": "deels",
+  "bos": true,
+  "water": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad met glijbaan",
+   "uitleg": "De allerkleinsten spetteren in het peuterbad met glijbaan.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Er is een overdekt zwembad en een indoorspeeltuin.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in een deel",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een klimtoren in het midden, een stroomversnelling en een whirlpool."
+  ],
+  [
+   "Zwemmeer",
+   "Het park heeft een zwemmeer en een visvijver."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad met glijbaan in het overdekte zwembad."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeeltuin en Kids Club. De Kids Club organiseert activiteiten in het weekend en in de Nederlandse schoolvakanties."
+  ],
+  [
+   "Eten",
+   "Drie eetgelegenheden: een à-la-carterestaurant, een Italiaans restaurant met pizza en pasta en een snackbar. Er is ook een supermarkt."
+  ],
+  [
+   "Sport en spel",
+   "Minigolf, basketbalveld, voetbalveld, tafeltennis en een trampoline."
+  ],
+  [
+   "Kinderboerderij",
+   "Dierenweide waar je bij de receptie voer kunt halen om de dieren te voeren."
+  ],
+  [
+   "Adres",
+   "5944 NK Arcen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Stacaravan",
+   "Een van de soorten accommodatie op het park."
+  ],
+  [
+   "Tiny house",
+   "Een van de soorten accommodatie op het park."
+  ],
+  [
+   "Villa",
+   "Een van de soorten accommodatie op het park."
+  ],
+  [
+   "Landhuis",
+   "Er is een landhuis op het park."
+  ],
+  [
+   "Wellness zwembadvilla",
+   "Villa met een eigen indoor zwembad."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Dorp Arcen",
+   "2 km"
+  ],
+  [
+   "Kasteeltuinen Arcen",
+   "2 km"
+  ],
+  [
+   "Thermaalbad Arcen",
+   "3 km"
+  ],
+  [
+   "Limburgs Museum",
+   "13 km"
+  ],
+  [
+   "Klimpark Fun Forest",
+   "16 km"
+  ],
+  [
+   "Attractiepark Toverland",
+   "18 km"
+  ]
+ ],
+ "lat": 51.4852,
+ "lon": 6.21151,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Resort Arcen heeft een overdekt zwembad. In het midden staat een klimtoren. Verder zijn er een stroomversnelling en een whirlpool.</p><p>De kleinsten kunnen spetteren in het peuterbad met glijbaan. Daarnaast heeft het park een zwemmeer en een visvijver.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt volgens Landal tussen de heide en de bossen van Nationaal Park De Maasduinen. Arcen ligt aan de Maas, op de grens met Duitsland. De Kasteeltuinen en het dorp liggen op 2 km, Thermaalbad Arcen op 3 km.</p><p>Enkele fietsroutes starten bij het park. De Hertog Jan Brouwerij ligt op fietsafstand. Attractiepark Toverland ligt op 18 km en Klimpark Fun Forest op 16 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Resort Arcen in Arcen",
+   "url": "https://www.landal.nl/parken/resort-arcen",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de omgeving van Resort Arcen",
+   "url": "https://www.landal.nl/parken/resort-arcen/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Resort Arcen adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/resort-arcen/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Resort Arcen",
+   "url": "https://www.landal.nl/parken/resort-arcen/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

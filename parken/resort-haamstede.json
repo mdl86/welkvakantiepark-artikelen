@@ -1,9 +1,167 @@
 {
  "slug": "resort-haamstede",
  "naam": "Resort Haamstede",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/resort-haamstede"
+ "website": "https://www.landal.nl/parken/resort-haamstede",
+ "plaats": "Burgh-Haamstede",
+ "ligging": "3 km van het strand, Schouwen-Duiveland",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Familiepark in Burgh-Haamstede, op 3 km van het strand. Met indoorspeeltuin De Kraayehut, Restaurant Zeebinkie naast het park en bowling en tennis bij Huis van Burgh.",
+ "voorzieningen": {
+  "hond": "deels",
+  "zee": true,
+  "restaurant": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Indoorspeeltuin, bowlingbanen, indoortennis en indoorpadel op of naast het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in enkele huisjes",
+   "uitleg": "Welkom op het park en in een aantal accommodaties. Aangelijnd, tenzij anders aangegeven.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op fietsafstand",
+   "uitleg": "Het strand ligt op 3 km van het park, volgens Landal te fietsen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Familiepark met speelplekken",
+   "uitleg": "Speeltuinen, indoorspeeltuin De Kraayehut en minigolf.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "4328 PP Burgh-Haamstede. De receptie zit in Huis van Burgh, Daleboutsweg 9, 4328 PN Burgh-Haamstede."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeeltuin De Kraayehut met airhockeytafel en indoorspeelparcours. Bij Huis van Burgh zijn bowlingbanen, indoortennisbanen en indoorpadelbanen."
+  ],
+  [
+   "Eten",
+   "Restaurant Zeebinkie ligt direct naast het park. Bij Huis van Burgh zijn snacks en kleine gerechten."
+  ],
+  [
+   "Boodschappen",
+   "Mini-Market op het park met essentiële boodschappen en verse broodjes om te bestellen en af te halen."
+  ],
+  [
+   "Fietsen",
+   "Fietsverhuur met onder meer kinderfietsen, kinderzitjes, e-bikes en bolderwagens."
+  ],
+  [
+   "Autovrij",
+   "Autovrij park: de auto mag alleen bij aankomst en vertrek op het park, om bagage te laden en te lossen. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Golf",
+   "Golfclub Molenberg ligt tegenover het park, met een 18 holes par 3 baan."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Sport bij Huis van Burgh",
+   "Tennis, padel, Adventure minigolf en bowling zijn tegen betaling."
+  ],
+  [
+   "Kinderkermis 't Kraayenest",
+   "Tegen betaling, medio april tot en met medio september. Dagtickets zijn verkrijgbaar bij Huis van Burgh."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van huisjes en bedragen voor sport en de kinderkermis worden niet genoemd. Bij aankomst kan een borgsom worden gevraagd; het bedrag staat er niet bij.",
+ "huisjes": [
+  [
+   "Accommodatie voor 2 t/m 8 personen",
+   "Nieuwe, royale accommodaties met een typisch Zeeuwse uitstraling."
+  ],
+  [
+   "Huisdieraccommodatie",
+   "In een aantal accommodaties mogen één of meerdere huisdieren verblijven."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "3 km"
+  ],
+  [
+   "Slot Haamstede",
+   "2 km"
+  ],
+  [
+   "Rondvaart Oosterschelde",
+   "2 km"
+  ],
+  [
+   "Deltawerken",
+   "6 km"
+  ],
+  [
+   "Zierikzee",
+   "20 km"
+  ],
+  [
+   "Goes",
+   "35 km"
+  ]
+ ],
+ "lat": 51.68488,
+ "lon": 3.72791,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand ligt op 3 km van het park en is volgens Landal met de fiets te bereiken. Door het natuurgebied de Zeepeduinen lopen fietsroutes naar de stranden van De Domeinen.</p><p>Slot Haamstede en de rondvaart over de Oosterschelde zijn elk 2 km van het park. De Deltawerken liggen op 6 km, Zierikzee op 20 km en Goes op 35 km.</p>"
+  },
+  {
+   "titel": "Spelen en sport",
+   "anker": "spelen-en-sport",
+   "tekst": "<p>Kinderen kunnen terecht in de speeltuinen en in indoorspeeltuin De Kraayehut. Van medio april tot en met medio september is er ook Kinderkermis 't Kraayenest met grote springkussens, tegen betaling.</p><p>Bij Sportcentrum Huis van Burgh, direct naast het park, kun je tegen betaling tennissen, padellen, bowlen en Adventure minigolf spelen. Reserveren kan via de Landal-app.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Resort Haamstede in Burgh-Haamstede",
+   "url": "https://www.landal.nl/parken/resort-haamstede",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de omgeving van Resort Haamstede",
+   "url": "https://www.landal.nl/parken/resort-haamstede/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Resort Haamstede adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/resort-haamstede/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Resort Haamstede",
+   "url": "https://www.landal.nl/parken/resort-haamstede/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }

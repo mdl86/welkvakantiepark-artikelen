@@ -1,9 +1,160 @@
 {
  "slug": "residence-ouddorp-duin",
  "naam": "Residence Ouddorp Duin",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/residence-ouddorp-duin"
+ "website": "https://www.landal.nl/parken/residence-ouddorp-duin",
+ "plaats": "Ouddorp",
+ "ligging": "bij de duinen, vlak bij het strand",
+ "status": "volledig",
+ "nagekeken": "2026-12-31",
+ "aangevuld": "2026-12-31",
+ "samenvatting": "Autovrij park in Ouddorp met uitzicht op de duinen en het strand op loopafstand. Gasten gebruiken gratis de faciliteiten van Landal Strand Resort Ouddorp Duin, behalve het zwembad.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "zee": true,
+  "wellness": true,
+  "restaurant": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Indoorspeelplaats dichtbij",
+   "uitleg": "Op het naastgelegen park is een indoorspeelplaats en een restaurant met haard.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Vanaf de accommodatie wandel je het strand op en kijk je op de duinen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Zwemmen",
+   "oordeel": "Geen zwembad",
+   "uitleg": "Het zwembad van het naastgelegen park is alleen voor gasten van dat park.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Het zwembad van Landal Strand Resort Ouddorp Duin is alleen voor gasten van dat park, niet voor gasten van Residence.",
+   "nee"
+  ],
+  [
+   "Strand",
+   "Het strand ligt op loopafstand van het park."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Op het naastgelegen Landal Strand Resort Ouddorp Duin is een indoorspeelplaats, waar gasten van Residence welkom zijn."
+  ],
+  [
+   "Eten",
+   "Restaurant Bij Marc met pizza en burgers, en een afhaal- en snackshop (Bij Marc Take Away)."
+  ],
+  [
+   "Buiten spelen",
+   "Pump track, multifunctioneel sportveld voor voetbal, basketbal of hockey, en een speelduin met uitkijktoren."
+  ],
+  [
+   "Sauna",
+   "Bij sommige accommodaties heb je een (finse) sauna."
+  ],
+  [
+   "Autovrij",
+   "Auto's zijn niet toegestaan op het park. Parkeren kan op de centrale parkeerplaats, waar ook laadstations zijn."
+  ],
+  [
+   "Adres",
+   "3253 LX Ouddorp"
+  ]
+ ],
+ "kosten": [
+  [
+   "Faciliteiten",
+   "Gratis gebruik van de faciliteiten van Landal Strand Resort Ouddorp Duin, met uitzondering van het zwembad."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Accommodaties met duinzicht",
+   "Moderne keuken, terras of balkon; bij sommige accommodaties een (finse) sauna."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "op loopafstand"
+  ],
+  [
+   "Speeltuin de Flipjes",
+   "4 km"
+  ],
+  [
+   "Geitenboerderij De Mekkerstee",
+   "4 km"
+  ],
+  [
+   "Zeehondenopvang A Seal",
+   "13 km"
+  ],
+  [
+   "Brielle",
+   "30 km"
+  ],
+  [
+   "Diergaarde Blijdorp",
+   "56 km"
+  ]
+ ],
+ "lat": 51.82158,
+ "lon": 3.90963,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Tijdens je verblijf gebruik je gratis de faciliteiten van het naastgelegen Landal Strand Resort Ouddorp Duin, behalve het zwembad. Daar vind je restaurant Bij Marc, een indoorspeelplaats, een surfschool en Strandtheater De Houten Kaap. Fietsen huur je op dat park.</p><p>Op het eiland liggen kilometers fietspaden door polders, duinen en langs dijken, naar de Duinen van Goeree. In de buurt zijn onder meer Speeltuin de Flipjes en Geitenboerderij De Mekkerstee (beide 4 km), het RTM Trammuseum (7 km) en Waterjump Brouwersdam (9 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Residence Ouddorp Duin in Ouddorp",
+   "url": "https://www.landal.nl/parken/residence-ouddorp-duin",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de omgeving van Residence Ouddorp Duin",
+   "url": "https://www.landal.nl/parken/residence-ouddorp-duin/omgeving",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Residence Ouddorp Duin adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/residence-ouddorp-duin/praktische-info",
+   "bekeken": "2026-12-31"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Residence Ouddorp Duin",
+   "url": "https://www.landal.nl/parken/residence-ouddorp-duin/op-en-rond-het-park",
+   "bekeken": "2026-12-31"
+  }
+ ]
 }
