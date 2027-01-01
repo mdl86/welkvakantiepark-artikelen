@@ -178,3 +178,5 @@ Dit moet nog opgelost worden voordat het artikel opnieuw wordt ingediend:
 2027-01-01 10:53 parken: strand-resort-ouddorp-duin nagekeken
 2027-01-01 10:55 parken: west-terschelling nagekeken
 2027-01-01 10:56 parken: strandhuisjes-julianadorp nagekeken
+1 januari 2027 | meivakantie-2027 | publish | GOEDGEKEURD_NA_VERBETERING | 7 bronnen | 3 aanroepen, 19565 in (+2778 uit cache), 13468 uit
+  Data, tabellen, ANWB-voorbeelden en regels over verplichte en extra vakantieweken kloppen met de bronnen. Ik verbeterde drie dingen. Bij Camping Zonneweelde noemt de ANWB geen huuraccommodatie, dus de zin dat je bij al deze campings kunt huren is aangepast naar "bij de meeste". De woorden "adviesdatum" zijn goed gezet (adviesdata, meervoud). De vierde interne link (subtropisch zwembad met peuter) is geschrapt, omdat het er maximaal drie mogen zijn en die link niet bij het onderwerp paste. Er blijven 5 bronnen over, waarvan 3 van Rijksoverheid.nl en 2 van de ANWB. Het artikel telt nog ruim meer dan 600 woorden.
