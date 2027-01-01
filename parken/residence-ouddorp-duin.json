@@ -14,7 +14,7 @@
   "zwembad": "geen",
   "hond": "deels",
   "zee": true,
-  "wellness": true,
+  "wellness": false,
   "restaurant": true,
   "binnenspeeltuin": true
  },
@@ -81,13 +81,13 @@
   [
    "Adres",
    "3253 LX Ouddorp"
-  ]
- ],
- "kosten": [
+  ],
   [
    "Faciliteiten",
    "Gratis gebruik van de faciliteiten van Landal Strand Resort Ouddorp Duin, met uitzondering van het zwembad."
-  ],
+  ]
+ ],
+ "kosten": [
   [
    "Wifi",
    "Gratis wifi op het hele park."

@@ -12,7 +12,7 @@
  "samenvatting": "Autovrij appartementenpark midden in Domburg, met het strand op loopafstand. Het zwembad en de bowlingbaan van Hof Domburg liggen op tien minuten lopen.",
  "voorzieningen": {
   "hond": "deels",
-  "wellness": true,
+  "wellness": false,
   "zee": true
  },
  "geschikt": [
@@ -37,8 +37,8 @@
   {
    "voor": "Wellness",
    "oordeel": "Sauna in sommige appartementen",
-   "uitleg": "Ook bij Hof Domburg kun je terecht voor een wellness- en schoonheidsbehandeling.",
-   "toon": "goed"
+   "uitleg": "Een deel van de appartementen heeft een eigen sauna; bij Hof Domburg kun je een wellnessbehandeling boeken.",
+   "toon": "matig"
   }
  ],
  "feiten": [
@@ -82,19 +82,18 @@
   [
    "Sleutel",
    "Je opent je accommodatie met de digitale sleutel in de Landal-app."
+  ],
+  [
+   "Faciliteiten Hof Domburg",
+   "Gratis gebruik van de faciliteiten van Hof Domburg, op tien minuten lopen."
   ]
  ],
  "kosten": [
-  [
-   "Hof Domburg",
-   "Gratis gebruik van de faciliteiten van Hof Domburg."
-  ],
   [
    "Wifi",
    "Gratis wifi in alle accommodaties."
   ]
  ],
- "kosten_toelichting": "De prijs van een appartement hangt af van je boeking; die bekijk je bij Landal. Voor het huren van fietsen en watersportspullen zijn geen bedragen bekend.",
  "huisjes": [
   [
    "Ruim appartement",

@@ -19,9 +19,9 @@
  "geschikt": [
   {
    "voor": "Hond",
-   "oordeel": "Honden welkom",
+   "oordeel": "Welkom in een deel",
    "uitleg": "Welkom op het park en in een aantal accommodaties; aan de lijn.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Kinderen",
@@ -70,6 +70,14 @@
   [
    "Adres",
    "9451 AB Rolde"
+  ],
+  [
+   "Padelbaan",
+   "Gratis te gebruiken voor gasten."
+  ],
+  [
+   "Comfortpakket",
+   "Opgemaakte bedden, badjassen, keukenlinnen en badhanddoeken zijn inbegrepen met het comfortpakket."
   ]
  ],
  "kosten": [
@@ -84,17 +92,8 @@
   [
    "Wifi",
    "Gratis in alle accommodaties."
-  ],
-  [
-   "Padelbaan",
-   "Gratis te gebruiken voor gasten."
-  ],
-  [
-   "Comfortpakket",
-   "Opgemaakte bedden, badjassen, keukenlinnen en badhanddoeken zijn inbegrepen met het comfortpakket."
   ]
  ],
- "kosten_toelichting": "Prijzen van de villa's en van het comfortpakket staan niet op de pagina. Kosten voor een hond worden niet genoemd.",
  "huisjes": [
   [
    "Premium luxe villa",

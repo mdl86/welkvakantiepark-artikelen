@@ -13,7 +13,7 @@
  "voorzieningen": {
   "hond": "deels",
   "zee": true,
-  "wellness": true
+  "wellness": false
  },
  "geschikt": [
   {
@@ -24,9 +24,9 @@
   },
   {
    "voor": "Hond",
-   "oordeel": "Welkom, aan de lijn",
+   "oordeel": "Welkom in een deel",
    "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Wandelaars",
@@ -76,6 +76,10 @@
   [
    "Laadstation",
    "Geen centrale laadstations; een aantal accommodaties heeft een eigen laadstation"
+  ],
+  [
+   "Extra auto's",
+   "Betaalde openbare parkeerplaats in Schoorl, of gratis op het Molenveld als er plaats is"
   ]
  ],
  "kosten": [
@@ -86,10 +90,6 @@
   [
    "Borgsom",
    "Bij aankomst kan een borgsom van € 500 gevraagd worden"
-  ],
-  [
-   "Extra auto's",
-   "Betaalde openbare parkeerplaats in Schoorl, of gratis op het Molenveld als er plaats is"
   ]
  ],
  "huisjes": [

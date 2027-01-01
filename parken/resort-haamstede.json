@@ -27,7 +27,7 @@
    "voor": "Hond",
    "oordeel": "Welkom in enkele huisjes",
    "uitleg": "Welkom op het park en in een aantal accommodaties. Aangelijnd, tenzij anders aangegeven.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Ligging",
@@ -74,12 +74,6 @@
   [
    "Golf",
    "Golfclub Molenberg ligt tegenover het park, met een 18 holes par 3 baan."
-  ]
- ],
- "kosten": [
-  [
-   "Wifi",
-   "Gratis wifi in alle accommodaties."
   ],
   [
    "Sport bij Huis van Burgh",
@@ -90,7 +84,13 @@
    "Tegen betaling, medio april tot en met medio september. Dagtickets zijn verkrijgbaar bij Huis van Burgh."
   ]
  ],
- "kosten_toelichting": "Prijzen van huisjes en bedragen voor sport en de kinderkermis worden niet genoemd. Bij aankomst kan een borgsom worden gevraagd; het bedrag staat er niet bij.",
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Bij aankomst kan een borgsom worden gevraagd.",
  "huisjes": [
   [
    "Accommodatie voor 2 t/m 8 personen",

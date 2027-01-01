@@ -58,7 +58,7 @@
   ],
   [
    "Sauna",
-   "Opgietsauna, infraroodsauna en douche op de 2e verdieping van het Heerenhuis."
+   "Gratis relaxruimte met opgietsauna, infraroodsauna en douche op de 2e verdieping van het Heerenhuis."
   ],
   [
    "Adres",
@@ -75,9 +75,7 @@
   [
    "Faciliteiten",
    "Gasten gebruiken ook de meeste faciliteiten van Landal Duinpark 't Hof van Haamstede en Landal Resort Haamstede."
-  ]
- ],
- "kosten": [
+  ],
   [
    "Sport en spel",
    "Tennis, padel en de Adventure minigolfbaan bij Huis van Burgh zijn tegen betaling. Golfen op de golfbaan naast het park ook."
@@ -85,17 +83,15 @@
   [
    "Kinderkermis",
    "Indoorspeeltuin Kinderkermis 't Kraayenest is tegen betaling, medio april tot en met medio september. Dagtickets bij Huis van Burgh."
-  ],
-  [
-   "Relaxruimte",
-   "Gratis voor alle gasten van de Résidence."
-  ],
+  ]
+ ],
+ "kosten": [
   [
    "Wifi",
    "Gratis op het hele park."
   ]
  ],
- "kosten_toelichting": "Prijzen voor huisjes, honden en fietsverhuur zijn niet bekend. Bij aankomst kan een borgsom worden gevraagd; het bedrag is niet bekend.",
+ "kosten_toelichting": "Bij aankomst kan een borgsom worden gevraagd.",
  "huisjes": [
   [
    "Hoevewoning",
@@ -139,7 +135,7 @@
   {
    "titel": "Op het park",
    "anker": "op-het-park",
-   "tekst": "<p>Op de Résidence staat een eigen sportcentrum. Bij Huis van Burgh, direct naast het park, kun je tegen betaling tennissen, padellen of Adventure minigolf spelen. Er zijn ook vier bowlingbanen. Voor kinderen is er indoorspeeltuin De Kraayehut.</p><p>Alle gasten kunnen gratis naar de relaxruimte met opgietsauna, infraroodsauna en douche op de 2e verdieping van het Heerenhuis.</p>"
+   "tekst": "<p>Direct naast het park staat sportcentrum Huis van Burgh. Daar kun je tegen betaling tennissen, padellen of Adventure minigolf spelen. Er zijn ook vier bowlingbanen. Voor kinderen is er indoorspeeltuin De Kraayehut.</p><p>Alle gasten kunnen gratis naar de relaxruimte met opgietsauna, infraroodsauna en douche op de 2e verdieping van het Heerenhuis.</p>"
   },
   {
    "titel": "Omgeving",
