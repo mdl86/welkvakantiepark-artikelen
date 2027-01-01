@@ -1,9 +1,166 @@
 {
  "slug": "st-pierre",
  "naam": "St. Pierre",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/st-pierre"
+ "website": "https://www.landal.nl/parken/st-pierre",
+ "plaats": "Nieuwvliet-Bad",
+ "ligging": "vlak bij strand van Nieuwvliet-Bad",
+ "status": "volledig",
+ "nagekeken": "2027-01-01",
+ "aangevuld": "2027-01-01",
+ "samenvatting": "Vakantiepark St. Pierre ligt in Zeeland bij Nieuwvliet-Bad, op 1 km van het strand. Het park heeft zelf een speeltuin en fietsverhuur; het zwembad en het restaurant zijn op het buurpark Beach Resort Nieuwvliet-Bad, ca. 20 minuten lopen.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels",
+  "restaurant": false,
+  "peuterbad": true,
+  "binnenspeeltuin": true,
+  "glijbaan": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Honden welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal huisjes; aan de lijn.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad op buurpark",
+   "uitleg": "Peuterbad met kleine glijbaan en spraypark, ca. 20 minuten lopen.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Binnen spelen op buurpark",
+   "uitleg": "Indoor speeltuin, bowlen en midgetgolf op het buurpark, ca. 20 minuten lopen.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op 1 km",
+   "uitleg": "Volgens Landal ligt het park 1 km van het strand, dat een Blauwe Vlag heeft.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Geen eigen zwembad. Op Beach Resort Nieuwvliet-Bad (ca. 20 minuten lopen) is een zwemparadijs met stroomversnelling, bubbelbank en drie glijbanen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad met kleine glijbaan en spraypark op het buurpark Beach Resort Nieuwvliet-Bad."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Binnen spelen",
+   "Indoor speeltuin, bowlen en midgetgolf op het buurpark Beach Resort Nieuwvliet-Bad (ca. 20 minuten lopen)."
+  ],
+  [
+   "Eten",
+   "Geen eigen restaurant. Op het buurpark zijn een restaurant en snackbar; ook zijn er strandpaviljoens.",
+   "nee"
+  ],
+  [
+   "Op het park",
+   "Speeltuin en fietsverhuur."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "4504 RX Nieuwvliet-Bad"
+  ]
+ ],
+ "kosten": [
+  [
+   "Zwembad",
+   "Gratis toegang tot het zwemparadijs van Beach Resort Nieuwvliet-Bad tijdens je verblijf."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van huisjes en fietsverhuur zijn hier niet opgenomen.",
+ "huisjes": [
+  [
+   "Vakantiehuis",
+   "Voor 4 tot 6 personen, met gemeubileerd terras en volledig uitgeruste keuken."
+  ],
+  [
+   "Vakantiehuis met omheinde tuin",
+   "Sommige huizen hebben twee verdiepingen en een omheinde tuin, volgens Landal geschikt voor kleine kinderen en honden."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "1 km"
+  ],
+  [
+   "Verdronken Zwarte Polder",
+   "1 km"
+  ],
+  [
+   "Shortgolf Cadzand-Bad",
+   "4 km"
+  ],
+  [
+   "Zwin Natuur Park",
+   "8 km"
+  ],
+  [
+   "Sluis",
+   "10 km"
+  ],
+  [
+   "Sea Life Blankenberge",
+   "23 km"
+  ]
+ ],
+ "lat": 51.38855,
+ "lon": 3.44973,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>St. Pierre heeft zelf geen zwembad. Gasten gebruiken het zwembad van het nabijgelegen Beach Resort Nieuwvliet-Bad, ca. 20 minuten lopen.</p><p>Daar vind je een zwemparadijs met stroomversnelling, bubbelbank en drie glijbanen. De jongste gasten kunnen terecht in een peuterbad met kleine glijbaan en spraypark.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand ligt op 1 km. Volgens Landal hebben de stranden bij Nieuwvliet-Bad een Blauwe Vlag. Je kunt over het strand wandelen naar de boulevard van Cadzand-Bad.</p><p>Op 1 km ligt natuurgebied de Verdronken Zwarte Polder, op 8 km het Zwin Natuur Park. Het stadje Sluis ligt op 10 km, met winkels, restaurants en cafés. Fietsen over de dijk kan ook.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark St. Pierre",
+   "url": "https://www.landal.nl/parken/st-pierre",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de omgeving van St. Pierre",
+   "url": "https://www.landal.nl/parken/st-pierre/omgeving",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "St. Pierre adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/st-pierre/praktische-info",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Faciliteiten op St. Pierre",
+   "url": "https://www.landal.nl/parken/st-pierre/op-en-rond-het-park",
+   "bekeken": "2027-01-01"
+  }
+ ]
 }

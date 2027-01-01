@@ -1,9 +1,161 @@
 {
  "slug": "soof-heuvelrug",
  "naam": "Soof Heuvelrug",
- "plaats": "",
  "provincie": "utrecht",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/soof-heuvelrug"
+ "website": "https://www.landal.nl/parken/soof-heuvelrug",
+ "plaats": "Rhenen",
+ "ligging": "tegenover natuurgebied Kwintelooijen",
+ "status": "volledig",
+ "nagekeken": "2027-01-01",
+ "aangevuld": "2027-01-01",
+ "samenvatting": "Landal Soof Heuvelrug in Rhenen heeft eco-lodges voor 2 tot 6 personen, een verwarmd buitenzwembad met spraypark, Brasserie Soof en een natuurspeeltuin. Het park ligt tegenover natuurgebied Kwintelooijen, omringd door bos.",
+ "voorzieningen": {
+  "zwembad": "buiten",
+  "restaurant": true,
+  "bos": true,
+  "hond": "deels",
+  "wellness": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren mogen mee op het park en in een aantal accommodaties.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Stilte in het groen",
+   "uitleg": "Eco-lodges midden in het groen, met een veranda om te lezen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Natuurspeeltuin en spraypark",
+   "uitleg": "Kinderen klimmen en spelen in de natuurspeeltuin en het spraypark.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Zwemmen",
+   "oordeel": "Buitenbad, weerafhankelijk",
+   "uitleg": "Bij minder dan 21 graden buiten kan het zwembad gesloten zijn.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Verwarmd buitenzwembad met spraypark. Bij een buitentemperatuur onder 21 graden is het zwembad mogelijk gesloten."
+  ],
+  [
+   "Voor kinderen",
+   "Spraypark met fonteinen, waterstralen en zachte speelvloeren, en een natuurspeeltuin om te klimmen en te ontdekken. In de zomervakantie is er een recreatieprogramma."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Brasserie Soof voor ontbijt, lunch of borrel, met arrangementen zoals een high tea of barbecue avond. Ook is er de barbecueservice van Slagerij Hermsen."
+  ],
+  [
+   "Ontspanning",
+   "Massage- en reikibehandelingen op het park. Sommige lodges hebben een hottub."
+  ],
+  [
+   "Fietsen",
+   "Op het park huur je een (elektrische) fiets, mountainbike, kinderfiets, E-chopper of FAT Runner."
+  ],
+  [
+   "Toegang lodge",
+   "Je opent je accommodatie met de digitale sleutel in de Soof Retreats app. Bij aankomst kun je meteen doorrijden naar je accommodatie."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's. Een aantal accommodaties heeft een eigen laadstation."
+  ],
+  [
+   "Adres",
+   "3911 TA Rhenen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "In alle accommodaties is wifi gratis.",
+ "huisjes": [
+  [
+   "Eco-lodge",
+   "Voor 2 tot 6 personen, met veel licht, een ruim terras en een moderne inrichting. Sommige lodges hebben een hottub."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Sauna de Heuvelrug",
+   "4 km"
+  ],
+  [
+   "The Maxx activiteitencentrum",
+   "5 km"
+  ],
+  [
+   "Kasteel Amerongen",
+   "8 km"
+  ],
+  [
+   "Ouwehands Dierenpark",
+   "14 km"
+  ],
+  [
+   "Slot Zeist",
+   "28 km"
+  ],
+  [
+   "Arnhem",
+   "32 km"
+  ]
+ ],
+ "lat": 51.99781,
+ "lon": 5.54658,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een verwarmd buitenzwembad met ligplekken in het groen. Voor kinderen is er een spraypark met fonteinen, waterstralen en zachte speelvloeren.</p><p>Bij een buitentemperatuur onder 21 graden is het zwembad mogelijk gesloten.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt tegenover natuurgebied Kwintelooijen, omringd door bos. Vanuit je lodge wandel of fiets je zo de natuur in. Binnen een paar minuten ben je in Veenendaal of Rhenen.</p><p>In de buurt liggen onder meer Sauna de Heuvelrug (4 km), The Maxx activiteitencentrum (5 km), Kasteel Amerongen (8 km) en Ouwehands Dierenpark (14 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Vakantiepark Landal Soof Heuvelrug | Landal",
+   "url": "https://www.landal.nl/parken/soof-heuvelrug",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Omgeving van Landal Soof Heuvelrug",
+   "url": "https://www.landal.nl/parken/soof-heuvelrug/omgeving",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Praktische informatie over Landal Soof Heuvelrug",
+   "url": "https://www.landal.nl/parken/soof-heuvelrug/praktische-info",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Op en rond Landal Soof Heuvelrug | Faciliteiten | Landal",
+   "url": "https://www.landal.nl/parken/soof-heuvelrug/op-en-rond-het-park",
+   "bekeken": "2027-01-01"
+  }
+ ]
 }

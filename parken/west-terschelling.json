@@ -1,10 +1,164 @@
 {
  "slug": "west-terschelling",
  "naam": "Strandappartementen West Terschelling",
- "plaats": "West-Terschelling",
  "provincie": "friesland",
- "status": "basis",
  "eiland": true,
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/west-terschelling"
+ "website": "https://www.landal.nl/parken/west-terschelling",
+ "plaats": "West-Terschelling",
+ "ligging": "in de luwte van het bos",
+ "status": "volledig",
+ "nagekeken": "2027-01-01",
+ "aangevuld": "2027-01-01",
+ "samenvatting": "Appartementencomplex met 79 appartementen bij het bos, op loopafstand van het centrum van West-Terschelling. Het overdekte zwembad De Dôbe ligt op 500 meter van het park.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "hond": "deels",
+  "bos": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in een aantal appartementen",
+   "uitleg": "Honden mogen in een aantal appartementen. Op het park aan de lijn, tenzij anders aangegeven.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad op 500 meter",
+   "uitleg": "Het overdekte zwembad De Dôbe ligt op 500 meter van het park.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Dorp op loopafstand",
+   "uitleg": "Het centrum van West-Terschelling ligt binnen tien minuten lopen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin op het park",
+   "uitleg": "De kinderen kunnen zich uitleven in de speeltuin op het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad De Dôbe op 500 meter van het park, met jetstream en glijbaan."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Buiten spelen",
+   "Speeltuin op het park; fietsen en e-bikes te huur."
+  ],
+  [
+   "Eten en drinken",
+   "In het dorp West-Terschelling zijn terrasjes, cafés en restaurants."
+  ],
+  [
+   "Adres",
+   "8881 EJ West-Terschelling"
+  ],
+  [
+   "Aantal appartementen",
+   "79 appartementen"
+  ],
+  [
+   "Bereikbaarheid",
+   "Met de boot vanuit Harlingen naar West-Terschelling; bus 1 en bus 9 stoppen bij het park."
+  ],
+  [
+   "Parkeren",
+   "Beperkt aantal parkeerplaatsen bij het appartementencomplex op het eiland."
+  ],
+  [
+   "Elektrisch laden",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het gehele park."
+  ],
+  [
+   "Parkeren Harlingen",
+   "Betaald parkeren in de parkeergarages op het vasteland bij Harlingen."
+  ]
+ ],
+ "kosten_toelichting": "Het bootticket naar Terschelling boek je bij Rederij Doeksen. Parkeren op het vasteland bij Harlingen kost geld.",
+ "huisjes": [
+  [
+   "Appartement",
+   "79 moderne appartementen met luxe en comfort, in één appartementencomplex."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Zwembad De Dôbe",
+   "500 meter"
+  ],
+  [
+   "West-Terschelling",
+   "1 km"
+  ],
+  [
+   "Vuurtoren De Brandaris",
+   "1 km"
+  ],
+  [
+   "Natuurgebied de Noordsvaarder",
+   "3 km"
+  ],
+  [
+   "Midsland",
+   "5 km"
+  ],
+  [
+   "Wrakkenmuseum Formerum",
+   "8 km"
+  ]
+ ],
+ "lat": 53.36705,
+ "lon": 5.2194,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het overdekte zwembad De Dôbe ligt op 500 meter van het park. Volgens Landal kun je er met de kinderen in het water plonsen, dobberen in de jetstream en van de glijbaan roetsjen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Je wandelt vanaf het park binnen tien minuten naar het centrum van West-Terschelling, met terrasjes, cafés en restaurants. Vuurtoren De Brandaris en de Kaapsduin liggen op 1 km van het park.</p><p>Midsland ligt op 5 km en het Wrakkenmuseum Formerum op 8 km. Natuurgebied de Noordsvaarder ligt op 3 km. Met de fiets ben je volgens Landal zo bij het Noordzeestrand; op het park huur je een fiets.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Strandappartementen West Terschelling",
+   "url": "https://www.landal.nl/parken/west-terschelling",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de omgeving van West Terschelling",
+   "url": "https://www.landal.nl/parken/west-terschelling/omgeving",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "West Terschelling adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/west-terschelling/praktische-info",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op West Terschelling",
+   "url": "https://www.landal.nl/parken/west-terschelling/op-en-rond-het-park",
+   "bekeken": "2027-01-01"
+  }
+ ]
 }

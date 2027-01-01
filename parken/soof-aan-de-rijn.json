@@ -1,9 +1,160 @@
 {
  "slug": "soof-aan-de-rijn",
  "naam": "Soof aan de Rijn",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/soof-aan-de-rijn"
+ "website": "https://www.landal.nl/parken/soof-aan-de-rijn",
+ "plaats": "Eck en Wiel",
+ "ligging": "direct aan de Nederrijn, tussen bossen",
+ "status": "volledig",
+ "nagekeken": "2027-01-01",
+ "aangevuld": "2027-01-01",
+ "samenvatting": "Landal Soof aan de Rijn is een kleinschalig, autovrij park direct aan het vaarwater van de Nederrijn, tussen boomgaarden en bossen. Het park heeft een overdekt zwembad, een buitenspeeltuin en eigen steigers.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "hond": "deels",
+  "bos": true,
+  "water": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad en Rijnhuis",
+   "uitleg": "Overdekt zwembad en in het Rijnhuis kun je spelletjes doen of yoga doen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Water",
+   "oordeel": "Aan de Nederrijn",
+   "uitleg": "Eigen aanlegsteigers, vissen vanaf de steiger en sloepen huren.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Buiten spelen",
+   "uitleg": "Buitenspeeltuin en Multicourt-sportveld op het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad op het park."
+  ],
+  [
+   "Binnen spelen",
+   "In het Rijnhuis, het centrale gebouw, kun je spelletjes doen, koffie drinken en yoga doen."
+  ],
+  [
+   "Buiten spelen",
+   "Buitenspeeltuin en een Multicourt-sportveld voor klimmen, klauteren en sporten."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park hou je de hond aan de lijn, tenzij anders aangegeven."
+  ],
+  [
+   "Winkel",
+   "OMISE Shop op het park voor onder meer vers brood, beleg, frisdrank en snacks."
+  ],
+  [
+   "Autovrij",
+   "Auto's mogen alleen bij aankomst en vertrek op het park om bagage te laden en te lossen. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Receptie",
+   "In de ochtend geopend. Een parkmedewerker is elke dag telefonisch bereikbaar tot 17 uur."
+  ],
+  [
+   "Adres",
+   "4024 BM Eck en Wiel"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ],
+  [
+   "Toegang Mauk",
+   "Gratis toegang tot indoorspeelparadijs Mauk bij een verblijf van 1 november 2026 t/m 31 maart 2027 (vakantieperiodes uitgesloten)."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de lodges en kosten voor bijvoorbeeld een hond, schoonmaak of bedlinnen zijn niet bekend. Kijk voor actuele prijzen bij Landal.",
+ "huisjes": [
+  [
+   "Moderne lodge",
+   "Grotendeels off-grid, met lichte woonkamer, eilandkeuken, terras en grote tuin met loungeset en hangmat."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Mauk (indoor speel- en uitjescentrum)",
+   "2.5 km"
+  ],
+  [
+   "Kasteel Amerongen",
+   "3 km"
+  ],
+  [
+   "Beldert Beach (recreatieplas met strand)",
+   "8 km"
+  ],
+  [
+   "Ouwehands Dierenpark",
+   "13 km"
+  ],
+  [
+   "Nationaal Park Utrechtse Heuvelrug",
+   "14 km"
+  ],
+  [
+   "Pyramide van Austerlitz",
+   "20 km"
+  ]
+ ],
+ "lat": 51.98167,
+ "lon": 5.45329,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park is een overdekt zwembad. Volgens Landal trek je er baantjes terwijl kinderen spelen en spetteren.</p><p>Of er een peuterbad of glijbaan is, is niet bekend.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Landal Soof aan de Rijn ligt direct aan het vaarwater van de Nederrijn, waar de Betuwe en de Utrechtse Heuvelrug samenkomen. Het park heeft eigen aanlegplaatsen voor sloepen en boten. Binnen tien minuten varen ben je in Rhenen. Je kunt ook vissen vanaf de steigers of een sloep huren bij een lokale verhuurder.</p><p>Je wandelt langs dijken en boomgaarden of fietst naar Amerongen. Kasteel Amerongen ligt 3 km van het park en Mauk 2.5 km. Het Nationaal Park Utrechtse Heuvelrug ligt 14 km van het park. Ouwehands Dierenpark ligt 13 km van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Vakantiepark Landal Soof aan de Rijn | Landal",
+   "url": "https://www.landal.nl/parken/soof-aan-de-rijn",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Omgeving van Landal Soof aan de Rijn",
+   "url": "https://www.landal.nl/parken/soof-aan-de-rijn/omgeving",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Praktische informatie over Landal Soof aan de Rijn",
+   "url": "https://www.landal.nl/parken/soof-aan-de-rijn/praktische-info",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Op en rond Landal Soof aan de Rijn | Faciliteiten | Landal",
+   "url": "https://www.landal.nl/parken/soof-aan-de-rijn/op-en-rond-het-park",
+   "bekeken": "2027-01-01"
+  }
+ ]
 }

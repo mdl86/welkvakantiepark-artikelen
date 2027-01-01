@@ -1,9 +1,159 @@
 {
  "slug": "strand-resort-nieuwvliet-bad",
  "naam": "Strand Resort Nieuwvliet-Bad",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/strand-resort-nieuwvliet-bad"
+ "website": "https://www.landal.nl/parken/strand-resort-nieuwvliet-bad",
+ "plaats": "Nieuwvliet-Bad",
+ "ligging": "op loopafstand van het strand in Zeeland",
+ "status": "volledig",
+ "nagekeken": "2027-01-01",
+ "aangevuld": "2027-01-01",
+ "samenvatting": "Vakantiepark in Nieuwvliet-Bad in Zeeland, op loopafstand van het strand. Het park heeft een overdekt zwembad en een indoorspeelplaats, en woningen voor 4 tot 22 personen.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "hond": "deels",
+  "zee": true,
+  "binnenspeeltuin": true
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Overdekt zwembad en een indoorspeelplaats voor kinderen.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Indoorspeelplaats en speelboerderij",
+   "uitleg": "Speelboerderij Pierewiet met binnen- en buitenspeeltuin ligt op 2 km.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in een aantal huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park; de hond moet aangelijnd blijven.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Volgens Landal sta je na een paar minuten lopen op het strand.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met een bruisbank en ruimte om baantjes te zwemmen."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelplaats: kleine kinderen klauteren over een parcours en bouwen met grote blokken, oudere kinderen gebruiken de speelautomaten."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven."
+  ],
+  [
+   "Eten",
+   "Restaurant De Smokkelaar is gesloten. De take-away met friet, snacks en pizza is open op donderdag, vrijdag en zaterdag. Restaurant Zeeuws Proeven ligt op 500 meter van het resort."
+  ],
+  [
+   "Spelen en sport",
+   "Adventure golf, tafeltennis, trekvlot en roeibootjes op het water."
+  ],
+  [
+   "Kabelbaan",
+   "In en rondom het centrumgebouw is een kabelbaan."
+  ],
+  [
+   "Strandsport",
+   "Lessen golfsurfen; ook blokarten, powerkiten en suppen."
+  ],
+  [
+   "Fietsverhuur",
+   "Op het park kun je een fiets huren."
+  ],
+  [
+   "Adres",
+   "4504 PR Nieuwvliet"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Kijk voor de prijzen van de accommodaties bij Landal.",
+ "huisjes": [
+  [
+   "Woningen voor 4 tot 22 personen",
+   "Royale woningen met een typisch Zeeuwse uitstraling."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "1 km"
+  ],
+  [
+   "Speelboerderij Pierewiet",
+   "2 km"
+  ],
+  [
+   "Cadzand",
+   "6 km"
+  ],
+  [
+   "Natuurgebied Het Zwin",
+   "10 km"
+  ],
+  [
+   "Knokke",
+   "19 km"
+  ],
+  [
+   "Brugge",
+   "23 km"
+  ]
+ ],
+ "lat": 51.3856,
+ "lon": 3.45934,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad en binnen spelen",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een overdekt zwembad. Je kunt er baantjes zwemmen, ontspannen op de bruisbank of een wedstrijdje onderwater zwemmen.</p><p>Bij slecht weer is er de indoorspeelplaats. Kleine kinderen klauteren over het parcours en bouwen een toren van grote blokken, oudere kinderen gebruiken de speelautomaten.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt op loopafstand van het strand, op 1 km volgens Landal. Daar zijn lessen golfsurfen en is er ruimte voor blokarten, powerkiten en suppen. Cadzand ligt op 6 km en Natuurgebied Het Zwin op 10 km. Speelboerderij Pierewiet met een binnen- en buitenspeeltuin ligt op 2 km.</p><p>Verder weg liggen Knokke (19 km) en Brugge (23 km). Je kunt ook mosselen eten in Philippine of op een terras zitten in Sluis. Op het park kun je een fiets huren voor een tocht langs de kust.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Strand Resort Nieuwvliet-Bad",
+   "url": "https://www.landal.nl/parken/strand-resort-nieuwvliet-bad",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Omgeving van vakantiepark Strand Resort Nieuwvliet-Bad",
+   "url": "https://www.landal.nl/parken/strand-resort-nieuwvliet-bad/omgeving",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Praktische informatie over Strand Resort Nieuwvliet-Bad",
+   "url": "https://www.landal.nl/parken/strand-resort-nieuwvliet-bad/praktische-info",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Op en rond vakantiepark Strand Resort Nieuwvliet-Bad",
+   "url": "https://www.landal.nl/parken/strand-resort-nieuwvliet-bad/op-en-rond-het-park",
+   "bekeken": "2027-01-01"
+  }
+ ]
 }

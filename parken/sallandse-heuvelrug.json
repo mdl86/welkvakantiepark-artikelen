@@ -1,9 +1,185 @@
 {
  "slug": "sallandse-heuvelrug",
  "naam": "Sallandse Heuvelrug",
- "plaats": "",
  "provincie": "overijssel",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/sallandse-heuvelrug"
+ "website": "https://www.landal.nl/parken/sallandse-heuvelrug",
+ "plaats": "Hoge Hexel",
+ "ligging": "rond een recreatievijver in Twente",
+ "status": "volledig",
+ "nagekeken": "2027-01-01",
+ "aangevuld": "2027-01-01",
+ "samenvatting": "Landal Sallandse Heuvelrug ligt in Hoge Hexel rond een recreatievijver met strandje. Gasten gebruiken gratis het binnenzwembad van het naastgelegen park Hoge Hexel, waar ook het restaurant zit.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "binnenspeeltuin": true,
+  "restaurant": true,
+  "water": true,
+  "hond": "deels",
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad en speelzolder",
+   "uitleg": "Peuterbad van 31 graden; speelzolder voor 3 - 12 jaar.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aan de lijn",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties; hond aangelijnd.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Veel binnen, niet op zondag",
+   "uitleg": "Overdekt zwembad en indoorspeelparadijs; op zondag gesloten.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Fietsen en wandelen",
+   "uitleg": "Fietsverhuur op het park en een kaart van het wandelnetwerk bij de receptie.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Binnenzwembad op het naastgelegen park Hoge Hexel met een 20 meter bad, glijbaan en waterval. Open maandag t/m zaterdag."
+  ],
+  [
+   "Peuterbad",
+   "Apart peuterbad op Hoge Hexel met een temperatuur van 31 graden."
+  ],
+  [
+   "Speelzolder",
+   "Voor kinderen van 3 - 12 jaar, met klimtoestellen, glijbaan en XL-blokken. Open maandag t/m zaterdag."
+  ],
+  [
+   "Binnenspeeltuin",
+   "Binnenspeeltuin met klimtoestel en glijbaan."
+  ],
+  [
+   "Buitenspeeltuin",
+   "Buitenspeeltuin met klimtoren."
+  ],
+  [
+   "Sportveld",
+   "Sportveld, voetbalveld en beachvolleybal bij het strandje aan de zwemvijver."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Zondag",
+   "Op zondag zijn receptie, restaurant, indoorspeelparadijs en zwembad op het naastgelegen park gesloten.",
+   "nee"
+  ],
+  [
+   "Adres",
+   "Bruine Hoopsweg 6, 7645 BJ Hoge Hexel"
+  ]
+ ],
+ "kosten": [
+  [
+   "Zwembad Hoge Hexel",
+   "Gratis en onbeperkt gebruik tijdens je verblijf."
+  ],
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Actuele prijzen vind je bij Landal.",
+ "huisjes": [
+  [
+   "Vrijstaand, één slaapkamer",
+   "Circa 57 m² met één badkamer, rain-/sunshower en sauna."
+  ],
+  [
+   "Vrijstaand, twee slaapkamers",
+   "50 tot 85 m². Sommige met sauna, airconditioning of ligbad; enkele liggen aan het water."
+  ],
+  [
+   "Vrijstaand, drie slaapkamers",
+   "Circa 69 tot 85 m². Sommige met sauna, airconditioning of wasmachine."
+  ],
+  [
+   "Vrijstaand, vier slaapkamers",
+   "Circa 75 tot 85 m² met twee badkamers. Eén type is geschikt voor gasten met een lichamelijke beperking."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Wierdense Veld",
+   "5 km"
+  ],
+  [
+   "Almelo",
+   "10 km"
+  ],
+  [
+   "Avonturenpark Hellendoorn",
+   "12 km"
+  ],
+  [
+   "Winkelstad Rijssen",
+   "13 km"
+  ],
+  [
+   "Nationaal Park De Sallandse Heuvelrug",
+   "14 km"
+  ],
+  [
+   "Deventer",
+   "41 km"
+  ]
+ ],
+ "lat": 52.38382,
+ "lon": 6.55914,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Als gast gebruik je gratis en onbeperkt het binnenzwembad van het naastgelegen park Hoge Hexel, dat direct grenst aan het park. Het heeft een 20 meter bad en een apart peuterbad van 31 graden. Ook zijn er een glijbaan en een waterval.</p><p>Het zwembad is open van maandag t/m zaterdag en gesloten op zondag. Op het park zelf kun je ook zwemmen of vissen in de recreatievijver met strandje, die het hele jaar te gebruiken is.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt rond de recreatieplas, omringd door groen. Op 5 km ligt natuurgebied Wierdense Veld en op 14 km Nationaal Park De Sallandse Heuvelrug, met bossen en heidevelden om te wandelen en te fietsen. Op het park huur je een fiets.</p><p>Voor een dagje uit zijn er Avonturenpark Hellendoorn (12 km), Almelo (10 km) en winkelstad Rijssen (13 km). Deventer ligt op 41 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Sallandse Heuvelrug in Hoge Hexel",
+   "url": "https://www.landal.nl/parken/sallandse-heuvelrug",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de omgeving van Sallandse Heuvelrug",
+   "url": "https://www.landal.nl/parken/sallandse-heuvelrug/omgeving",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Accommodaties op Landal Sallandse Heuvelrug",
+   "url": "https://www.landal.nl/parken/sallandse-heuvelrug/accommodaties",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Sallandse Heuvelrug adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/sallandse-heuvelrug/praktische-info",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Sallandse Heuvelrug",
+   "url": "https://www.landal.nl/parken/sallandse-heuvelrug/op-en-rond-het-park",
+   "bekeken": "2027-01-01"
+  }
+ ]
 }

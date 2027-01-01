@@ -1,10 +1,171 @@
 {
  "slug": "schuttersbos",
  "naam": "Schuttersbos",
- "plaats": "Midsland",
  "provincie": "friesland",
- "status": "basis",
  "eiland": true,
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/schuttersbos"
+ "website": "https://www.landal.nl/parken/schuttersbos",
+ "plaats": "Midsland",
+ "ligging": "bij duinen en zee op Terschelling",
+ "status": "volledig",
+ "nagekeken": "2027-01-01",
+ "aangevuld": "2027-01-01",
+ "samenvatting": "Klein park met 40 accommodaties in Midsland op Terschelling, vlak bij de duinen en de zee. Volgens Landal zijn de faciliteiten minimaal. Honden zijn welkom in een aantal accommodaties.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "bos": true,
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aangelijnd",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Klein en knus park",
+   "uitleg": "Het park heeft maar 40 accommodaties en volgens Landal minimale faciliteiten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Zo de duinen in",
+   "uitleg": "Vanuit de accommodatie loop je zo de duinen, het bos en de zee in.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuin op het park",
+   "uitleg": "Speeltuin met piratenboot, brandweerstang, schommel en klimtoestellen.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Zwembad De Dôbe ligt op ongeveer 6 kilometer van het park, met glijbaan en jetstream."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten",
+   "Restaurants in de buurt: Strandhotel Terschelling, Pannenkoekenhuis Terschelling en Gasterij d'Drie Grapen."
+  ],
+  [
+   "Broodjes",
+   "Broodjesservice van De Bakker in Midsland: bestel via de Landal-app, de broodjes liggen de volgende dag warm klaar."
+  ],
+  [
+   "Boodschappen",
+   "In het dorp Midsland vind je verschillende winkels en supermarkten."
+  ],
+  [
+   "Speeltuin",
+   "Speeltuin met piratenboot, brandweerstang, schommel en klimtoestellen."
+  ],
+  [
+   "Adres",
+   "8891 HR Midsland, Terschelling."
+  ],
+  [
+   "Bereikbaarheid",
+   "Met de boot van Harlingen naar West-Terschelling. Daarna rijden buslijnen 1 en 2 naar Midsland-Noord."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park zijn gratis."
+  ],
+  [
+   "Fietshuur",
+   "Fietsen huur je bij Rijwielverhuur Zeelen, bij de receptie. Reserveren kan via de Landal-app."
+  ],
+  [
+   "Parkeren Harlingen",
+   "Parkeren in Harlingen is betaald."
+  ],
+  [
+   "Boot",
+   "Boot naar Terschelling: ticket via Rederij Doeksen."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Cottage",
+   "Rietgedekte cottage."
+  ]
+ ],
+ "afstanden": [
+  [
+   "De Prairie (ponyritten)",
+   "2 km"
+  ],
+  [
+   "Wrakkenmuseum Formerum",
+   "3 km"
+  ],
+  [
+   "West-Terschelling",
+   "5 km"
+  ],
+  [
+   "Zeehondentocht",
+   "5 km"
+  ],
+  [
+   "Zwembad De Dôbe",
+   "ongeveer 6 km"
+  ],
+  [
+   "Klimbos Klimdaris",
+   "6 km"
+  ]
+ ],
+ "lat": 53.39079,
+ "lon": 5.2835,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Volgens Landal heeft het park maar weinig faciliteiten. Voor waterpret ga je naar zwembad De Dôbe, op ongeveer 6 kilometer van het park. Daar zijn een glijbaan en een jetstream.</p><p>'s Zomers kun je op een warme stranddag afkoelen in zee.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Vanuit de accommodatie loop je zo de duinen, het bos en de zee in. Op Terschelling loopt volgens Landal ruim 200 kilometer aan onverharde wandelpaden en 70 kilometer aan fietspaden. Fietsen huur je op het park.</p><p>In de omgeving vind je onder meer De Prairie (2 km), het Wrakkenmuseum Formerum (3 km), Eco Safari (4 km), een zeehondentocht (5 km) en West-Terschelling (5 km), met winkeltjes, restaurants en kroegjes. Klimbos Klimdaris ligt op 6 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Beach Park Schuttersbos in Midsland",
+   "url": "https://www.landal.nl/parken/schuttersbos",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de omgeving van Schuttersbos",
+   "url": "https://www.landal.nl/parken/schuttersbos/omgeving",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Schuttersbos adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/schuttersbos/praktische-info",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Schuttersbos",
+   "url": "https://www.landal.nl/parken/schuttersbos/op-en-rond-het-park",
+   "bekeken": "2027-01-01"
+  }
+ ]
 }

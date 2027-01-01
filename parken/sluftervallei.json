@@ -1,10 +1,169 @@
 {
  "slug": "sluftervallei",
  "naam": "Sluftervallei",
- "plaats": "De Cocksdorp",
  "provincie": "noord-holland",
- "status": "basis",
  "eiland": true,
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/sluftervallei"
+ "website": "https://www.landal.nl/parken/sluftervallei",
+ "plaats": "De Cocksdorp",
+ "ligging": "in de duinen op Texel",
+ "status": "volledig",
+ "nagekeken": "2027-01-01",
+ "aangevuld": "2027-01-01",
+ "samenvatting": "Landal Sluftervallei ligt tussen de duinen in De Cocksdorp op Texel. Het park heeft een overdekt zwembad met peuterbad en glijbaan, een restaurant en veel sport- en speelvoorzieningen.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "glijbaan": true,
+  "wellness": true,
+  "restaurant": true,
+  "hond": "deels",
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Apart peuterbad",
+   "uitleg": "Het overdekte zwembad heeft een apart peuterbad.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Huisdieren mogen in een aantal accommodaties; op het park aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Rust",
+   "oordeel": "Rustig park",
+   "uitleg": "Volgens Landal is het een rustig park in een rustige hoek van Texel.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met glijbaan en whirlpool."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart peuterbad in het zwembad, daarnaast een waterspeelplaats en een duinspeeltuin onder de uitkijktoren."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders wordt aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Restaurant Pizza Limone met Italiaanse gerechten, een snackbar voor snacks en afhaalmaaltijden en de ParkShop om zelf te koken."
+  ],
+  [
+   "Sport en spel",
+   "Tennisbaan, bowlingbanen, minigolfbaan, basketbalveld, beachvolleybalveld en voetbalveld."
+  ],
+  [
+   "Fietsen",
+   "Fietsverhuur op het park, ook e-bikes, kinderfietsen, bakfietsen en bolderwagens."
+  ],
+  [
+   "Wellness",
+   "Schoonheidsbehandeling, manicure of massage in de beautysalon op het park (Wellness by Maike)."
+  ],
+  [
+   "Kinderprogramma",
+   "Bollo en een Fun & Entertainment-programma tijdens schoolvakanties; ook een airtrampoline."
+  ],
+  [
+   "Adres",
+   "1795 LS De Cocksdorp"
+  ]
+ ],
+ "kosten": [
+  [
+   "Zwembad",
+   "Gratis toegang tot het overdekte zwembad tijdens je verblijf."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ],
+  [
+   "Parkeren op Texel",
+   "Zonder Texels e-vignet betaal je in de betaalde parkeergebieden € 5,00 per uur via de parkeerautomaat."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de verblijven, fietsverhuur, behandelingen en de veerboot staan niet op de pagina. Tarieven voor de veerdienst vind je bij TESO.",
+ "huisjes": [
+  [
+   "Campingplek",
+   "Op dit park zijn ook campingplekken. Boeken kan via www.landalcamping.nl."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Vuurtoren Texel",
+   "3 km"
+  ],
+  [
+   "Veer naar Vlieland",
+   "4 km"
+  ],
+  [
+   "Natuurgebied De Slufter",
+   "5 km"
+  ],
+  [
+   "Texel Zoo",
+   "11 km"
+  ],
+  [
+   "Ecomare",
+   "13 km"
+  ],
+  [
+   "Museum Kaap Skil",
+   "19 km"
+  ]
+ ],
+ "lat": 53.15874,
+ "lon": 4.84451,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park is een overdekt zwembad met glijbaan en whirlpool. Er is een apart peuterbad. De toegang is tijdens je verblijf gratis.</p><p>Kinderen kunnen ook spelen op de waterspeelplaats.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt tussen de duinen. Je wandelt door de duinen naar het strand. Met een huurfiets van het park fiets je naar natuurgebied De Slufter (5 km).</p><p>Ecomare ligt op 13 km en heeft volgens Landal een overdekt bezoekerscentrum met aquaria. Vanaf Den Helder vaart elk uur een veerboot naar Texel.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Sluftervallei in De Cocksdorp",
+   "url": "https://www.landal.nl/parken/sluftervallei",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de omgeving van Sluftervallei",
+   "url": "https://www.landal.nl/parken/sluftervallei/omgeving",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Sluftervallei adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/sluftervallei/praktische-info",
+   "bekeken": "2027-01-01"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Sluftervallei",
+   "url": "https://www.landal.nl/parken/sluftervallei/op-en-rond-het-park",
+   "bekeken": "2027-01-01"
+  }
+ ]
 }
