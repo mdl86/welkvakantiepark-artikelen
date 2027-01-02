@@ -80,6 +80,10 @@
    "Toegankelijkheid",
    "Het park is alleen bereikbaar via zand- en grindpaden; lastig voor gasten die slecht ter been zijn.",
    "nee"
+  ],
+  [
+   "Fietsen huren",
+   "Heren- en damesfietsen zijn te huur bij het Service point, per dag, weekend of week."
   ]
  ],
  "kosten": [
@@ -90,13 +94,9 @@
   [
    "Wifi",
    "Gratis op het hele park."
-  ],
-  [
-   "Fietsen huren",
-   "Heren- en damesfietsen zijn te huur bij het Service point, per dag, weekend of week."
   ]
  ],
- "kosten_toelichting": "Prijzen van de huisjes, fietshuur, broodjesservice en parkeren worden niet genoemd. Kijk voor actuele prijzen op de boekingspagina van Landal.",
+ "kosten_toelichting": "Actuele prijzen vind je bij Landal.",
  "huisjes": [
   [
    "Vrijstaand beach house",
@@ -136,7 +136,7 @@
   {
    "titel": "Zwembad",
    "anker": "zwembad",
-   "tekst": "<p>Het park zelf noemt weinig faciliteiten: het strand en de zee liggen voor de deur. Gasten gebruiken wel gratis het overdekte zwembad van Beach Resort Ooghduyne, op een kwartiertje fietsen van het park.</p><p>Fietsen huur je bij het Service point op het park.</p>"
+   "tekst": "<p>Het park heeft zelf weinig voorzieningen: het strand en de zee liggen voor de deur. Gasten gebruiken wel gratis het overdekte zwembad van Beach Resort Ooghduyne, op een kwartiertje fietsen van het park.</p><p>Fietsen huur je bij het Service point op het park.</p>"
   },
   {
    "titel": "Omgeving",

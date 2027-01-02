@@ -21,9 +21,9 @@
  "geschikt": [
   {
    "voor": "Hond",
-   "oordeel": "Honden welkom",
+   "oordeel": "Welkom, niet overal",
    "uitleg": "Huisdieren zijn welkom op het park en in een aantal huisjes; aan de lijn.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Peuters",
@@ -89,7 +89,7 @@
    "Gratis toegang tot het zwemparadijs van Beach Resort Nieuwvliet-Bad tijdens je verblijf."
   ]
  ],
- "kosten_toelichting": "Prijzen van huisjes en fietsverhuur zijn hier niet opgenomen.",
+ "kosten_toelichting": "Actuele prijzen vind je bij Landal.",
  "huisjes": [
   [
    "Vakantiehuis",

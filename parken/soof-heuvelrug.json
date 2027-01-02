@@ -15,7 +15,7 @@
   "restaurant": true,
   "bos": true,
   "hond": "deels",
-  "wellness": true,
+  "wellness": false,
   "zee": false
  },
  "geschikt": [
@@ -88,7 +88,7 @@
    "Gratis wifi in alle accommodaties."
   ]
  ],
- "kosten_toelichting": "In alle accommodaties is wifi gratis.",
+ "kosten_toelichting": "Actuele prijzen vind je bij Landal.",
  "huisjes": [
   [
    "Eco-lodge",

@@ -29,9 +29,9 @@
   },
   {
    "voor": "Hond",
-   "oordeel": "Welkom, aan de lijn",
+   "oordeel": "Welkom, niet overal",
    "uitleg": "Welkom op het park en in een aantal huisjes; aangelijnd, tenzij anders aangegeven.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Bij regen",
@@ -76,6 +76,10 @@
    "Fun & Entertainment-programma het hele jaar door en voorstellingen in Strandtheater de Houten Kaap."
   ],
   [
+   "Wasserette",
+   "Wasmachines en drogers op het park (tegen betaling)."
+  ],
+  [
    "Adres",
    "3253 LX Ouddorp"
   ]
@@ -84,23 +88,10 @@
   [
    "Wifi",
    "Gratis wifi op het hele park."
-  ],
-  [
-   "Wasserette",
-   "Wasmachines en drogers tegen betaling."
   ]
  ],
- "kosten_toelichting": "Prijzen van huisjes, verhuur, activiteiten en huisdieren staan hier niet. Actuele prijzen vind je bij Landal.",
- "huisjes": [
-  [
-   "Kinderaccommodaties",
-   "Speciale accommodaties voor kinderen."
-  ],
-  [
-   "Accommodaties voor huisdieren",
-   "Een aantal accommodaties waar huisdieren mogen verblijven."
-  ]
- ],
+ "kosten_toelichting": "Actuele prijzen vind je bij Landal.",
+ "huisjes": [],
  "afstanden": [
   [
    "Strand",

@@ -20,9 +20,9 @@
  "geschikt": [
   {
    "voor": "Hond",
-   "oordeel": "Welkom, aangelijnd",
+   "oordeel": "Welkom, niet overal",
    "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties.",
-   "toon": "goed"
+   "toon": "matig"
   },
   {
    "voor": "Rust",
@@ -74,7 +74,11 @@
   ],
   [
    "Bereikbaarheid",
-   "Met de boot van Harlingen naar West-Terschelling. Daarna rijden buslijnen 1 en 2 naar Midsland-Noord."
+   "Met de boot van Rederij Doeksen van Harlingen naar West-Terschelling (parkeren in Harlingen is betaald). Daarna rijden buslijnen 1 en 2 naar Midsland-Noord."
+  ],
+  [
+   "Fietshuur",
+   "Fietsen huur je bij Rijwielverhuur Zeelen, bij de receptie. Reserveren kan via de Landal-app."
   ]
  ],
  "kosten": [
@@ -85,18 +89,6 @@
   [
    "Wasserette",
    "Wasmachines en drogers op het park zijn gratis."
-  ],
-  [
-   "Fietshuur",
-   "Fietsen huur je bij Rijwielverhuur Zeelen, bij de receptie. Reserveren kan via de Landal-app."
-  ],
-  [
-   "Parkeren Harlingen",
-   "Parkeren in Harlingen is betaald."
-  ],
-  [
-   "Boot",
-   "Boot naar Terschelling: ticket via Rederij Doeksen."
   ]
  ],
  "huisjes": [
@@ -167,5 +159,6 @@
    "url": "https://www.landal.nl/parken/schuttersbos/op-en-rond-het-park",
    "bekeken": "2027-01-01"
   }
- ]
+ ],
+ "kosten_toelichting": "Actuele prijzen vind je bij Landal; de bootprijzen bij Rederij Doeksen."
 }

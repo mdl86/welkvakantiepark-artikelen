@@ -15,7 +15,7 @@
   "zwembad": "binnen",
   "peuterbad": true,
   "glijbaan": true,
-  "wellness": true,
+  "wellness": false,
   "restaurant": true,
   "hond": "deels",
   "zee": true
@@ -66,12 +66,16 @@
    "Fietsverhuur op het park, ook e-bikes, kinderfietsen, bakfietsen en bolderwagens."
   ],
   [
-   "Wellness",
+   "Beautysalon",
    "Schoonheidsbehandeling, manicure of massage in de beautysalon op het park (Wellness by Maike)."
   ],
   [
    "Kinderprogramma",
    "Bollo en een Fun & Entertainment-programma tijdens schoolvakanties; ook een airtrampoline."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park (tegen betaling)."
   ],
   [
    "Adres",
@@ -88,15 +92,11 @@
    "Gratis wifi op het hele park."
   ],
   [
-   "Wasserette",
-   "Wasmachines en drogers op het park, tegen betaling."
-  ],
-  [
    "Parkeren op Texel",
    "Zonder Texels e-vignet betaal je in de betaalde parkeergebieden € 5,00 per uur via de parkeerautomaat."
   ]
  ],
- "kosten_toelichting": "Prijzen van de verblijven, fietsverhuur, behandelingen en de veerboot staan niet op de pagina. Tarieven voor de veerdienst vind je bij TESO.",
+ "kosten_toelichting": "Actuele prijzen vind je bij Landal; de tarieven van de veerboot bij TESO.",
  "huisjes": [
   [
    "Campingplek",
