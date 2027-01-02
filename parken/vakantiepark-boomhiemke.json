@@ -1,10 +1,154 @@
 {
  "slug": "vakantiepark-boomhiemke",
  "naam": "Vakantiepark Boomhiemke",
- "plaats": "Hollum",
  "provincie": "friesland",
- "status": "basis",
  "eiland": true,
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/vakantiepark-boomhiemke"
+ "website": "https://www.landal.nl/parken/vakantiepark-boomhiemke",
+ "plaats": "Hollum",
+ "ligging": "op Ameland, bij het dorp Hollum",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Vakantiepark Boomhiemke ligt in Hollum op Ameland. Het park heeft een overdekt zwembad met apart peuterbad, een restaurant, bowlen en minigolf. Het strand van Hollum ligt op 1 km.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "restaurant": true,
+  "hond": "deels",
+  "zee": true
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Apart peuterbad",
+   "uitleg": "Peuterbad, kinderstoelen en kindermenu in het restaurant.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Alleen in sommige huisjes",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties; aan de lijn.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Overdekt zwembad, restaurant, bowlen en minigolf op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op 1 km",
+   "uitleg": "Strand Hollum en Hollumerbos liggen op 1 km van het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad om baantjes te trekken of met een bal te spelen."
+  ],
+  [
+   "Voor de kleinsten",
+   "Apart peuterbad. Verder speeltuinen en in het hoogseizoen kinderactiviteiten met Koos."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Spelen en sport",
+   "Bowling, minigolf, basketbalveld, voetbalveld en beachvolleybalveld."
+  ],
+  [
+   "Eten",
+   "Restaurant met kinderstoelen en kindermenu, snackbar en minimarkt voor de belangrijkste boodschappen."
+  ],
+  [
+   "Adres",
+   "9161 CT Hollum"
+  ],
+  [
+   "Naar het eiland",
+   "Met de veerdienst vanaf Holwert; de oversteek naar Ameland duurt ongeveer 50 minuten."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Parkeren Holwert",
+   "Parkeren op het vasteland kan tegen betaling op het parkeerterrein van Holwert."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand Hollum",
+   "1 km"
+  ],
+  [
+   "Hollumerbos",
+   "1 km"
+  ],
+  [
+   "Vuurtoren Ameland",
+   "797m"
+  ],
+  [
+   "Museum Sorgdrager",
+   "1 km"
+  ],
+  [
+   "Strandexpress",
+   "3 km"
+  ],
+  [
+   "Robbenboot",
+   "9 km"
+  ]
+ ],
+ "lat": 53.44852,
+ "lon": 5.63734,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Vakantiepark Boomhiemke heeft een overdekt zwembad. Je kunt er baantjes trekken of met een balletje spelen. Voor de allerjongsten is er een apart peuterbad.</p><p>Na het zwemmen kun je eten in het restaurant, of snacks afhalen bij de snackbar of het restaurant.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand van Hollum ligt volgens Landal op 1 km van het park. De vuurtoren van Ameland staat op 797m en is te bereiken met een wandeling van ongeveer een kwartier. Iets verder ligt het Hollumerbos met speelplekken, een kabouterdorp en een eendenvijver.</p><p>Op 331m ligt Golfbaan Ameland en op 1 km Museum Sorgdrager. Verder weg liggen onder meer de Strandexpress (3 km), Skydive Ameland (3 km) en de Robbenboot (9 km). Ook de dorpen Hollum en Nes zijn te bezoeken.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Vakantiepark Boomhiemke",
+   "url": "https://www.landal.nl/parken/vakantiepark-boomhiemke",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de omgeving van Vakantiepark Boomhiemke",
+   "url": "https://www.landal.nl/parken/vakantiepark-boomhiemke/omgeving",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Vakantiepark Boomhiemke adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/vakantiepark-boomhiemke/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Faciliteiten op Vakantiepark Boomhiemke",
+   "url": "https://www.landal.nl/parken/vakantiepark-boomhiemke/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }

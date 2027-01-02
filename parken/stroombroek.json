@@ -1,9 +1,161 @@
 {
  "slug": "stroombroek",
  "naam": "Stroombroek",
- "plaats": "",
  "provincie": "gelderland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/stroombroek"
+ "website": "https://www.landal.nl/parken/stroombroek",
+ "plaats": "Braamt",
+ "ligging": "aan een recreatieplas bij Doetinchem",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Landal Stroombroek ligt in Braamt, aan een recreatieplas met strand. Op het park zijn een overdekt zwembad met peuterbad, een wellnessruimte en Timber's Brasserie.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "peuterbad": true,
+  "wellness": true,
+  "hond": "deels",
+  "water": true,
+  "restaurant": true,
+  "binnenspeeltuin": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Peuterbad, zandbak en speelplaats met glijbaan op het park",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Van 1 mei tot 1 oktober alleen op de hondenroute rond de plas",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Genoeg binnen te doen",
+   "uitleg": "Overdekt zwembad, sauna, bowlingbanen en een indoorspeelplaats",
+   "toon": "goed"
+  },
+  {
+   "voor": "Actief",
+   "oordeel": "Veel mogelijkheden",
+   "uitleg": "Kabelwaterskibaan, fietsverhuur en een mountainbikeroute van 26 km",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad en een sauna. Zwemmen kan ook in het recreatiemeer."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, zandbak, speelplaats en airtrampoline. Tijdens de Nederlandse schoolvakanties is er Bollo en een Fun & Entertainment-programma."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom, maar niet in alle accommodaties. Van 1 oktober tot 1 mei mogen ze vrij rondlopen in en rond de recreatieplas. Van 1 mei tot 1 oktober alleen op de hondenroute rond de plas."
+  ],
+  [
+   "Binnen spelen",
+   "Indoorspeelplaats en bowlingbanen."
+  ],
+  [
+   "Eten en drinken",
+   "Timber's Brasserie (restaurant), snackbar en minishop."
+  ],
+  [
+   "Wellness",
+   "Palestra Beauty & Wellness met Lapse sauna kota's, Marokkaanse berbertent, IJslandse scrubruimte en massages. Toegang vanaf 16 jaar. Iedere eerste woensdag van de maand is het badkledingdag."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "7047 CE Braamt"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wellness",
+   "Als geregistreerde parkgast heb je eenmaal per dag gratis toegang tot de wellnessfaciliteiten, op basis van beschikbaarheid."
+  ],
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers op het park, tegen betaling."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes en van activiteiten zoals de kabelwaterskibaan, fietsverhuur of massages staan niet op de pagina. Ook kosten voor een hond worden niet genoemd.",
+ "afstanden": [
+  [
+   "Kabelwaterskibaan",
+   "1 km"
+  ],
+  [
+   "Doetinchem",
+   "5 km"
+  ],
+  [
+   "Kasteel Huis Bergh",
+   "9 km"
+  ],
+  [
+   "Bergherbos",
+   "11 km"
+  ],
+  [
+   "Emmerich am Rhein",
+   "14 km"
+  ],
+  [
+   "Burgers' Zoo",
+   "34 km"
+  ]
+ ],
+ "lat": 51.93084,
+ "lon": 6.26661,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Volgens Landal kun je op Stroombroek zwemmen in het overdekte zwembad of in het recreatiemeer. Er is een peuterbad voor de kleinsten en een sauna om te ontspannen.</p><p>Bij Palestra Beauty & Wellness zijn onder meer een stoombad, een infraroodsauna, een verwarmd buitenbad en massagesalons. De toegang is vanaf 16 jaar. Iedere eerste woensdag van de maand is het badkledingdag.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Aan de recreatieplas is een strand met zand en een kabelwaterskibaan van 900 meter. Volgens Landal kunnen kinderen vanaf 10 jaar waterskiën. Direct naast het park ligt Markant Outdoor Centre, waar je in de zomervakantie kunt klimmen, boogschieten en kanovaren.</p><p>Op het park huur je een fiets. In de heuvels van Montferland ligt een bosrijke mountainbikeroute van 26 km. Doetinchem ligt op 5 km en Kasteel Huis Bergh in 's-Heerenberg op 9 km van het park.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Stroombroek in Braamt",
+   "url": "https://www.landal.nl/parken/stroombroek",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de omgeving van Stroombroek",
+   "url": "https://www.landal.nl/parken/stroombroek/omgeving",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Stroombroek adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/stroombroek/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Stroombroek",
+   "url": "https://www.landal.nl/parken/stroombroek/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }

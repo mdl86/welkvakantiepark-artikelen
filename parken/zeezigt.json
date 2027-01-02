@@ -1,9 +1,177 @@
 {
  "slug": "zeezigt",
  "naam": "Strandhuisjes Zeezigt",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/zeezigt"
+ "website": "https://www.landal.nl/parken/zeezigt",
+ "plaats": "Petten",
+ "ligging": "direct aan het strand bij Petten",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Strandhuisjes Zeezigt staan direct op het strand bij Petten, voor twee tot vier personen. Je parkeert achter de duinen en loopt in 10 tot 15 minuten via een duinpad naar je huisje.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "zee": true,
+  "water": true
+ },
+ "geschikt": [
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom in sommige huisjes",
+   "uitleg": "Hondvriendelijke strandhuisjes; aangelijnd, tenzij anders aangegeven.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Direct op het strand",
+   "uitleg": "De huisjes staan direct op het strand, de zee ligt voor de deur.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad in de buurt",
+   "uitleg": "Overdekt zwembad Campanula in Petten, ongeveer tien minuten fietsen.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Minder mobiel",
+   "oordeel": "Lastig bereikbaar",
+   "uitleg": "Niet met de auto bereikbaar; het pad loopt deels door zacht zand.",
+   "toon": "nee"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Op het park is de zee de voorziening. Overdekt zwembad Campanula in Petten ligt ongeveer tien minuten fietsen."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties, waaronder hondvriendelijke strandhuisjes."
+  ],
+  [
+   "Eten",
+   "Strandpaviljoen Zee & Zo op loopafstand voor koffie, lunch, diner of een drankje met uitzicht op zee."
+  ],
+  [
+   "Boodschappen",
+   "Supermarkt in het dorp Petten, 10 tot 15 minuten lopen vanaf het park."
+  ],
+  [
+   "Parkeren",
+   "Openbare parkeerplaats achter de duinen, daarna 10 tot 15 minuten lopen via een duinpad."
+  ],
+  [
+   "Bagageservice",
+   "Op aankomstdagen tussen 16.00 en 18.00 uur."
+  ],
+  [
+   "Fietsverhuur",
+   "Bike Totaal Albert van der Kolk in Petten, op een kwartier lopen van het park."
+  ],
+  [
+   "Laadpalen",
+   "Geen oplaadmogelijkheden voor elektrische auto's op het park; wel openbare laadpalen in en rond Petten.",
+   "nee"
+  ],
+  [
+   "Gesloten",
+   "Het park is in de wintermaanden gesloten.",
+   "nee"
+  ],
+  [
+   "Adres",
+   "1755 LE Petten"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis in alle accommodaties."
+  ],
+  [
+   "Zwembad Campanula",
+   "Je koopt een kaartje aan de kassa."
+  ]
+ ],
+ "kosten_toelichting": "Kijk voor actuele prijzen van de strandhuisjes bij Landal.",
+ "huisjes": [
+  [
+   "Strandhuisje",
+   "Voor twee tot vier personen, modern en hotel-chic ingericht, met boxsprings, complete keuken, badkamer en duinterras met loungestoelen."
+  ],
+  [
+   "Hondvriendelijk strandhuisje",
+   "Strandhuisjes waar je hond welkom is."
+  ],
+  [
+   "Strandhuisje met buitendouche of BBQ",
+   "In sommige accommodaties is er een buitendouche of een elektrische BBQ."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "direct op het strand"
+  ],
+  [
+   "Dorp Petten",
+   "10 tot 15 minuten lopen"
+  ],
+  [
+   "Callantsoog",
+   "10 km"
+  ],
+  [
+   "SUP-lagune Camperduin",
+   "7 km"
+  ],
+  [
+   "Schagen",
+   "16 km"
+  ],
+  [
+   "Alkmaar",
+   "19 km"
+  ]
+ ],
+ "lat": 52.78102,
+ "lon": 4.67443,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Bij Strandhuisjes Zeezigt draait het volgens Landal om één faciliteit: het grootste openluchtzwembad ter wereld, de zee. Wil je ook bij minder weer zwemmen, dan is zwembad Campanula in Petten een optie, ongeveer tien minuten fietsen.</p><p>Dit overdekte zwembad is onderdeel van een vakantiepark in de buurt. Je koopt aan de kassa een kaartje en kijkt vooraf naar de openingstijden voor vrijzwemmen of banenzwemmen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt aan de rand van natuurgebieden als de duinen van Petten en Het Zwanenwater. Het Panoramaduin Petten en het Palendorp van Petten liggen op 1 km. In het voorjaar, vooral in maart en april, kun je op 5 km langs bloembollenvelden wandelen of fietsen.</p><p>Op de fiets kom je in Callantsoog (10 km), Bergen (15 km) en Schoorl. Alkmaar (19 km) en Schagen (16 km) bieden terrassen, winkels en cultuur. Bij Camperduin (7 km) kun je een sup huren of surf- en kitelessen volgen.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Strandhuisjes Zeezigt in Petten: overnachten aan zee",
+   "url": "https://www.landal.nl/parken/zeezigt",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Landal | Strandhuisjes Zeezigt | Omgeving",
+   "url": "https://www.landal.nl/parken/zeezigt/omgeving",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Landal | Strandhuisjes Zeezigt | Praktische informatie",
+   "url": "https://www.landal.nl/parken/zeezigt/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Landal | Strandhuisjes Zeezigt | Faciliteiten",
+   "url": "https://www.landal.nl/parken/zeezigt/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }

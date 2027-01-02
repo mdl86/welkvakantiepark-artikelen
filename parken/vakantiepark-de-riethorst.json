@@ -1,9 +1,160 @@
 {
  "slug": "vakantiepark-de-riethorst",
  "naam": "Vakantiepark De Riethorst",
- "plaats": "",
  "provincie": "limburg",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/vakantiepark-de-riethorst"
+ "website": "https://www.landal.nl/parken/vakantiepark-de-riethorst",
+ "plaats": "Plasmolen",
+ "ligging": "omringd door Limburgse natuur",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Kleinschalig park met 11 vakantiewoningen in Plasmolen, met nagenoeg geen faciliteiten. De Mookerplas met zandstrand ligt op 400 meter. Huisdieren zijn niet toegestaan.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "nee",
+  "restaurant": false,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Rust",
+   "oordeel": "Kleinschalig en stil",
+   "uitleg": "Slechts 11 woningen, ruime omheinde tuin en nagenoeg geen faciliteiten.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Geen huisdieren",
+   "uitleg": "Het is een huisdiervrij park; huisdieren zijn niet toegestaan.",
+   "toon": "nee"
+  },
+  {
+   "voor": "Zwemmen",
+   "oordeel": "Zwemmen in de Mookerplas",
+   "uitleg": "De plas met zandstrand ligt op 400 meter van het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Weinig op het park",
+   "uitleg": "Op het park zelf alleen tafeltennis en jeu de boules.",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwemmen",
+   "In de Mookerplas op 400 meter. Volgens Landal is de waterkwaliteit uitstekend en wordt die regelmatig gecontroleerd."
+  ],
+  [
+   "Honden",
+   "Huisdiervrij park: huisdieren zijn niet toegestaan.",
+   "nee"
+  ],
+  [
+   "Eten",
+   "Geen eigen eetgelegenheden op het park; wel eetgelegenheden rondom de plas en in nabijgelegen steden.",
+   "nee"
+  ],
+  [
+   "Op het park",
+   "Tafeltennis en jeu de boules."
+  ],
+  [
+   "Voor kinderen",
+   "Bij de Mookerplas kunnen kinderen spetteren in het water en spelen op speeltoestellen."
+  ],
+  [
+   "Fiets huren",
+   "Een fiets huren kan bij de receptie."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Schaal",
+   "Kleinschalig park met 11 vakantiewoningen."
+  ],
+  [
+   "Adres",
+   "6586 AC Plasmolen"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vakantiewoning",
+   "11 woningen, volledig uitgerust, met een ruime omheinde tuin."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Mookerplas (zandstrand)",
+   "400 meter"
+  ],
+  [
+   "Mookerheide",
+   "3 km"
+  ],
+  [
+   "Nationaal Bevrijdingsmuseum Groesbeek",
+   "5 km"
+  ],
+  [
+   "Nijmegen",
+   "13 km"
+  ],
+  [
+   "ZooParc Overloon",
+   "16 km"
+  ],
+  [
+   "Burgers Zoo",
+   "30 km"
+  ]
+ ],
+ "lat": 51.73742,
+ "lon": 5.9133,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Op het park zelf zijn alleen tafeltennis en jeu de boules. Zwemmen kan in de Mookerplas, 400 meter van het park, met zandstrand en ruime ligweides. Volgens Landal is de waterkwaliteit uitstekend en wordt die regelmatig gecontroleerd.</p><p>Op de plas kun je ook wakeboarden, suppen of windsurfen.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt in het glooiende Limburgse landschap. De Mookerheide ligt op 3 km, met wandelroutes, ruiterpaden en een regionale mountainbikeroute. Ook het Rijk van Nijmegen ligt vlakbij.</p><p>Nijmegen ligt op 13 km en Arnhem op rijafstand, voor een dagje winkelen of een museum. Het Nationaal Bevrijdingsmuseum Groesbeek ligt op 5 km.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Vakantiepark De Riethorst in Plasmolen | Landal",
+   "url": "https://www.landal.nl/parken/vakantiepark-de-riethorst",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Omgeving | Vakantiepark De Riethorst | Landal",
+   "url": "https://www.landal.nl/parken/vakantiepark-de-riethorst/omgeving",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Praktische informatie | Vakantiepark De Riethorst | Landal",
+   "url": "https://www.landal.nl/parken/vakantiepark-de-riethorst/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Faciliteiten | Vakantiepark De Riethorst | Landal",
+   "url": "https://www.landal.nl/parken/vakantiepark-de-riethorst/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }

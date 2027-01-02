@@ -1,9 +1,168 @@
 {
  "slug": "strandpark-duynhille",
  "naam": "Strandpark Duynhille",
- "plaats": "",
  "provincie": "zuid-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/strandpark-duynhille"
+ "website": "https://www.landal.nl/parken/strandpark-duynhille",
+ "plaats": "Ouddorp",
+ "ligging": "achter de duinen van Ouddorp aan Zee",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Strandpark Duynhille ligt pal achter de duinen van Ouddorp aan Zee, op 700 meter van het Noordzeestrand. Er zijn moderne duinbungalows, een speelplaats, een restaurant en een minishop. Gasten hebben gratis toegang tot het zwemparadijs op Beach Resort Kamperland.",
+ "voorzieningen": {
+  "zwembad": "geen",
+  "hond": "deels",
+  "zee": true,
+  "restaurant": true,
+  "supermarkt": true
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Veel speelplezier",
+   "uitleg": "Speelplaats met glijbaan, airtrampoline en klimtoren, plus een Kids Club",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Deels welkom",
+   "uitleg": "Huisdieren zijn welkom op het park en in een aantal accommodaties",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Het park ligt op 700 meter van het strand, pal achter de duinen",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Zwembad ligt verder weg",
+   "uitleg": "Gratis zwemparadijs op Beach Resort Kamperland, 40 minuten rijden",
+   "toon": "matig"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Zwemparadijs van Beach Resort Kamperland, op 40 minuten rijden"
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet de hond aangelijnd blijven, tenzij anders aangegeven."
+  ],
+  [
+   "Speelplaats",
+   "Glijbaan, airtrampoline en klimtoren"
+  ],
+  [
+   "Activiteiten",
+   "Het hele jaar do-it-yourself activiteiten; verder speeltuin, luchttrampoline en springkussen"
+  ],
+  [
+   "Eten",
+   "Restaurant voor koffie en lunch, snackbar voor frietjes en snacks, minishop voor boodschappen en verse broodjes"
+  ],
+  [
+   "Grand Café",
+   "Terras met zicht op de speelplaats"
+  ],
+  [
+   "Adres",
+   "3253 LL Ouddorp"
+  ],
+  [
+   "Sport en spel",
+   "Jeu de boules en beachvolleybalveld"
+  ],
+  [
+   "Fietsen",
+   "Fietsen en elektrische fietsen te huur op het park"
+  ],
+  [
+   "Strand",
+   "Het nabijgelegen strand Westerduinpad heeft een Blauwe Vlag"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park"
+  ],
+  [
+   "Zwemparadijs Kamperland",
+   "Gratis toegang voor gasten van Strandpark Duynhille"
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van huisjes, fietshuur, eten en eventuele kosten voor huisdieren staan niet op de pagina's.",
+ "huisjes": [
+  [
+   "Duinbungalow",
+   "Moderne, luxe bungalow met terras; het aantal personen noemt de bron niet"
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "700 meter"
+  ],
+  [
+   "Zwembad Zuiderdiep",
+   "7 km"
+  ],
+  [
+   "A Seal (zeehondenopvang)",
+   "8 km"
+  ],
+  [
+   "Brouwersdam Active Lakeside",
+   "9 km"
+  ],
+  [
+   "Rotterdam",
+   "39 km"
+  ],
+  [
+   "Zwemparadijs Beach Resort Kamperland",
+   "40 minuten rijden"
+  ]
+ ],
+ "lat": 51.82306,
+ "lon": 3.92194,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Gasten van Strandpark Duynhille hebben gratis toegang tot het zwemparadijs op Beach Resort Kamperland, op 40 minuten rijden.</p><p>Zwemparadijs 't Zuiderdiep ligt 7 km van het park. Het heeft een overdekt zwembad met wedstrijdbad, recreatiebad, whirlpool en peuterbad. Ook zijn er een grote glijbaan, waterparaplu, snelstroomkreek, jetstream en een buitenbad met ligweide.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt op 700 meter van het strand. In de zomer kun je zwemmen in zee, en een winterse strandwandeling kan ook. Ouddorp heeft een levendige dorpskern met boetiekjes, restaurants en terrassen. Fietsen huur je op het park.</p><p>In de buurt liggen onder meer zeehondenopvang A Seal (8 km), Brouwersdam Active Lakeside (9 km) voor watersport en Waterjump Brouwersdam (9 km). Rotterdam ligt op 39 km. Via de Brouwersdam rijd je naar Renesse, waterpark Neeltje Jans en de steden Goes en Middelburg.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Strandpark Duynhille",
+   "url": "https://www.landal.nl/parken/strandpark-duynhille",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de omgeving van Strandpark Duynhille",
+   "url": "https://www.landal.nl/parken/strandpark-duynhille/omgeving",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Strandpark Duynhille adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/strandpark-duynhille/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Faciliteiten op Strandpark Duynhille",
+   "url": "https://www.landal.nl/parken/strandpark-duynhille/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }

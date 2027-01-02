@@ -1,9 +1,163 @@
 {
  "slug": "strandhuisjes-wijk-aan-zee",
  "naam": "Strandhuisjes Wijk aan Zee",
- "plaats": "",
  "provincie": "noord-holland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/strandhuisjes-wijk-aan-zee"
+ "website": "https://www.landal.nl/parken/strandhuisjes-wijk-aan-zee",
+ "plaats": "Wijk aan Zee",
+ "ligging": "direct aan zee, op het strand",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Strandhuisjes voor 4 tot 6 personen, direct aan zee op het strand van Wijk aan Zee in Noord-Holland. Strandpaviljoen De Kust ligt direct naast de huisjes.",
+ "voorzieningen": {
+  "zee": true,
+  "restaurant": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Kinderen",
+   "oordeel": "Spelen op het strand",
+   "uitleg": "Je bent binnen een paar stappen bij de waterlijn, voor pootjebaden en schelpjes zoeken.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom op het strand",
+   "uitleg": "De regels verschillen per seizoen; vraag bij het inchecken naar de actuele informatie.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Direct aan zee",
+   "uitleg": "De huisjes staan op het strand van Wijk aan Zee, met uitzicht op zee.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Eten",
+   "oordeel": "Paviljoen naast de huisjes",
+   "uitleg": "Strandpaviljoen De Kust serveert ontbijt, lunch en diner.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Honden",
+   "Honden zijn welkom op het strand, maar de regels verschillen per seizoen. Vraag bij het inchecken naar de actuele informatie."
+  ],
+  [
+   "Eten",
+   "Strandpaviljoen De Kust ligt direct naast de strandhuisjes en serveert ontbijt, lunch en diner."
+  ],
+  [
+   "Snacks en ijs",
+   "Het afhaalrestaurant verkoopt diverse snacks en ijs."
+  ],
+  [
+   "Adres",
+   "1949 EZ Wijk aan Zee"
+  ],
+  [
+   "Sleutel en bagage",
+   "Je wandelt richting Strandpaviljoen De Kust; in de receptie krijg je de sleutel en staat een bolderkar voor bagage klaar."
+  ],
+  [
+   "Autovrij strand",
+   "Het strand is autovrij. Je laadt je spullen uit op een parkeerplaats in Wijk aan Zee."
+  ],
+  [
+   "Elektrisch laden",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ],
+  [
+   "Fietsen",
+   "Je kunt in Wijk aan Zee fietsen huren of je eigen fiets meenemen."
+  ],
+  [
+   "Water- en strandsport",
+   "Bij de Noordpier kun je strandzeilen, powerkiten, surfen of kajakken."
+  ]
+ ],
+ "kosten": [
+  [
+   "Parkeren",
+   "Gratis parkeerplaatsen in Wijk aan Zee."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi in alle accommodaties."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de huisjes, het strandbedje en de fietshuur zijn niet bekend. Kosten voor huisdieren worden niet genoemd.",
+ "huisjes": [
+  [
+   "Strandhuisje",
+   "Voor 4 tot 6 personen, volledig uitgerust met badkamer en keuken. Veranda met uitzicht op zee."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Strand",
+   "Binnen een paar stappen"
+  ],
+  [
+   "De Bazaar",
+   "6 km"
+  ],
+  [
+   "Circuit Zandvoort",
+   "13 km"
+  ],
+  [
+   "De Zaanse Schans",
+   "16 km"
+  ],
+  [
+   "Zee Aquarium Bergen aan Zee",
+   "18 km"
+  ],
+  [
+   "Amsterdam",
+   "26 km"
+  ]
+ ],
+ "lat": 52.49823,
+ "lon": 4.58727,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Aan het strand",
+   "anker": "strand",
+   "tekst": "<p>De strandhuisjes staan op het strand van Wijk aan Zee. Vanaf de veranda hoor je de golven en kijk je uit over zee. Strandpaviljoen De Kust ligt direct naast de huisjes en serveert ontbijt, lunch en diner. In de zomer huur je er een strandbedje.</p><p>Bij de Noordpier kun je strandzeilen, powerkiten, surfen of kajakken. In de duinen liggen oude bunkers die deel uitmaken van het Fort bij IJmuiden.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>In Wijk aan Zee zijn diverse restaurants en kun je fietsen huren. Met de auto ben je binnen een half uur in Amsterdam, Haarlem of Alkmaar. Nationaal Park Zuid-Kennemerland bij Bloemendaal is een natuurgebied met wandelroutes.</p><p>In de omgeving liggen onder meer Circuit Zandvoort (13 km), De Zaanse Schans (16 km) en De Bazaar (6 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek en boek Strandhuisjes Wijk aan Zee",
+   "url": "https://www.landal.nl/parken/strandhuisjes-wijk-aan-zee",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de omgeving van Strandhuisjes Wijk aan Zee",
+   "url": "https://www.landal.nl/parken/strandhuisjes-wijk-aan-zee/omgeving",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Strandhuisjes Wijk aan Zee adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/strandhuisjes-wijk-aan-zee/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Faciliteiten op Strandhuisjes Wijk aan Zee",
+   "url": "https://www.landal.nl/parken/strandhuisjes-wijk-aan-zee/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }

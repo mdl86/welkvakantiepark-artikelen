@@ -1,9 +1,168 @@
 {
  "slug": "twenhaarsveld",
  "naam": "Twenhaarsveld",
- "plaats": "",
  "provincie": "overijssel",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/twenhaarsveld"
+ "website": "https://www.landal.nl/parken/twenhaarsveld",
+ "plaats": "Holten",
+ "ligging": "in de bossen aan de Holterberg",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Landal Twenhaarsveld is een autovrij park in de bossen bij Holten, aan de voet van de Holterberg. Het park heeft een overdekt zwembad met peuterbad, een waterspeeltuin en een losloopgebied voor honden.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "hond": "ja",
+  "peuterbad": true,
+  "bos": true,
+  "glijbaan": true,
+  "restaurant": true,
+  "supermarkt": true,
+  "wellness": true,
+  "zee": false
+ },
+ "geschikt": [
+  {
+   "voor": "Peuters",
+   "oordeel": "Peuterbad aanwezig",
+   "uitleg": "Peuterbad in het overdekte zwembad en een waterspeelplaats op het park.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Veel voor honden",
+   "uitleg": "Losloopgebied, hondenparcours, hondendouche en een hondenmenu in de brasserie.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Overdekt zwembad met waterglijbaan en bubbelbad.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Ligging",
+   "oordeel": "Autovrij, in het bos",
+   "uitleg": "Autovrij park in de bossen met wandel- en fietsroutes vanaf het park.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met waterglijbaan en bubbelbad."
+  ],
+  [
+   "Voor de kleinsten",
+   "Peuterbad, waterspeelplaats, buitenspeeltuin en Adventure Tower met touwbrug en glijbaan."
+  ],
+  [
+   "Hondenaccommodatie",
+   "Met hondenbench, hondenmand en omheining om de tuin."
+  ],
+  [
+   "Sport en spel",
+   "Bowlingbanen, lasergamebaan, boogschietbaan, adventure golf, tennisbaan en sportvelden."
+  ],
+  [
+   "Fietsen",
+   "Fietsen huur je op het park. Er is ook een afspoelplek voor mountainbikes."
+  ],
+  [
+   "Autovrij",
+   "Auto's mogen alleen bij aankomst en vertrek op het park, om bagage in en uit te laden. Er zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Beautysalon",
+   "Schoonheidsbehandelingen en massage op donderdag, zaterdag en zondag."
+  ],
+  [
+   "Adres",
+   "7451 SP Holten"
+  ]
+ ],
+ "kosten": [
+  [
+   "Openluchtzwembad",
+   "Naast het park, tegen betaling, geopend van begin mei tot eind augustus."
+  ],
+  [
+   "Wasserette",
+   "Wasmachines en drogers tegen betaling."
+  ],
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "kosten_toelichting": "Prijzen van de verblijven, bedragen voor de hond en kosten voor fietsverhuur en activiteiten staan niet op de pagina's. Kijk daarvoor op de prijspagina van Landal.",
+ "huisjes": [
+  [
+   "Hondenaccommodatie",
+   "Met hondenbench, hondenmand en omheining om de tuin."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Natuurdiorama Holterberg",
+   "2 km"
+  ],
+  [
+   "Fluisterboot huren",
+   "7 km"
+  ],
+  [
+   "Nationaal Park De Sallandse Heuvelrug",
+   "12 km"
+  ],
+  [
+   "Avonturenpark Hellendoorn",
+   "18 km"
+  ],
+  [
+   "Bolletje Bakkerij Museum",
+   "23 km"
+  ],
+  [
+   "Hanzestad Zutphen",
+   "34 km"
+  ]
+ ],
+ "lat": 52.28615,
+ "lon": 6.44995,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Landal Twenhaarsveld heeft een overdekt zwembad met waterglijbaan en bubbelbad. Voor de kleintjes is er een peuterbad. Op het park is ook een waterspeeltuin.</p><p>Naast het park ligt een openluchtzwembad. Dat is tegen betaling toegankelijk van begin mei tot eind augustus.</p>"
+  },
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het park ligt volgens Landal in de bossen aan de voet van de Holterberg, met heide en heuvels om je heen. Er zijn wandel-, fiets- en mountainbikeroutes. Het Natuurdiorama Holterberg ligt op 2 km van het park.</p><p>Verder weg liggen onder meer Nationaal Park De Sallandse Heuvelrug (12 km), Avonturenpark Hellendoorn (18 km) en Hanzestad Zutphen (34 km).</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Vakantiepark Twenhaarsveld in Holten",
+   "url": "https://www.landal.nl/parken/twenhaarsveld",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de omgeving van Twenhaarsveld",
+   "url": "https://www.landal.nl/parken/twenhaarsveld/omgeving",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Twenhaarsveld adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/twenhaarsveld/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Twenhaarsveld",
+   "url": "https://www.landal.nl/parken/twenhaarsveld/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }

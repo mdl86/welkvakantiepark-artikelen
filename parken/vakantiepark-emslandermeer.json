@@ -1,9 +1,145 @@
 {
  "slug": "vakantiepark-emslandermeer",
  "naam": "Vakantiepark Emslandermeer",
- "plaats": "",
  "provincie": "groningen",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/vakantiepark-emslandermeer"
+ "website": "https://www.landal.nl/parken/vakantiepark-emslandermeer",
+ "plaats": "Vlagtwedde",
+ "ligging": "aan het binnenmeer in Groningen",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Vakantiepark Emslandermeer in Vlagtwedde heeft vakantiewoningen voor 4 tot 18 personen, de meeste direct aan of vlak bij het binnenmeer. Er is een overdekt zwembad met glijbaan, een parkrestaurant en honden zijn welkom.",
+ "voorzieningen": {
+  "zwembad": "binnen",
+  "glijbaan": true,
+  "water": true,
+  "restaurant": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Bij regen",
+   "oordeel": "Overdekt zwembad",
+   "uitleg": "Overdekt zwembad met glijbaan, stroomversnelling, 25-meterbad en whirlpool.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, aangelijnd",
+   "uitleg": "Welkom op het park en in een aantal huisjes; aangelijnd, tenzij anders aangegeven.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Kinderen",
+   "oordeel": "Speeltuinen en water",
+   "uitleg": "Speeltuinen, zwemstrandjes met zand en zwemmen in het binnenmeer.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Natuur",
+   "oordeel": "Natuurgebieden dichtbij",
+   "uitleg": "In de directe omgeving liggen Liefstinghsbroek en De Marke Harpel.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Zwembad",
+   "Overdekt zwembad met glijbaan, stroomversnelling, 25-meterbad en whirlpool."
+  ],
+  [
+   "Binnenmeer",
+   "Zwemmen in het binnenmeer kan; verspreid over het park liggen zwemstrandjes met picknicktafels."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park houd je de hond aangelijnd, tenzij anders aangegeven."
+  ],
+  [
+   "Restaurant",
+   "Parkrestaurant Nuver Eten & Drinken met diner, lunch en een terras."
+  ],
+  [
+   "Eten bij huisje",
+   "Barbecue- of gourmetpakket het hele jaar door en een broodjesservice die aan de deur bezorgt."
+  ],
+  [
+   "Voor kinderen",
+   "Speeltoestellen in speeltuinen verspreid over het park en spelen in het zand van de zwemstrandjes."
+  ],
+  [
+   "Sport en spel",
+   "Beachvolleybal, minigolf, sportvelden, trimbaan en een visvijver."
+  ],
+  [
+   "Wifi",
+   "Gratis wifi op het hele park."
+  ],
+  [
+   "Elektrisch laden",
+   "Op het park zijn laadstations voor elektrische auto's."
+  ],
+  [
+   "Adres",
+   "9541 ZA Vlagtwedde"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park."
+  ]
+ ],
+ "huisjes": [
+  [
+   "Vakantiewoningen aan het water",
+   "Voor 4 tot 18 personen; de meeste liggen direct aan of vlak bij het binnenmeer, veel met eigen aanlegsteiger."
+  ],
+  [
+   "Bungalows met tuin",
+   "Alle bungalows hebben een ruime tuin met volop privacy."
+  ],
+  [
+   "Wellnessbungalow",
+   "Met privé sauna of hot tub."
+  ],
+  [
+   "Huisdiervriendelijke accommodaties",
+   "Een aantal accommodaties is geschikt voor huisdieren."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Liefstinghsbroek (oudste bos van Groningen)",
+   "in de directe omgeving"
+  ]
+ ],
+ "lat": 53.0363,
+ "lon": 7.10843,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Zwembad",
+   "anker": "zwembad",
+   "tekst": "<p>Het park heeft een overdekt zwembad met een glijbaan, een stroomversnelling en een 25-meterbad. Daarna kun je ontspannen in de whirlpool.</p><p>Liever buiten zwemmen? Dat kan in het binnenmeer. Verspreid over het park liggen zwemstrandjes met picknicktafels.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Vakantiepark Emslandermeer in Vlagtwedde | Landal",
+   "url": "https://www.landal.nl/parken/vakantiepark-emslandermeer",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Praktische informatie | Vakantiepark Emslandermeer | Landal",
+   "url": "https://www.landal.nl/parken/vakantiepark-emslandermeer/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Faciliteiten | Vakantiepark Emslandermeer | Landal",
+   "url": "https://www.landal.nl/parken/vakantiepark-emslandermeer/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }

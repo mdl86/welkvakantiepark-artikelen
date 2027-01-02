@@ -1,9 +1,158 @@
 {
  "slug": "strandpark-zeeland",
  "naam": "Strandpark Zeeland",
- "plaats": "",
  "provincie": "zeeland",
- "status": "basis",
  "keten": "Landal en Roompot",
- "website": "https://www.landal.nl/parken/strandpark-zeeland"
+ "website": "https://www.landal.nl/parken/strandpark-zeeland",
+ "plaats": "Vlissingen",
+ "ligging": "achter de duinen, vlak bij zee",
+ "status": "volledig",
+ "nagekeken": "2027-01-02",
+ "aangevuld": "2027-01-02",
+ "samenvatting": "Strandpark Zeeland ligt in Vlissingen, achter de duinen. Het Nollestrand en de boulevard van Vlissingen liggen op loopafstand van de chalets en safaritenten.",
+ "voorzieningen": {
+  "zee": true,
+  "hond": "deels"
+ },
+ "geschikt": [
+  {
+   "voor": "Ligging",
+   "oordeel": "Strand op loopafstand",
+   "uitleg": "Het Nollestrand en de boulevard van Vlissingen liggen op loopafstand.",
+   "toon": "goed"
+  },
+  {
+   "voor": "Hond",
+   "oordeel": "Welkom, niet overal",
+   "uitleg": "Honden mogen op het park en in een aantal accommodaties, aangelijnd.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Bij regen",
+   "oordeel": "Uitjes binnen op 6 km",
+   "uitleg": "GlowGolf is overdekt en Mini Mundi heeft een binnenspeeltuin, beide 6 km.",
+   "toon": "matig"
+  },
+  {
+   "voor": "Stad",
+   "oordeel": "Boulevard op loopafstand",
+   "uitleg": "Vlissingen ligt 1 km van het park, met restaurants en cafés.",
+   "toon": "goed"
+  }
+ ],
+ "feiten": [
+  [
+   "Adres",
+   "4382 CL Vlissingen"
+  ],
+  [
+   "Strand",
+   "Het Nollestrand is op loopafstand. De stranden van Vlissingen hebben een Blauwe Vlag."
+  ],
+  [
+   "Honden",
+   "Huisdieren zijn welkom op het park en in een aantal accommodaties. Op het park moet je de hond aangelijnd houden, tenzij anders aangegeven."
+  ],
+  [
+   "Eten en drinken",
+   "Een trendy strandpaviljoen ligt op loopafstand. Op de boulevard van Vlissingen zijn terrassen."
+  ],
+  [
+   "Restaurants",
+   "Aan de boulevard van Vlissingen zitten cafés en restaurants met uitzicht op zee."
+  ],
+  [
+   "Autovrij",
+   "Auto's mogen alleen bij aankomst en vertrek het park op, om bagage in en uit te laden. Parkeren kan op de centrale parkeerplaats."
+  ],
+  [
+   "Receptie",
+   "Bij aankomst meld je je bij de receptie voor de sleutel van je accommodatie."
+  ],
+  [
+   "Elektrisch laden",
+   "Het park biedt geen oplaadmogelijkheden voor elektrische auto's.",
+   "nee"
+  ]
+ ],
+ "kosten": [
+  [
+   "Wifi",
+   "Gratis op het hele park"
+  ]
+ ],
+ "kosten_toelichting": "Volgens Landal is de wifi op het hele park gratis.",
+ "huisjes": [
+  [
+   "Chalet",
+   "Verblijf op loopafstand van het strand."
+  ],
+  [
+   "Safaritent",
+   "Verblijf op loopafstand van het strand."
+  ]
+ ],
+ "afstanden": [
+  [
+   "Vlissingen",
+   "1 km"
+  ],
+  [
+   "Zeeuws Maritiem MuZEEum",
+   "2 km"
+  ],
+  [
+   "Strand van Dishoek",
+   "3 km"
+  ],
+  [
+   "Vuurtorens van Kaapduinen",
+   "4 km"
+  ],
+  [
+   "Middelburg",
+   "6 km"
+  ],
+  [
+   "Mini Mundi",
+   "6 km"
+  ]
+ ],
+ "lat": 51.45129,
+ "lon": 3.55813,
+ "schema": 2,
+ "secties": [
+  {
+   "titel": "Omgeving",
+   "anker": "omgeving",
+   "tekst": "<p>Het strand ligt op loopafstand van de chalets en safaritenten. Ook de boulevard van Vlissingen is te voet te bereiken. Vlissingen ligt 1 km van het park en het Zeeuws Maritiem MuZEEum 2 km. Het strand van Dishoek ligt 3 km van het park en de vuurtorens van Kaapduinen 4 km.</p><p>Middelburg ligt 6 km van het park. Op 6 km zijn ook Mini Mundi en GlowGolf, een overdekte golfbaan.</p>"
+  },
+  {
+   "titel": "Eten en drinken",
+   "anker": "eten-en-drinken",
+   "tekst": "<p>Vanaf het park loop je de boulevard van Vlissingen op. Daar zijn terrassen met uitzicht over het water, en cafés en restaurants. Een trendy strandpaviljoen ligt op loopafstand, met eten, drinken en livemuziek.</p>"
+  }
+ ],
+ "bronnen": [
+  {
+   "naam": "Ontdek Strandpark Zeeland in Vlissingen",
+   "url": "https://www.landal.nl/parken/strandpark-zeeland",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de omgeving van Strandpark Zeeland",
+   "url": "https://www.landal.nl/parken/strandpark-zeeland/omgeving",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Strandpark Zeeland adres, route en plattegrond",
+   "url": "https://www.landal.nl/parken/strandpark-zeeland/praktische-info",
+   "bekeken": "2027-01-02"
+  },
+  {
+   "naam": "Ontdek de faciliteiten op Strandpark Zeeland",
+   "url": "https://www.landal.nl/parken/strandpark-zeeland/op-en-rond-het-park",
+   "bekeken": "2027-01-02"
+  }
+ ]
 }
